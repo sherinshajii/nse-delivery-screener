@@ -1,0 +1,34 @@
+name: Daily NSE High Delivery Scan
+
+on:
+  schedule:
+    - cron: '0 14 * * 1-5' # Runs Mon-Fri at 7:30 PM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run delivery breakout scan
+        run: python delivery_scan.py
+
+      - name: Commit results to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/ data_cache/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery scan" && git push)
