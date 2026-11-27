@@ -1,5 +1,6 @@
 import os
 import io
+import json
 import time
 import requests
 import pandas as pd
@@ -7,13 +8,12 @@ from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
 
 CACHE_DIR = "data_cache"
-OUTPUT_DIR = "docs"  # GitHub Pages serves directly from /docs
+OUTPUT_DIR = "docs"
 os.makedirs(CACHE_DIR, exist_ok=True)
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
 def get_mcap_above_100cr():
-    print("Fetching Market Cap > 100 Cr universe from Screener.in...")
     headers = {"User-Agent": "Mozilla/5.0"}
     url = "https://www.screener.in/screen/raw/?sort=&order=&source_id=&query=Market+Capitalization+%3E+100"
     valid_symbols = set()
@@ -32,14 +32,13 @@ def get_mcap_above_100cr():
             time.sleep(0.3)
         except Exception:
             break
-    print(f"Loaded {len(valid_symbols)} NSE companies with Market Cap > 100 Cr.")
+    print(f"Loaded {len(valid_symbols)} NSE companies from Screener.in.")
     return valid_symbols
 
 
 def fetch_bhavcopy(dt):
     date_str = dt.strftime("%d%m%Y")
     cache_path = os.path.join(CACHE_DIR, f"bhav_{date_str}.csv")
-
     if os.path.exists(cache_path):
         return pd.read_csv(cache_path)
 
@@ -65,7 +64,7 @@ def fetch_bhavcopy(dt):
     return None
 
 
-def cleanup_old_cache(keep_days=110):
+def cleanup_old_cache(keep_days=20):
     cutoff = datetime.now() - timedelta(days=keep_days)
     for fname in os.listdir(CACHE_DIR):
         if fname.startswith("bhav_") and fname.endswith(".csv"):
@@ -80,10 +79,11 @@ def cleanup_old_cache(keep_days=110):
 def run_scan():
     mcap_set = get_mcap_above_100cr()
 
+    # Fetch last 18 calendar days to capture at least 6 trading sessions
     today = datetime.now()
-    dates = [today - timedelta(days=i) for i in range(100) if (today - timedelta(days=i)).weekday() < 5]
+    dates = [today - timedelta(days=i) for i in range(18) if (today - timedelta(days=i)).weekday() < 5]
 
-    with ThreadPoolExecutor(max_workers=8) as executor:
+    with ThreadPoolExecutor(max_workers=6) as executor:
         results = list(executor.map(fetch_bhavcopy, dates))
 
     dfs = [df for df in results if df is not None and not df.empty]
@@ -96,6 +96,7 @@ def run_scan():
     latest = full_df[full_df["DATE"] == latest_date].copy()
     latest["PCT_CHANGE"] = ((latest["CLOSE_PRICE"] - latest["PREV_CLOSE"]) / latest["PREV_CLOSE"]) * 100
 
+    # Previous 5 trading sessions average delivery
     prev_dates = sorted(full_df["DATE"].unique())[-6:-1]
     avg_5d = (
         full_df[full_df["DATE"].isin(prev_dates)]
@@ -105,22 +106,17 @@ def run_scan():
         .rename(columns={"DELIV_QTY": "AVG_5D_DELIV"})
     )
 
-    max_3m = (
-        full_df.groupby("SYMBOL")["DELIV_QTY"]
-        .max()
-        .reset_index()
-        .rename(columns={"DELIV_QTY": "MAX_3M_DELIV"})
-    )
-
-    merged = latest.merge(avg_5d, on="SYMBOL").merge(max_3m, on="SYMBOL")
+    merged = latest.merge(avg_5d, on="SYMBOL")
     merged["DELIV_MULTIPLE"] = merged["DELIV_QTY"] / merged["AVG_5D_DELIV"]
 
+    universe_mask = merged["SYMBOL"].isin(mcap_set) if len(mcap_set) > 100 else (merged["TURNOVER_LACS"] >= 50)
+
+    # Exact 4 conditions from your screenshot (sorted from highest delivery spike)
     filtered = merged[
-        (merged["SYMBOL"].isin(mcap_set)) &               # 1. Market Cap > 100 Cr
-        (merged["PCT_CHANGE"] > 0) &                      # 2. % Change > 0%
-        (merged["DELIV_QTY"] > 10000) &                   # 3. Delivery Qty > 10,000
-        (merged["DELIV_MULTIPLE"] > 4.0) &                # 4. > 4x 5-day avg delivery
-        (merged["DELIV_QTY"] >= merged["MAX_3M_DELIV"])   # 5. 3-Month Highest Delivery Qty
+        universe_mask &
+        (merged["PCT_CHANGE"] > 0) &
+        (merged["DELIV_QTY"] > 10000) &
+        (merged["DELIV_MULTIPLE"] > 4.0)
     ].sort_values("DELIV_MULTIPLE", ascending=False)
 
     out_cols = ["SYMBOL", "CLOSE_PRICE", "PCT_CHANGE", "DELIV_QTY", "AVG_5D_DELIV", "DELIV_MULTIPLE", "DELIV_PER"]
@@ -132,12 +128,11 @@ def run_scan():
         "count": len(final_df),
         "stocks": final_df.to_dict(orient="records")
     }
-    import json
     with open(os.path.join(OUTPUT_DIR, "latest_results.json"), "w") as f:
         json.dump(payload, f, indent=2)
 
     cleanup_old_cache()
-    print(f"[{latest_date}] Scan complete. Matches: {len(final_df)}")
+    print(f"[{latest_date}] Matches (>4x 5D Avg): {len(final_df)}")
 
 
 if __name__ == "__main__":
