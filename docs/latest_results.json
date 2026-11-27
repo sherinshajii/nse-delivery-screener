@@ -1,5 +1,402 @@
 {
   "scan_date": "2026-11-26",
-  "count": 0,
-  "stocks": []
+  "count": 44,
+  "stocks": [
+    {
+      "SYMBOL": "EBBETF0433",
+      "CLOSE_PRICE": 1304.58,
+      "PCT_CHANGE": 0.02,
+      "DELIV_QTY": 251929,
+      "AVG_5D_DELIV": 2505.2,
+      "DELIV_MULTIPLE": 100.56,
+      "DELIV_PER": 99.51
+    },
+    {
+      "SYMBOL": "HSBCGOLD",
+      "CLOSE_PRICE": 107.24,
+      "PCT_CHANGE": 2.07,
+      "DELIV_QTY": 805682,
+      "AVG_5D_DELIV": 17992.0,
+      "DELIV_MULTIPLE": 44.78,
+      "DELIV_PER": 92.37
+    },
+    {
+      "SYMBOL": "RITCO",
+      "CLOSE_PRICE": 260.95,
+      "PCT_CHANGE": 0.31,
+      "DELIV_QTY": 304689,
+      "AVG_5D_DELIV": 9767.2,
+      "DELIV_MULTIPLE": 31.2,
+      "DELIV_PER": 97.85
+    },
+    {
+      "SYMBOL": "WIPL",
+      "CLOSE_PRICE": 163.65,
+      "PCT_CHANGE": 0.65,
+      "DELIV_QTY": 31257,
+      "AVG_5D_DELIV": 1406.8,
+      "DELIV_MULTIPLE": 22.22,
+      "DELIV_PER": 99.01
+    },
+    {
+      "SYMBOL": "HEALTHY",
+      "CLOSE_PRICE": 18.39,
+      "PCT_CHANGE": 0.82,
+      "DELIV_QTY": 4598113,
+      "AVG_5D_DELIV": 233168.8,
+      "DELIV_MULTIPLE": 19.72,
+      "DELIV_PER": 94.38
+    },
+    {
+      "SYMBOL": "IT",
+      "CLOSE_PRICE": 37.26,
+      "PCT_CHANGE": 4.25,
+      "DELIV_QTY": 3710879,
+      "AVG_5D_DELIV": 192375.4,
+      "DELIV_MULTIPLE": 19.29,
+      "DELIV_PER": 81.0
+    },
+    {
+      "SYMBOL": "MOMENTUM30",
+      "CLOSE_PRICE": 30.05,
+      "PCT_CHANGE": 1.69,
+      "DELIV_QTY": 336310,
+      "AVG_5D_DELIV": 19781.0,
+      "DELIV_MULTIPLE": 17.0,
+      "DELIV_PER": 93.98
+    },
+    {
+      "SYMBOL": "BALKRISHNA",
+      "CLOSE_PRICE": 20.53,
+      "PCT_CHANGE": 19.78,
+      "DELIV_QTY": 155831,
+      "AVG_5D_DELIV": 15086.8,
+      "DELIV_MULTIPLE": 10.33,
+      "DELIV_PER": 47.96
+    },
+    {
+      "SYMBOL": "NGIL",
+      "CLOSE_PRICE": 42.96,
+      "PCT_CHANGE": 7.67,
+      "DELIV_QTY": 106776,
+      "AVG_5D_DELIV": 10967.0,
+      "DELIV_MULTIPLE": 9.74,
+      "DELIV_PER": 32.32
+    },
+    {
+      "SYMBOL": "FLAIR",
+      "CLOSE_PRICE": 245.61,
+      "PCT_CHANGE": 1.61,
+      "DELIV_QTY": 722992,
+      "AVG_5D_DELIV": 80494.4,
+      "DELIV_MULTIPLE": 8.98,
+      "DELIV_PER": 87.0
+    },
+    {
+      "SYMBOL": "SINGERIND",
+      "CLOSE_PRICE": 89.48,
+      "PCT_CHANGE": 7.32,
+      "DELIV_QTY": 266214,
+      "AVG_5D_DELIV": 34954.0,
+      "DELIV_MULTIPLE": 7.62,
+      "DELIV_PER": 12.74
+    },
+    {
+      "SYMBOL": "PITTIENG",
+      "CLOSE_PRICE": 902.95,
+      "PCT_CHANGE": 6.85,
+      "DELIV_QTY": 123166,
+      "AVG_5D_DELIV": 16513.8,
+      "DELIV_MULTIPLE": 7.46,
+      "DELIV_PER": 2.87
+    },
+    {
+      "SYMBOL": "DHAMPURSUG",
+      "CLOSE_PRICE": 180.01,
+      "PCT_CHANGE": 13.21,
+      "DELIV_QTY": 1366871,
+      "AVG_5D_DELIV": 187271.6,
+      "DELIV_MULTIPLE": 7.3,
+      "DELIV_PER": 3.35
+    },
+    {
+      "SYMBOL": "NEXT50ETF",
+      "CLOSE_PRICE": 73.53,
+      "PCT_CHANGE": 0.15,
+      "DELIV_QTY": 97179,
+      "AVG_5D_DELIV": 13514.0,
+      "DELIV_MULTIPLE": 7.19,
+      "DELIV_PER": 87.17
+    },
+    {
+      "SYMBOL": "ACE",
+      "CLOSE_PRICE": 1295.0,
+      "PCT_CHANGE": 8.79,
+      "DELIV_QTY": 641015,
+      "AVG_5D_DELIV": 92003.6,
+      "DELIV_MULTIPLE": 6.97,
+      "DELIV_PER": 19.57
+    },
+    {
+      "SYMBOL": "THOMASCOTT",
+      "CLOSE_PRICE": 325.2,
+      "PCT_CHANGE": 12.25,
+      "DELIV_QTY": 164203,
+      "AVG_5D_DELIV": 23954.4,
+      "DELIV_MULTIPLE": 6.85,
+      "DELIV_PER": 33.32
+    },
+    {
+      "SYMBOL": "HUBTOWN",
+      "CLOSE_PRICE": 215.04,
+      "PCT_CHANGE": 10.73,
+      "DELIV_QTY": 3720195,
+      "AVG_5D_DELIV": 570947.0,
+      "DELIV_MULTIPLE": 6.52,
+      "DELIV_PER": 13.25
+    },
+    {
+      "SYMBOL": "TOP15IETF",
+      "CLOSE_PRICE": 10.88,
+      "PCT_CHANGE": 0.55,
+      "DELIV_QTY": 1222793,
+      "AVG_5D_DELIV": 197691.6,
+      "DELIV_MULTIPLE": 6.19,
+      "DELIV_PER": 84.3
+    },
+    {
+      "SYMBOL": "TORNTPHARM",
+      "CLOSE_PRICE": 5019.1,
+      "PCT_CHANGE": 2.52,
+      "DELIV_QTY": 1139871,
+      "AVG_5D_DELIV": 188861.2,
+      "DELIV_MULTIPLE": 6.04,
+      "DELIV_PER": 70.76
+    },
+    {
+      "SYMBOL": "MOCAPITAL",
+      "CLOSE_PRICE": 60.41,
+      "PCT_CHANGE": 4.48,
+      "DELIV_QTY": 3948181,
+      "AVG_5D_DELIV": 662514.6,
+      "DELIV_MULTIPLE": 5.96,
+      "DELIV_PER": 79.77
+    },
+    {
+      "SYMBOL": "DIGITIDE",
+      "CLOSE_PRICE": 60.78,
+      "PCT_CHANGE": 1.35,
+      "DELIV_QTY": 1263756,
+      "AVG_5D_DELIV": 214828.8,
+      "DELIV_MULTIPLE": 5.88,
+      "DELIV_PER": 41.98
+    },
+    {
+      "SYMBOL": "TRITURBINE",
+      "CLOSE_PRICE": 457.6,
+      "PCT_CHANGE": 2.19,
+      "DELIV_QTY": 499762,
+      "AVG_5D_DELIV": 85111.0,
+      "DELIV_MULTIPLE": 5.87,
+      "DELIV_PER": 45.18
+    },
+    {
+      "SYMBOL": "MAGADSUGAR",
+      "CLOSE_PRICE": 552.6,
+      "PCT_CHANGE": 6.64,
+      "DELIV_QTY": 16241,
+      "AVG_5D_DELIV": 2835.6,
+      "DELIV_MULTIPLE": 5.73,
+      "DELIV_PER": 18.37
+    },
+    {
+      "SYMBOL": "SBISILVER",
+      "CLOSE_PRICE": 146.25,
+      "PCT_CHANGE": 2.06,
+      "DELIV_QTY": 11826922,
+      "AVG_5D_DELIV": 2066578.0,
+      "DELIV_MULTIPLE": 5.72,
+      "DELIV_PER": 79.23
+    },
+    {
+      "SYMBOL": "MOREALTY",
+      "CLOSE_PRICE": 97.92,
+      "PCT_CHANGE": 3.54,
+      "DELIV_QTY": 2328771,
+      "AVG_5D_DELIV": 412930.8,
+      "DELIV_MULTIPLE": 5.64,
+      "DELIV_PER": 67.92
+    },
+    {
+      "SYMBOL": "FACT",
+      "CLOSE_PRICE": 783.75,
+      "PCT_CHANGE": 5.36,
+      "DELIV_QTY": 121626,
+      "AVG_5D_DELIV": 21942.0,
+      "DELIV_MULTIPLE": 5.54,
+      "DELIV_PER": 3.84
+    },
+    {
+      "SYMBOL": "SHAILY",
+      "CLOSE_PRICE": 3379.6,
+      "PCT_CHANGE": 16.33,
+      "DELIV_QTY": 259133,
+      "AVG_5D_DELIV": 50476.6,
+      "DELIV_MULTIPLE": 5.13,
+      "DELIV_PER": 11.23
+    },
+    {
+      "SYMBOL": "NIFTYIETF",
+      "CLOSE_PRICE": 293.7,
+      "PCT_CHANGE": 0.45,
+      "DELIV_QTY": 2475981,
+      "AVG_5D_DELIV": 488842.0,
+      "DELIV_MULTIPLE": 5.06,
+      "DELIV_PER": 88.26
+    },
+    {
+      "SYMBOL": "KFINTECH",
+      "CLOSE_PRICE": 995.0,
+      "PCT_CHANGE": 6.53,
+      "DELIV_QTY": 1345056,
+      "AVG_5D_DELIV": 265677.8,
+      "DELIV_MULTIPLE": 5.06,
+      "DELIV_PER": 29.41
+    },
+    {
+      "SYMBOL": "ITIETF",
+      "CLOSE_PRICE": 37.06,
+      "PCT_CHANGE": 3.93,
+      "DELIV_QTY": 1469670,
+      "AVG_5D_DELIV": 296030.8,
+      "DELIV_MULTIPLE": 4.96,
+      "DELIV_PER": 59.88
+    },
+    {
+      "SYMBOL": "RMC",
+      "CLOSE_PRICE": 215.95,
+      "PCT_CHANGE": 9.99,
+      "DELIV_QTY": 172028,
+      "AVG_5D_DELIV": 34719.4,
+      "DELIV_MULTIPLE": 4.95,
+      "DELIV_PER": 16.33
+    },
+    {
+      "SYMBOL": "UNITECH",
+      "CLOSE_PRICE": 4.04,
+      "PCT_CHANGE": 9.78,
+      "DELIV_QTY": 9991058,
+      "AVG_5D_DELIV": 2082152.8,
+      "DELIV_MULTIPLE": 4.8,
+      "DELIV_PER": 58.55
+    },
+    {
+      "SYMBOL": "RENUKA",
+      "CLOSE_PRICE": 18.59,
+      "PCT_CHANGE": 10.33,
+      "DELIV_QTY": 7489210,
+      "AVG_5D_DELIV": 1563845.2,
+      "DELIV_MULTIPLE": 4.79,
+      "DELIV_PER": 3.87
+    },
+    {
+      "SYMBOL": "UTTAMSUGAR",
+      "CLOSE_PRICE": 381.8,
+      "PCT_CHANGE": 10.3,
+      "DELIV_QTY": 276124,
+      "AVG_5D_DELIV": 58255.8,
+      "DELIV_MULTIPLE": 4.74,
+      "DELIV_PER": 10.05
+    },
+    {
+      "SYMBOL": "LCCPROJECT",
+      "CLOSE_PRICE": 130.09,
+      "PCT_CHANGE": 4.73,
+      "DELIV_QTY": 112421,
+      "AVG_5D_DELIV": 24083.6,
+      "DELIV_MULTIPLE": 4.67,
+      "DELIV_PER": 18.16
+    },
+    {
+      "SYMBOL": "SILVER1",
+      "CLOSE_PRICE": 14.38,
+      "PCT_CHANGE": 3.45,
+      "DELIV_QTY": 45398622,
+      "AVG_5D_DELIV": 9878347.4,
+      "DELIV_MULTIPLE": 4.6,
+      "DELIV_PER": 77.28
+    },
+    {
+      "SYMBOL": "AKG",
+      "CLOSE_PRICE": 8.34,
+      "PCT_CHANGE": 1.09,
+      "DELIV_QTY": 796799,
+      "AVG_5D_DELIV": 175554.0,
+      "DELIV_MULTIPLE": 4.54,
+      "DELIV_PER": 62.58
+    },
+    {
+      "SYMBOL": "LIQGRWBEES",
+      "CLOSE_PRICE": 1066.12,
+      "PCT_CHANGE": 0.02,
+      "DELIV_QTY": 225501,
+      "AVG_5D_DELIV": 49727.8,
+      "DELIV_MULTIPLE": 4.53,
+      "DELIV_PER": 96.69
+    },
+    {
+      "SYMBOL": "SGMART",
+      "CLOSE_PRICE": 881.05,
+      "PCT_CHANGE": 6.22,
+      "DELIV_QTY": 2910153,
+      "AVG_5D_DELIV": 650632.2,
+      "DELIV_MULTIPLE": 4.47,
+      "DELIV_PER": 13.24
+    },
+    {
+      "SYMBOL": "ANANDRATHI",
+      "CLOSE_PRICE": 2410.0,
+      "PCT_CHANGE": 1.26,
+      "DELIV_QTY": 435664,
+      "AVG_5D_DELIV": 98523.2,
+      "DELIV_MULTIPLE": 4.42,
+      "DELIV_PER": 59.83
+    },
+    {
+      "SYMBOL": "BCPL",
+      "CLOSE_PRICE": 64.97,
+      "PCT_CHANGE": 0.46,
+      "DELIV_QTY": 47529,
+      "AVG_5D_DELIV": 10958.4,
+      "DELIV_MULTIPLE": 4.34,
+      "DELIV_PER": 52.87
+    },
+    {
+      "SYMBOL": "ARKADE",
+      "CLOSE_PRICE": 110.17,
+      "PCT_CHANGE": 0.39,
+      "DELIV_QTY": 212275,
+      "AVG_5D_DELIV": 50094.8,
+      "DELIV_MULTIPLE": 4.24,
+      "DELIV_PER": 67.68
+    },
+    {
+      "SYMBOL": "DALMIASUG",
+      "CLOSE_PRICE": 451.15,
+      "PCT_CHANGE": 2.13,
+      "DELIV_QTY": 136538,
+      "AVG_5D_DELIV": 33603.0,
+      "DELIV_MULTIPLE": 4.06,
+      "DELIV_PER": 16.8
+    },
+    {
+      "SYMBOL": "RELTD",
+      "CLOSE_PRICE": 136.42,
+      "PCT_CHANGE": 4.47,
+      "DELIV_QTY": 79828,
+      "AVG_5D_DELIV": 19737.4,
+      "DELIV_MULTIPLE": 4.04,
+      "DELIV_PER": 42.77
+    }
+  ]
 }
