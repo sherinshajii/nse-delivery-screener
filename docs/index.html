@@ -333,6 +333,7 @@
         <div class="meta" id="mb-meta" style="margin-bottom:8px;">MCap &lt; 1000Cr | Sales &amp; EPS 3Y &gt; 10% | MCap/Sales &lt; 6 | P/E &lt; 40 | OPM 5Y &gt; 10% | D/E &lt; 1 | Prom &gt; 50% | PEG &le; 1 | ROE &amp; ROCE &gt; 20%</div>
         <div class="filters">
           <button class="f-btn active" onclick="setMbFilter('ALL', this)">All Multibaggers</button>
+          <button class="f-btn" onclick="setMbFilter('TOP_SECTOR', this)">In Top Sectors ★</button>
           <button class="f-btn" onclick="setMbFilter('EMA220', this)">Above 220 EMA</button>
           <button class="f-btn" onclick="setMbFilter('DELIV', this)">High Delivery Spike</button>
           <input class="search" id="mb-search" placeholder="Search symbol/company..." oninput="renderMbTable()" />
@@ -353,7 +354,7 @@
                 <th>ROCE %</th>
                 <th>ROE %</th>
                 <th>Prom %</th>
-                <th>Badges</th>
+                <th>Top Sectors &amp; Badges</th>
               </tr>
             </thead>
             <tbody id="mb-body"></tbody>
@@ -368,6 +369,8 @@
         <h2>Golden Cross (1D &amp; 1W: 50 EMA &gt; 200 EMA &amp; Candle &gt; 50 EMA)</h2>
         <div class="meta" id="gc-meta" style="margin-bottom:8px;">Stocks where 50 EMA is above 200 EMA and candles sit above 50 EMA on both 1-Day and 1-Week timeframes.</div>
         <div class="filters">
+          <button class="f-btn active" onclick="setGcFilter('ALL', this)">All Golden Cross</button>
+          <button class="f-btn" onclick="setGcFilter('TOP_SECTOR', this)">In Top Sectors ★</button>
           <input class="search" id="gc-search" placeholder="Search symbol..." oninput="renderGcTable()" />
         </div>
         <div class="table-wrap">
@@ -383,7 +386,7 @@
                 <th>1W 50 EMA</th>
                 <th>1W 200 EMA</th>
                 <th>1W Spread</th>
-                <th>Badges</th>
+                <th>Top Sectors &amp; Badges</th>
               </tr>
             </thead>
             <tbody id="gc-body"></tbody>
@@ -406,6 +409,7 @@
     let stockMode = "ALL";
     let momMode = "ALL";
     let mbMode = "ALL";
+    let gcMode = "ALL";
 
     function toggleDrawer(open) {
       document.getElementById("drawer").classList.toggle("open", open);
@@ -428,6 +432,16 @@
     function goHome() {
       const firstNavBtn = document.querySelector(".drawer-nav .drawer-item");
       openSection("sectors", "Sector Rotation (RORO + RRG)", firstNavBtn);
+    }
+
+    function renderSectorTagsHtml(sectors) {
+      const secs = sectors || [];
+      if (!secs.length) return "";
+      return secs.slice(0, 3).map(sec => {
+        const isHot = topSectorSet.has(sec);
+        const label = sec.replace("NIFTY ", "").replace(" INDEX", "");
+        return `<span class="sec-tag ${isHot ? 'hot' : ''}">${label}${isHot ? ' ★' : ''}</span>`;
+      }).join("");
     }
 
     Promise.all([
@@ -701,6 +715,7 @@
       const q = document.getElementById("mb-search").value.toLowerCase();
       const filtered = allMbStocks.filter(s => {
         if (q && !s.SYMBOL.toLowerCase().includes(q) && !(s.NAME || "").toLowerCase().includes(q)) return false;
+        if (mbMode === "TOP_SECTOR") return (s.SECTORS || []).some(sec => topSectorSet.has(sec));
         if (mbMode === "EMA220") return s.EMA_220_STATUS === "Above 220 EMA";
         if (mbMode === "DELIV") return (s.BADGES || []).some(b => b.includes("Deliv"));
         return true;
@@ -709,6 +724,7 @@
       document.getElementById("mb-body").innerHTML = filtered.map(s => {
         const emaClass = s.EMA_220_STATUS === "Above 220 EMA" ? "b-buy" : "b-avoid";
         const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
+        const secsHtml = renderSectorTagsHtml(s.SECTORS);
         return `
           <tr>
             <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
@@ -723,16 +739,28 @@
             <td>${s.ROCE}</td>
             <td>${s.ROE}</td>
             <td>${s.PROMOTER}</td>
-            <td>${badgesHtml || "-"}</td>
+            <td>${secsHtml}${badgesHtml || "-"}</td>
           </tr>`;
       }).join("");
     }
 
+    function setGcFilter(mode, btn) {
+      gcMode = mode;
+      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderGcTable();
+    }
+
     function renderGcTable() {
       const q = document.getElementById("gc-search").value.toLowerCase();
-      const filtered = allGcStocks.filter(s => !q || s.SYMBOL.toLowerCase().includes(q));
+      const filtered = allGcStocks.filter(s => {
+        if (q && !s.SYMBOL.toLowerCase().includes(q)) return false;
+        if (gcMode === "TOP_SECTOR") return (s.SECTORS || []).some(sec => topSectorSet.has(sec));
+        return true;
+      });
       document.getElementById("gc-body").innerHTML = filtered.map(s => {
         const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
+        const secsHtml = renderSectorTagsHtml(s.SECTORS);
         return `
           <tr>
             <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
@@ -744,7 +772,7 @@
             <td>₹${s.EMA50_1W}</td>
             <td>₹${s.EMA200_1W}</td>
             <td class="pos">+${s.SPREAD_1W_PCT}%</td>
-            <td>${badgesHtml}</td>
+            <td>${secsHtml}${badgesHtml}</td>
           </tr>`;
       }).join("");
     }
