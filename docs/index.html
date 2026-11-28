@@ -3,138 +3,309 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSE Sector RORO/RRG & High Delivery Dashboard</title>
+  <title>NSE Sector RORO/RRG, Delivery & Momentum Dashboard</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 14px; }
-    h1 { margin: 0 0 4px; font-size: 1.3rem; }
-    h2 { margin: 0 0 6px; font-size: 1.05rem; color: #f1f5f9; }
-    .meta { color: #94a3b8; font-size: 0.83rem; margin-bottom: 12px; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; display: flex; min-height: 100vh; }
+
+    /* SIDEBAR NAVIGATION & STOCK DRAWER */
+    .sidebar {
+      width: 310px;
+      background: #0b1120;
+      border-right: 1px solid #334155;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      z-index: 20;
+    }
+    .sb-title { font-size: 0.95rem; font-weight: 700; color: #38bdf8; display: flex; justify-content: space-between; align-items: center; }
+    .nav-group { display: flex; flex-direction: column; gap: 6px; }
+    .nav-item {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      padding: 9px 11px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-item.active { background: #2563eb; border-color: #3b82f6; color: #fff; }
+    .pill-cnt { background: #0f172a; color: #38bdf8; padding: 2px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
+
+    /* QUICK WATCHLIST IN SIDEBAR */
+    .sb-box { background: #1e293b; border: 1px solid #334155; border-radius: 7px; padding: 10px; }
+    .sb-box h3 { margin: 0 0 8px; font-size: 0.82rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.03em; }
+    .sb-list { display: flex; flex-direction: column; gap: 6px; max-height: 220px; overflow-y: auto; }
+    .sb-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; padding: 4px 0; border-bottom: 1px solid #334155; }
+    .sb-row:last-child { border-bottom: none; }
+
+    /* MAIN CONTENT AREA */
+    .main { flex: 1; padding: 14px; min-width: 0; }
+    .topbar { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .menu-btn { display: none; background: #1e293b; color: #fff; border: 1px solid #334155; padding: 6px 10px; border-radius: 6px; font-size: 0.9rem; cursor: pointer; }
+    h1 { margin: 0; font-size: 1.22rem; }
+    h2 { margin: 0 0 8px; font-size: 1.02rem; color: #f1f5f9; }
+    .meta { color: #94a3b8; font-size: 0.81rem; margin-bottom: 12px; }
     .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .btn-dl { display: inline-block; background: #16a34a; color: #fff; padding: 7px 12px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.8rem; }
+    .btn-dl { display: inline-block; background: #16a34a; color: #fff; padding: 7px 11px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.77rem; }
     .btn-dl.sec { background: #2563eb; }
+    .btn-dl.mom { background: #7c3aed; }
+
     .card { background: #1e293b; border-radius: 8px; padding: 12px; margin-bottom: 16px; border: 1px solid #334155; }
-    .table-wrap { overflow-x: auto; max-height: 440px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
-    th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #334155; white-space: nowrap; }
+    .table-wrap { overflow-x: auto; max-height: 480px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    th, td { padding: 8px 9px; text-align: left; border-bottom: 1px solid #334155; white-space: nowrap; }
     th { background: #0f172a; color: #94a3b8; position: sticky; top: 0; z-index: 2; }
     a.sym { color: #38bdf8; font-weight: 700; text-decoration: none; }
     .pos { color: #4ade80; font-weight: 600; }
     .neg { color: #f87171; font-weight: 600; }
-    .badge { padding: 3px 7px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; }
+    .badge { padding: 3px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; }
     .b-buy { background: #14532d; color: #4ade80; }
     .b-align { background: #1e3a8a; color: #93c5fd; }
     .b-warn { background: #78350f; color: #fde047; }
+    .b-purp { background: #4c1d95; color: #ddd6fe; }
     .b-avoid { background: #334155; color: #94a3b8; }
-    .sec-tag { display: inline-block; background: #0f172a; border: 1px solid #475569; color: #cbd5e1; padding: 2px 6px; border-radius: 4px; font-size: 0.7rem; margin-right: 4px; }
+    .sec-tag { display: inline-block; background: #0f172a; border: 1px solid #475569; color: #cbd5e1; padding: 2px 6px; border-radius: 4px; font-size: 0.69rem; margin-right: 3px; }
     .sec-tag.hot { border-color: #22c55e; color: #4ade80; font-weight: 700; }
+    .conf-tag { display: inline-block; background: #064e3b; color: #6ee7b7; padding: 2px 5px; border-radius: 3px; font-size: 0.68rem; font-weight: 700; margin-right: 3px; }
     .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
-    .f-btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; padding: 5px 10px; border-radius: 5px; font-size: 0.77rem; cursor: pointer; }
+    .f-btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; padding: 5px 9px; border-radius: 5px; font-size: 0.76rem; cursor: pointer; }
     .f-btn.active { background: #0284c7; color: #fff; border-color: #38bdf8; }
-    input.search, select.filter-sel { background: #0f172a; color: #fff; border: 1px solid #334155; padding: 6px 10px; border-radius: 5px; font-size: 0.8rem; }
-    img.chart { width: 100%; border-radius: 8px; border: 1px solid #334155; margin-bottom: 14px; }
-    details summary { cursor: pointer; color: #38bdf8; font-weight: 600; font-size: 0.85rem; margin-top: 8px; }
+    input.search, select.filter-sel { background: #0f172a; color: #fff; border: 1px solid #334155; padding: 6px 9px; border-radius: 5px; font-size: 0.79rem; }
+    img.chart { width: 100%; border-radius: 8px; border: 1px solid #334155; margin-bottom: 10px; }
+    details summary { cursor: pointer; color: #38bdf8; font-weight: 600; font-size: 0.84rem; margin-top: 6px; }
+    .hidden { display: none; }
+
+    /* MOBILE DRAWER RESPONSIVENESS */
+    @media (max-width: 900px) {
+      .menu-btn { display: inline-block; }
+      .sidebar {
+        position: fixed;
+        left: -320px;
+        top: 0;
+        transition: left 0.25s ease;
+        box-shadow: 4px 0 20px rgba(0,0,0,0.6);
+      }
+      .sidebar.open { left: 0; }
+      .overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 15; }
+      .overlay.show { display: block; }
+    }
   </style>
 </head>
 <body>
 
-  <h1>NSE Official Sector Rotation &amp; High Delivery Screener</h1>
-  <div class="meta" id="top-meta">Loading official NSE Bhavcopy &amp; Index data...</div>
+  <div class="overlay" id="overlay" onclick="toggleSidebar(false)"></div>
 
-  <div class="btn-row">
-    <a class="btn-dl sec" href="nse_sector_roro_rrg.xlsx" download>Download Sector Excel (.xlsx)</a>
-    <a class="btn-dl" href="latest_high_delivery.xlsx" download>Download Delivery Excel (.xlsx)</a>
-  </div>
+  <!-- SIDEBAR: SECTOR OVERVIEW + HIGH DELIVERY & MOMENTUM STOCKS -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-title">
+      <span>NSE Screener Menu</span>
+      <button class="menu-btn" onclick="toggleSidebar(false)" style="padding:2px 8px;">✕</button>
+    </div>
 
-  <!-- 1. SECTORS GRAPH (WAGNER & PEDICELLI RORO + RRG) -->
-  <div class="card">
-    <h2>1. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
-    <div id="roro-banner" style="margin: 6px 0 10px; font-weight: 700; color: #4ade80; font-size: 0.9rem;"></div>
-    <img class="chart" id="rrg-img" src="roro_rrg_chart.png" alt="Dual RORO and RRG Sector Chart" />
+    <div class="nav-group">
+      <button class="nav-item active" onclick="showView('sectors', this)">
+        <span>1. Sector RORO + RRG</span>
+        <span class="pill-cnt" id="cnt-sec">145</span>
+      </button>
+      <button class="nav-item" onclick="showView('delivery', this)">
+        <span>2. High Delivery (&gt;4x)</span>
+        <span class="pill-cnt" id="cnt-deliv">0</span>
+      </button>
+      <button class="nav-item" onclick="showView('momentum', this)">
+        <span>3. Momentum Stocks (0–8)</span>
+        <span class="pill-cnt" id="cnt-mom">0</span>
+      </button>
+    </div>
 
-    <details>
-      <summary>View Wagner &amp; Pedicelli (RORO) Macro Factor Breakdown</summary>
-      <div class="table-wrap" style="margin-top:8px;">
-        <table>
-          <thead><tr><th>Official NSE Cross-Asset Factor</th><th>21D Chg %</th><th>RORO Z-Score</th><th>Regime Vote</th></tr></thead>
-          <tbody id="roro-body"></tbody>
-        </table>
+    <!-- SIDEBAR LIVE SNAPSHOT: TOP HIGH DELIVERY -->
+    <div class="sb-box">
+      <h3>Top High Delivery (&gt;4x)</h3>
+      <div class="sb-list" id="sb-deliv-list">Loading...</div>
+    </div>
+
+    <!-- SIDEBAR LIVE SNAPSHOT: TOP MOMENTUM -->
+    <div class="sb-box">
+      <h3>Top Momentum (ROE/ROCE &ge;20%)</h3>
+      <div class="sb-list" id="sb-mom-list">Loading...</div>
+    </div>
+  </aside>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="main">
+    <div class="topbar">
+      <button class="menu-btn" onclick="toggleSidebar(true)">☰ Stocks &amp; Menu</button>
+      <h1>NSE Sector Rotation &amp; Stock Screener</h1>
+    </div>
+    <div class="meta" id="top-meta">Loading official NSE data...</div>
+
+    <div class="btn-row">
+      <a class="btn-dl sec" href="nse_sector_roro_rrg.xlsx" download>Sector RORO+RRG (.xlsx)</a>
+      <a class="btn-dl" href="latest_high_delivery.xlsx" download>High Delivery (.xlsx)</a>
+      <a class="btn-dl mom" href="automated_screener_momentum_report.xlsx" download>Momentum 0–8 (.xlsx)</a>
+    </div>
+
+    <!-- VIEW 1: SECTORS (DEFAULT MAIN VIEW) -->
+    <div id="view-sectors">
+      <div class="card">
+        <h2>Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
+        <div id="roro-banner" style="margin: 4px 0 10px; font-weight: 700; color: #4ade80; font-size: 0.88rem;"></div>
+        <img class="chart" id="rrg-img" src="roro_rrg_chart.png" alt="Dual RORO and RRG Sector Chart" />
+
+        <details>
+          <summary>View Wagner &amp; Pedicelli (RORO) Macro Factor Breakdown</summary>
+          <div class="table-wrap" style="margin-top:8px;">
+            <table>
+              <thead><tr><th>Official NSE Cross-Asset Factor</th><th>21D Chg %</th><th>RORO Z-Score</th><th>Regime Vote</th></tr></thead>
+              <tbody id="roro-body"></tbody>
+            </table>
+          </div>
+        </details>
       </div>
-    </details>
-  </div>
 
-  <!-- 2. TOP PERFORMING SECTORS -->
-  <div class="card">
-    <h2>2. Top Performing Sectors (Official NSE Indices)</h2>
-    <div class="filters">
-      <button class="f-btn active" onclick="setSecMode('SECTORS_TOP', this)">Top Sectors (Aligned)</button>
-      <button class="f-btn" onclick="setSecMode('ALL_SECTORS', this)">All NSE Sectors</button>
-      <button class="f-btn" onclick="setSecMode('ALL_INDICES', this)">All NSE Indices (120+)</button>
-      <input class="search" id="idx-search" placeholder="Search sector/index..." oninput="renderSectorTable()" />
+      <div class="card">
+        <h2>Top Performing Sectors (Official NSE Indices)</h2>
+        <div class="filters">
+          <button class="f-btn active" onclick="setSecMode('SECTORS_TOP', this)">Top Sectors (Aligned)</button>
+          <button class="f-btn" onclick="setSecMode('ALL_SECTORS', this)">All NSE Sectors</button>
+          <button class="f-btn" onclick="setSecMode('ALL_INDICES', this)">All NSE Indices (145)</button>
+          <input class="search" id="idx-search" placeholder="Search sector/index..." oninput="renderSectorTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Official NSE Sector / Index</th>
+                <th>Combined Verdict</th>
+                <th>Quadrant</th>
+                <th>1W %</th>
+                <th>1M %</th>
+                <th>RS-Ratio</th>
+                <th>RS-Mom</th>
+                <th>Style</th>
+              </tr>
+            </thead>
+            <tbody id="rrg-body"></tbody>
+          </table>
+        </div>
+      </div>
     </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Official NSE Sector / Index</th>
-            <th>Combined Verdict</th>
-            <th>Quadrant</th>
-            <th>1W %</th>
-            <th>1M %</th>
-            <th>RS-Ratio</th>
-            <th>RS-Mom</th>
-            <th>Style</th>
-          </tr>
-        </thead>
-        <tbody id="rrg-body"></tbody>
-      </table>
-    </div>
-  </div>
 
-  <!-- 3. HIGH DELIVERY BREAKOUT STOCKS -->
-  <div class="card">
-    <h2>3. High Delivery Breakout Stocks (&gt;4x 5D Avg)</h2>
-    <div class="filters">
-      <button class="f-btn active" onclick="setStockFilter('ALL', this)">All Matches</button>
-      <button class="f-btn" onclick="setStockFilter('TOP_SECTOR', this)">In Top RORO+RRG Sectors ★</button>
-      <select class="filter-sel" id="sector-dropdown" onchange="renderStockTable()">
-        <option value="">Filter by Specific Sector...</option>
-      </select>
+    <!-- VIEW 2: HIGH DELIVERY BREAKOUT STOCKS (OPENED FROM SIDEBAR) -->
+    <div id="view-delivery" class="hidden">
+      <div class="card">
+        <h2>High Delivery Breakout Stocks (&gt;4x 5D Avg)</h2>
+        <div class="filters">
+          <button class="f-btn active" onclick="setStockFilter('ALL', this)">All Matches</button>
+          <button class="f-btn" onclick="setStockFilter('TOP_SECTOR', this)">In Top RORO+RRG Sectors ★</button>
+          <select class="filter-sel" id="sector-dropdown" onchange="renderStockTable()">
+            <option value="">Filter by Specific Sector...</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol (Chart)</th>
+                <th>Official NSE Sector(s)</th>
+                <th>Close</th>
+                <th>Chg %</th>
+                <th>Deliv Multiple</th>
+                <th>Deliv Qty</th>
+                <th>Deliv %</th>
+              </tr>
+            </thead>
+            <tbody id="deliv-body"></tbody>
+          </table>
+        </div>
+      </div>
     </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Symbol (Chart)</th>
-            <th>Official NSE Sector(s)</th>
-            <th>Close</th>
-            <th>Chg %</th>
-            <th>Deliv Multiple</th>
-            <th>Deliv Qty</th>
-            <th>Deliv %</th>
-          </tr>
-        </thead>
-        <tbody id="deliv-body"></tbody>
-      </table>
+
+    <!-- VIEW 3: MOMENTUM STOCKS (OPENED FROM SIDEBAR) -->
+    <div id="view-momentum" class="hidden">
+      <div class="card">
+        <h2>Momentum Stocks (ROE &amp; ROCE &ge; 20% | 0–8 Score)</h2>
+        <div class="meta" id="mom-meta" style="margin-bottom:8px;">Loading momentum candidates...</div>
+        <div class="filters">
+          <button class="f-btn active" onclick="setMomFilter('ALL', this)">All Momentum</button>
+          <button class="f-btn" onclick="setMomFilter('CREATED', this)">Created Momentum (Leaders)</button>
+          <button class="f-btn" onclick="setMomFilter('CREATING', this)">Creating Momentum (Ignition)</button>
+          <button class="f-btn" onclick="setMomFilter('TOP_SECTOR', this)">In Top Sectors ★</button>
+          <button class="f-btn" onclick="setMomFilter('SCORE_7', this)">Score 7–8 / 8</button>
+          <input class="search" id="mom-search" placeholder="Search symbol..." oninput="renderMomTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Bucket</th>
+                <th>Score</th>
+                <th>Close</th>
+                <th>1Y Ret</th>
+                <th>Sharpe</th>
+                <th>RSI</th>
+                <th>ADX</th>
+                <th>Vol Ratio</th>
+                <th>EMA Stack</th>
+                <th>Confirmations</th>
+              </tr>
+            </thead>
+            <tbody id="mom-body"></tbody>
+          </table>
+        </div>
+      </div>
     </div>
-  </div>
+  </main>
 
   <script>
     let allRrgData = [];
     let allStocks = [];
+    let allMomStocks = [];
     let topSectorSet = new Set();
     let secMode = "SECTORS_TOP";
     let stockMode = "ALL";
+    let momMode = "ALL";
+
+    function toggleSidebar(open) {
+      document.getElementById("sidebar").classList.toggle("open", open);
+      document.getElementById("overlay").classList.toggle("show", open);
+    }
+
+    function showView(view, btn) {
+      document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      document.getElementById("view-sectors").classList.toggle("hidden", view !== "sectors");
+      document.getElementById("view-delivery").classList.toggle("hidden", view !== "delivery");
+      document.getElementById("view-momentum").classList.toggle("hidden", view !== "momentum");
+      toggleSidebar(false);
+    }
 
     Promise.all([
       fetch("sector_results.json?t=" + Date.now()).then(r => r.json()),
-      fetch("latest_results.json?t=" + Date.now()).then(r => r.json())
-    ]).then(([secData, delivData]) => {
+      fetch("latest_results.json?t=" + Date.now()).then(r => r.json()),
+      fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 }))
+    ]).then(([secData, delivData, momData]) => {
       document.getElementById("top-meta").innerText =
-        `Index Date: ${secData.scan_date} (${secData.total_indices_analyzed} NSE Indices) | Stock Bhavcopy Date: ${delivData.scan_date} (${delivData.count} Breakouts)`;
+        `Index Date: ${secData.scan_date} (${secData.total_indices_analyzed} NSE Indices) | Bhavcopy: ${delivData.scan_date} | Delivery Breakouts: ${delivData.count} | Momentum: ${momData.total_matches || 0}`;
+
+      document.getElementById("cnt-sec").innerText = secData.total_indices_analyzed || 0;
+      document.getElementById("cnt-deliv").innerText = delivData.count || 0;
+      document.getElementById("cnt-mom").innerText = momData.total_matches || 0;
 
       document.getElementById("rrg-img").src = "roro_rrg_chart.png?t=" + Date.now();
 
-      // Wagner & Pedicelli Summary
       const rf = secData.roro_finding;
       document.getElementById("roro-banner").innerText =
         `Wagner & Pedicelli Regime: ${rf.regime} | Composite Z-Score: ${rf.composite_score > 0 ? "+" : ""}${rf.composite_score}`;
@@ -154,7 +325,6 @@
         }
       });
 
-      // Populate Sector Dropdown for Stocks
       const dd = document.getElementById("sector-dropdown");
       allRrgData.filter(r => r.is_sector).forEach(r => {
         const opt = document.createElement("option");
@@ -164,8 +334,28 @@
       });
 
       allStocks = delivData.stocks || [];
+      allMomStocks = momData.stocks || [];
+
+      document.getElementById("sb-deliv-list").innerHTML = allStocks.slice(0, 12).map(s => `
+        <div class="sb-row">
+          <a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL}</a>
+          <span><strong>${s.DELIV_MULTIPLE}x</strong> <span class="pos">+${s.PCT_CHANGE}%</span></span>
+        </div>`).join("") || "<span style='color:#64748b;font-size:0.76rem;'>No matches</span>";
+
+      document.getElementById("sb-mom-list").innerHTML = allMomStocks.slice(0, 12).map(s => `
+        <div class="sb-row">
+          <a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL}</a>
+          <span><strong>${s.SCORE}/8</strong> (${s.VOL_RATIO}x)</span>
+        </div>`).join("") || "<span style='color:#64748b;font-size:0.76rem;'>Run workflow to populate</span>";
+
+      if (momData.scan_date) {
+        document.getElementById("mom-meta").innerText =
+          `Filter: ${momData.fundamental_filter} | Total: ${momData.total_matches} (Created Leaders: ${momData.created_count} | Creating Ignition: ${momData.creating_count})`;
+      }
+
       renderSectorTable();
       renderStockTable();
+      renderMomTable();
     });
 
     function setSecMode(mode, btn) {
@@ -183,7 +373,6 @@
         if (secMode === "ALL_SECTORS") return r.is_sector;
         return true;
       });
-      // Fallback if no sectors are aligned on a severe market-wide selloff
       if (secMode === "SECTORS_TOP" && rows.length === 0 && !q) {
         rows = allRrgData.filter(r => r.is_sector).slice(0, 10);
       }
@@ -229,10 +418,10 @@
         const secHtml = secs.length
           ? secs.map(sec => {
               const isHot = topSectorSet.has(sec);
-              const label = sec.replace("Nifty ", "").replace(" Index", "");
+              const label = sec.replace("NIFTY ", "").replace(" INDEX", "");
               return `<span class="sec-tag ${isHot ? 'hot' : ''}">${label}${isHot ? ' ★' : ''}</span>`;
             }).join("")
-          : `<span style="color:#64748b;font-size:0.75rem;">Broad Market</span>`;
+          : `<span style="color:#64748b;font-size:0.74rem;">Broad Market</span>`;
 
         return `
           <tr>
@@ -243,6 +432,52 @@
             <td><strong>${s.DELIV_MULTIPLE}x</strong></td>
             <td>${Number(s.DELIV_QTY).toLocaleString("en-IN")}</td>
             <td>${s.DELIV_PER}%</td>
+          </tr>`;
+      }).join("");
+    }
+
+    function setMomFilter(mode, btn) {
+      momMode = mode;
+      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderMomTable();
+    }
+
+    function renderMomTable() {
+      const q = document.getElementById("mom-search").value.toLowerCase();
+      const filtered = allMomStocks.filter(s => {
+        if (q && !s.SYMBOL.toLowerCase().includes(q)) return false;
+        if (momMode === "CREATED") return s.BUCKET.includes("Created") || s.BUCKET.includes("BOTH");
+        if (momMode === "CREATING") return s.BUCKET.includes("Creating") || s.BUCKET.includes("BOTH");
+        if (momMode === "TOP_SECTOR") return (s.SECTORS || []).some(sec => topSectorSet.has(sec));
+        if (momMode === "SCORE_7") return s.SCORE >= 7;
+        return true;
+      });
+
+      document.getElementById("mom-body").innerHTML = filtered.map(s => {
+        let bClass = "b-align";
+        if (s.BUCKET.includes("BOTH")) bClass = "b-buy";
+        else if (s.BUCKET.includes("Creating")) bClass = "b-purp";
+
+        const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
+        const secsHtml = (s.SECTORS || []).slice(0, 2).map(sec => {
+          const isHot = topSectorSet.has(sec);
+          return `<span class="sec-tag ${isHot ? 'hot' : ''}">${sec.replace("NIFTY ", "")}</span>`;
+        }).join("");
+
+        return `
+          <tr>
+            <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
+            <td><span class="badge ${bClass}">${s.BUCKET}</span></td>
+            <td><strong>${s.SCORE} / 8</strong></td>
+            <td>₹${s.CLOSE}</td>
+            <td class="${s.RET_1Y_PCT >= 30 ? 'pos' : ''}">${s.RET_1Y_PCT}%</td>
+            <td class="${s.SHARPE_1Y >= 0.7 ? 'pos' : ''}">${s.SHARPE_1Y}</td>
+            <td>${s.RSI_14}</td>
+            <td>${s.ADX_14}</td>
+            <td class="${s.VOL_RATIO >= 1.3 ? 'pos' : ''}">${s.VOL_RATIO}x</td>
+            <td>${s.EMA_STACK}</td>
+            <td>${badgesHtml}${secsHtml}</td>
           </tr>`;
       }).join("");
     }
