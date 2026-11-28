@@ -23,14 +23,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run delivery & sector RORO+RRG scans
+      - name: Run delivery, sector RORO+RRG & momentum scans
         run: |
           python delivery_scan.py
           python sector_scan.py
+          python momentum_scan.py
 
       - name: Commit results to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ data_cache/ index_cache/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery & sector RORO+RRG scan" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery, sector & momentum scan" && git push)
