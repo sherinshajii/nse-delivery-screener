@@ -33,6 +33,7 @@ jobs:
           python sector_scan.py
           python momentum_scan.py
           python strategy_scan.py
+          python multibagger_scan.py
 
       - name: Commit results to repository
         run: |
