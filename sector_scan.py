@@ -60,6 +60,109 @@ OFFICIAL_SECTOR_SLUGS = {
     "NIFTY CPSE": "niftycpselist",
 }
 
+SECTOR_POLICY_MAP = {
+    "NIFTY AUTO": {
+        "macro_policy_tag": "PLI-Auto & ACC Battery Tailwind",
+        "policy_bias": "TAILWIND",
+        "macro_note": "PLI-Auto + EV/BESS Budget duty cuts support margins; watch RBI rate decision",
+    },
+    "NIFTY INDIA DEFENCE": {
+        "macro_policy_tag": "Union Budget ₹12.2L Cr Capex",
+        "policy_bias": "TAILWIND",
+        "macro_note": "Sovereign defense capex & indigenization orders insulate from private rate hikes",
+    },
+    "NIFTY INFRASTRUCTURE": {
+        "macro_policy_tag": "Union Budget Public Capex",
+        "policy_bias": "TAILWIND",
+        "macro_note": "₹12.2L Cr public infrastructure outlay supports order books despite global yields",
+    },
+    "NIFTY CAPITAL GOODS": {
+        "macro_policy_tag": "Budget Capex & Manufacturing PLI",
+        "policy_bias": "TAILWIND",
+        "macro_note": "Public capex & domestic manufacturing incentives support industrial order books",
+    },
+    "NIFTY INDIA MANUFACTURING": {
+        "macro_policy_tag": "PLI & Budget Capex Beneficiary",
+        "policy_bias": "TAILWIND",
+        "macro_note": "PLI schemes & domestic capex support industrial scaling despite global rate drag",
+    },
+    "NIFTY CPSE": {
+        "macro_policy_tag": "Public Capex & PSU Order Book",
+        "policy_bias": "TAILWIND",
+        "macro_note": "Government capex & power/grid spending anchor earnings visibility",
+    },
+    "NIFTY PSE": {
+        "macro_policy_tag": "Public Capex & PSU Order Book",
+        "policy_bias": "TAILWIND",
+        "macro_note": "State-backed capex cycle offsets domestic rate tightening",
+    },
+    "NIFTY PHARMA": {
+        "macro_policy_tag": "PLI-Pharma & Defensive Hedge",
+        "policy_bias": "DEFENSIVE",
+        "macro_note": "Rate-insulated export/domestic healthcare + API/CDMO PLI support",
+    },
+    "NIFTY HEALTHCARE INDEX": {
+        "macro_policy_tag": "Defensive & Rate-Insulated",
+        "policy_bias": "DEFENSIVE",
+        "macro_note": "Non-discretionary demand shields against Fed/RBI tightening",
+    },
+    "NIFTY HOSPITALS": {
+        "macro_policy_tag": "Defensive Domestic Healthcare",
+        "policy_bias": "DEFENSIVE",
+        "macro_note": "Low sensitivity to rate cycles; domestic healthcare demand resilient",
+    },
+    "NIFTY FMCG": {
+        "macro_policy_tag": "Defensive Domestic Consumption",
+        "policy_bias": "DEFENSIVE",
+        "macro_note": "Low debt sensitivity; watch food/crude input inflation",
+    },
+    "NIFTY PSU BANK": {
+        "macro_policy_tag": "Domestic Credit & Capex Financer",
+        "policy_bias": "TAILWIND",
+        "macro_note": "Domestic growth & PSU capex lending; floating-rate books absorb repo shifts",
+    },
+    "NIFTY BANK": {
+        "macro_policy_tag": "Domestic Credit Cycle",
+        "policy_bias": "NEUTRAL",
+        "macro_note": "Asset quality strong, though RBI rate & deposit cost dynamics matter",
+    },
+    "NIFTY PRIVATE BANK": {
+        "macro_policy_tag": "Credit & Deposit Cost Watch",
+        "policy_bias": "NEUTRAL",
+        "macro_note": "Balanced credit growth; watch rate & deposit repricing dynamics",
+    },
+    "NIFTY FINANCIAL SERVICES": {
+        "macro_policy_tag": "RBI Rate-Sensitive Credit",
+        "policy_bias": "RATE_SENSITIVE",
+        "macro_note": "NBFC & credit funding costs sensitive to RBI policy stance",
+    },
+    "NIFTY NBFC": {
+        "macro_policy_tag": "RBI Rate-Sensitive Borrowing",
+        "policy_bias": "RATE_SENSITIVE",
+        "macro_note": "Borrowing spreads sensitive to RBI repo & liquidity conditions",
+    },
+    "NIFTY REALTY": {
+        "macro_policy_tag": "RBI Rate-Sensitive Leverage",
+        "policy_bias": "HEADWIND",
+        "macro_note": "Higher/rising interest rates raise mortgage EMIs & developer borrowing costs",
+    },
+    "NIFTY IT": {
+        "macro_policy_tag": "US Fed Rate-Exposed Export",
+        "policy_bias": "HEADWIND",
+        "macro_note": "Elevated US rates squeeze US enterprise discretionary tech spend",
+    },
+    "NIFTY METAL": {
+        "macro_policy_tag": "PLI Specialty Steel vs Global Yields",
+        "policy_bias": "NEUTRAL",
+        "macro_note": "Domestic infra/PLI steel demand balanced against strong USD & global rates",
+    },
+    "NIFTY OIL & GAS": {
+        "macro_policy_tag": "Crude & Geopolitical Volatility",
+        "policy_bias": "NEUTRAL",
+        "macro_note": "Crude oil swings impact upstream vs OMC marketing margins",
+    },
+}
+
 RISK_OFF_KEYWORDS = [
     "FMCG", "PHARMA", "HEALTHCARE", "HOSPITALS", "CONSUMPTION", "DIVIDEND",
     "LOW VOLATILITY", "QUALITY", "G-SEC", "BHARAT BOND", "AAA", "SDL", "LIQUID", "NON-CYCLICAL"
@@ -72,6 +175,7 @@ RISK_ON_KEYWORDS = [
     "CHEMICALS", "CONSTRUCTION", "RETAIL", "TELECOM", "TRANSPORT", "OIL & GAS", "DURABLES"
 ]
 
+
 def classify_macro_style(index_name):
     upper = index_name.upper()
     if any(k in upper for k in RISK_OFF_KEYWORDS):
@@ -79,6 +183,39 @@ def classify_macro_style(index_name):
     if any(k in upper for k in RISK_ON_KEYWORDS):
         return "Risk-On"
     return "Neutral"
+
+
+def classify_cycle_stage(quadrant, rs_ratio, rs_momentum, heading_ne):
+    q = str(quadrant or "").upper()
+    if "IMPROVING" in q and rs_momentum > 100 and heading_ne:
+        return "Early Forward Inflection ↗"
+    if "LEADING" in q and rs_momentum >= 100:
+        return "Confirmed Trend (Accelerating)"
+    if "LEADING" in q and rs_momentum < 100:
+        return "Extended Past Trend (Slowing)"
+    if "WEAKENING" in q:
+        return "Fading Past Leader ↘"
+    return "Lagging / Downtrend"
+
+
+def enrich_sector_with_policy_and_cycle(row):
+    name = str(row.get("index_name", "")).upper().strip()
+    policy = SECTOR_POLICY_MAP.get(name, {
+        "macro_policy_tag": "Broad Market / Macro Neutral",
+        "policy_bias": "NEUTRAL",
+        "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+    })
+    row["macro_policy_tag"] = policy["macro_policy_tag"]
+    row["policy_bias"] = policy["policy_bias"]
+    row["macro_note"] = policy["macro_note"]
+    row["cycle_stage"] = classify_cycle_stage(
+        row.get("quadrant"),
+        float(row.get("rs_ratio", 100.0)),
+        float(row.get("rs_momentum", 100.0)),
+        bool(row.get("heading_ne", False)),
+    )
+    return row
+
 
 def fetch_nse_index_bhavcopy(dt):
     date_str = dt.strftime("%d%m%Y")
@@ -112,6 +249,7 @@ def fetch_nse_index_bhavcopy(dt):
         except Exception:
             time.sleep(0.4)
     return None
+
 
 def build_symbol_to_sectors_map():
     map_path = os.path.join(CACHE_DIR, "symbol_sectors.json")
@@ -148,6 +286,7 @@ def build_symbol_to_sectors_map():
             json.dump(sym_map, f)
     return sym_map
 
+
 def cleanup_old_cache(keep_days=280):
     cutoff = datetime.now() - timedelta(days=keep_days)
     for fname in os.listdir(CACHE_DIR):
@@ -158,6 +297,7 @@ def cleanup_old_cache(keep_days=280):
                     os.remove(os.path.join(CACHE_DIR, fname))
             except Exception:
                 pass
+
 
 def compute_nse_roro(pivot_df, lookback=21):
     z_window = min(90, max(25, len(pivot_df) - lookback - 5))
@@ -209,9 +349,11 @@ def compute_nse_roro(pivot_df, lookback=21):
 
     return roro_df, composite, regime, favored
 
+
 def wma(series, window):
     weights = np.arange(1, window + 1)
     return series.rolling(window).apply(lambda x: np.dot(x, weights) / weights.sum(), raw=True)
+
 
 def compute_all_nse_rrg(pivot_df, tail_weeks=5):
     pivot_df.index = pd.to_datetime(pivot_df.index)
@@ -221,8 +363,6 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5):
     if not bench_col:
         raise RuntimeError(f"Benchmark NIFTY 50 missing. Sample columns: {list(weekly.columns[:15])}")
 
-    # 4 passes of WMA requires (4 * window - 3 + tail_weeks) weekly rows
-    # For 27 weekly rows, window=5 requires 22 rows -> leaves 6 valid weekly points
     window = max(4, min(10, (len(weekly) - tail_weeks + 3) // 4))
     min_needed = 4 * window - 3 + tail_weeks
     bench = weekly[bench_col].dropna()
@@ -266,7 +406,7 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5):
         macro_style = classify_macro_style(idx_name)
         is_sector = idx_name in sector_keys
 
-        rows.append({
+        row_dict = {
             "index_name": idx_name,
             "is_sector": is_sector,
             "macro_style": macro_style,
@@ -278,11 +418,14 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5):
             "heading_ne": heading_ne,
             "tail_r": [round(float(x), 2) for x in tail["R"].values],
             "tail_m": [round(float(x), 2) for x in tail["M"].values],
-        })
+        }
+        enrich_sector_with_policy_and_cycle(row_dict)
+        rows.append(row_dict)
 
     if not rows:
         raise RuntimeError(f"RRG produced 0 indices (weekly rows: {len(weekly)}, window: {window}).")
     return pd.DataFrame(rows)
+
 
 def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(19, 8.5), gridspec_kw={"width_ratios": [1, 1.45]})
@@ -349,6 +492,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
     plt.tight_layout()
     plt.savefig(os.path.join(OUTPUT_DIR, "roro_rrg_chart.png"), dpi=160, facecolor=fig.get_facecolor())
     plt.close()
+
 
 def run_sector_analysis():
     today = datetime.now()
@@ -418,6 +562,7 @@ def run_sector_analysis():
 
     cleanup_old_cache()
     print(f"[{latest_date}] Official NSE Indices Analyzed: {len(rrg_df)} | RORO Score: {roro_score:+.2f}")
+
 
 if __name__ == "__main__":
     run_sector_analysis()
