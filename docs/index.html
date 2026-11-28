@@ -6,160 +6,191 @@
   <title>NSE Sector RORO/RRG, Delivery & Momentum Dashboard</title>
   <style>
     * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; display: flex; min-height: 100vh; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b0f19;
+      color: #f8fafc;
+      margin: 0;
+      min-height: 100vh;
+    }
 
-    /* SIDEBAR NAVIGATION & STOCK DRAWER */
-    .sidebar {
-      width: 310px;
-      background: #0b1120;
-      border-right: 1px solid #334155;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      flex-shrink: 0;
+    /* TOP APP BAR (GEMINI STYLE) */
+    .app-header {
       position: sticky;
       top: 0;
-      height: 100vh;
-      overflow-y: auto;
-      z-index: 20;
+      z-index: 10;
+      background: rgba(11, 15, 25, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #1e293b;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
     }
-    .sb-title { font-size: 0.95rem; font-weight: 700; color: #38bdf8; display: flex; justify-content: space-between; align-items: center; }
-    .nav-group { display: flex; flex-direction: column; gap: 6px; }
-    .nav-item {
-      background: #1e293b;
+    .hamburger-btn {
+      background: transparent;
+      border: none;
       color: #e2e8f0;
-      border: 1px solid #334155;
-      padding: 9px 11px;
-      border-radius: 6px;
-      font-size: 0.82rem;
-      font-weight: 600;
+      font-size: 1.35rem;
+      line-height: 1;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .hamburger-btn:hover { background: #1e293b; }
+    .header-title { font-size: 1.05rem; font-weight: 600; color: #f8fafc; margin: 0; }
+    .header-sub { font-size: 0.75rem; color: #94a3b8; margin-left: auto; }
+
+    /* BACKDROP & SLIDE-OVER DRAWER */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 30;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+    .nav-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 295px;
+      max-width: 84vw;
+      background: #090d16;
+      border-right: 1px solid #1e293b;
+      z-index: 40;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transform: translateX(-100%);
+      transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+      overflow-y: auto;
+    }
+    .nav-drawer.open { transform: translateX(0); }
+    .drawer-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 6px; }
+    .drawer-brand { font-size: 1.05rem; font-weight: 700; color: #f8fafc; }
+    .close-btn { background: transparent; border: none; color: #cbd5e1; font-size: 1.25rem; padding: 4px 8px; border-radius: 8px; cursor: pointer; }
+
+    .drawer-section-label { font-size: 0.72rem; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px 0; }
+    .drawer-nav { display: flex; flex-direction: column; gap: 4px; }
+    .drawer-item {
+      background: transparent;
+      border: none;
+      color: #cbd5e1;
+      padding: 11px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 500;
       text-align: left;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-    .nav-item.active { background: #2563eb; border-color: #3b82f6; color: #fff; }
-    .pill-cnt { background: #0f172a; color: #38bdf8; padding: 2px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
+    .drawer-item:hover { background: #161e2e; }
+    .drawer-item.active { background: #1e293b; color: #ffffff; font-weight: 600; }
+    .count-pill { background: #0f172a; color: #38bdf8; padding: 2px 8px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
 
-    /* QUICK WATCHLIST IN SIDEBAR */
-    .sb-box { background: #1e293b; border: 1px solid #334155; border-radius: 7px; padding: 10px; }
-    .sb-box h3 { margin: 0 0 8px; font-size: 0.82rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.03em; }
-    .sb-list { display: flex; flex-direction: column; gap: 6px; max-height: 220px; overflow-y: auto; }
-    .sb-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; padding: 4px 0; border-bottom: 1px solid #334155; }
-    .sb-row:last-child { border-bottom: none; }
+    .drawer-links { margin-top: auto; border-top: 1px solid #1e293b; padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+    .dl-link { color: #94a3b8; text-decoration: none; font-size: 0.82rem; padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; }
+    .dl-link:hover { background: #161e2e; color: #f8fafc; }
 
-    /* MAIN CONTENT AREA */
-    .main { flex: 1; padding: 14px; min-width: 0; }
-    .topbar { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
-    .menu-btn { display: none; background: #1e293b; color: #fff; border: 1px solid #334155; padding: 6px 10px; border-radius: 6px; font-size: 0.9rem; cursor: pointer; }
-    h1 { margin: 0; font-size: 1.22rem; }
+    /* WORKSPACE & CARDS */
+    .workspace { max-width: 1280px; margin: 0 auto; padding: 14px; }
+    .meta { color: #94a3b8; font-size: 0.8rem; margin-bottom: 12px; }
+    .card { background: #131b2e; border-radius: 12px; padding: 14px; margin-bottom: 16px; border: 1px solid #1e293b; }
     h2 { margin: 0 0 8px; font-size: 1.02rem; color: #f1f5f9; }
-    .meta { color: #94a3b8; font-size: 0.81rem; margin-bottom: 12px; }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .btn-dl { display: inline-block; background: #16a34a; color: #fff; padding: 7px 11px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.77rem; }
-    .btn-dl.sec { background: #2563eb; }
-    .btn-dl.mom { background: #7c3aed; }
-
-    .card { background: #1e293b; border-radius: 8px; padding: 12px; margin-bottom: 16px; border: 1px solid #334155; }
-    .table-wrap { overflow-x: auto; max-height: 480px; }
+    .table-wrap { overflow-x: auto; max-height: 560px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
-    th, td { padding: 8px 9px; text-align: left; border-bottom: 1px solid #334155; white-space: nowrap; }
-    th { background: #0f172a; color: #94a3b8; position: sticky; top: 0; z-index: 2; }
+    th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid #1e293b; white-space: nowrap; }
+    th { background: #0b0f19; color: #94a3b8; position: sticky; top: 0; z-index: 2; }
     a.sym { color: #38bdf8; font-weight: 700; text-decoration: none; }
     .pos { color: #4ade80; font-weight: 600; }
     .neg { color: #f87171; font-weight: 600; }
-    .badge { padding: 3px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; }
+
+    /* CLICKABLE SECTOR ROW & EXPANDED INLINE STRATEGY PANEL */
+    tr.sec-row { cursor: pointer; transition: background 0.15s ease; }
+    tr.sec-row:hover { background: #1a253c; }
+    tr.sec-row.expanded { background: #1e293b; }
+    .sec-name-btn { color: #38bdf8; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+    .match-pill { background: #14532d; color: #4ade80; padding: 2px 7px; border-radius: 999px; font-size: 0.69rem; font-weight: 700; }
+    tr.sub-panel-row td { background: #0b1120; padding: 10px 12px; border-bottom: 2px solid #2563eb; }
+    .sub-box { border: 1px solid #1e293b; border-radius: 8px; overflow-x: auto; background: #0f172a; }
+    .sub-header { padding: 8px 12px; background: #162033; font-size: 0.78rem; font-weight: 700; color: #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
+
+    .badge { padding: 3px 8px; border-radius: 6px; font-size: 0.71rem; font-weight: 700; }
     .b-buy { background: #14532d; color: #4ade80; }
     .b-align { background: #1e3a8a; color: #93c5fd; }
     .b-warn { background: #78350f; color: #fde047; }
     .b-purp { background: #4c1d95; color: #ddd6fe; }
-    .b-avoid { background: #334155; color: #94a3b8; }
-    .sec-tag { display: inline-block; background: #0f172a; border: 1px solid #475569; color: #cbd5e1; padding: 2px 6px; border-radius: 4px; font-size: 0.69rem; margin-right: 3px; }
+    .b-avoid { background: #1e293b; color: #94a3b8; }
+    .sec-tag { display: inline-block; background: #0b0f19; border: 1px solid #334155; color: #cbd5e1; padding: 2px 6px; border-radius: 4px; font-size: 0.69rem; margin-right: 3px; }
     .sec-tag.hot { border-color: #22c55e; color: #4ade80; font-weight: 700; }
     .conf-tag { display: inline-block; background: #064e3b; color: #6ee7b7; padding: 2px 5px; border-radius: 3px; font-size: 0.68rem; font-weight: 700; margin-right: 3px; }
     .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
-    .f-btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; padding: 5px 9px; border-radius: 5px; font-size: 0.76rem; cursor: pointer; }
-    .f-btn.active { background: #0284c7; color: #fff; border-color: #38bdf8; }
-    input.search, select.filter-sel { background: #0f172a; color: #fff; border: 1px solid #334155; padding: 6px 9px; border-radius: 5px; font-size: 0.79rem; }
-    img.chart { width: 100%; border-radius: 8px; border: 1px solid #334155; margin-bottom: 10px; }
+    .f-btn { background: #0b0f19; color: #cbd5e1; border: 1px solid #334155; padding: 6px 10px; border-radius: 999px; font-size: 0.76rem; cursor: pointer; }
+    .f-btn.active { background: #2563eb; color: #fff; border-color: #3b82f6; }
+    input.search, select.filter-sel { background: #0b0f19; color: #fff; border: 1px solid #334155; padding: 6px 10px; border-radius: 8px; font-size: 0.79rem; }
+    img.chart { width: 100%; border-radius: 10px; border: 1px solid #1e293b; margin-bottom: 10px; }
     details summary { cursor: pointer; color: #38bdf8; font-weight: 600; font-size: 0.84rem; margin-top: 6px; }
     .hidden { display: none; }
-
-    /* MOBILE DRAWER RESPONSIVENESS */
-    @media (max-width: 900px) {
-      .menu-btn { display: inline-block; }
-      .sidebar {
-        position: fixed;
-        left: -320px;
-        top: 0;
-        transition: left 0.25s ease;
-        box-shadow: 4px 0 20px rgba(0,0,0,0.6);
-      }
-      .sidebar.open { left: 0; }
-      .overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 15; }
-      .overlay.show { display: block; }
-    }
   </style>
 </head>
 <body>
 
-  <div class="overlay" id="overlay" onclick="toggleSidebar(false)"></div>
+  <!-- OVERLAY & SLIDE-OVER DRAWER (ONLY SECTORS, DELIVERY & MOMENTUM) -->
+  <div class="drawer-backdrop" id="backdrop" onclick="toggleDrawer(false)"></div>
 
-  <!-- SIDEBAR: SECTOR OVERVIEW + HIGH DELIVERY & MOMENTUM STOCKS -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-title">
-      <span>NSE Screener Menu</span>
-      <button class="menu-btn" onclick="toggleSidebar(false)" style="padding:2px 8px;">✕</button>
+  <aside class="nav-drawer" id="drawer">
+    <div class="drawer-top">
+      <span class="drawer-brand">NSE Screener</span>
+      <button class="close-btn" onclick="toggleDrawer(false)" aria-label="Close menu">✕</button>
     </div>
 
-    <div class="nav-group">
-      <button class="nav-item active" onclick="showView('sectors', this)">
-        <span>1. Sector RORO + RRG</span>
-        <span class="pill-cnt" id="cnt-sec">145</span>
+    <div class="drawer-section-label">Screeners &amp; Views</div>
+    <nav class="drawer-nav">
+      <button class="drawer-item active" onclick="openSection('sectors', 'Sector Rotation (RORO + RRG)', this)">
+        <span>Sector Rotation (RORO + RRG)</span>
+        <span class="count-pill" id="cnt-sec">145</span>
       </button>
-      <button class="nav-item" onclick="showView('delivery', this)">
-        <span>2. High Delivery (&gt;4x)</span>
-        <span class="pill-cnt" id="cnt-deliv">0</span>
+      <button class="drawer-item" onclick="openSection('delivery', 'High Delivery Breakouts (>4x)', this)">
+        <span>Finding High Delivery Stocks</span>
+        <span class="count-pill" id="cnt-deliv">0</span>
       </button>
-      <button class="nav-item" onclick="showView('momentum', this)">
-        <span>3. Momentum Stocks (0–8)</span>
-        <span class="pill-cnt" id="cnt-mom">0</span>
+      <button class="drawer-item" onclick="openSection('momentum', 'Momentum Stocks (ROE/ROCE ≥ 20%)', this)">
+        <span>Spotting Stock Momentum (0–8)</span>
+        <span class="count-pill" id="cnt-mom">0</span>
       </button>
-    </div>
+    </nav>
 
-    <!-- SIDEBAR LIVE SNAPSHOT: TOP HIGH DELIVERY -->
-    <div class="sb-box">
-      <h3>Top High Delivery (&gt;4x)</h3>
-      <div class="sb-list" id="sb-deliv-list">Loading...</div>
-    </div>
-
-    <!-- SIDEBAR LIVE SNAPSHOT: TOP MOMENTUM -->
-    <div class="sb-box">
-      <h3>Top Momentum (ROE/ROCE &ge;20%)</h3>
-      <div class="sb-list" id="sb-mom-list">Loading...</div>
+    <div class="drawer-section-label">Excel Exports</div>
+    <div class="drawer-links">
+      <a class="dl-link" href="nse_sector_roro_rrg.xlsx" download><span>Sector RORO + RRG</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="latest_high_delivery.xlsx" download><span>High Delivery (>4x)</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="automated_screener_momentum_report.xlsx" download><span>Momentum 0–8 Report</span><span>↓ .xlsx</span></a>
     </div>
   </aside>
 
-  <!-- MAIN WORKSPACE -->
-  <main class="main">
-    <div class="topbar">
-      <button class="menu-btn" onclick="toggleSidebar(true)">☰ Stocks &amp; Menu</button>
-      <h1>NSE Sector Rotation &amp; Stock Screener</h1>
-    </div>
+  <!-- TOP HEADER WITH '=' BUTTON -->
+  <header class="app-header">
+    <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="Open menu">=</button>
+    <h1 class="header-title" id="active-page-title">Sector Rotation (RORO + RRG)</h1>
+    <span class="header-sub" id="header-date"></span>
+  </header>
+
+  <!-- FULL-SCREEN CONTENT AREA -->
+  <main class="workspace">
     <div class="meta" id="top-meta">Loading official NSE data...</div>
 
-    <div class="btn-row">
-      <a class="btn-dl sec" href="nse_sector_roro_rrg.xlsx" download>Sector RORO+RRG (.xlsx)</a>
-      <a class="btn-dl" href="latest_high_delivery.xlsx" download>High Delivery (.xlsx)</a>
-      <a class="btn-dl mom" href="automated_screener_momentum_report.xlsx" download>Momentum 0–8 (.xlsx)</a>
-    </div>
-
-    <!-- VIEW 1: SECTORS (DEFAULT MAIN VIEW) -->
+    <!-- VIEW 1: SECTORS (CLICK ANY SECTOR IN SECTION 2 TO SEE STRATEGY STOCKS) -->
     <div id="view-sectors">
       <div class="card">
-        <h2>Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
+        <h2>1. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
         <div id="roro-banner" style="margin: 4px 0 10px; font-weight: 700; color: #4ade80; font-size: 0.88rem;"></div>
         <img class="chart" id="rrg-img" src="roro_rrg_chart.png" alt="Dual RORO and RRG Sector Chart" />
 
@@ -175,7 +206,7 @@
       </div>
 
       <div class="card">
-        <h2>Top Performing Sectors (Official NSE Indices)</h2>
+        <h2>2. Top Performing Sectors (Tap Any Sector to View MarketNerve 220 EMA + ATH Stocks)</h2>
         <div class="filters">
           <button class="f-btn active" onclick="setSecMode('SECTORS_TOP', this)">Top Sectors (Aligned)</button>
           <button class="f-btn" onclick="setSecMode('ALL_SECTORS', this)">All NSE Sectors</button>
@@ -186,7 +217,7 @@
           <table>
             <thead>
               <tr>
-                <th>Official NSE Sector / Index</th>
+                <th>Official NSE Sector / Index (Tap to Expand)</th>
                 <th>Combined Verdict</th>
                 <th>Quadrant</th>
                 <th>1W %</th>
@@ -202,7 +233,7 @@
       </div>
     </div>
 
-    <!-- VIEW 2: HIGH DELIVERY BREAKOUT STOCKS (OPENED FROM SIDEBAR) -->
+    <!-- VIEW 2: HIGH DELIVERY BREAKOUT STOCKS -->
     <div id="view-delivery" class="hidden">
       <div class="card">
         <h2>High Delivery Breakout Stocks (&gt;4x 5D Avg)</h2>
@@ -232,7 +263,7 @@
       </div>
     </div>
 
-    <!-- VIEW 3: MOMENTUM STOCKS (OPENED FROM SIDEBAR) -->
+    <!-- VIEW 3: MOMENTUM STOCKS -->
     <div id="view-momentum" class="hidden">
       <div class="card">
         <h2>Momentum Stocks (ROE &amp; ROCE &ge; 20% | 0–8 Score)</h2>
@@ -273,32 +304,38 @@
     let allRrgData = [];
     let allStocks = [];
     let allMomStocks = [];
+    let sectorStocksMap = {};
+    let expandedSector = null;
     let topSectorSet = new Set();
     let secMode = "SECTORS_TOP";
     let stockMode = "ALL";
     let momMode = "ALL";
 
-    function toggleSidebar(open) {
-      document.getElementById("sidebar").classList.toggle("open", open);
-      document.getElementById("overlay").classList.toggle("show", open);
+    function toggleDrawer(open) {
+      document.getElementById("drawer").classList.toggle("open", open);
+      document.getElementById("backdrop").classList.toggle("open", open);
     }
 
-    function showView(view, btn) {
-      document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+    function openSection(view, title, btn) {
+      document.querySelectorAll(".drawer-item").forEach(b => b.classList.remove("active"));
       if (btn) btn.classList.add("active");
+      document.getElementById("active-page-title").innerText = title;
       document.getElementById("view-sectors").classList.toggle("hidden", view !== "sectors");
       document.getElementById("view-delivery").classList.toggle("hidden", view !== "delivery");
       document.getElementById("view-momentum").classList.toggle("hidden", view !== "momentum");
-      toggleSidebar(false);
+      toggleDrawer(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     Promise.all([
       fetch("sector_results.json?t=" + Date.now()).then(r => r.json()),
       fetch("latest_results.json?t=" + Date.now()).then(r => r.json()),
-      fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 }))
-    ]).then(([secData, delivData, momData]) => {
+      fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 })),
+      fetch("strategy_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ sector_stocks: {} }))
+    ]).then(([secData, delivData, momData, stratData]) => {
+      document.getElementById("header-date").innerText = secData.scan_date || "";
       document.getElementById("top-meta").innerText =
-        `Index Date: ${secData.scan_date} (${secData.total_indices_analyzed} NSE Indices) | Bhavcopy: ${delivData.scan_date} | Delivery Breakouts: ${delivData.count} | Momentum: ${momData.total_matches || 0}`;
+        `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 2 to inspect stocks matching MarketNerve (220 EMA + ATH)`;
 
       document.getElementById("cnt-sec").innerText = secData.total_indices_analyzed || 0;
       document.getElementById("cnt-deliv").innerText = delivData.count || 0;
@@ -335,18 +372,7 @@
 
       allStocks = delivData.stocks || [];
       allMomStocks = momData.stocks || [];
-
-      document.getElementById("sb-deliv-list").innerHTML = allStocks.slice(0, 12).map(s => `
-        <div class="sb-row">
-          <a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL}</a>
-          <span><strong>${s.DELIV_MULTIPLE}x</strong> <span class="pos">+${s.PCT_CHANGE}%</span></span>
-        </div>`).join("") || "<span style='color:#64748b;font-size:0.76rem;'>No matches</span>";
-
-      document.getElementById("sb-mom-list").innerHTML = allMomStocks.slice(0, 12).map(s => `
-        <div class="sb-row">
-          <a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL}</a>
-          <span><strong>${s.SCORE}/8</strong> (${s.VOL_RATIO}x)</span>
-        </div>`).join("") || "<span style='color:#64748b;font-size:0.76rem;'>Run workflow to populate</span>";
+      sectorStocksMap = stratData.sector_stocks || {};
 
       if (momData.scan_date) {
         document.getElementById("mom-meta").innerText =
@@ -357,6 +383,18 @@
       renderStockTable();
       renderMomTable();
     });
+
+    function signalBadgeClass(sig) {
+      if (sig.includes("LONG BREAKOUT")) return "b-buy";
+      if (sig.startsWith("ARMED")) return "b-warn";
+      if (sig.includes("IN LONG TRADE")) return "b-align";
+      return "b-avoid";
+    }
+
+    function toggleSectorExpand(secName) {
+      expandedSector = (expandedSector === secName) ? null : secName;
+      renderSectorTable();
+    }
 
     function setSecMode(mode, btn) {
       secMode = mode;
@@ -377,14 +415,23 @@
         rows = allRrgData.filter(r => r.is_sector).slice(0, 10);
       }
 
-      document.getElementById("rrg-body").innerHTML = rows.map(r => {
+      let html = "";
+      rows.forEach(r => {
         let bClass = "b-avoid";
         if (r.verdict.includes("STRONG BUY")) bClass = "b-buy";
         else if (r.verdict.includes("ALIGNED")) bClass = "b-align";
         else if (r.verdict.includes("RRG ONLY")) bClass = "b-warn";
-        return `
-          <tr>
-            <td><strong>${r.index_name}</strong></td>
+
+        const isExp = (expandedSector === r.index_name);
+        const secStocks = sectorStocksMap[r.index_name] || [];
+        const arrow = isExp ? "▼" : "▶";
+        const countBadge = secStocks.length > 0
+          ? `<span class="match-pill">${secStocks.length} Strategy Match${secStocks.length > 1 ? 'es' : ''}</span>`
+          : ``;
+
+        html += `
+          <tr class="sec-row ${isExp ? 'expanded' : ''}" onclick="toggleSectorExpand('${r.index_name.replace(/'/g, "\\'")}')">
+            <td><span class="sec-name-btn">${arrow} ${r.index_name} ${countBadge}</span></td>
             <td><span class="badge ${bClass}">${r.verdict}</span></td>
             <td>${r.quadrant} ${r.heading_ne ? "↗" : ""}</td>
             <td class="${r.ret_1w_pct >= 0 ? 'pos' : 'neg'}">${r.ret_1w_pct}%</td>
@@ -393,7 +440,57 @@
             <td>${r.rs_momentum}</td>
             <td>${r.macro_style}</td>
           </tr>`;
-      }).join("");
+
+        if (isExp) {
+          const innerRows = secStocks.length
+            ? secStocks.map(st => {
+                const extras = [];
+                if (st.DELIV_MULT) extras.push(`<span class="conf-tag">${st.DELIV_MULT}x Deliv</span>`);
+                if (st.MOM_SCORE !== null && st.MOM_SCORE !== undefined) extras.push(`<span class="sec-tag hot">Mom ${st.MOM_SCORE}/8</span>`);
+                return `
+                  <tr>
+                    <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${st.SYMBOL}" target="_blank" onclick="event.stopPropagation()">${st.SYMBOL} ↗</a></td>
+                    <td><span class="badge ${signalBadgeClass(st.SIGNAL)}">${st.SIGNAL}</span></td>
+                    <td>₹${st.CLOSE}</td>
+                    <td class="${st.CHG_PCT >= 0 ? 'pos' : 'neg'}">${st.CHG_PCT >= 0 ? '+' : ''}${st.CHG_PCT}%</td>
+                    <td>₹${st.EMA_220}</td>
+                    <td>₹${st.ATH_1Y}</td>
+                    <td class="${st.DIST_ATH_PCT >= 0 ? 'pos' : ''}">${st.DIST_ATH_PCT}%</td>
+                    <td>${extras.join("") || "-"}</td>
+                  </tr>`;
+              }).join("")
+            : `<tr><td colspan="8" style="color:#94a3b8;">No stocks in ${r.index_name} currently have an active MarketNerve (220 EMA + ATH) signal.</td></tr>`;
+
+          html += `
+            <tr class="sub-panel-row">
+              <td colspan="8">
+                <div class="sub-box">
+                  <div class="sub-header">
+                    <span>${r.index_name} — Stocks Matching MarketNerve Strategy (220 EMA Cross &gt;1% &rarr; ATH Breakout)</span>
+                    <span style="color:#4ade80;font-weight:700;">${secStocks.length} Active</span>
+                  </div>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Stock (Chart)</th>
+                        <th>MarketNerve Signal</th>
+                        <th>Close</th>
+                        <th>1D Chg</th>
+                        <th>220 EMA</th>
+                        <th>1Y High (ATH)</th>
+                        <th>Vs ATH</th>
+                        <th>Extra Badges</th>
+                      </tr>
+                    </thead>
+                    <tbody>${innerRows}</tbody>
+                  </table>
+                </div>
+              </td>
+            </tr>`;
+        }
+      });
+
+      document.getElementById("rrg-body").innerHTML = html;
     }
 
     function setStockFilter(mode, btn) {
@@ -484,3 +581,4 @@
   </script>
 </body>
 </html>
+ 
