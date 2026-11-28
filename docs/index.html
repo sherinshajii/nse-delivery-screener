@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSE Sector RORO/RRG, RS Rank, Signal History & Simulator</title>
+  <title>NSE Sector RORO/RRG, Macro/PLI, RS Rank, Signal History & Simulator</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -125,7 +125,7 @@
     .pos { color: #4ade80; font-weight: 600; }
     .neg { color: #f87171; font-weight: 600; }
 
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 12px; }
     .kpi-box { background: #0b1120; border: 1px solid #1e293b; border-radius: 10px; padding: 10px 12px; }
     .kpi-label { font-size: 0.72rem; color: #94a3b8; margin-bottom: 4px; }
     .kpi-val { font-size: 1.05rem; font-weight: 700; color: #f8fafc; }
@@ -225,18 +225,38 @@
   <main class="workspace">
     <div class="meta" id="top-meta">Loading official NSE data...</div>
 
-    <!-- VIEW 1: SECTORS + INDEPENDENT RORO x RRG DECISION MATRIX -->
+    <!-- VIEW 1: MACRO/PLI + INDEPENDENT RORO x RRG x POLICY MATRIX + SECTORS -->
     <div id="view-sectors">
       <div class="card">
-        <h2>1. Independent RORO &times; RRG Decision Matrix</h2>
-        <div class="meta" style="margin-bottom:8px;">Wagner &amp; Pedicelli (RORO) evaluates macro risk appetite; JdK RRG evaluates sector relative strength &amp; momentum. Kept independent rather than conflated.</div>
-        <div class="table-wrap" style="max-height:240px;">
+        <h2>0. Live Macro, Union Budget, PLI &amp; Global Policy Tracker</h2>
+        <div class="meta" id="macro-updated-meta">Syncing live macro &amp; policy feed...</div>
+        <div class="kpi-grid" id="macro-kpi-grid"></div>
+        <div class="table-wrap" style="max-height:220px;margin-top:8px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Category</th>
+                <th>Impacted Sectors</th>
+                <th>Latest Headline</th>
+              </tr>
+            </thead>
+            <tbody id="macro-alerts-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>1. Independent RORO &times; RRG &times; Policy Decision Matrix</h2>
+        <div class="meta" style="margin-bottom:8px;">Separates macro risk appetite (RORO), Budget/PLI/Rate policy exposure, and JdK RRG cycle stage (Early Forward Inflection vs. Extended Past Trend).</div>
+        <div class="table-wrap" style="max-height:320px;">
           <table>
             <thead>
               <tr>
                 <th>Sector</th>
                 <th>RORO Macro Stance</th>
-                <th>JdK RRG Quadrant</th>
+                <th>Budget / PLI / Rate Overlay</th>
+                <th>JdK RRG &amp; Cycle Stage</th>
                 <th>Independent Decision Matrix</th>
               </tr>
             </thead>
@@ -617,36 +637,104 @@
       return "Bullish / Risk-On";
     }
 
-    function matrixDecision(roroStance, quadrant) {
+    function matrixDecision(roroStance, quadrant, policyBias) {
       const q = String(quadrant || "").toUpperCase();
+      const bias = String(policyBias || "NEUTRAL").toUpperCase();
       const isStrongRrg = q.includes("LEADING") || q.includes("IMPROVING");
-      if (roroStance.startsWith("Bullish") && isStrongRrg) {
-        return { label: "Strong Candidate", cls: "b-buy", note: "Macro tailwind + rising relative strength" };
+
+      if (bias === "HEADWIND" && isStrongRrg) {
+        return { label: "Tactical Only / Tight Stops", cls: "b-warn", note: "Chart strong, but Fed/RBI rate headwind active" };
       }
-      if (roroStance.startsWith("Bullish") && !isStrongRrg) {
-        return { label: "Monitor / Tighten Stops", cls: "b-warn", note: "Macro supportive, relative momentum fading" };
+      if ((roroStance.startsWith("Bullish") || bias === "TAILWIND") && isStrongRrg) {
+        return { label: "Strong Candidate", cls: "b-buy", note: "Policy/macro tailwind + rising relative strength" };
       }
-      if (roroStance.startsWith("Defensive") && isStrongRrg) {
-        return { label: "Potential Opportunity", cls: "b-align", note: "Defensive rotation gaining relative traction" };
+      if ((roroStance.startsWith("Defensive") || bias === "DEFENSIVE") && isStrongRrg) {
+        return { label: "Potential Opportunity", cls: "b-align", note: "Rate-insulated defensive rotation gaining traction" };
       }
-      return { label: "Avoid for Now", cls: "b-avoid", note: "Macro headwind + weak relative quadrant" };
+      if (isStrongRrg) {
+        return { label: "Monitor / Selective", cls: "b-warn", note: "Relative trend positive; watch macro trigger" };
+      }
+      return { label: "Avoid for Now", cls: "b-avoid", note: "Weak relative quadrant + macro/rate drag" };
+    }
+
+    function renderMacroPolicyPanel(macroData) {
+      const kpiEl = document.getElementById("macro-kpi-grid");
+      const alertsEl = document.getElementById("macro-alerts-body");
+      const metaEl = document.getElementById("macro-updated-meta");
+      if (!kpiEl || !alertsEl || !metaEl) return;
+
+      if (!macroData) {
+        metaEl.innerText = "Run macro_policy_scan.py to populate live macro & PLI updates.";
+        return;
+      }
+
+      metaEl.innerText = `Last Sync: ${macroData.updated_at_utc || "N/A"} | RBI: ${macroData.india_macro?.rbi_stance || ""} | Budget/PLI: ${macroData.budget_and_pli?.budget_capex || ""}`;
+
+      const lm = macroData.live_market_macro || {};
+      const fm = macroData.fred_macro || {};
+      const cards = [];
+      if (lm.us_10y) {
+        cards.push(`<div class="kpi-box"><div class="kpi-label">US 10Y Yield (^TNX)</div><div class="kpi-val">${lm.us_10y.last}% <span class="${lm.us_10y.chg_1m_pct <= 0 ? 'pos' : 'neg'}" style="font-size:0.78rem;">(${lm.us_10y.chg_1m_pct > 0 ? '+' : ''}${lm.us_10y.chg_1m_pct}% 1M)</span></div></div>`);
+      } else if (fm.us_10y_fred) {
+        cards.push(`<div class="kpi-box"><div class="kpi-label">US 10Y Yield (FRED)</div><div class="kpi-val">${fm.us_10y_fred.last}%</div></div>`);
+      }
+      if (lm.dxy) {
+        cards.push(`<div class="kpi-box"><div class="kpi-label">Dollar Index (DXY)</div><div class="kpi-val">${lm.dxy.last} <span class="${lm.dxy.chg_1m_pct <= 0 ? 'pos' : 'neg'}" style="font-size:0.78rem;">(${lm.dxy.chg_1m_pct > 0 ? '+' : ''}${lm.dxy.chg_1m_pct}% 1M)</span></div></div>`);
+      }
+      if (lm.usdinr) {
+        cards.push(`<div class="kpi-box"><div class="kpi-label">USD / INR</div><div class="kpi-val">₹${lm.usdinr.last} <span class="${lm.usdinr.chg_1m_pct <= 0 ? 'pos' : 'neg'}" style="font-size:0.78rem;">(${lm.usdinr.chg_1m_pct > 0 ? '+' : ''}${lm.usdinr.chg_1m_pct}% 1M)</span></div></div>`);
+      }
+      if (lm.brent) {
+        cards.push(`<div class="kpi-box"><div class="kpi-label">Brent Crude</div><div class="kpi-val">$${lm.brent.last} <span class="${lm.brent.chg_1m_pct <= 0 ? 'pos' : 'neg'}" style="font-size:0.78rem;">(${lm.brent.chg_1m_pct > 0 ? '+' : ''}${lm.brent.chg_1m_pct}% 1M)</span></div></div>`);
+      }
+      cards.push(`<div class="kpi-box"><div class="kpi-label">India Macro &amp; Rates</div><div class="kpi-val" style="font-size:0.84rem;">${macroData.india_macro?.rate_pressure || "WATCH"}</div><div style="font-size:0.72rem;color:#94a3b8;margin-top:2px;">${macroData.india_macro?.cpi_note || ""}</div></div>`);
+      cards.push(`<div class="kpi-box"><div class="kpi-label">PLI &amp; Budget Capex</div><div class="kpi-val" style="font-size:0.84rem;color:#4ade80;">ACTIVE</div><div style="font-size:0.72rem;color:#94a3b8;margin-top:2px;">${macroData.budget_and_pli?.pli_status || ""}</div></div>`);
+
+      kpiEl.innerHTML = cards.join("");
+
+      const alerts = (macroData.sector_alerts && macroData.sector_alerts.length)
+        ? macroData.sector_alerts
+        : (macroData.live_headlines || []).map(h => ({
+            published: h.published,
+            stance: "MACRO_NEWS",
+            sectors: ["BROAD MARKET"],
+            title: h.title
+          }));
+
+      alertsEl.innerHTML = alerts.slice(0, 8).map(a => `
+        <tr>
+          <td style="color:#94a3b8;">${(a.published || "").slice(0, 16)}</td>
+          <td><span class="badge b-align">${a.stance}</span></td>
+          <td>${(a.sectors || []).map(s => `<span class="sec-tag hot">${s.replace("NIFTY ", "")}</span>`).join("")}</td>
+          <td>${a.title}</td>
+        </tr>`).join("");
     }
 
     function renderMatrixTable(regimeStr) {
       const sectorsOnly = allRrgData.filter(r => {
         const up = String(r.index_name || "").toUpperCase();
         return r.is_sector && !excludedSectorPatterns.some(p => up.includes(p));
-      }).slice(0, 12);
+      }).slice(0, 15);
 
       document.getElementById("matrix-body").innerHTML = sectorsOnly.map(r => {
         const stance = classifyRoroStance(regimeStr, r.macro_style);
-        const dec = matrixDecision(stance, r.quadrant);
+        const policyTag = r.macro_policy_tag || "Macro Neutral";
+        const policyBias = r.policy_bias || "NEUTRAL";
+        const cycleStage = r.cycle_stage || r.quadrant;
+        const dec = matrixDecision(stance, r.quadrant, policyBias);
+
+        let pCls = "sec-tag";
+        if (policyBias === "TAILWIND") pCls = "conf-tag";
+        else if (policyBias === "HEADWIND" || policyBias === "RATE_SENSITIVE") pCls = "badge b-warn";
+        else if (policyBias === "DEFENSIVE") pCls = "badge b-align";
+
         return `
           <tr>
             <td><strong>${r.index_name.replace("NIFTY ", "")}</strong></td>
             <td>${stance}</td>
-            <td>${r.quadrant}</td>
-            <td><span class="badge ${dec.cls}">${dec.label}</span> <span style="color:#94a3b8;font-size:0.74rem;">${dec.note}</span></td>
+            <td><span class="${pCls}">${policyTag}</span></td>
+            <td>${r.quadrant} <span style="color:#94a3b8;font-size:0.73rem;">(${cycleStage})</span></td>
+            <td><span class="badge ${dec.cls}">${dec.label}</span> <span style="color:#94a3b8;font-size:0.73rem;">${dec.note}</span></td>
           </tr>`;
       }).join("");
     }
@@ -670,8 +758,9 @@
       fetch("golden_cross_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
       fetch("rs_ranking.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
       fetch("signal_history.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ signals: [], active_count: 0 })),
-      fetch("simulation_results.json?t=" + Date.now()).then(r => r.json()).catch(() => null)
-    ]).then(([secData, delivData, momData, stratData, mbData, gcData, rsData, histData, simRes]) => {
+      fetch("simulation_results.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
+      fetch("macro_policy.json?t=" + Date.now()).then(r => r.json()).catch(() => null)
+    ]).then(([secData, delivData, momData, stratData, mbData, gcData, rsData, histData, simRes, macroData]) => {
       document.getElementById("header-date").innerText = secData.scan_date || "";
       document.getElementById("top-meta").innerText =
         `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 3 for MarketNerve (220 EMA + ATH) stocks`;
@@ -730,6 +819,7 @@
           `Filter: ${momData.fundamental_filter} | Total: ${momData.total_matches} (Created Leaders: ${momData.created_count} | Creating Ignition: ${momData.creating_count})`;
       }
 
+      renderMacroPolicyPanel(macroData);
       renderMatrixTable(rf.regime);
       buildGcTopSectorPills();
       renderSectorTable();
