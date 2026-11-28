@@ -4,3 +4,4 @@ openpyxl
 lxml
 matplotlib
 beautifulsoup4
+yfinance
