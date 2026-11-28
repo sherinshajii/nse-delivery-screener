@@ -35,6 +35,9 @@ jobs:
           python strategy_scan.py
           python multibagger_scan.py
           python golden_cross_scan.py
+          python rs_ranking_scan.py
+          python signal_history.py
+          python portfolio_sim.py
 
       - name: Commit results to repository
         run: |
