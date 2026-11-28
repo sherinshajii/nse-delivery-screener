@@ -25,7 +25,7 @@
       padding: 12px 16px;
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
     .hamburger-btn {
       background: transparent;
@@ -38,8 +38,24 @@
       cursor: pointer;
     }
     .hamburger-btn:hover { background: #1e293b; }
-    .header-title { font-size: 1.05rem; font-weight: 600; color: #f8fafc; margin: 0; }
-    .header-sub { font-size: 0.75rem; color: #94a3b8; margin-left: auto; }
+    .brand-logo {
+      background: linear-gradient(135deg, #38bdf8, #4ade80);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: lowercase;
+      border: none;
+      padding: 4px 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .brand-logo:hover { opacity: 0.88; }
+    .header-title { font-size: 1.05rem; font-weight: 600; color: #f8fafc; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .header-sub { font-size: 0.75rem; color: #94a3b8; margin-left: auto; white-space: nowrap; }
 
     /* BACKDROP & SLIDE-OVER DRAWER */
     .drawer-backdrop {
@@ -148,7 +164,7 @@
 
   <aside class="nav-drawer" id="drawer">
     <div class="drawer-top">
-      <span class="drawer-brand">NSE Screener</span>
+      <span class="drawer-brand">billionaire</span>
       <button class="close-btn" onclick="toggleDrawer(false)" aria-label="Close menu">✕</button>
     </div>
 
@@ -186,9 +202,10 @@
     </div>
   </aside>
 
-  <!-- TOP HEADER WITH '=' BUTTON -->
+  <!-- TOP HEADER WITH '=' BUTTON & 'billionaire' LOGO -->
   <header class="app-header">
     <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="Open menu">=</button>
+    <button class="brand-logo" onclick="goHome()" title="Go to homepage">billionaire</button>
     <h1 class="header-title" id="active-page-title">Sector Rotation (RORO + RRG)</h1>
     <span class="header-sub" id="header-date"></span>
   </header>
@@ -406,6 +423,11 @@
       document.getElementById("view-goldencross").classList.toggle("hidden", view !== "goldencross");
       toggleDrawer(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function goHome() {
+      const firstNavBtn = document.querySelector(".drawer-nav .drawer-item");
+      openSection("sectors", "Sector Rotation (RORO + RRG)", firstNavBtn);
     }
 
     Promise.all([
