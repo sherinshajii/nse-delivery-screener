@@ -368,10 +368,10 @@
       <div class="card">
         <h2>Golden Cross (1D &amp; 1W: 50 EMA &gt; 200 EMA &amp; Candle &gt; 50 EMA)</h2>
         <div class="meta" id="gc-meta" style="margin-bottom:8px;">Stocks where 50 EMA is above 200 EMA and candles sit above 50 EMA on both 1-Day and 1-Week timeframes.</div>
-        <div class="filters">
-          <button class="f-btn active" onclick="setGcFilter('ALL', this)">All Golden Cross</button>
-          <button class="f-btn" onclick="setGcFilter('TOP_SECTOR', this)">In Top Sectors ★</button>
+        <div class="filters" id="gc-filters">
           <input class="search" id="gc-search" placeholder="Search symbol..." oninput="renderGcTable()" />
+          <button class="f-btn" id="gc-top-btn" onclick="toggleGcTopEmaFilter(this)">Top Sectors (Close &gt; 50 EMA &gt; 200 EMA) ★</button>
+          <span id="gc-sector-pills" style="display:inline-flex;flex-wrap:wrap;gap:6px;"></span>
         </div>
         <div class="table-wrap">
           <table>
@@ -409,7 +409,8 @@
     let stockMode = "ALL";
     let momMode = "ALL";
     let mbMode = "ALL";
-    let gcMode = "ALL";
+    let gcTopEmaMode = false;
+    let gcSelectedSector = "";
 
     function toggleDrawer(open) {
       document.getElementById("drawer").classList.toggle("open", open);
@@ -441,6 +442,46 @@
         const isHot = topSectorSet.has(sec);
         const label = sec.replace("NIFTY ", "").replace(" INDEX", "");
         return `<span class="sec-tag ${isHot ? 'hot' : ''}">${label}${isHot ? ' ★' : ''}</span>`;
+      }).join("");
+    }
+
+    function getTopSectorsForSymbol(sym, sectors) {
+      const topList = Array.from(topSectorSet);
+      const matched = new Set();
+
+      (sectors || []).forEach(sec => {
+        if (topSectorSet.has(sec)) {
+          matched.add(sec);
+        } else {
+          const normSec = String(sec).toUpperCase().replace(/\s+INDEX$/i, "").trim();
+          topList.forEach(t => {
+            if (String(t).toUpperCase().replace(/\s+INDEX$/i, "").trim() === normSec) {
+              matched.add(t);
+            }
+          });
+        }
+      });
+
+      const upperSym = String(sym || "").toUpperCase();
+      Object.entries(sectorStocksMap || {}).forEach(([secName, stList]) => {
+        if (topSectorSet.has(secName) && Array.isArray(stList)) {
+          if (stList.some(item => String(item.SYMBOL || "").toUpperCase() === upperSym)) {
+            matched.add(secName);
+          }
+        }
+      });
+
+      return Array.from(matched);
+    }
+
+    function buildGcTopSectorPills() {
+      const container = document.getElementById("gc-sector-pills");
+      if (!container) return;
+      const topArr = Array.from(topSectorSet);
+      container.innerHTML = topArr.map(sec => {
+        const shortLabel = sec.replace("NIFTY ", "").replace(" INDEX", "");
+        const safeSec = sec.replace(/'/g, "\\'");
+        return `<button class="f-btn" data-sec="${sec}" onclick="selectGcSector('${safeSec}', this)">${shortLabel} ★</button>`;
       }).join("");
     }
 
@@ -502,6 +543,7 @@
           `Filter: ${momData.fundamental_filter} | Total: ${momData.total_matches} (Created Leaders: ${momData.created_count} | Creating Ignition: ${momData.creating_count})`;
       }
 
+      buildGcTopSectorPills();
       renderSectorTable();
       renderStockTable();
       renderMomTable();
@@ -744,23 +786,54 @@
       }).join("");
     }
 
-    function setGcFilter(mode, btn) {
-      gcMode = mode;
-      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
+    function toggleGcTopEmaFilter(btn) {
+      gcTopEmaMode = !gcTopEmaMode;
+      gcSelectedSector = "";
+      document.querySelectorAll("#gc-sector-pills .f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.toggle("active", gcTopEmaMode);
       renderGcTable();
+    }
+
+    function selectGcSector(secName, btn) {
+      if (gcSelectedSector === secName) {
+        gcSelectedSector = "";
+        btn.classList.remove("active");
+      } else {
+        gcSelectedSector = secName;
+        gcTopEmaMode = true;
+        document.getElementById("gc-top-btn").classList.add("active");
+        document.querySelectorAll("#gc-sector-pills .f-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
+      renderGcTable();
+    }
+
+    function hasCloseAbove50Above200(s) {
+      const closeVal = Number(s.CLOSE);
+      const ema50Val = Number(s.EMA50_1D);
+      const ema200Val = Number(s.EMA200_1D);
+      if (Number.isNaN(closeVal) || Number.isNaN(ema50Val) || Number.isNaN(ema200Val)) return false;
+      return (closeVal > ema50Val) && (ema50Val > ema200Val);
     }
 
     function renderGcTable() {
       const q = document.getElementById("gc-search").value.toLowerCase();
       const filtered = allGcStocks.filter(s => {
         if (q && !s.SYMBOL.toLowerCase().includes(q)) return false;
-        if (gcMode === "TOP_SECTOR") return (s.SECTORS || []).some(sec => topSectorSet.has(sec));
+        const hotSectors = getTopSectorsForSymbol(s.SYMBOL, s.SECTORS);
+        if (gcTopEmaMode) {
+          if (hotSectors.length === 0) return false;
+          if (!hasCloseAbove50Above200(s)) return false;
+          if (gcSelectedSector && !hotSectors.includes(gcSelectedSector)) return false;
+        }
         return true;
       });
+
       document.getElementById("gc-body").innerHTML = filtered.map(s => {
+        const hotSectors = getTopSectorsForSymbol(s.SYMBOL, s.SECTORS);
+        const allSecs = hotSectors.length ? hotSectors : (s.SECTORS || []);
         const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
-        const secsHtml = renderSectorTagsHtml(s.SECTORS);
+        const secsHtml = renderSectorTagsHtml(allSecs);
         return `
           <tr>
             <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
