@@ -9,7 +9,8 @@
       "DELIV_QTY": 1400923,
       "AVG_5D_DELIV": 476.0,
       "DELIV_MULTIPLE": 2943.12,
-      "DELIV_PER": 99.81
+      "DELIV_PER": 99.81,
+      "SECTORS": []
     },
     {
       "SYMBOL": "WAAREERTL",
@@ -18,7 +19,8 @@
       "DELIV_QTY": 1292971,
       "AVG_5D_DELIV": 48255.8,
       "DELIV_MULTIPLE": 26.79,
-      "DELIV_PER": 5.87
+      "DELIV_PER": 5.87,
+      "SECTORS": []
     },
     {
       "SYMBOL": "PANSARI",
@@ -27,7 +29,8 @@
       "DELIV_QTY": 11934,
       "AVG_5D_DELIV": 478.2,
       "DELIV_MULTIPLE": 24.96,
-      "DELIV_PER": 30.81
+      "DELIV_PER": 30.81,
+      "SECTORS": []
     },
     {
       "SYMBOL": "NIVABUPA",
@@ -36,7 +39,8 @@
       "DELIV_QTY": 5902830,
       "AVG_5D_DELIV": 246994.8,
       "DELIV_MULTIPLE": 23.9,
-      "DELIV_PER": 93.78
+      "DELIV_PER": 93.78,
+      "SECTORS": []
     },
     {
       "SYMBOL": "SANOFICONR",
@@ -45,7 +49,8 @@
       "DELIV_QTY": 78112,
       "AVG_5D_DELIV": 3287.0,
       "DELIV_MULTIPLE": 23.76,
-      "DELIV_PER": 88.55
+      "DELIV_PER": 88.55,
+      "SECTORS": []
     },
     {
       "SYMBOL": "BEML",
@@ -54,7 +59,8 @@
       "DELIV_QTY": 1312567,
       "AVG_5D_DELIV": 67625.2,
       "DELIV_MULTIPLE": 19.41,
-      "DELIV_PER": 13.09
+      "DELIV_PER": 13.09,
+      "SECTORS": []
     },
     {
       "SYMBOL": "DODLA",
@@ -63,7 +69,8 @@
       "DELIV_QTY": 142863,
       "AVG_5D_DELIV": 8629.8,
       "DELIV_MULTIPLE": 16.55,
-      "DELIV_PER": 3.45
+      "DELIV_PER": 3.45,
+      "SECTORS": []
     },
     {
       "SYMBOL": "GOYALALUM",
@@ -72,7 +79,8 @@
       "DELIV_QTY": 595623,
       "AVG_5D_DELIV": 40668.8,
       "DELIV_MULTIPLE": 14.65,
-      "DELIV_PER": 62.27
+      "DELIV_PER": 62.27,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MOMENTUM30",
@@ -81,7 +89,8 @@
       "DELIV_QTY": 1020329,
       "AVG_5D_DELIV": 77228.2,
       "DELIV_MULTIPLE": 13.21,
-      "DELIV_PER": 99.0
+      "DELIV_PER": 99.0,
+      "SECTORS": []
     },
     {
       "SYMBOL": "INDIQUBE",
@@ -90,7 +99,8 @@
       "DELIV_QTY": 110941,
       "AVG_5D_DELIV": 9105.6,
       "DELIV_MULTIPLE": 12.18,
-      "DELIV_PER": 72.88
+      "DELIV_PER": 72.88,
+      "SECTORS": []
     },
     {
       "SYMBOL": "JAGRAN",
@@ -99,7 +109,8 @@
       "DELIV_QTY": 3759661,
       "AVG_5D_DELIV": 331598.6,
       "DELIV_MULTIPLE": 11.34,
-      "DELIV_PER": 5.74
+      "DELIV_PER": 5.74,
+      "SECTORS": []
     },
     {
       "SYMBOL": "GEOJITFSL",
@@ -108,7 +119,8 @@
       "DELIV_QTY": 955796,
       "AVG_5D_DELIV": 95891.8,
       "DELIV_MULTIPLE": 9.97,
-      "DELIV_PER": 2.16
+      "DELIV_PER": 2.16,
+      "SECTORS": []
     },
     {
       "SYMBOL": "GALAXYSURF",
@@ -117,7 +129,8 @@
       "DELIV_QTY": 114652,
       "AVG_5D_DELIV": 11573.6,
       "DELIV_MULTIPLE": 9.91,
-      "DELIV_PER": 83.68
+      "DELIV_PER": 83.68,
+      "SECTORS": []
     },
     {
       "SYMBOL": "UNITECH",
@@ -126,7 +139,8 @@
       "DELIV_QTY": 33583187,
       "AVG_5D_DELIV": 3732383.6,
       "DELIV_MULTIPLE": 9.0,
-      "DELIV_PER": 42.38
+      "DELIV_PER": 42.38,
+      "SECTORS": []
     },
     {
       "SYMBOL": "CEINSYS",
@@ -135,7 +149,8 @@
       "DELIV_QTY": 94621,
       "AVG_5D_DELIV": 11369.0,
       "DELIV_MULTIPLE": 8.32,
-      "DELIV_PER": 5.0
+      "DELIV_PER": 5.0,
+      "SECTORS": []
     },
     {
       "SYMBOL": "CHOICEIN",
@@ -144,7 +159,8 @@
       "DELIV_QTY": 715497,
       "AVG_5D_DELIV": 87213.4,
       "DELIV_MULTIPLE": 8.2,
-      "DELIV_PER": 47.98
+      "DELIV_PER": 47.98,
+      "SECTORS": []
     },
     {
       "SYMBOL": "FOODSIN",
@@ -153,7 +169,8 @@
       "DELIV_QTY": 194602,
       "AVG_5D_DELIV": 26262.2,
       "DELIV_MULTIPLE": 7.41,
-      "DELIV_PER": 77.17
+      "DELIV_PER": 77.17,
+      "SECTORS": []
     },
     {
       "SYMBOL": "ASIANHOTNR",
@@ -162,7 +179,8 @@
       "DELIV_QTY": 51933,
       "AVG_5D_DELIV": 7285.4,
       "DELIV_MULTIPLE": 7.13,
-      "DELIV_PER": 61.43
+      "DELIV_PER": 61.43,
+      "SECTORS": []
     },
     {
       "SYMBOL": "WAKEFIT",
@@ -171,7 +189,8 @@
       "DELIV_QTY": 275994,
       "AVG_5D_DELIV": 39057.8,
       "DELIV_MULTIPLE": 7.07,
-      "DELIV_PER": 67.59
+      "DELIV_PER": 67.59,
+      "SECTORS": []
     },
     {
       "SYMBOL": "BALKRISHNA",
@@ -180,7 +199,8 @@
       "DELIV_QTY": 316746,
       "AVG_5D_DELIV": 45331.2,
       "DELIV_MULTIPLE": 6.99,
-      "DELIV_PER": 25.79
+      "DELIV_PER": 25.79,
+      "SECTORS": []
     },
     {
       "SYMBOL": "GAJA",
@@ -189,7 +209,8 @@
       "DELIV_QTY": 792226,
       "AVG_5D_DELIV": 118555.4,
       "DELIV_MULTIPLE": 6.68,
-      "DELIV_PER": 4.66
+      "DELIV_PER": 4.66,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MAFATIND",
@@ -198,7 +219,8 @@
       "DELIV_QTY": 153182,
       "AVG_5D_DELIV": 23768.0,
       "DELIV_MULTIPLE": 6.44,
-      "DELIV_PER": 31.84
+      "DELIV_PER": 31.84,
+      "SECTORS": []
     },
     {
       "SYMBOL": "ELIN",
@@ -207,7 +229,8 @@
       "DELIV_QTY": 184698,
       "AVG_5D_DELIV": 30491.8,
       "DELIV_MULTIPLE": 6.06,
-      "DELIV_PER": 35.94
+      "DELIV_PER": 35.94,
+      "SECTORS": []
     },
     {
       "SYMBOL": "RMDRIP",
@@ -216,7 +239,8 @@
       "DELIV_QTY": 1371387,
       "AVG_5D_DELIV": 239528.0,
       "DELIV_MULTIPLE": 5.73,
-      "DELIV_PER": 42.43
+      "DELIV_PER": 42.43,
+      "SECTORS": []
     },
     {
       "SYMBOL": "ANGELONE",
@@ -225,7 +249,8 @@
       "DELIV_QTY": 12615692,
       "AVG_5D_DELIV": 2215848.8,
       "DELIV_MULTIPLE": 5.69,
-      "DELIV_PER": 35.85
+      "DELIV_PER": 35.85,
+      "SECTORS": []
     },
     {
       "SYMBOL": "BAJEL",
@@ -234,7 +259,8 @@
       "DELIV_QTY": 163699,
       "AVG_5D_DELIV": 29401.8,
       "DELIV_MULTIPLE": 5.57,
-      "DELIV_PER": 57.87
+      "DELIV_PER": 57.87,
+      "SECTORS": []
     },
     {
       "SYMBOL": "SUPRIYA",
@@ -243,7 +269,8 @@
       "DELIV_QTY": 607622,
       "AVG_5D_DELIV": 110057.2,
       "DELIV_MULTIPLE": 5.52,
-      "DELIV_PER": 22.63
+      "DELIV_PER": 22.63,
+      "SECTORS": []
     },
     {
       "SYMBOL": "DCXINDIA",
@@ -252,7 +279,8 @@
       "DELIV_QTY": 689578,
       "AVG_5D_DELIV": 125796.0,
       "DELIV_MULTIPLE": 5.48,
-      "DELIV_PER": 38.53
+      "DELIV_PER": 38.53,
+      "SECTORS": []
     },
     {
       "SYMBOL": "NGIL",
@@ -261,7 +289,8 @@
       "DELIV_QTY": 164419,
       "AVG_5D_DELIV": 30207.0,
       "DELIV_MULTIPLE": 5.44,
-      "DELIV_PER": 49.36
+      "DELIV_PER": 49.36,
+      "SECTORS": []
     },
     {
       "SYMBOL": "INDIAMART",
@@ -270,7 +299,8 @@
       "DELIV_QTY": 99135,
       "AVG_5D_DELIV": 19553.0,
       "DELIV_MULTIPLE": 5.07,
-      "DELIV_PER": 83.22
+      "DELIV_PER": 83.22,
+      "SECTORS": []
     },
     {
       "SYMBOL": "PATELENG",
@@ -279,7 +309,8 @@
       "DELIV_QTY": 6756199,
       "AVG_5D_DELIV": 1362262.0,
       "DELIV_MULTIPLE": 4.96,
-      "DELIV_PER": 7.73
+      "DELIV_PER": 7.73,
+      "SECTORS": []
     },
     {
       "SYMBOL": "UTLSOLAR",
@@ -288,7 +319,8 @@
       "DELIV_QTY": 1045068,
       "AVG_5D_DELIV": 214813.0,
       "DELIV_MULTIPLE": 4.87,
-      "DELIV_PER": 65.99
+      "DELIV_PER": 65.99,
+      "SECTORS": []
     },
     {
       "SYMBOL": "NPST",
@@ -297,7 +329,8 @@
       "DELIV_QTY": 37088,
       "AVG_5D_DELIV": 7718.4,
       "DELIV_MULTIPLE": 4.81,
-      "DELIV_PER": 82.48
+      "DELIV_PER": 82.48,
+      "SECTORS": []
     },
     {
       "SYMBOL": "DWARKESH",
@@ -306,7 +339,8 @@
       "DELIV_QTY": 2054769,
       "AVG_5D_DELIV": 434326.4,
       "DELIV_MULTIPLE": 4.73,
-      "DELIV_PER": 24.5
+      "DELIV_PER": 24.5,
+      "SECTORS": []
     },
     {
       "SYMBOL": "BCPL",
@@ -315,7 +349,8 @@
       "DELIV_QTY": 92428,
       "AVG_5D_DELIV": 19641.0,
       "DELIV_MULTIPLE": 4.71,
-      "DELIV_PER": 65.13
+      "DELIV_PER": 65.13,
+      "SECTORS": []
     },
     {
       "SYMBOL": "DATAPATTNS",
@@ -324,7 +359,8 @@
       "DELIV_QTY": 307187,
       "AVG_5D_DELIV": 66576.6,
       "DELIV_MULTIPLE": 4.61,
-      "DELIV_PER": 17.4
+      "DELIV_PER": 17.4,
+      "SECTORS": []
     },
     {
       "SYMBOL": "CAMLINFINE",
@@ -333,7 +369,8 @@
       "DELIV_QTY": 1046938,
       "AVG_5D_DELIV": 228134.6,
       "DELIV_MULTIPLE": 4.59,
-      "DELIV_PER": 62.92
+      "DELIV_PER": 62.92,
+      "SECTORS": []
     },
     {
       "SYMBOL": "POCL",
@@ -342,7 +379,8 @@
       "DELIV_QTY": 732811,
       "AVG_5D_DELIV": 164028.6,
       "DELIV_MULTIPLE": 4.47,
-      "DELIV_PER": 43.74
+      "DELIV_PER": 43.74,
+      "SECTORS": []
     },
     {
       "SYMBOL": "GROWWDEFNC",
@@ -351,7 +389,8 @@
       "DELIV_QTY": 390049,
       "AVG_5D_DELIV": 88093.6,
       "DELIV_MULTIPLE": 4.43,
-      "DELIV_PER": 65.63
+      "DELIV_PER": 65.63,
+      "SECTORS": []
     },
     {
       "SYMBOL": "PARAS",
@@ -360,7 +399,8 @@
       "DELIV_QTY": 413842,
       "AVG_5D_DELIV": 94123.2,
       "DELIV_MULTIPLE": 4.4,
-      "DELIV_PER": 31.14
+      "DELIV_PER": 31.14,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MSPL",
@@ -369,7 +409,8 @@
       "DELIV_QTY": 1333988,
       "AVG_5D_DELIV": 304104.2,
       "DELIV_MULTIPLE": 4.39,
-      "DELIV_PER": 6.09
+      "DELIV_PER": 6.09,
+      "SECTORS": []
     },
     {
       "SYMBOL": "DBOL",
@@ -378,7 +419,8 @@
       "DELIV_QTY": 471513,
       "AVG_5D_DELIV": 110539.6,
       "DELIV_MULTIPLE": 4.27,
-      "DELIV_PER": 40.44
+      "DELIV_PER": 40.44,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MAXIND",
@@ -387,7 +429,8 @@
       "DELIV_QTY": 81756,
       "AVG_5D_DELIV": 19511.8,
       "DELIV_MULTIPLE": 4.19,
-      "DELIV_PER": 41.38
+      "DELIV_PER": 41.38,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MANINFRA",
@@ -396,7 +439,8 @@
       "DELIV_QTY": 594774,
       "AVG_5D_DELIV": 143165.2,
       "DELIV_MULTIPLE": 4.15,
-      "DELIV_PER": 55.66
+      "DELIV_PER": 55.66,
+      "SECTORS": []
     },
     {
       "SYMBOL": "MID150",
@@ -405,7 +449,8 @@
       "DELIV_QTY": 156351,
       "AVG_5D_DELIV": 37788.2,
       "DELIV_MULTIPLE": 4.14,
-      "DELIV_PER": 28.44
+      "DELIV_PER": 28.44,
+      "SECTORS": []
     },
     {
       "SYMBOL": "ANDREWYU",
@@ -414,7 +459,8 @@
       "DELIV_QTY": 150722,
       "AVG_5D_DELIV": 37255.4,
       "DELIV_MULTIPLE": 4.05,
-      "DELIV_PER": 62.66
+      "DELIV_PER": 62.66,
+      "SECTORS": []
     },
     {
       "SYMBOL": "STARCEMENT",
@@ -423,7 +469,8 @@
       "DELIV_QTY": 170326,
       "AVG_5D_DELIV": 42428.4,
       "DELIV_MULTIPLE": 4.01,
-      "DELIV_PER": 41.21
+      "DELIV_PER": 41.21,
+      "SECTORS": []
     }
   ]
 }
