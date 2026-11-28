@@ -412,6 +412,14 @@
     let gcTopEmaMode = false;
     let gcSelectedSector = "";
 
+    const excludedSectorPatterns = [
+      "LEVERAGE",
+      "USD",
+      "CORPORATE GROUP",
+      "EQUAL WEIGHT",
+      "25/50"
+    ];
+
     function toggleDrawer(open) {
       document.getElementById("drawer").classList.toggle("open", open);
       document.getElementById("backdrop").classList.toggle("open", open);
@@ -519,7 +527,9 @@
 
       allRrgData = secData.rrg_finding || [];
       allRrgData.forEach(r => {
-        if (r.verdict.includes("STRONG BUY") || r.verdict.includes("ALIGNED")) {
+        const upperName = String(r.index_name || "").toUpperCase();
+        const isExcluded = excludedSectorPatterns.some(pat => upperName.includes(pat));
+        if (r.is_sector && !isExcluded && (r.verdict.includes("STRONG BUY") || r.verdict.includes("ALIGNED"))) {
           topSectorSet.add(r.index_name);
         }
       });
