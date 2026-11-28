@@ -1,6 +1,7 @@
 import os
 import io
 import json
+import time
 import numpy as np
 import pandas as pd
 import requests
@@ -16,48 +17,48 @@ OUTPUT_DIR = "docs"
 os.makedirs(CACHE_DIR, exist_ok=True)
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-BENCHMARK = "Nifty 50"
+BENCHMARK = "NIFTY 50"
 
-# Official NSE Sectoral Indices & Constituent CSV slugs (including June 2026 34-sector expansion)
+# Official NSE Sectoral Indices (keys in UPPERCASE to match NSE CSV exactly) & Constituent Slugs
 OFFICIAL_SECTOR_SLUGS = {
-    "Nifty Auto": "niftyautolist",
-    "Nifty Bank": "niftybanklist",
-    "Nifty Capital Goods": "niftycapitalgoodslist",
-    "Nifty Cement": "niftycementlist",
-    "Nifty Chemicals": "niftychemicalslist",
-    "Nifty Commercial & Transport Services": "niftycommercialtransportserviceslist",
-    "Nifty Construction": "niftyconstructionlist",
-    "Nifty Consumer Durables": "niftyconsumerdurableslist",
-    "Nifty Consumer Services": "niftyconsumerserviceslist",
-    "Nifty Financial Services": "niftyfinancelist",
-    "Nifty FMCG": "niftyfmcglist",
-    "Nifty Healthcare Index": "niftyhealthcarelist",
-    "Nifty Hospitals": "niftyhospitalslist",
-    "Nifty Housing Finance": "niftyhousingfinancelist",
-    "Nifty IT": "niftyitlist",
-    "Nifty India Defence": "niftyindiadefencelist",
-    "Nifty India Digital": "niftyindiadigitallist",
-    "Nifty India Manufacturing": "niftyindiamanufacturinglist",
-    "Nifty India Tourism": "niftyindiatourismlist",
-    "Nifty Infrastructure": "niftyinfralist",
-    "Nifty Insurance": "niftyinsurancelist",
-    "Nifty Media": "niftymedialist",
-    "Nifty Metal": "niftymetallist",
-    "Nifty NBFC": "niftynbfclist",
-    "Nifty Oil & Gas": "niftyoilgaslist",
-    "Nifty Pharma": "niftypharmalist",
-    "Nifty Power": "niftypowerlist",
-    "Nifty Private Bank": "niftyprivatebanklist",
-    "Nifty PSU Bank": "niftypsubanklist",
-    "Nifty Realty": "niftyrealtylist",
-    "Nifty Retail": "niftyretaillist",
-    "Nifty Services Sector": "niftyservicesectorlist",
-    "Nifty Telecommunications": "niftytelecommunicationslist",
-    "Nifty Transportation & Logistics": "niftytransportationlogisticslist",
-    "Nifty Energy": "niftyenergylist",
-    "Nifty Commodities": "niftycommoditieslist",
-    "Nifty PSE": "niftypselist",
-    "Nifty CPSE": "niftycpselist",
+    "NIFTY AUTO": "niftyautolist",
+    "NIFTY BANK": "niftybanklist",
+    "NIFTY CAPITAL GOODS": "niftycapitalgoodslist",
+    "NIFTY CEMENT": "niftycementlist",
+    "NIFTY CHEMICALS": "niftychemicalslist",
+    "NIFTY COMMERCIAL & TRANSPORT SERVICES": "niftycommercialtransportserviceslist",
+    "NIFTY CONSTRUCTION": "niftyconstructionlist",
+    "NIFTY CONSUMER DURABLES": "niftyconsumerdurableslist",
+    "NIFTY CONSUMER SERVICES": "niftyconsumerserviceslist",
+    "NIFTY FINANCIAL SERVICES": "niftyfinancelist",
+    "NIFTY FMCG": "niftyfmcglist",
+    "NIFTY HEALTHCARE INDEX": "niftyhealthcarelist",
+    "NIFTY HOSPITALS": "niftyhospitalslist",
+    "NIFTY HOUSING FINANCE": "niftyhousingfinancelist",
+    "NIFTY IT": "niftyitlist",
+    "NIFTY INDIA DEFENCE": "niftyindiadefencelist",
+    "NIFTY INDIA DIGITAL": "niftyindiadigitallist",
+    "NIFTY INDIA MANUFACTURING": "niftyindiamanufacturinglist",
+    "NIFTY INDIA TOURISM": "niftyindiatourismlist",
+    "NIFTY INFRASTRUCTURE": "niftyinfralist",
+    "NIFTY INSURANCE": "niftyinsurancelist",
+    "NIFTY MEDIA": "niftymedialist",
+    "NIFTY METAL": "niftymetallist",
+    "NIFTY NBFC": "niftynbfclist",
+    "NIFTY OIL & GAS": "niftyoilgaslist",
+    "NIFTY PHARMA": "niftypharmalist",
+    "NIFTY POWER": "niftypowerlist",
+    "NIFTY PRIVATE BANK": "niftyprivatebanklist",
+    "NIFTY PSU BANK": "niftypsubanklist",
+    "NIFTY REALTY": "niftyrealtylist",
+    "NIFTY RETAIL": "niftyretaillist",
+    "NIFTY SERVICES SECTOR": "niftyservicesectorlist",
+    "NIFTY TELECOMMUNICATIONS": "niftytelecommunicationslist",
+    "NIFTY TRANSPORTATION & LOGISTICS": "niftytransportationlogisticslist",
+    "NIFTY ENERGY": "niftyenergylist",
+    "NIFTY COMMODITIES": "niftycommoditieslist",
+    "NIFTY PSE": "niftypselist",
+    "NIFTY CPSE": "niftycpselist",
 }
 
 RISK_OFF_KEYWORDS = [
@@ -84,31 +85,37 @@ def fetch_nse_index_bhavcopy(dt):
     date_str = dt.strftime("%d%m%Y")
     cache_path = os.path.join(CACHE_DIR, f"ind_{date_str}.csv")
     if os.path.exists(cache_path):
-        return pd.read_csv(cache_path)
+        df = pd.read_csv(cache_path)
+        df["Index Name"] = df["Index Name"].astype(str).str.strip().str.upper()
+        return df
 
     url = f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{date_str}.csv"
     headers = {
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "text/csv,text/plain,*/*",
         "Referer": "https://www.nseindia.com/"
     }
-    try:
-        r = requests.get(url, headers=headers, timeout=12)
-        if r.status_code == 200 and "Index Name" in r.text[:250]:
-            df = pd.read_csv(io.StringIO(r.text))
-            df.columns = df.columns.str.strip()
-            df["Index Name"] = df["Index Name"].str.strip()
-            df["DATE"] = dt.strftime("%Y-%m-%d")
-            df["Closing Index Value"] = pd.to_numeric(df["Closing Index Value"], errors="coerce")
-            clean = df[["Index Name", "DATE", "Closing Index Value"]].dropna()
-            clean.to_csv(cache_path, index=False)
-            return clean
-    except Exception:
-        pass
+    for attempt in range(2):
+        try:
+            time.sleep(0.12)
+            r = requests.get(url, headers=headers, timeout=15)
+            if r.status_code == 200 and "Index Name" in r.text[:300]:
+                df = pd.read_csv(io.StringIO(r.text))
+                df.columns = df.columns.str.strip()
+                df["Index Name"] = df["Index Name"].astype(str).str.strip().str.upper()
+                df["DATE"] = dt.strftime("%Y-%m-%d")
+                df["Closing Index Value"] = pd.to_numeric(df["Closing Index Value"], errors="coerce")
+                clean = df[["Index Name", "DATE", "Closing Index Value"]].dropna()
+                clean.to_csv(cache_path, index=False)
+                return clean
+            elif r.status_code == 404:
+                break
+        except Exception:
+            time.sleep(0.4)
     return None
 
 def build_symbol_to_sectors_map():
     map_path = os.path.join(CACHE_DIR, "symbol_sectors.json")
-    # Refresh constituent list once every 7 days
     if os.path.exists(map_path):
         age_days = (datetime.now() - datetime.fromtimestamp(os.path.getmtime(map_path))).days
         if age_days < 7:
@@ -122,8 +129,9 @@ def build_symbol_to_sectors_map():
         sec_name, slug = item
         url = f"https://nsearchives.nseindia.com/content/indices/ind_{slug}.csv"
         try:
+            time.sleep(0.1)
             r = requests.get(url, headers=headers, timeout=10)
-            if r.status_code == 200 and "Symbol" in r.text[:200]:
+            if r.status_code == 200 and "Symbol" in r.text[:250]:
                 df = pd.read_csv(io.StringIO(r.text))
                 df.columns = df.columns.str.strip()
                 return sec_name, df["Symbol"].dropna().str.strip().tolist()
@@ -131,7 +139,7 @@ def build_symbol_to_sectors_map():
             pass
         return sec_name, []
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         for sec_name, syms in ex.map(fetch_slug, OFFICIAL_SECTOR_SLUGS.items()):
             for s in syms:
                 sym_map.setdefault(s, []).append(sec_name)
@@ -152,18 +160,16 @@ def cleanup_old_cache(keep_days=210):
             except Exception:
                 pass
 
-# ---------------------------------------------------------
-# MODEL 1: WAGNER & PEDICELLI (RORO) USING OFFICIAL NSE DATA
-# ---------------------------------------------------------
-def compute_nse_roro(pivot_df, lookback=21, z_window=100):
+def compute_nse_roro(pivot_df, lookback=21):
+    z_window = min(90, max(25, len(pivot_df) - lookback - 5))
     roro_pairs = [
-        ("Nifty 50 vs Nifty 10 yr Benchmark G-Sec (Equity/Bond)", "Nifty 50", "Nifty 10 yr Benchmark G-Sec", 1),
-        ("Nifty Bank vs Nifty FMCG (Cyclical/Defensive)", "Nifty Bank", "Nifty FMCG", 1),
-        ("Nifty Metal vs Nifty Pharma (High-Beta/Defensive)", "Nifty Metal", "Nifty Pharma", 1),
-        ("Nifty Smallcap 250 vs Nifty 50 (Risk Appetite)", "Nifty Smallcap 250", "Nifty 50", 1),
-        ("Nifty High Beta 50 vs Nifty100 Low Volatility 30", "Nifty High Beta 50", "Nifty100 Low Volatility 30", 1),
-        ("Nifty IT vs Nifty Consumption (Global Growth/Domestic)", "Nifty IT", "Nifty India Consumption", 1),
-        ("India VIX (Inverted Official Volatility)", "India VIX", None, -1),
+        ("Nifty 50 vs Nifty 10 yr G-Sec (Equity/Bond)", "NIFTY 50", "NIFTY 10 YR BENCHMARK G-SEC", 1),
+        ("Nifty Bank vs Nifty FMCG (Cyclical/Defensive)", "NIFTY BANK", "NIFTY FMCG", 1),
+        ("Nifty Metal vs Nifty Pharma (High-Beta/Defensive)", "NIFTY METAL", "NIFTY PHARMA", 1),
+        ("Nifty Smallcap 250 vs Nifty 50 (Risk Appetite)", "NIFTY SMALLCAP 250", "NIFTY 50", 1),
+        ("Nifty High Beta 50 vs Low Volatility 30", "NIFTY HIGH BETA 50", "NIFTY100 LOW VOLATILITY 30", 1),
+        ("Nifty IT vs India Consumption (Growth/Domestic)", "NIFTY IT", "NIFTY INDIA CONSUMPTION", 1),
+        ("India VIX (Inverted Official Volatility)", "INDIA VIX", None, -1),
     ]
 
     factors = []
@@ -176,7 +182,10 @@ def compute_nse_roro(pivot_df, lookback=21, z_window=100):
             continue
 
         roc = series.pct_change(lookback)
-        z = ((roc - roc.rolling(z_window).mean()) / roc.rolling(z_window).std()).iloc[-1]
+        std_val = roc.rolling(z_window).std().iloc[-1]
+        if pd.isna(std_val) or std_val == 0:
+            continue
+        z = ((roc - roc.rolling(z_window).mean()) / std_val).iloc[-1]
         directed_z = float(np.clip(z * direction, -2.5, 2.5))
 
         factors.append({
@@ -186,7 +195,7 @@ def compute_nse_roro(pivot_df, lookback=21, z_window=100):
             "vote": "Risk-On" if directed_z > 0.15 else ("Risk-Off" if directed_z < -0.15 else "Neutral")
         })
 
-    roro_df = pd.DataFrame(factors)
+    roro_df = pd.DataFrame(factors, columns=["factor", "chg_21d_pct", "z_score", "vote"])
     composite = round(float(roro_df["z_score"].mean()), 2) if not roro_df.empty else 0.0
 
     if composite >= 0.20:
@@ -201,28 +210,29 @@ def compute_nse_roro(pivot_df, lookback=21, z_window=100):
 
     return roro_df, composite, regime, favored
 
-# ---------------------------------------------------------
-# MODEL 2: WEEKLY RRG ACROSS ALL OFFICIAL NSE INDICES
-# ---------------------------------------------------------
 def wma(series, window):
     weights = np.arange(1, window + 1)
     return series.rolling(window).apply(lambda x: np.dot(x, weights) / weights.sum(), raw=True)
 
-def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
+def compute_all_nse_rrg(pivot_df, tail_weeks=5):
     pivot_df.index = pd.to_datetime(pivot_df.index)
     weekly = pivot_df.resample("W-FRI").last().dropna(how="all")
-    if BENCHMARK not in weekly.columns:
-        raise RuntimeError("Nifty 50 benchmark missing from NSE Index Bhavcopy.")
 
-    bench = weekly[BENCHMARK].dropna()
-    sector_keys = {k.lower() for k in OFFICIAL_SECTOR_SLUGS.keys()}
+    # Find Nifty 50 benchmark robustly
+    bench_col = BENCHMARK if BENCHMARK in weekly.columns else next((c for c in weekly.columns if c == "NIFTY 50"), None)
+    if not bench_col:
+        raise RuntimeError(f"Benchmark NIFTY 50 missing. Sample columns: {list(weekly.columns[:15])}")
+
+    window = 10 if len(weekly) >= 26 else max(4, len(weekly) // 3)
+    bench = weekly[bench_col].dropna()
+    sector_keys = set(OFFICIAL_SECTOR_SLUGS.keys())
     rows = []
 
     for idx_name in weekly.columns:
-        if idx_name in [BENCHMARK, "India VIX"]:
+        if idx_name in [bench_col, "INDIA VIX"]:
             continue
         df = pd.DataFrame({"sec": weekly[idx_name], "bench": bench}).dropna()
-        if len(df) < 26:
+        if len(df) < (window * 2 + tail_weeks):
             continue
 
         rs = 100 * (df["sec"] / df["bench"])
@@ -253,7 +263,7 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
 
         heading_ne = bool((curr_r > tail["R"].iloc[-2]) and (curr_m > tail["M"].iloc[-2]))
         macro_style = classify_macro_style(idx_name)
-        is_sector = idx_name.lower() in sector_keys
+        is_sector = idx_name in sector_keys
 
         rows.append({
             "index_name": idx_name,
@@ -269,17 +279,23 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
             "tail_m": [round(float(x), 2) for x in tail["M"].values],
         })
 
+    if not rows:
+        raise RuntimeError(f"RRG produced 0 indices (weekly rows: {len(weekly)}, window: {window}).")
     return pd.DataFrame(rows)
 
 def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(19, 8.5), gridspec_kw={"width_ratios": [1, 1.45]})
     fig.patch.set_facecolor("#0f172a")
 
-    # Left: Wagner & Pedicelli RORO
     ax1.set_facecolor("#1e293b")
-    roro_s = roro_df.sort_values("z_score")
-    c_roro = ["#22c55e" if z > 0.15 else ("#ef4444" if z < -0.15 else "#94a3b8") for z in roro_s["z_score"]]
-    bars = ax1.barh(roro_s["factor"], roro_s["z_score"], color=c_roro, height=0.58)
+    if not roro_df.empty:
+        roro_s = roro_df.sort_values("z_score")
+        c_roro = ["#22c55e" if z > 0.15 else ("#ef4444" if z < -0.15 else "#94a3b8") for z in roro_s["z_score"]]
+        bars = ax1.barh(roro_s["factor"], roro_s["z_score"], color=c_roro, height=0.58)
+        for bar in bars:
+            w = bar.get_width()
+            ax1.text(w + (0.07 if w >= 0 else -0.07), bar.get_y() + bar.get_height()/2,
+                     f"{w:+.2f}", va="center", ha="left" if w >= 0 else "right", color="white", fontsize=8, fontweight="bold")
     ax1.axvline(0, color="#cbd5e1", lw=1)
     ax1.axvline(0.2, color="#22c55e", ls="--", alpha=0.5)
     ax1.axvline(-0.2, color="#ef4444", ls="--", alpha=0.5)
@@ -287,12 +303,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
     ax1.set_title(f"1. Wagner & Pedicelli RORO (Official NSE)\n{regime_label} | Score: {roro_score:+.2f}",
                   color="white", fontsize=11.5, fontweight="bold", pad=12)
     ax1.tick_params(colors="white", labelsize=8.5)
-    for bar in bars:
-        w = bar.get_width()
-        ax1.text(w + (0.07 if w >= 0 else -0.07), bar.get_y() + bar.get_height()/2,
-                 f"{w:+.2f}", va="center", ha="left" if w >= 0 else "right", color="white", fontsize=8, fontweight="bold")
 
-    # Right: RRG focused on Official Sectoral Indices so every sector label is crystal clear
     ax2.set_facecolor("#1e293b")
     plot_df = rrg_df[rrg_df["is_sector"]].copy()
     if plot_df.empty:
@@ -315,7 +326,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
         ax2.plot(row["tail_r"], row["tail_m"], color=c, lw=2.0 if aligned else 0.9, alpha=1.0 if aligned else 0.35)
         ax2.scatter(row["tail_r"][-1], row["tail_m"][-1], color=c, s=65 if aligned else 30,
                     edgecolors="white" if aligned else "none", zorder=5, alpha=1.0 if aligned else 0.35)
-        short_name = row["index_name"].replace("Nifty ", "").replace("NIFTY ", "").replace(" Index", "")
+        short_name = row["index_name"].replace("NIFTY ", "").replace(" INDEX", "")
         lbl = f"{short_name} ★" if aligned else short_name
         ax2.text(row["tail_r"][-1] + 0.05, row["tail_m"][-1] + 0.05, lbl,
                  color="white" if aligned else "#94a3b8", fontsize=8 if aligned else 7,
@@ -340,13 +351,14 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
 
 def run_sector_analysis():
     today = datetime.now()
-    dates = [today - timedelta(days=i) for i in range(200) if (today - timedelta(days=i)).weekday() < 5]
+    dates = [today - timedelta(days=i) for i in range(190) if (today - timedelta(days=i)).weekday() < 5]
 
-    with ThreadPoolExecutor(max_workers=10) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         results = list(executor.map(fetch_nse_index_bhavcopy, dates))
 
     dfs = [df for df in results if df is not None and not df.empty]
-    if len(dfs) < 80:
+    print(f"Retrieved {len(dfs)} official NSE Index Bhavcopy files.")
+    if len(dfs) < 35:
         raise RuntimeError(f"Insufficient NSE Index Bhavcopy files retrieved: {len(dfs)}")
 
     full_df = pd.concat(dfs).drop_duplicates(["Index Name", "DATE"])
@@ -376,7 +388,6 @@ def run_sector_analysis():
     generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date)
     sym_sector_map = build_symbol_to_sectors_map()
 
-    # Tag stocks in latest_results.json with their Official NSE Sectors
     deliv_json_path = os.path.join(OUTPUT_DIR, "latest_results.json")
     if os.path.exists(deliv_json_path) and sym_sector_map:
         with open(deliv_json_path, "r") as f:
@@ -409,3 +420,4 @@ def run_sector_analysis():
 
 if __name__ == "__main__":
     run_sector_analysis()
+ 
