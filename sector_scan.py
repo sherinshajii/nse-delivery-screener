@@ -18,16 +18,58 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 BENCHMARK = "Nifty 50"
 
-# Keyword classification for Wagner & Pedicelli (RORO) Macro Alignment across ALL NSE Indices
+# Official NSE Sectoral Indices & Constituent CSV slugs (including June 2026 34-sector expansion)
+OFFICIAL_SECTOR_SLUGS = {
+    "Nifty Auto": "niftyautolist",
+    "Nifty Bank": "niftybanklist",
+    "Nifty Capital Goods": "niftycapitalgoodslist",
+    "Nifty Cement": "niftycementlist",
+    "Nifty Chemicals": "niftychemicalslist",
+    "Nifty Commercial & Transport Services": "niftycommercialtransportserviceslist",
+    "Nifty Construction": "niftyconstructionlist",
+    "Nifty Consumer Durables": "niftyconsumerdurableslist",
+    "Nifty Consumer Services": "niftyconsumerserviceslist",
+    "Nifty Financial Services": "niftyfinancelist",
+    "Nifty FMCG": "niftyfmcglist",
+    "Nifty Healthcare Index": "niftyhealthcarelist",
+    "Nifty Hospitals": "niftyhospitalslist",
+    "Nifty Housing Finance": "niftyhousingfinancelist",
+    "Nifty IT": "niftyitlist",
+    "Nifty India Defence": "niftyindiadefencelist",
+    "Nifty India Digital": "niftyindiadigitallist",
+    "Nifty India Manufacturing": "niftyindiamanufacturinglist",
+    "Nifty India Tourism": "niftyindiatourismlist",
+    "Nifty Infrastructure": "niftyinfralist",
+    "Nifty Insurance": "niftyinsurancelist",
+    "Nifty Media": "niftymedialist",
+    "Nifty Metal": "niftymetallist",
+    "Nifty NBFC": "niftynbfclist",
+    "Nifty Oil & Gas": "niftyoilgaslist",
+    "Nifty Pharma": "niftypharmalist",
+    "Nifty Power": "niftypowerlist",
+    "Nifty Private Bank": "niftyprivatebanklist",
+    "Nifty PSU Bank": "niftypsubanklist",
+    "Nifty Realty": "niftyrealtylist",
+    "Nifty Retail": "niftyretaillist",
+    "Nifty Services Sector": "niftyservicesectorlist",
+    "Nifty Telecommunications": "niftytelecommunicationslist",
+    "Nifty Transportation & Logistics": "niftytransportationlogisticslist",
+    "Nifty Energy": "niftyenergylist",
+    "Nifty Commodities": "niftycommoditieslist",
+    "Nifty PSE": "niftypselist",
+    "Nifty CPSE": "niftycpselist",
+}
+
 RISK_OFF_KEYWORDS = [
-    "FMCG", "PHARMA", "HEALTHCARE", "CONSUMPTION", "DIVIDEND",
-    "LOW VOLATILITY", "QUALITY", "G-SEC", "BHARAT BOND", "AAA", "SDL", "LIQUID"
+    "FMCG", "PHARMA", "HEALTHCARE", "HOSPITALS", "CONSUMPTION", "DIVIDEND",
+    "LOW VOLATILITY", "QUALITY", "G-SEC", "BHARAT BOND", "AAA", "SDL", "LIQUID", "NON-CYCLICAL"
 ]
 RISK_ON_KEYWORDS = [
-    "BANK", "AUTO", "METAL", "REALTY", "IT", "ENERGY", "INFRA", "MEDIA",
-    "COMMODITIES", "PSE", "CPSE", "FIN", "MIDCAP", "SMALLCAP", "MICROCAP",
-    "ALPHA", "BETA", "MOMENTUM", "VALUE", "GROWTH", "CAPITAL MARKETS",
-    "DEFENCE", "MANUFACTURING", "EV", "TOURISM", "HOUSING", "MOBILITY", "DIGITAL"
+    "BANK", "AUTO", "METAL", "REALTY", "IT", "ENERGY", "INFRA", "MEDIA", "POWER",
+    "COMMODITIES", "PSE", "CPSE", "FIN", "NBFC", "INSURANCE", "MIDCAP", "SMALLCAP",
+    "MICROCAP", "ALPHA", "BETA", "MOMENTUM", "VALUE", "GROWTH", "CAPITAL", "CEMENT",
+    "DEFENCE", "MANUFACTURING", "EV", "TOURISM", "HOUSING", "MOBILITY", "DIGITAL",
+    "CHEMICALS", "CONSTRUCTION", "RETAIL", "TELECOM", "TRANSPORT", "OIL & GAS", "DURABLES"
 ]
 
 def classify_macro_style(index_name):
@@ -64,6 +106,41 @@ def fetch_nse_index_bhavcopy(dt):
         pass
     return None
 
+def build_symbol_to_sectors_map():
+    map_path = os.path.join(CACHE_DIR, "symbol_sectors.json")
+    # Refresh constituent list once every 7 days
+    if os.path.exists(map_path):
+        age_days = (datetime.now() - datetime.fromtimestamp(os.path.getmtime(map_path))).days
+        if age_days < 7:
+            with open(map_path, "r") as f:
+                return json.load(f)
+
+    headers = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.nseindia.com/"}
+    sym_map = {}
+
+    def fetch_slug(item):
+        sec_name, slug = item
+        url = f"https://nsearchives.nseindia.com/content/indices/ind_{slug}.csv"
+        try:
+            r = requests.get(url, headers=headers, timeout=10)
+            if r.status_code == 200 and "Symbol" in r.text[:200]:
+                df = pd.read_csv(io.StringIO(r.text))
+                df.columns = df.columns.str.strip()
+                return sec_name, df["Symbol"].dropna().str.strip().tolist()
+        except Exception:
+            pass
+        return sec_name, []
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for sec_name, syms in ex.map(fetch_slug, OFFICIAL_SECTOR_SLUGS.items()):
+            for s in syms:
+                sym_map.setdefault(s, []).append(sec_name)
+
+    if sym_map:
+        with open(map_path, "w") as f:
+            json.dump(sym_map, f)
+    return sym_map
+
 def cleanup_old_cache(keep_days=210):
     cutoff = datetime.now() - timedelta(days=keep_days)
     for fname in os.listdir(CACHE_DIR):
@@ -79,7 +156,6 @@ def cleanup_old_cache(keep_days=210):
 # MODEL 1: WAGNER & PEDICELLI (RORO) USING OFFICIAL NSE DATA
 # ---------------------------------------------------------
 def compute_nse_roro(pivot_df, lookback=21, z_window=100):
-    # Official NSE cross-asset & intra-market risk appetite pairs
     roro_pairs = [
         ("Nifty 50 vs Nifty 10 yr Benchmark G-Sec (Equity/Bond)", "Nifty 50", "Nifty 10 yr Benchmark G-Sec", 1),
         ("Nifty Bank vs Nifty FMCG (Cyclical/Defensive)", "Nifty Bank", "Nifty FMCG", 1),
@@ -139,6 +215,7 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
         raise RuntimeError("Nifty 50 benchmark missing from NSE Index Bhavcopy.")
 
     bench = weekly[BENCHMARK].dropna()
+    sector_keys = {k.lower() for k in OFFICIAL_SECTOR_SLUGS.keys()}
     rows = []
 
     for idx_name in weekly.columns:
@@ -162,6 +239,9 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
             continue
 
         curr_r, curr_m = float(tail["R"].iloc[-1]), float(tail["M"].iloc[-1])
+        ret_1w = round(float((df["sec"].iloc[-1] / df["sec"].iloc[-2] - 1) * 100), 2) if len(df) >= 2 else 0.0
+        ret_1m = round(float((df["sec"].iloc[-1] / df["sec"].iloc[-5] - 1) * 100), 2) if len(df) >= 5 else 0.0
+
         if curr_r >= 100 and curr_m >= 100:
             quad = "Leading"
         elif curr_r < 100 and curr_m >= 100:
@@ -173,10 +253,14 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
 
         heading_ne = bool((curr_r > tail["R"].iloc[-2]) and (curr_m > tail["M"].iloc[-2]))
         macro_style = classify_macro_style(idx_name)
+        is_sector = idx_name.lower() in sector_keys
 
         rows.append({
             "index_name": idx_name,
+            "is_sector": is_sector,
             "macro_style": macro_style,
+            "ret_1w_pct": ret_1w,
+            "ret_1m_pct": ret_1m,
             "rs_ratio": round(curr_r, 2),
             "rs_momentum": round(curr_m, 2),
             "quadrant": quad,
@@ -208,11 +292,11 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
         ax1.text(w + (0.07 if w >= 0 else -0.07), bar.get_y() + bar.get_height()/2,
                  f"{w:+.2f}", va="center", ha="left" if w >= 0 else "right", color="white", fontsize=8, fontweight="bold")
 
-    # Right: RRG (Highlight Top Aligned + Leading/Improving Indices so chart stays readable)
+    # Right: RRG focused on Official Sectoral Indices so every sector label is crystal clear
     ax2.set_facecolor("#1e293b")
-    plot_df = rrg_df[rrg_df["verdict"].str.contains("STRONG BUY|ALIGNED") | rrg_df["quadrant"].isin(["Leading", "Improving"])].head(30)
+    plot_df = rrg_df[rrg_df["is_sector"]].copy()
     if plot_df.empty:
-        plot_df = rrg_df.head(25)
+        plot_df = rrg_df.head(30)
 
     r_min, r_max = min(98.0, plot_df["rs_ratio"].min() - 0.5), max(102.0, plot_df["rs_ratio"].max() + 0.5)
     m_min, m_max = min(98.0, plot_df["rs_momentum"].min() - 0.5), max(102.0, plot_df["rs_momentum"].max() + 0.5)
@@ -231,7 +315,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
         ax2.plot(row["tail_r"], row["tail_m"], color=c, lw=2.0 if aligned else 0.9, alpha=1.0 if aligned else 0.35)
         ax2.scatter(row["tail_r"][-1], row["tail_m"][-1], color=c, s=65 if aligned else 30,
                     edgecolors="white" if aligned else "none", zorder=5, alpha=1.0 if aligned else 0.35)
-        short_name = row["index_name"].replace("Nifty ", "").replace("NIFTY ", "")
+        short_name = row["index_name"].replace("Nifty ", "").replace("NIFTY ", "").replace(" Index", "")
         lbl = f"{short_name} ★" if aligned else short_name
         ax2.text(row["tail_r"][-1] + 0.05, row["tail_m"][-1] + 0.05, lbl,
                  color="white" if aligned else "#94a3b8", fontsize=8 if aligned else 7,
@@ -246,7 +330,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
     ax2.set_ylim(m_min, m_max)
     ax2.set_xlabel("JdK RS-Ratio (vs Nifty 50)", color="white", fontsize=9.5)
     ax2.set_ylabel("JdK RS-Momentum", color="white", fontsize=9.5)
-    ax2.set_title(f"2. Official NSE Indices RRG ({latest_date}) | ★ = RORO + RRG Aligned",
+    ax2.set_title(f"2. Official NSE Sectors RRG ({latest_date}) | ★ = RORO + RRG Aligned",
                   color="white", fontsize=11.5, fontweight="bold", pad=12)
     ax2.tick_params(colors="white", labelsize=8.5)
 
@@ -256,7 +340,6 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
 
 def run_sector_analysis():
     today = datetime.now()
-    # Fetch last 200 calendar days (~135+ trading sessions) of Official NSE Index Bhavcopy
     dates = [today - timedelta(days=i) for i in range(200) if (today - timedelta(days=i)).weekday() < 5]
 
     with ThreadPoolExecutor(max_workers=10) as executor:
@@ -286,14 +369,23 @@ def run_sector_analysis():
 
     rrg_df["verdict"] = rrg_df.apply(verdict_fn, axis=1)
 
-    # Sort so STRONG BUY & ALIGNED appear at the top
     rank_map = {"STRONG BUY (Macro + RRG NE)": 0, "ALIGNED (Macro + RRG)": 1, "RRG ONLY (Counter-Macro)": 2, "AVOID / WAIT": 3}
     rrg_df["rank"] = rrg_df["verdict"].map(rank_map)
     rrg_df = rrg_df.sort_values(["rank", "rs_momentum"], ascending=[True, False]).drop(columns=["rank"])
 
     generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date)
+    sym_sector_map = build_symbol_to_sectors_map()
 
-    # Save Excel & JSON for GitHub Pages
+    # Tag stocks in latest_results.json with their Official NSE Sectors
+    deliv_json_path = os.path.join(OUTPUT_DIR, "latest_results.json")
+    if os.path.exists(deliv_json_path) and sym_sector_map:
+        with open(deliv_json_path, "r") as f:
+            deliv_data = json.load(f)
+        for stock in deliv_data.get("stocks", []):
+            stock["SECTORS"] = sym_sector_map.get(stock["SYMBOL"], [])
+        with open(deliv_json_path, "w") as f:
+            json.dump(deliv_data, f, indent=2)
+
     with pd.ExcelWriter(os.path.join(OUTPUT_DIR, "nse_sector_roro_rrg.xlsx"), engine="openpyxl") as writer:
         roro_df.to_excel(writer, sheet_name="1_Wagner_Pedicelli_RORO", index=False)
         rrg_df.drop(columns=["tail_r", "tail_m"]).to_excel(writer, sheet_name="2_All_NSE_Indices_RRG", index=False)
