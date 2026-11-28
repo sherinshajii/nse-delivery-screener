@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSE Sector RORO/RRG, Delivery & Momentum Dashboard</title>
+  <title>NSE Sector RORO/RRG, Delivery, Momentum & Multibaggers</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -143,7 +143,7 @@
 </head>
 <body>
 
-  <!-- OVERLAY & SLIDE-OVER DRAWER (ONLY SECTORS, DELIVERY & MOMENTUM) -->
+  <!-- OVERLAY & SLIDE-OVER DRAWER -->
   <div class="drawer-backdrop" id="backdrop" onclick="toggleDrawer(false)"></div>
 
   <aside class="nav-drawer" id="drawer">
@@ -166,6 +166,10 @@
         <span>Spotting Stock Momentum (0–8)</span>
         <span class="count-pill" id="cnt-mom">0</span>
       </button>
+      <button class="drawer-item" onclick="openSection('multibaggers', 'Multibaggers (<1000Cr | PEG ≤ 1)', this)">
+        <span>Multibaggers</span>
+        <span class="count-pill" id="cnt-mb">0</span>
+      </button>
     </nav>
 
     <div class="drawer-section-label">Excel Exports</div>
@@ -173,6 +177,7 @@
       <a class="dl-link" href="nse_sector_roro_rrg.xlsx" download><span>Sector RORO + RRG</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="latest_high_delivery.xlsx" download><span>High Delivery (>4x)</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="automated_screener_momentum_report.xlsx" download><span>Momentum 0–8 Report</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="nse_multibaggers_report.xlsx" download><span>Multibaggers Report</span><span>↓ .xlsx</span></a>
     </div>
   </aside>
 
@@ -298,18 +303,56 @@
         </div>
       </div>
     </div>
+
+    <!-- VIEW 4: MULTIBAGGERS (SCREENER #4080390) -->
+    <div id="view-multibaggers" class="hidden">
+      <div class="card">
+        <h2>Multibaggers (Screener #4080390)</h2>
+        <div class="meta" id="mb-meta" style="margin-bottom:8px;">MCap &lt; 1000Cr | Sales &amp; EPS 3Y &gt; 10% | MCap/Sales &lt; 6 | P/E &lt; 40 | OPM 5Y &gt; 10% | D/E &lt; 1 | Prom &gt; 50% | PEG &le; 1 | ROE &amp; ROCE &gt; 20%</div>
+        <div class="filters">
+          <button class="f-btn active" onclick="setMbFilter('ALL', this)">All Multibaggers</button>
+          <button class="f-btn" onclick="setMbFilter('EMA220', this)">Above 220 EMA</button>
+          <button class="f-btn" onclick="setMbFilter('DELIV', this)">High Delivery Spike</button>
+          <input class="search" id="mb-search" placeholder="Search symbol/company..." oninput="renderMbTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol (Chart)</th>
+                <th>Company</th>
+                <th>Close</th>
+                <th>1D Chg</th>
+                <th>1Y Ret</th>
+                <th>220 EMA Trend</th>
+                <th>MCap Cr</th>
+                <th>P/E</th>
+                <th>PEG</th>
+                <th>ROCE %</th>
+                <th>ROE %</th>
+                <th>Prom %</th>
+                <th>Badges</th>
+              </tr>
+            </thead>
+            <tbody id="mb-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
   </main>
 
   <script>
     let allRrgData = [];
     let allStocks = [];
     let allMomStocks = [];
+    let allMbStocks = [];
     let sectorStocksMap = {};
     let expandedSector = null;
     let topSectorSet = new Set();
     let secMode = "SECTORS_TOP";
     let stockMode = "ALL";
     let momMode = "ALL";
+    let mbMode = "ALL";
 
     function toggleDrawer(open) {
       document.getElementById("drawer").classList.toggle("open", open);
@@ -323,6 +366,7 @@
       document.getElementById("view-sectors").classList.toggle("hidden", view !== "sectors");
       document.getElementById("view-delivery").classList.toggle("hidden", view !== "delivery");
       document.getElementById("view-momentum").classList.toggle("hidden", view !== "momentum");
+      document.getElementById("view-multibaggers").classList.toggle("hidden", view !== "multibaggers");
       toggleDrawer(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -331,8 +375,9 @@
       fetch("sector_results.json?t=" + Date.now()).then(r => r.json()),
       fetch("latest_results.json?t=" + Date.now()).then(r => r.json()),
       fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 })),
-      fetch("strategy_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ sector_stocks: {} }))
-    ]).then(([secData, delivData, momData, stratData]) => {
+      fetch("strategy_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ sector_stocks: {} })),
+      fetch("multibagger_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 }))
+    ]).then(([secData, delivData, momData, stratData, mbData]) => {
       document.getElementById("header-date").innerText = secData.scan_date || "";
       document.getElementById("top-meta").innerText =
         `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 2 to inspect stocks matching MarketNerve (220 EMA + ATH)`;
@@ -340,6 +385,7 @@
       document.getElementById("cnt-sec").innerText = secData.total_indices_analyzed || 0;
       document.getElementById("cnt-deliv").innerText = delivData.count || 0;
       document.getElementById("cnt-mom").innerText = momData.total_matches || 0;
+      document.getElementById("cnt-mb").innerText = mbData.count || 0;
 
       document.getElementById("rrg-img").src = "roro_rrg_chart.png?t=" + Date.now();
 
@@ -372,6 +418,7 @@
 
       allStocks = delivData.stocks || [];
       allMomStocks = momData.stocks || [];
+      allMbStocks = mbData.stocks || [];
       sectorStocksMap = stratData.sector_stocks || {};
 
       if (momData.scan_date) {
@@ -382,6 +429,7 @@
       renderSectorTable();
       renderStockTable();
       renderMomTable();
+      renderMbTable();
     });
 
     function signalBadgeClass(sig) {
@@ -575,6 +623,44 @@
             <td class="${s.VOL_RATIO >= 1.3 ? 'pos' : ''}">${s.VOL_RATIO}x</td>
             <td>${s.EMA_STACK}</td>
             <td>${badgesHtml}${secsHtml}</td>
+          </tr>`;
+      }).join("");
+    }
+
+    function setMbFilter(mode, btn) {
+      mbMode = mode;
+      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderMbTable();
+    }
+
+    function renderMbTable() {
+      const q = document.getElementById("mb-search").value.toLowerCase();
+      const filtered = allMbStocks.filter(s => {
+        if (q && !s.SYMBOL.toLowerCase().includes(q) && !(s.NAME || "").toLowerCase().includes(q)) return false;
+        if (mbMode === "EMA220") return s.EMA_220_STATUS === "Above 220 EMA";
+        if (mbMode === "DELIV") return (s.BADGES || []).some(b => b.includes("Deliv"));
+        return true;
+      });
+
+      document.getElementById("mb-body").innerHTML = filtered.map(s => {
+        const emaClass = s.EMA_220_STATUS === "Above 220 EMA" ? "b-buy" : "b-avoid";
+        const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
+        return `
+          <tr>
+            <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
+            <td>${s.NAME || s.SYMBOL}</td>
+            <td>${s.CLOSE ? "₹" + s.CLOSE : "-"}</td>
+            <td class="${(s.CHG_PCT || 0) >= 0 ? 'pos' : 'neg'}">${s.CHG_PCT !== null ? (s.CHG_PCT >= 0 ? "+" : "") + s.CHG_PCT + "%" : "-"}</td>
+            <td class="${(s.RET_1Y_PCT || 0) >= 20 ? 'pos' : ''}">${s.RET_1Y_PCT !== null ? s.RET_1Y_PCT + "%" : "-"}</td>
+            <td><span class="badge ${emaClass}">${s.EMA_220_STATUS}</span></td>
+            <td>${s.MAR_CAP}</td>
+            <td>${s.PE}</td>
+            <td>${s.PEG}</td>
+            <td>${s.ROCE}</td>
+            <td>${s.ROE}</td>
+            <td>${s.PROMOTER}</td>
+            <td>${badgesHtml || "-"}</td>
           </tr>`;
       }).join("");
     }
