@@ -1,0 +1,319 @@
+import os
+import io
+import json
+import numpy as np
+import pandas as pd
+import requests
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+from datetime import datetime, timedelta
+from concurrent.futures import ThreadPoolExecutor
+
+CACHE_DIR = "index_cache"
+OUTPUT_DIR = "docs"
+os.makedirs(CACHE_DIR, exist_ok=True)
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+BENCHMARK = "Nifty 50"
+
+# Keyword classification for Wagner & Pedicelli (RORO) Macro Alignment across ALL NSE Indices
+RISK_OFF_KEYWORDS = [
+    "FMCG", "PHARMA", "HEALTHCARE", "CONSUMPTION", "DIVIDEND",
+    "LOW VOLATILITY", "QUALITY", "G-SEC", "BHARAT BOND", "AAA", "SDL", "LIQUID"
+]
+RISK_ON_KEYWORDS = [
+    "BANK", "AUTO", "METAL", "REALTY", "IT", "ENERGY", "INFRA", "MEDIA",
+    "COMMODITIES", "PSE", "CPSE", "FIN", "MIDCAP", "SMALLCAP", "MICROCAP",
+    "ALPHA", "BETA", "MOMENTUM", "VALUE", "GROWTH", "CAPITAL MARKETS",
+    "DEFENCE", "MANUFACTURING", "EV", "TOURISM", "HOUSING", "MOBILITY", "DIGITAL"
+]
+
+def classify_macro_style(index_name):
+    upper = index_name.upper()
+    if any(k in upper for k in RISK_OFF_KEYWORDS):
+        return "Risk-Off"
+    if any(k in upper for k in RISK_ON_KEYWORDS):
+        return "Risk-On"
+    return "Neutral"
+
+def fetch_nse_index_bhavcopy(dt):
+    date_str = dt.strftime("%d%m%Y")
+    cache_path = os.path.join(CACHE_DIR, f"ind_{date_str}.csv")
+    if os.path.exists(cache_path):
+        return pd.read_csv(cache_path)
+
+    url = f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{date_str}.csv"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+        "Referer": "https://www.nseindia.com/"
+    }
+    try:
+        r = requests.get(url, headers=headers, timeout=12)
+        if r.status_code == 200 and "Index Name" in r.text[:250]:
+            df = pd.read_csv(io.StringIO(r.text))
+            df.columns = df.columns.str.strip()
+            df["Index Name"] = df["Index Name"].str.strip()
+            df["DATE"] = dt.strftime("%Y-%m-%d")
+            df["Closing Index Value"] = pd.to_numeric(df["Closing Index Value"], errors="coerce")
+            clean = df[["Index Name", "DATE", "Closing Index Value"]].dropna()
+            clean.to_csv(cache_path, index=False)
+            return clean
+    except Exception:
+        pass
+    return None
+
+def cleanup_old_cache(keep_days=210):
+    cutoff = datetime.now() - timedelta(days=keep_days)
+    for fname in os.listdir(CACHE_DIR):
+        if fname.startswith("ind_") and fname.endswith(".csv"):
+            try:
+                fdate = datetime.strptime(fname[4:12], "%d%m%Y")
+                if fdate < cutoff:
+                    os.remove(os.path.join(CACHE_DIR, fname))
+            except Exception:
+                pass
+
+# ---------------------------------------------------------
+# MODEL 1: WAGNER & PEDICELLI (RORO) USING OFFICIAL NSE DATA
+# ---------------------------------------------------------
+def compute_nse_roro(pivot_df, lookback=21, z_window=100):
+    # Official NSE cross-asset & intra-market risk appetite pairs
+    roro_pairs = [
+        ("Nifty 50 vs Nifty 10 yr Benchmark G-Sec (Equity/Bond)", "Nifty 50", "Nifty 10 yr Benchmark G-Sec", 1),
+        ("Nifty Bank vs Nifty FMCG (Cyclical/Defensive)", "Nifty Bank", "Nifty FMCG", 1),
+        ("Nifty Metal vs Nifty Pharma (High-Beta/Defensive)", "Nifty Metal", "Nifty Pharma", 1),
+        ("Nifty Smallcap 250 vs Nifty 50 (Risk Appetite)", "Nifty Smallcap 250", "Nifty 50", 1),
+        ("Nifty High Beta 50 vs Nifty100 Low Volatility 30", "Nifty High Beta 50", "Nifty100 Low Volatility 30", 1),
+        ("Nifty IT vs Nifty Consumption (Global Growth/Domestic)", "Nifty IT", "Nifty India Consumption", 1),
+        ("India VIX (Inverted Official Volatility)", "India VIX", None, -1),
+    ]
+
+    factors = []
+    for label, col1, col2, direction in roro_pairs:
+        if col1 not in pivot_df.columns or (col2 and col2 not in pivot_df.columns):
+            continue
+        series = (pivot_df[col1] / pivot_df[col2]) if col2 else pivot_df[col1]
+        series = series.dropna()
+        if len(series) < z_window + lookback:
+            continue
+
+        roc = series.pct_change(lookback)
+        z = ((roc - roc.rolling(z_window).mean()) / roc.rolling(z_window).std()).iloc[-1]
+        directed_z = float(np.clip(z * direction, -2.5, 2.5))
+
+        factors.append({
+            "factor": label,
+            "chg_21d_pct": round(float(roc.iloc[-1] * 100), 2),
+            "z_score": round(directed_z, 2),
+            "vote": "Risk-On" if directed_z > 0.15 else ("Risk-Off" if directed_z < -0.15 else "Neutral")
+        })
+
+    roro_df = pd.DataFrame(factors)
+    composite = round(float(roro_df["z_score"].mean()), 2) if not roro_df.empty else 0.0
+
+    if composite >= 0.20:
+        regime = "RISK-ON (Favor Cyclicals, Beta & Growth)"
+        favored = "Risk-On"
+    elif composite <= -0.20:
+        regime = "RISK-OFF (Favor Defensives, Quality & Bonds)"
+        favored = "Risk-Off"
+    else:
+        regime = "NEUTRAL / TRANSITION (Selective Rotation)"
+        favored = "Neutral"
+
+    return roro_df, composite, regime, favored
+
+# ---------------------------------------------------------
+# MODEL 2: WEEKLY RRG ACROSS ALL OFFICIAL NSE INDICES
+# ---------------------------------------------------------
+def wma(series, window):
+    weights = np.arange(1, window + 1)
+    return series.rolling(window).apply(lambda x: np.dot(x, weights) / weights.sum(), raw=True)
+
+def compute_all_nse_rrg(pivot_df, tail_weeks=5, window=10):
+    pivot_df.index = pd.to_datetime(pivot_df.index)
+    weekly = pivot_df.resample("W-FRI").last().dropna(how="all")
+    if BENCHMARK not in weekly.columns:
+        raise RuntimeError("Nifty 50 benchmark missing from NSE Index Bhavcopy.")
+
+    bench = weekly[BENCHMARK].dropna()
+    rows = []
+
+    for idx_name in weekly.columns:
+        if idx_name in [BENCHMARK, "India VIX"]:
+            continue
+        df = pd.DataFrame({"sec": weekly[idx_name], "bench": bench}).dropna()
+        if len(df) < 26:
+            continue
+
+        rs = 100 * (df["sec"] / df["bench"])
+        rs_wma1 = wma(rs, window)
+        rs_wma2 = wma(rs_wma1, window)
+        rs_ratio = 100 + ((rs_wma1 - rs_wma2) / rs_wma2) * 100
+
+        mom_wma1 = wma(rs_ratio, window)
+        mom_wma2 = wma(mom_wma1, window)
+        rs_mom = 100 + ((mom_wma1 - mom_wma2) / mom_wma2) * 100
+
+        tail = pd.DataFrame({"R": rs_ratio, "M": rs_mom}).dropna().tail(tail_weeks)
+        if len(tail) < tail_weeks:
+            continue
+
+        curr_r, curr_m = float(tail["R"].iloc[-1]), float(tail["M"].iloc[-1])
+        if curr_r >= 100 and curr_m >= 100:
+            quad = "Leading"
+        elif curr_r < 100 and curr_m >= 100:
+            quad = "Improving"
+        elif curr_r < 100 and curr_m < 100:
+            quad = "Lagging"
+        else:
+            quad = "Weakening"
+
+        heading_ne = bool((curr_r > tail["R"].iloc[-2]) and (curr_m > tail["M"].iloc[-2]))
+        macro_style = classify_macro_style(idx_name)
+
+        rows.append({
+            "index_name": idx_name,
+            "macro_style": macro_style,
+            "rs_ratio": round(curr_r, 2),
+            "rs_momentum": round(curr_m, 2),
+            "quadrant": quad,
+            "heading_ne": heading_ne,
+            "tail_r": [round(float(x), 2) for x in tail["R"].values],
+            "tail_m": [round(float(x), 2) for x in tail["M"].values],
+        })
+
+    return pd.DataFrame(rows)
+
+def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(19, 8.5), gridspec_kw={"width_ratios": [1, 1.45]})
+    fig.patch.set_facecolor("#0f172a")
+
+    # Left: Wagner & Pedicelli RORO
+    ax1.set_facecolor("#1e293b")
+    roro_s = roro_df.sort_values("z_score")
+    c_roro = ["#22c55e" if z > 0.15 else ("#ef4444" if z < -0.15 else "#94a3b8") for z in roro_s["z_score"]]
+    bars = ax1.barh(roro_s["factor"], roro_s["z_score"], color=c_roro, height=0.58)
+    ax1.axvline(0, color="#cbd5e1", lw=1)
+    ax1.axvline(0.2, color="#22c55e", ls="--", alpha=0.5)
+    ax1.axvline(-0.2, color="#ef4444", ls="--", alpha=0.5)
+    ax1.set_xlim(-2.7, 2.7)
+    ax1.set_title(f"1. Wagner & Pedicelli RORO (Official NSE)\n{regime_label} | Score: {roro_score:+.2f}",
+                  color="white", fontsize=11.5, fontweight="bold", pad=12)
+    ax1.tick_params(colors="white", labelsize=8.5)
+    for bar in bars:
+        w = bar.get_width()
+        ax1.text(w + (0.07 if w >= 0 else -0.07), bar.get_y() + bar.get_height()/2,
+                 f"{w:+.2f}", va="center", ha="left" if w >= 0 else "right", color="white", fontsize=8, fontweight="bold")
+
+    # Right: RRG (Highlight Top Aligned + Leading/Improving Indices so chart stays readable)
+    ax2.set_facecolor("#1e293b")
+    plot_df = rrg_df[rrg_df["verdict"].str.contains("STRONG BUY|ALIGNED") | rrg_df["quadrant"].isin(["Leading", "Improving"])].head(30)
+    if plot_df.empty:
+        plot_df = rrg_df.head(25)
+
+    r_min, r_max = min(98.0, plot_df["rs_ratio"].min() - 0.5), max(102.0, plot_df["rs_ratio"].max() + 0.5)
+    m_min, m_max = min(98.0, plot_df["rs_momentum"].min() - 0.5), max(102.0, plot_df["rs_momentum"].max() + 0.5)
+
+    ax2.add_patch(Rectangle((100, 100), r_max - 100, m_max - 100, color="#14532d", alpha=0.35))
+    ax2.add_patch(Rectangle((r_min, 100), 100 - r_min, m_max - 100, color="#1e3a8a", alpha=0.35))
+    ax2.add_patch(Rectangle((r_min, m_min), 100 - r_min, 100 - m_min, color="#7f1d1d", alpha=0.35))
+    ax2.add_patch(Rectangle((100, m_min), r_max - 100, 100 - m_min, color="#78350f", alpha=0.35))
+    ax2.axhline(100, color="#94a3b8", ls="--", lw=1)
+    ax2.axvline(100, color="#94a3b8", ls="--", lw=1)
+
+    q_colors = {"Leading": "#4ade80", "Improving": "#60a5fa", "Weakening": "#facc15", "Lagging": "#f87171"}
+    for _, row in plot_df.iterrows():
+        c = q_colors[row["quadrant"]]
+        aligned = "STRONG BUY" in row["verdict"] or "ALIGNED" in row["verdict"]
+        ax2.plot(row["tail_r"], row["tail_m"], color=c, lw=2.0 if aligned else 0.9, alpha=1.0 if aligned else 0.35)
+        ax2.scatter(row["tail_r"][-1], row["tail_m"][-1], color=c, s=65 if aligned else 30,
+                    edgecolors="white" if aligned else "none", zorder=5, alpha=1.0 if aligned else 0.35)
+        short_name = row["index_name"].replace("Nifty ", "").replace("NIFTY ", "")
+        lbl = f"{short_name} ★" if aligned else short_name
+        ax2.text(row["tail_r"][-1] + 0.05, row["tail_m"][-1] + 0.05, lbl,
+                 color="white" if aligned else "#94a3b8", fontsize=8 if aligned else 7,
+                 fontweight="bold" if aligned else "normal")
+
+    ax2.text(r_max - 0.1, m_max - 0.1, "LEADING", color="#4ade80", ha="right", va="top", fontweight="bold", fontsize=9.5)
+    ax2.text(r_min + 0.1, m_max - 0.1, "IMPROVING", color="#60a5fa", ha="left", va="top", fontweight="bold", fontsize=9.5)
+    ax2.text(r_min + 0.1, m_min + 0.1, "LAGGING", color="#f87171", ha="left", va="bottom", fontweight="bold", fontsize=9.5)
+    ax2.text(r_max - 0.1, m_min + 0.1, "WEAKENING", color="#facc15", ha="right", va="bottom", fontweight="bold", fontsize=9.5)
+
+    ax2.set_xlim(r_min, r_max)
+    ax2.set_ylim(m_min, m_max)
+    ax2.set_xlabel("JdK RS-Ratio (vs Nifty 50)", color="white", fontsize=9.5)
+    ax2.set_ylabel("JdK RS-Momentum", color="white", fontsize=9.5)
+    ax2.set_title(f"2. Official NSE Indices RRG ({latest_date}) | ★ = RORO + RRG Aligned",
+                  color="white", fontsize=11.5, fontweight="bold", pad=12)
+    ax2.tick_params(colors="white", labelsize=8.5)
+
+    plt.tight_layout()
+    plt.savefig(os.path.join(OUTPUT_DIR, "roro_rrg_chart.png"), dpi=160, facecolor=fig.get_facecolor())
+    plt.close()
+
+def run_sector_analysis():
+    today = datetime.now()
+    # Fetch last 200 calendar days (~135+ trading sessions) of Official NSE Index Bhavcopy
+    dates = [today - timedelta(days=i) for i in range(200) if (today - timedelta(days=i)).weekday() < 5]
+
+    with ThreadPoolExecutor(max_workers=10) as executor:
+        results = list(executor.map(fetch_nse_index_bhavcopy, dates))
+
+    dfs = [df for df in results if df is not None and not df.empty]
+    if len(dfs) < 80:
+        raise RuntimeError(f"Insufficient NSE Index Bhavcopy files retrieved: {len(dfs)}")
+
+    full_df = pd.concat(dfs).drop_duplicates(["Index Name", "DATE"])
+    pivot_df = full_df.pivot(index="DATE", columns="Index Name", values="Closing Index Value").sort_index().ffill()
+    latest_date = str(pivot_df.index.max())
+
+    roro_df, roro_score, regime_label, favored_style = compute_nse_roro(pivot_df)
+    rrg_df = compute_all_nse_rrg(pivot_df, tail_weeks=5)
+
+    def verdict_fn(row):
+        bull_quad = row["quadrant"] in ["Leading", "Improving"]
+        macro_ok = (favored_style == "Neutral") or (row["macro_style"] == favored_style) or (row["macro_style"] == "Neutral")
+        if bull_quad and macro_ok and row["heading_ne"]:
+            return "STRONG BUY (Macro + RRG NE)"
+        if bull_quad and macro_ok:
+            return "ALIGNED (Macro + RRG)"
+        if bull_quad:
+            return "RRG ONLY (Counter-Macro)"
+        return "AVOID / WAIT"
+
+    rrg_df["verdict"] = rrg_df.apply(verdict_fn, axis=1)
+
+    # Sort so STRONG BUY & ALIGNED appear at the top
+    rank_map = {"STRONG BUY (Macro + RRG NE)": 0, "ALIGNED (Macro + RRG)": 1, "RRG ONLY (Counter-Macro)": 2, "AVOID / WAIT": 3}
+    rrg_df["rank"] = rrg_df["verdict"].map(rank_map)
+    rrg_df = rrg_df.sort_values(["rank", "rs_momentum"], ascending=[True, False]).drop(columns=["rank"])
+
+    generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date)
+
+    # Save Excel & JSON for GitHub Pages
+    with pd.ExcelWriter(os.path.join(OUTPUT_DIR, "nse_sector_roro_rrg.xlsx"), engine="openpyxl") as writer:
+        roro_df.to_excel(writer, sheet_name="1_Wagner_Pedicelli_RORO", index=False)
+        rrg_df.drop(columns=["tail_r", "tail_m"]).to_excel(writer, sheet_name="2_All_NSE_Indices_RRG", index=False)
+
+    payload = {
+        "scan_date": latest_date,
+        "total_indices_analyzed": len(rrg_df),
+        "roro_finding": {
+            "composite_score": roro_score,
+            "regime": regime_label,
+            "favored_style": favored_style,
+            "factors": roro_df.to_dict(orient="records")
+        },
+        "rrg_finding": rrg_df.drop(columns=["tail_r", "tail_m"]).to_dict(orient="records")
+    }
+    with open(os.path.join(OUTPUT_DIR, "sector_results.json"), "w") as f:
+        json.dump(payload, f, indent=2)
+
+    cleanup_old_cache()
+    print(f"[{latest_date}] Official NSE Indices Analyzed: {len(rrg_df)} | RORO Score: {roro_score:+.2f}")
+
+if __name__ == "__main__":
+    run_sector_analysis()
