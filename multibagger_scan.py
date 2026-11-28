@@ -57,7 +57,6 @@ def fetch_multibagger_table():
 
             added = 0
             for tr in rows:
-                # Skip header/total rows inside tbody if present
                 if tr.get("data-row-company-id") is None and not tr.select_one("a[href*='/company/']"):
                     continue
                 a = tr.select_one("a[href*='/company/']")
@@ -149,6 +148,15 @@ def run_multibagger_scan():
     full_df, latest_date = load_cached_bhavcopy()
     bhav_groups = {sym: grp for sym, grp in full_df.groupby("SYMBOL", sort=False)} if not full_df.empty else {}
 
+    sym_sectors = {}
+    sec_map_path = os.path.join(INDEX_CACHE, "symbol_sectors.json")
+    if os.path.exists(sec_map_path):
+        try:
+            with open(sec_map_path, "r") as f:
+                sym_sectors = json.load(f)
+        except Exception:
+            pass
+
     high_deliv_map = {}
     deliv_path = os.path.join(OUTPUT_DIR, "latest_results.json")
     if os.path.exists(deliv_path):
@@ -198,6 +206,7 @@ def run_multibagger_scan():
         enriched.append({
             "SYMBOL": sym,
             "NAME": rec["NAME"],
+            "SECTORS": sym_sectors.get(sym, []),
             "SCREENER_URL": rec.get("SCREENER_URL", f"https://www.screener.in/company/{sym}/"),
             "CLOSE": close_px,
             "CHG_PCT": chg_pct,
