@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSE Sector RORO/RRG, Delivery, Momentum & Multibaggers</title>
+  <title>NSE Sector RORO/RRG, Delivery, Momentum & Golden Cross</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -170,6 +170,10 @@
         <span>Multibaggers</span>
         <span class="count-pill" id="cnt-mb">0</span>
       </button>
+      <button class="drawer-item" onclick="openSection('goldencross', 'Golden Cross (1D & 1W | 50 > 200 EMA)', this)">
+        <span>Golden Cross</span>
+        <span class="count-pill" id="cnt-gc">0</span>
+      </button>
     </nav>
 
     <div class="drawer-section-label">Excel Exports</div>
@@ -178,6 +182,7 @@
       <a class="dl-link" href="latest_high_delivery.xlsx" download><span>High Delivery (>4x)</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="automated_screener_momentum_report.xlsx" download><span>Momentum 0–8 Report</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="nse_multibaggers_report.xlsx" download><span>Multibaggers Report</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="nse_golden_cross_report.xlsx" download><span>Golden Cross Report</span><span>↓ .xlsx</span></a>
     </div>
   </aside>
 
@@ -192,7 +197,7 @@
   <main class="workspace">
     <div class="meta" id="top-meta">Loading official NSE data...</div>
 
-    <!-- VIEW 1: SECTORS (CLICK ANY SECTOR IN SECTION 2 TO SEE STRATEGY STOCKS) -->
+    <!-- VIEW 1: SECTORS -->
     <div id="view-sectors">
       <div class="card">
         <h2>1. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
@@ -304,7 +309,7 @@
       </div>
     </div>
 
-    <!-- VIEW 4: MULTIBAGGERS (SCREENER #4080390) -->
+    <!-- VIEW 4: MULTIBAGGERS -->
     <div id="view-multibaggers" class="hidden">
       <div class="card">
         <h2>Multibaggers (Screener #4080390)</h2>
@@ -339,6 +344,36 @@
         </div>
       </div>
     </div>
+
+    <!-- VIEW 5: GOLDEN CROSS (1D & 1W 50 EMA > 200 EMA + CANDLES > 50 EMA) -->
+    <div id="view-goldencross" class="hidden">
+      <div class="card">
+        <h2>Golden Cross (1D &amp; 1W: 50 EMA &gt; 200 EMA &amp; Candle &gt; 50 EMA)</h2>
+        <div class="meta" id="gc-meta" style="margin-bottom:8px;">Stocks where 50 EMA is above 200 EMA and candles sit above 50 EMA on both 1-Day and 1-Week timeframes.</div>
+        <div class="filters">
+          <input class="search" id="gc-search" placeholder="Search symbol..." oninput="renderGcTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol (Chart)</th>
+                <th>Close</th>
+                <th>1D Chg</th>
+                <th>1D 50 EMA</th>
+                <th>1D 200 EMA</th>
+                <th>1D Spread</th>
+                <th>1W 50 EMA</th>
+                <th>1W 200 EMA</th>
+                <th>1W Spread</th>
+                <th>Badges</th>
+              </tr>
+            </thead>
+            <tbody id="gc-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
   </main>
 
   <script>
@@ -346,6 +381,7 @@
     let allStocks = [];
     let allMomStocks = [];
     let allMbStocks = [];
+    let allGcStocks = [];
     let sectorStocksMap = {};
     let expandedSector = null;
     let topSectorSet = new Set();
@@ -367,6 +403,7 @@
       document.getElementById("view-delivery").classList.toggle("hidden", view !== "delivery");
       document.getElementById("view-momentum").classList.toggle("hidden", view !== "momentum");
       document.getElementById("view-multibaggers").classList.toggle("hidden", view !== "multibaggers");
+      document.getElementById("view-goldencross").classList.toggle("hidden", view !== "goldencross");
       toggleDrawer(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -376,8 +413,9 @@
       fetch("latest_results.json?t=" + Date.now()).then(r => r.json()),
       fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 })),
       fetch("strategy_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ sector_stocks: {} })),
-      fetch("multibagger_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 }))
-    ]).then(([secData, delivData, momData, stratData, mbData]) => {
+      fetch("multibagger_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
+      fetch("golden_cross_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 }))
+    ]).then(([secData, delivData, momData, stratData, mbData, gcData]) => {
       document.getElementById("header-date").innerText = secData.scan_date || "";
       document.getElementById("top-meta").innerText =
         `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 2 to inspect stocks matching MarketNerve (220 EMA + ATH)`;
@@ -386,6 +424,7 @@
       document.getElementById("cnt-deliv").innerText = delivData.count || 0;
       document.getElementById("cnt-mom").innerText = momData.total_matches || 0;
       document.getElementById("cnt-mb").innerText = mbData.count || 0;
+      document.getElementById("cnt-gc").innerText = gcData.count || 0;
 
       document.getElementById("rrg-img").src = "roro_rrg_chart.png?t=" + Date.now();
 
@@ -419,6 +458,7 @@
       allStocks = delivData.stocks || [];
       allMomStocks = momData.stocks || [];
       allMbStocks = mbData.stocks || [];
+      allGcStocks = gcData.stocks || [];
       sectorStocksMap = stratData.sector_stocks || {};
 
       if (momData.scan_date) {
@@ -430,6 +470,7 @@
       renderStockTable();
       renderMomTable();
       renderMbTable();
+      renderGcTable();
     });
 
     function signalBadgeClass(sig) {
@@ -664,7 +705,27 @@
           </tr>`;
       }).join("");
     }
+
+    function renderGcTable() {
+      const q = document.getElementById("gc-search").value.toLowerCase();
+      const filtered = allGcStocks.filter(s => !q || s.SYMBOL.toLowerCase().includes(q));
+      document.getElementById("gc-body").innerHTML = filtered.map(s => {
+        const badgesHtml = (s.BADGES || []).map(b => `<span class="conf-tag">${b}</span>`).join("");
+        return `
+          <tr>
+            <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
+            <td>₹${s.CLOSE}</td>
+            <td class="${s.CHG_PCT >= 0 ? 'pos' : 'neg'}">${s.CHG_PCT >= 0 ? "+" : ""}${s.CHG_PCT}%</td>
+            <td>₹${s.EMA50_1D}</td>
+            <td>₹${s.EMA200_1D}</td>
+            <td class="pos">+${s.SPREAD_1D_PCT}%</td>
+            <td>₹${s.EMA50_1W}</td>
+            <td>₹${s.EMA200_1W}</td>
+            <td class="pos">+${s.SPREAD_1W_PCT}%</td>
+            <td>${badgesHtml}</td>
+          </tr>`;
+      }).join("");
+    }
   </script>
 </body>
 </html>
- 
