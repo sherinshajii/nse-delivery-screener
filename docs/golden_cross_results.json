@@ -1,0 +1,6477 @@
+{
+  "scan_date": "2026-11-27",
+  "criteria": "1D & 1W: 50 EMA > 200 EMA and Candle (Low & Close) > 50 EMA",
+  "count": 421,
+  "stocks": [
+    {
+      "SYMBOL": "CCAVENUE",
+      "SECTORS": [],
+      "CLOSE": 119.09,
+      "CHG_PCT": 3.53,
+      "EMA50_1D": 84.98,
+      "EMA200_1D": 40.9,
+      "SPREAD_1D_PCT": 107.76,
+      "EMA50_1W": 38.18,
+      "EMA200_1W": 22.48,
+      "SPREAD_1W_PCT": 69.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SIGMAADV",
+      "SECTORS": [],
+      "CLOSE": 763.65,
+      "CHG_PCT": 5.0,
+      "EMA50_1D": 443.65,
+      "EMA200_1D": 270.31,
+      "SPREAD_1D_PCT": 64.13,
+      "EMA50_1W": 271.77,
+      "EMA200_1W": 209.12,
+      "SPREAD_1W_PCT": 29.96,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BODALCHEM",
+      "SECTORS": [],
+      "CLOSE": 201.93,
+      "CHG_PCT": -0.04,
+      "EMA50_1D": 127.41,
+      "EMA200_1D": 78.49,
+      "SPREAD_1D_PCT": 62.32,
+      "EMA50_1W": 80.6,
+      "EMA200_1W": 61.51,
+      "SPREAD_1W_PCT": 31.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SPECTRUM",
+      "SECTORS": [],
+      "CLOSE": 3684.7,
+      "CHG_PCT": -5.0,
+      "EMA50_1D": 3156.87,
+      "EMA200_1D": 2020.83,
+      "SPREAD_1D_PCT": 56.22,
+      "EMA50_1W": 1945.77,
+      "EMA200_1W": 1393.23,
+      "SPREAD_1W_PCT": 39.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TBZ",
+      "SECTORS": [],
+      "CLOSE": 665.35,
+      "CHG_PCT": 4.99,
+      "EMA50_1D": 380.12,
+      "EMA200_1D": 243.7,
+      "SPREAD_1D_PCT": 55.98,
+      "EMA50_1W": 248.08,
+      "EMA200_1W": 194.94,
+      "SPREAD_1W_PCT": 27.26,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "KABRAEXTRU",
+      "SECTORS": [],
+      "CLOSE": 805.55,
+      "CHG_PCT": -2.92,
+      "EMA50_1D": 590.69,
+      "EMA200_1D": 379.02,
+      "SPREAD_1D_PCT": 55.85,
+      "EMA50_1W": 372.77,
+      "EMA200_1W": 274.56,
+      "SPREAD_1W_PCT": 35.77,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STLTECH",
+      "SECTORS": [],
+      "CLOSE": 405.15,
+      "CHG_PCT": 1.72,
+      "EMA50_1D": 254.12,
+      "EMA200_1D": 165.67,
+      "SPREAD_1D_PCT": 53.39,
+      "EMA50_1W": 163.91,
+      "EMA200_1W": 122.41,
+      "SPREAD_1W_PCT": 33.9,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOREPENLAB",
+      "SECTORS": [],
+      "CLOSE": 127.83,
+      "CHG_PCT": -1.33,
+      "EMA50_1D": 107.92,
+      "EMA200_1D": 70.92,
+      "SPREAD_1D_PCT": 52.17,
+      "EMA50_1W": 69.79,
+      "EMA200_1W": 51.16,
+      "SPREAD_1W_PCT": 36.41,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BHAGYANGR",
+      "SECTORS": [],
+      "CLOSE": 454.55,
+      "CHG_PCT": 4.99,
+      "EMA50_1D": 364.71,
+      "EMA200_1D": 241.55,
+      "SPREAD_1D_PCT": 50.99,
+      "EMA50_1W": 236.05,
+      "EMA200_1W": 174.7,
+      "SPREAD_1W_PCT": 35.12,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BLISSGVS",
+      "SECTORS": [],
+      "CLOSE": 527.1,
+      "CHG_PCT": 0.68,
+      "EMA50_1D": 393.5,
+      "EMA200_1D": 263.84,
+      "SPREAD_1D_PCT": 49.15,
+      "EMA50_1W": 258.5,
+      "EMA200_1W": 189.51,
+      "SPREAD_1W_PCT": 36.41,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SCPL",
+      "SECTORS": [],
+      "CLOSE": 714.0,
+      "CHG_PCT": 0.2,
+      "EMA50_1D": 574.52,
+      "EMA200_1D": 387.0,
+      "SPREAD_1D_PCT": 48.45,
+      "EMA50_1W": 369.01,
+      "EMA200_1W": 264.82,
+      "SPREAD_1W_PCT": 39.34,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MENONBE",
+      "SECTORS": [],
+      "CLOSE": 302.8,
+      "CHG_PCT": 0.73,
+      "EMA50_1D": 276.37,
+      "EMA200_1D": 186.44,
+      "SPREAD_1D_PCT": 48.24,
+      "EMA50_1W": 179.67,
+      "EMA200_1W": 133.45,
+      "SPREAD_1W_PCT": 34.63,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MODISONLTD",
+      "SECTORS": [],
+      "CLOSE": 514.8,
+      "CHG_PCT": 5.0,
+      "EMA50_1D": 265.99,
+      "EMA200_1D": 180.53,
+      "SPREAD_1D_PCT": 47.34,
+      "EMA50_1W": 177.39,
+      "EMA200_1W": 152.94,
+      "SPREAD_1W_PCT": 15.99,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HFCL",
+      "SECTORS": [],
+      "CLOSE": 226.27,
+      "CHG_PCT": -4.38,
+      "EMA50_1D": 212.73,
+      "EMA200_1D": 148.32,
+      "SPREAD_1D_PCT": 43.42,
+      "EMA50_1W": 140.77,
+      "EMA200_1W": 93.21,
+      "SPREAD_1W_PCT": 51.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DIACABS",
+      "SECTORS": [],
+      "CLOSE": 362.95,
+      "CHG_PCT": 3.23,
+      "EMA50_1D": 301.59,
+      "EMA200_1D": 210.62,
+      "SPREAD_1D_PCT": 43.19,
+      "EMA50_1W": 207.91,
+      "EMA200_1W": 162.66,
+      "SPREAD_1W_PCT": 27.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NRL",
+      "SECTORS": [],
+      "CLOSE": 172.07,
+      "CHG_PCT": -2.16,
+      "EMA50_1D": 98.62,
+      "EMA200_1D": 69.64,
+      "SPREAD_1D_PCT": 41.62,
+      "EMA50_1W": 68.2,
+      "EMA200_1W": 63.16,
+      "SPREAD_1W_PCT": 7.97,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KESORAMIND",
+      "SECTORS": [],
+      "CLOSE": 12.53,
+      "CHG_PCT": 4.24,
+      "EMA50_1D": 11.89,
+      "EMA200_1D": 8.46,
+      "SPREAD_1D_PCT": 40.45,
+      "EMA50_1W": 8.43,
+      "EMA200_1W": 6.27,
+      "SPREAD_1W_PCT": 34.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SSWL",
+      "SECTORS": [],
+      "CLOSE": 488.75,
+      "CHG_PCT": 3.06,
+      "EMA50_1D": 463.65,
+      "EMA200_1D": 333.18,
+      "SPREAD_1D_PCT": 39.16,
+      "EMA50_1W": 321.03,
+      "EMA200_1W": 236.68,
+      "SPREAD_1W_PCT": 35.64,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RAYMOND",
+      "SECTORS": [],
+      "CLOSE": 1278.6,
+      "CHG_PCT": 8.06,
+      "EMA50_1D": 1088.53,
+      "EMA200_1D": 782.95,
+      "SPREAD_1D_PCT": 39.03,
+      "EMA50_1W": 756.47,
+      "EMA200_1W": 568.11,
+      "SPREAD_1W_PCT": 33.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NINSYS",
+      "SECTORS": [],
+      "CLOSE": 1005.15,
+      "CHG_PCT": 2.07,
+      "EMA50_1D": 857.0,
+      "EMA200_1D": 616.85,
+      "SPREAD_1D_PCT": 38.93,
+      "EMA50_1W": 606.1,
+      "EMA200_1W": 480.62,
+      "SPREAD_1W_PCT": 26.11,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VENUSREM",
+      "SECTORS": [],
+      "CLOSE": 1468.9,
+      "CHG_PCT": 0.18,
+      "EMA50_1D": 1380.16,
+      "EMA200_1D": 994.43,
+      "SPREAD_1D_PCT": 38.79,
+      "EMA50_1W": 1006.29,
+      "EMA200_1W": 792.43,
+      "SPREAD_1W_PCT": 26.99,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TIRUPATIFL",
+      "SECTORS": [],
+      "CLOSE": 76.07,
+      "CHG_PCT": 3.38,
+      "EMA50_1D": 59.96,
+      "EMA200_1D": 43.9,
+      "SPREAD_1D_PCT": 36.6,
+      "EMA50_1W": 43.13,
+      "EMA200_1W": 36.12,
+      "SPREAD_1W_PCT": 19.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RATNAVEER",
+      "SECTORS": [],
+      "CLOSE": 398.3,
+      "CHG_PCT": -1.65,
+      "EMA50_1D": 345.24,
+      "EMA200_1D": 253.23,
+      "SPREAD_1D_PCT": 36.33,
+      "EMA50_1W": 243.94,
+      "EMA200_1W": 180.16,
+      "SPREAD_1W_PCT": 35.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BHAGERIA",
+      "SECTORS": [],
+      "CLOSE": 343.7,
+      "CHG_PCT": 1.64,
+      "EMA50_1D": 330.54,
+      "EMA200_1D": 244.05,
+      "SPREAD_1D_PCT": 35.44,
+      "EMA50_1W": 237.41,
+      "EMA200_1W": 199.09,
+      "SPREAD_1W_PCT": 19.25,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TFCILTD",
+      "SECTORS": [],
+      "CLOSE": 173.97,
+      "CHG_PCT": -0.55,
+      "EMA50_1D": 154.88,
+      "EMA200_1D": 114.77,
+      "SPREAD_1D_PCT": 34.95,
+      "EMA50_1W": 110.12,
+      "EMA200_1W": 79.31,
+      "SPREAD_1W_PCT": 38.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INVPRECQ",
+      "SECTORS": [],
+      "CLOSE": 1347.1,
+      "CHG_PCT": -0.05,
+      "EMA50_1D": 1109.52,
+      "EMA200_1D": 826.07,
+      "SPREAD_1D_PCT": 34.31,
+      "EMA50_1W": 781.21,
+      "EMA200_1W": 657.15,
+      "SPREAD_1W_PCT": 18.88,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GCSL",
+      "SECTORS": [],
+      "CLOSE": 851.55,
+      "CHG_PCT": 0.12,
+      "EMA50_1D": 740.74,
+      "EMA200_1D": 555.84,
+      "SPREAD_1D_PCT": 33.26,
+      "EMA50_1W": 538.65,
+      "EMA200_1W": 401.12,
+      "SPREAD_1W_PCT": 34.29,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SBC",
+      "SECTORS": [],
+      "CLOSE": 68.1,
+      "CHG_PCT": -0.37,
+      "EMA50_1D": 62.11,
+      "EMA200_1D": 46.69,
+      "SPREAD_1D_PCT": 33.04,
+      "EMA50_1W": 45.45,
+      "EMA200_1W": 33.0,
+      "SPREAD_1W_PCT": 37.75,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHREEJISPG",
+      "SECTORS": [],
+      "CLOSE": 923.7,
+      "CHG_PCT": 1.43,
+      "EMA50_1D": 824.38,
+      "EMA200_1D": 620.45,
+      "SPREAD_1D_PCT": 32.87,
+      "EMA50_1W": 598.05,
+      "EMA200_1W": 403.48,
+      "SPREAD_1W_PCT": 48.23,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "SALSTEEL",
+      "SECTORS": [],
+      "CLOSE": 85.81,
+      "CHG_PCT": 2.8,
+      "EMA50_1D": 83.05,
+      "EMA200_1D": 62.82,
+      "SPREAD_1D_PCT": 32.2,
+      "EMA50_1W": 62.29,
+      "EMA200_1W": 47.18,
+      "SPREAD_1W_PCT": 32.01,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TAMBOLIIN",
+      "SECTORS": [],
+      "CLOSE": 330.65,
+      "CHG_PCT": 3.04,
+      "EMA50_1D": 282.66,
+      "EMA200_1D": 214.07,
+      "SPREAD_1D_PCT": 32.04,
+      "EMA50_1W": 206.52,
+      "EMA200_1W": 173.29,
+      "SPREAD_1W_PCT": 19.18,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UNITEDPOLY",
+      "SECTORS": [],
+      "CLOSE": 54.22,
+      "CHG_PCT": 2.79,
+      "EMA50_1D": 49.41,
+      "EMA200_1D": 37.5,
+      "SPREAD_1D_PCT": 31.77,
+      "EMA50_1W": 35.68,
+      "EMA200_1W": 26.85,
+      "SPREAD_1W_PCT": 32.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CORDSCABLE",
+      "SECTORS": [],
+      "CLOSE": 366.75,
+      "CHG_PCT": -0.78,
+      "EMA50_1D": 272.34,
+      "EMA200_1D": 206.78,
+      "SPREAD_1D_PCT": 31.71,
+      "EMA50_1W": 207.29,
+      "EMA200_1W": 190.84,
+      "SPREAD_1W_PCT": 8.62,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AVADHSUGAR",
+      "SECTORS": [],
+      "CLOSE": 875.3,
+      "CHG_PCT": 0.61,
+      "EMA50_1D": 828.15,
+      "EMA200_1D": 630.1,
+      "SPREAD_1D_PCT": 31.43,
+      "EMA50_1W": 606.15,
+      "EMA200_1W": 450.59,
+      "SPREAD_1W_PCT": 34.53,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHUKRAPHAR",
+      "SECTORS": [],
+      "CLOSE": 82.22,
+      "CHG_PCT": 0.02,
+      "EMA50_1D": 68.84,
+      "EMA200_1D": 52.57,
+      "SPREAD_1D_PCT": 30.95,
+      "EMA50_1W": 51.69,
+      "EMA200_1W": 44.35,
+      "SPREAD_1W_PCT": 16.54,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ATHERENERG",
+      "SECTORS": [],
+      "CLOSE": 1888.4,
+      "CHG_PCT": -0.92,
+      "EMA50_1D": 1695.38,
+      "EMA200_1D": 1297.72,
+      "SPREAD_1D_PCT": 30.64,
+      "EMA50_1W": 1250.9,
+      "EMA200_1W": 884.88,
+      "SPREAD_1W_PCT": 41.36,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KOPRAN",
+      "SECTORS": [],
+      "CLOSE": 268.16,
+      "CHG_PCT": -4.62,
+      "EMA50_1D": 255.06,
+      "EMA200_1D": 195.93,
+      "SPREAD_1D_PCT": 30.18,
+      "EMA50_1W": 189.46,
+      "EMA200_1W": 147.81,
+      "SPREAD_1W_PCT": 28.18,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "FILATEX",
+      "SECTORS": [],
+      "CLOSE": 112.57,
+      "CHG_PCT": 2.29,
+      "EMA50_1D": 98.84,
+      "EMA200_1D": 76.12,
+      "SPREAD_1D_PCT": 29.86,
+      "EMA50_1W": 73.9,
+      "EMA200_1W": 59.36,
+      "SPREAD_1W_PCT": 24.49,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AMANTA",
+      "SECTORS": [],
+      "CLOSE": 208.66,
+      "CHG_PCT": -3.03,
+      "EMA50_1D": 176.97,
+      "EMA200_1D": 136.33,
+      "SPREAD_1D_PCT": 29.81,
+      "EMA50_1W": 135.67,
+      "EMA200_1W": 121.21,
+      "SPREAD_1W_PCT": 11.93,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "OMNI",
+      "SECTORS": [],
+      "CLOSE": 691.25,
+      "CHG_PCT": 3.55,
+      "EMA50_1D": 609.19,
+      "EMA200_1D": 472.59,
+      "SPREAD_1D_PCT": 28.91,
+      "EMA50_1W": 451.52,
+      "EMA200_1W": 283.4,
+      "SPREAD_1W_PCT": 59.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KPL",
+      "SECTORS": [],
+      "CLOSE": 4094.8,
+      "CHG_PCT": 0.12,
+      "EMA50_1D": 3712.0,
+      "EMA200_1D": 2886.82,
+      "SPREAD_1D_PCT": 28.58,
+      "EMA50_1W": 2753.61,
+      "EMA200_1W": 2001.52,
+      "SPREAD_1W_PCT": 37.58,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MMWL",
+      "SECTORS": [],
+      "CLOSE": 19.06,
+      "CHG_PCT": -4.17,
+      "EMA50_1D": 17.65,
+      "EMA200_1D": 13.74,
+      "SPREAD_1D_PCT": 28.45,
+      "EMA50_1W": 13.41,
+      "EMA200_1W": 11.23,
+      "SPREAD_1W_PCT": 19.41,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MONQ50",
+      "SECTORS": [],
+      "CLOSE": 222.67,
+      "CHG_PCT": 0.79,
+      "EMA50_1D": 217.42,
+      "EMA200_1D": 169.39,
+      "SPREAD_1D_PCT": 28.36,
+      "EMA50_1W": 165.81,
+      "EMA200_1W": 120.82,
+      "SPREAD_1W_PCT": 37.24,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MAWANASUG",
+      "SECTORS": [],
+      "CLOSE": 172.57,
+      "CHG_PCT": -4.85,
+      "EMA50_1D": 137.89,
+      "EMA200_1D": 107.53,
+      "SPREAD_1D_PCT": 28.23,
+      "EMA50_1W": 106.23,
+      "EMA200_1W": 90.36,
+      "SPREAD_1W_PCT": 17.57,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LAURUSLABS",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 2504.4,
+      "CHG_PCT": -0.02,
+      "EMA50_1D": 2184.47,
+      "EMA200_1D": 1705.55,
+      "SPREAD_1D_PCT": 28.08,
+      "EMA50_1W": 1652.07,
+      "EMA200_1W": 1210.53,
+      "SPREAD_1W_PCT": 36.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KSR",
+      "SECTORS": [],
+      "CLOSE": 44.3,
+      "CHG_PCT": -4.77,
+      "EMA50_1D": 32.14,
+      "EMA200_1D": 25.14,
+      "SPREAD_1D_PCT": 27.81,
+      "EMA50_1W": 24.34,
+      "EMA200_1W": 19.44,
+      "SPREAD_1W_PCT": 25.19,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CALSOFT",
+      "SECTORS": [],
+      "CLOSE": 41.08,
+      "CHG_PCT": 4.98,
+      "EMA50_1D": 21.7,
+      "EMA200_1D": 16.99,
+      "SPREAD_1D_PCT": 27.75,
+      "EMA50_1W": 17.61,
+      "EMA200_1W": 17.09,
+      "SPREAD_1W_PCT": 3.05,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ZIMLAB",
+      "SECTORS": [],
+      "CLOSE": 142.36,
+      "CHG_PCT": 0.57,
+      "EMA50_1D": 134.71,
+      "EMA200_1D": 105.58,
+      "SPREAD_1D_PCT": 27.59,
+      "EMA50_1W": 103.2,
+      "EMA200_1W": 82.46,
+      "SPREAD_1W_PCT": 25.14,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CONSOFINVT",
+      "SECTORS": [],
+      "CLOSE": 320.0,
+      "CHG_PCT": -0.03,
+      "EMA50_1D": 279.07,
+      "EMA200_1D": 219.53,
+      "SPREAD_1D_PCT": 27.13,
+      "EMA50_1W": 219.12,
+      "EMA200_1W": 186.53,
+      "SPREAD_1W_PCT": 17.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RPEL",
+      "SECTORS": [],
+      "CLOSE": 1903.7,
+      "CHG_PCT": -0.01,
+      "EMA50_1D": 1774.38,
+      "EMA200_1D": 1396.94,
+      "SPREAD_1D_PCT": 27.02,
+      "EMA50_1W": 1355.99,
+      "EMA200_1W": 1118.31,
+      "SPREAD_1W_PCT": 21.25,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "SANSERA",
+      "SECTORS": [],
+      "CLOSE": 4742.2,
+      "CHG_PCT": 1.2,
+      "EMA50_1D": 4338.45,
+      "EMA200_1D": 3417.56,
+      "SPREAD_1D_PCT": 26.95,
+      "EMA50_1W": 3294.28,
+      "EMA200_1W": 2224.6,
+      "SPREAD_1W_PCT": 48.08,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STLNETWORK",
+      "SECTORS": [],
+      "CLOSE": 42.62,
+      "CHG_PCT": 3.22,
+      "EMA50_1D": 39.67,
+      "EMA200_1D": 31.27,
+      "SPREAD_1D_PCT": 26.87,
+      "EMA50_1W": 30.77,
+      "EMA200_1W": 25.69,
+      "SPREAD_1W_PCT": 19.8,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "WELSPUNLIV",
+      "SECTORS": [],
+      "CLOSE": 285.52,
+      "CHG_PCT": 1.84,
+      "EMA50_1D": 235.66,
+      "EMA200_1D": 185.85,
+      "SPREAD_1D_PCT": 26.8,
+      "EMA50_1W": 181.69,
+      "EMA200_1W": 149.84,
+      "SPREAD_1W_PCT": 21.25,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHADOWFAX",
+      "SECTORS": [],
+      "CLOSE": 312.95,
+      "CHG_PCT": 2.02,
+      "EMA50_1D": 284.01,
+      "EMA200_1D": 224.47,
+      "SPREAD_1D_PCT": 26.52,
+      "EMA50_1W": 215.0,
+      "EMA200_1W": 145.37,
+      "SPREAD_1W_PCT": 47.9,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "WELINV",
+      "SECTORS": [],
+      "CLOSE": 2174.7,
+      "CHG_PCT": -4.19,
+      "EMA50_1D": 1880.14,
+      "EMA200_1D": 1489.15,
+      "SPREAD_1D_PCT": 26.26,
+      "EMA50_1W": 1495.65,
+      "EMA200_1W": 1305.73,
+      "SPREAD_1W_PCT": 14.54,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RAMBHAJO",
+      "SECTORS": [],
+      "CLOSE": 330.9,
+      "CHG_PCT": -5.0,
+      "EMA50_1D": 309.24,
+      "EMA200_1D": 245.32,
+      "SPREAD_1D_PCT": 26.06,
+      "EMA50_1W": 247.08,
+      "EMA200_1W": 223.11,
+      "SPREAD_1W_PCT": 10.74,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SGMART",
+      "SECTORS": [],
+      "CLOSE": 913.15,
+      "CHG_PCT": 3.64,
+      "EMA50_1D": 854.74,
+      "EMA200_1D": 679.23,
+      "SPREAD_1D_PCT": 25.84,
+      "EMA50_1W": 660.55,
+      "EMA200_1W": 463.15,
+      "SPREAD_1W_PCT": 42.62,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ROSSTECH",
+      "SECTORS": [],
+      "CLOSE": 1468.8,
+      "CHG_PCT": 0.99,
+      "EMA50_1D": 1418.57,
+      "EMA200_1D": 1133.7,
+      "SPREAD_1D_PCT": 25.13,
+      "EMA50_1W": 1096.19,
+      "EMA200_1W": 834.68,
+      "SPREAD_1W_PCT": 31.33,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TIMEX",
+      "SECTORS": [],
+      "CLOSE": 737.0,
+      "CHG_PCT": 1.38,
+      "EMA50_1D": 683.95,
+      "EMA200_1D": 547.06,
+      "SPREAD_1D_PCT": 25.02,
+      "EMA50_1W": 533.74,
+      "EMA200_1W": 404.17,
+      "SPREAD_1W_PCT": 32.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CNL",
+      "SECTORS": [],
+      "CLOSE": 1304.9,
+      "CHG_PCT": 0.72,
+      "EMA50_1D": 1230.1,
+      "EMA200_1D": 987.29,
+      "SPREAD_1D_PCT": 24.59,
+      "EMA50_1W": 965.47,
+      "EMA200_1W": 826.24,
+      "SPREAD_1W_PCT": 16.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UNIMECH",
+      "SECTORS": [],
+      "CLOSE": 1848.9,
+      "CHG_PCT": 5.09,
+      "EMA50_1D": 1708.16,
+      "EMA200_1D": 1372.48,
+      "SPREAD_1D_PCT": 24.46,
+      "EMA50_1W": 1338.05,
+      "EMA200_1W": 1087.82,
+      "SPREAD_1W_PCT": 23.0,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MARINE",
+      "SECTORS": [],
+      "CLOSE": 439.45,
+      "CHG_PCT": 4.84,
+      "EMA50_1D": 411.69,
+      "EMA200_1D": 330.99,
+      "SPREAD_1D_PCT": 24.38,
+      "EMA50_1W": 318.4,
+      "EMA200_1W": 260.87,
+      "SPREAD_1W_PCT": 22.05,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "OCCLLTD",
+      "SECTORS": [],
+      "CLOSE": 150.93,
+      "CHG_PCT": -0.08,
+      "EMA50_1D": 148.21,
+      "EMA200_1D": 119.31,
+      "SPREAD_1D_PCT": 24.23,
+      "EMA50_1W": 115.82,
+      "EMA200_1W": 106.83,
+      "SPREAD_1W_PCT": 8.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PRADPME",
+      "SECTORS": [],
+      "CLOSE": 590.85,
+      "CHG_PCT": -1.94,
+      "EMA50_1D": 577.63,
+      "EMA200_1D": 466.19,
+      "SPREAD_1D_PCT": 23.9,
+      "EMA50_1W": 458.83,
+      "EMA200_1W": 395.72,
+      "SPREAD_1W_PCT": 15.95,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INDOMIM",
+      "SECTORS": [],
+      "CLOSE": 1342.4,
+      "CHG_PCT": 3.48,
+      "EMA50_1D": 1179.57,
+      "EMA200_1D": 952.51,
+      "SPREAD_1D_PCT": 23.84,
+      "EMA50_1W": 955.0,
+      "EMA200_1W": 829.6,
+      "SPREAD_1W_PCT": 15.12,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHIVAUM",
+      "SECTORS": [],
+      "CLOSE": 556.2,
+      "CHG_PCT": 0.2,
+      "EMA50_1D": 530.96,
+      "EMA200_1D": 430.92,
+      "SPREAD_1D_PCT": 23.22,
+      "EMA50_1W": 422.15,
+      "EMA200_1W": 336.71,
+      "SPREAD_1W_PCT": 25.37,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MMP",
+      "SECTORS": [],
+      "CLOSE": 449.25,
+      "CHG_PCT": 0.06,
+      "EMA50_1D": 441.49,
+      "EMA200_1D": 358.61,
+      "SPREAD_1D_PCT": 23.11,
+      "EMA50_1W": 348.52,
+      "EMA200_1W": 283.6,
+      "SPREAD_1W_PCT": 22.89,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ESAFSFB",
+      "SECTORS": [],
+      "CLOSE": 42.64,
+      "CHG_PCT": 3.82,
+      "EMA50_1D": 39.27,
+      "EMA200_1D": 31.93,
+      "SPREAD_1D_PCT": 22.98,
+      "EMA50_1W": 32.02,
+      "EMA200_1W": 28.41,
+      "SPREAD_1W_PCT": 12.71,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "QPOWER",
+      "SECTORS": [],
+      "CLOSE": 1496.8,
+      "CHG_PCT": 1.66,
+      "EMA50_1D": 1453.12,
+      "EMA200_1D": 1184.81,
+      "SPREAD_1D_PCT": 22.65,
+      "EMA50_1W": 1150.95,
+      "EMA200_1W": 903.07,
+      "SPREAD_1W_PCT": 27.45,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CPPLUS",
+      "SECTORS": [],
+      "CLOSE": 4307.2,
+      "CHG_PCT": 1.7,
+      "EMA50_1D": 3961.31,
+      "EMA200_1D": 3231.46,
+      "SPREAD_1D_PCT": 22.59,
+      "EMA50_1W": 3101.4,
+      "EMA200_1W": 2173.34,
+      "SPREAD_1W_PCT": 42.7,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "BPLPHARMA",
+      "SECTORS": [],
+      "CLOSE": 2327.2,
+      "CHG_PCT": 3.93,
+      "EMA50_1D": 1914.9,
+      "EMA200_1D": 1564.13,
+      "SPREAD_1D_PCT": 22.43,
+      "EMA50_1W": 1602.99,
+      "EMA200_1W": 1455.92,
+      "SPREAD_1W_PCT": 10.1,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AAREYDRUGS",
+      "SECTORS": [],
+      "CLOSE": 112.07,
+      "CHG_PCT": 0.87,
+      "EMA50_1D": 105.29,
+      "EMA200_1D": 86.01,
+      "SPREAD_1D_PCT": 22.42,
+      "EMA50_1W": 85.78,
+      "EMA200_1W": 73.77,
+      "SPREAD_1W_PCT": 16.28,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEOGEN",
+      "SECTORS": [],
+      "CLOSE": 2870.9,
+      "CHG_PCT": 4.38,
+      "EMA50_1D": 2499.45,
+      "EMA200_1D": 2047.36,
+      "SPREAD_1D_PCT": 22.08,
+      "EMA50_1W": 1991.24,
+      "EMA200_1W": 1503.94,
+      "SPREAD_1W_PCT": 32.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SMARTLINK",
+      "SECTORS": [],
+      "CLOSE": 198.41,
+      "CHG_PCT": -2.75,
+      "EMA50_1D": 181.64,
+      "EMA200_1D": 148.79,
+      "SPREAD_1D_PCT": 22.08,
+      "EMA50_1W": 147.53,
+      "EMA200_1W": 136.65,
+      "SPREAD_1W_PCT": 7.96,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ICIL",
+      "SECTORS": [],
+      "CLOSE": 591.6,
+      "CHG_PCT": 0.26,
+      "EMA50_1D": 492.74,
+      "EMA200_1D": 403.79,
+      "SPREAD_1D_PCT": 22.03,
+      "EMA50_1W": 393.79,
+      "EMA200_1W": 336.59,
+      "SPREAD_1W_PCT": 17.0,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TECHNOCRAF",
+      "SECTORS": [],
+      "CLOSE": 501.85,
+      "CHG_PCT": 0.28,
+      "EMA50_1D": 470.08,
+      "EMA200_1D": 385.46,
+      "SPREAD_1D_PCT": 21.95,
+      "EMA50_1W": 379.86,
+      "EMA200_1W": 331.6,
+      "SPREAD_1W_PCT": 14.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KSHINTL",
+      "SECTORS": [],
+      "CLOSE": 1018.6,
+      "CHG_PCT": 1.13,
+      "EMA50_1D": 995.54,
+      "EMA200_1D": 818.13,
+      "SPREAD_1D_PCT": 21.68,
+      "EMA50_1W": 781.79,
+      "EMA200_1W": 505.51,
+      "SPREAD_1W_PCT": 54.65,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "DIVISLAB",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 11560.0,
+      "CHG_PCT": -0.61,
+      "EMA50_1D": 10113.36,
+      "EMA200_1D": 8314.28,
+      "SPREAD_1D_PCT": 21.64,
+      "EMA50_1W": 8136.13,
+      "EMA200_1W": 6920.84,
+      "SPREAD_1W_PCT": 17.56,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SAILIFE",
+      "SECTORS": [
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 1806.1,
+      "CHG_PCT": -0.36,
+      "EMA50_1D": 1628.68,
+      "EMA200_1D": 1343.01,
+      "SPREAD_1D_PCT": 21.27,
+      "EMA50_1W": 1313.79,
+      "EMA200_1W": 1021.53,
+      "SPREAD_1W_PCT": 28.61,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RUBICON",
+      "SECTORS": [],
+      "CLOSE": 1869.3,
+      "CHG_PCT": 0.95,
+      "EMA50_1D": 1655.49,
+      "EMA200_1D": 1367.55,
+      "SPREAD_1D_PCT": 21.06,
+      "EMA50_1W": 1309.01,
+      "EMA200_1W": 904.84,
+      "SPREAD_1W_PCT": 44.67,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "GLOBAL",
+      "SECTORS": [],
+      "CLOSE": 143.68,
+      "CHG_PCT": -0.55,
+      "EMA50_1D": 133.85,
+      "EMA200_1D": 110.7,
+      "SPREAD_1D_PCT": 20.92,
+      "EMA50_1W": 109.07,
+      "EMA200_1W": 90.2,
+      "SPREAD_1W_PCT": 20.91,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MIRCELECTR",
+      "SECTORS": [],
+      "CLOSE": 40.32,
+      "CHG_PCT": -2.56,
+      "EMA50_1D": 33.59,
+      "EMA200_1D": 27.86,
+      "SPREAD_1D_PCT": 20.56,
+      "EMA50_1W": 29.0,
+      "EMA200_1W": 26.17,
+      "SPREAD_1W_PCT": 10.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GLAND",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 3362.0,
+      "CHG_PCT": -0.26,
+      "EMA50_1D": 3097.37,
+      "EMA200_1D": 2569.64,
+      "SPREAD_1D_PCT": 20.54,
+      "EMA50_1W": 2504.05,
+      "EMA200_1W": 2035.09,
+      "SPREAD_1W_PCT": 23.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KAMDHENU",
+      "SECTORS": [],
+      "CLOSE": 38.37,
+      "CHG_PCT": 4.12,
+      "EMA50_1D": 35.1,
+      "EMA200_1D": 29.15,
+      "SPREAD_1D_PCT": 20.43,
+      "EMA50_1W": 28.6,
+      "EMA200_1W": 26.71,
+      "SPREAD_1W_PCT": 7.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PVRINOX",
+      "SECTORS": [
+        "NIFTY MEDIA"
+      ],
+      "CLOSE": 1679.1,
+      "CHG_PCT": 2.5,
+      "EMA50_1D": 1476.98,
+      "EMA200_1D": 1226.67,
+      "SPREAD_1D_PCT": 20.41,
+      "EMA50_1W": 1209.19,
+      "EMA200_1W": 1115.86,
+      "SPREAD_1W_PCT": 8.36,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SAMBHV",
+      "SECTORS": [],
+      "CLOSE": 177.3,
+      "CHG_PCT": 1.87,
+      "EMA50_1D": 158.22,
+      "EMA200_1D": 131.72,
+      "SPREAD_1D_PCT": 20.11,
+      "EMA50_1W": 129.26,
+      "EMA200_1W": 112.57,
+      "SPREAD_1W_PCT": 14.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ENTERO",
+      "SECTORS": [],
+      "CLOSE": 1823.4,
+      "CHG_PCT": -0.47,
+      "EMA50_1D": 1744.63,
+      "EMA200_1D": 1454.7,
+      "SPREAD_1D_PCT": 19.93,
+      "EMA50_1W": 1421.82,
+      "EMA200_1W": 1183.92,
+      "SPREAD_1W_PCT": 20.09,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KROSS",
+      "SECTORS": [],
+      "CLOSE": 273.75,
+      "CHG_PCT": 0.42,
+      "EMA50_1D": 268.94,
+      "EMA200_1D": 224.44,
+      "SPREAD_1D_PCT": 19.83,
+      "EMA50_1W": 220.86,
+      "EMA200_1W": 185.14,
+      "SPREAD_1W_PCT": 19.29,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HALDYNGL",
+      "SECTORS": [],
+      "CLOSE": 151.1,
+      "CHG_PCT": -1.45,
+      "EMA50_1D": 133.66,
+      "EMA200_1D": 111.58,
+      "SPREAD_1D_PCT": 19.79,
+      "EMA50_1W": 112.9,
+      "EMA200_1W": 100.56,
+      "SPREAD_1W_PCT": 12.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DBOL",
+      "SECTORS": [],
+      "CLOSE": 150.61,
+      "CHG_PCT": 3.52,
+      "EMA50_1D": 132.16,
+      "EMA200_1D": 110.39,
+      "SPREAD_1D_PCT": 19.72,
+      "EMA50_1W": 108.45,
+      "EMA200_1W": 85.26,
+      "SPREAD_1W_PCT": 27.2,
+      "BADGES": [
+        "1D+1W GC",
+        "4.27x Deliv"
+      ]
+    },
+    {
+      "SYMBOL": "KDDL",
+      "SECTORS": [],
+      "CLOSE": 4520.4,
+      "CHG_PCT": 0.21,
+      "EMA50_1D": 4066.64,
+      "EMA200_1D": 3397.54,
+      "SPREAD_1D_PCT": 19.69,
+      "EMA50_1W": 3312.01,
+      "EMA200_1W": 2765.87,
+      "SPREAD_1W_PCT": 19.75,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SUBEXLTD",
+      "SECTORS": [],
+      "CLOSE": 19.15,
+      "CHG_PCT": 2.57,
+      "EMA50_1D": 17.34,
+      "EMA200_1D": 14.49,
+      "SPREAD_1D_PCT": 19.62,
+      "EMA50_1W": 14.17,
+      "EMA200_1W": 12.8,
+      "SPREAD_1W_PCT": 10.69,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UTTAMSUGAR",
+      "SECTORS": [],
+      "CLOSE": 390.65,
+      "CHG_PCT": 2.32,
+      "EMA50_1D": 336.58,
+      "EMA200_1D": 281.42,
+      "SPREAD_1D_PCT": 19.6,
+      "EMA50_1W": 276.64,
+      "EMA200_1W": 243.34,
+      "SPREAD_1W_PCT": 13.69,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CHEMBONDCH",
+      "SECTORS": [],
+      "CLOSE": 237.24,
+      "CHG_PCT": 0.56,
+      "EMA50_1D": 205.92,
+      "EMA200_1D": 172.2,
+      "SPREAD_1D_PCT": 19.58,
+      "EMA50_1W": 171.56,
+      "EMA200_1W": 160.93,
+      "SPREAD_1W_PCT": 6.6,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SUDEEPPHRM",
+      "SECTORS": [],
+      "CLOSE": 1293.4,
+      "CHG_PCT": -0.71,
+      "EMA50_1D": 1143.2,
+      "EMA200_1D": 956.42,
+      "SPREAD_1D_PCT": 19.53,
+      "EMA50_1W": 933.35,
+      "EMA200_1W": 810.72,
+      "SPREAD_1W_PCT": 15.13,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "SEDEMAC",
+      "SECTORS": [],
+      "CLOSE": 3257.6,
+      "CHG_PCT": -0.83,
+      "EMA50_1D": 3116.21,
+      "EMA200_1D": 2610.59,
+      "SPREAD_1D_PCT": 19.37,
+      "EMA50_1W": 2518.19,
+      "EMA200_1W": 1839.52,
+      "SPREAD_1W_PCT": 36.89,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SYNCOMF",
+      "SECTORS": [],
+      "CLOSE": 24.0,
+      "CHG_PCT": 2.35,
+      "EMA50_1D": 20.9,
+      "EMA200_1D": 17.51,
+      "SPREAD_1D_PCT": 19.35,
+      "EMA50_1W": 17.22,
+      "EMA200_1W": 15.95,
+      "SPREAD_1W_PCT": 7.96,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ORIENTHOT",
+      "SECTORS": [],
+      "CLOSE": 174.88,
+      "CHG_PCT": -1.67,
+      "EMA50_1D": 159.7,
+      "EMA200_1D": 134.41,
+      "SPREAD_1D_PCT": 18.81,
+      "EMA50_1W": 132.0,
+      "EMA200_1W": 118.86,
+      "SPREAD_1W_PCT": 11.05,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ACUTAAS",
+      "SECTORS": [],
+      "CLOSE": 4075.0,
+      "CHG_PCT": -0.12,
+      "EMA50_1D": 3638.03,
+      "EMA200_1D": 3064.03,
+      "SPREAD_1D_PCT": 18.73,
+      "EMA50_1W": 2976.05,
+      "EMA200_1W": 2184.6,
+      "SPREAD_1W_PCT": 36.23,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "THELEELA",
+      "SECTORS": [],
+      "CLOSE": 690.0,
+      "CHG_PCT": 0.61,
+      "EMA50_1D": 624.43,
+      "EMA200_1D": 525.9,
+      "SPREAD_1D_PCT": 18.73,
+      "EMA50_1W": 519.06,
+      "EMA200_1W": 450.05,
+      "SPREAD_1W_PCT": 15.33,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SAREGAMA",
+      "SECTORS": [
+        "NIFTY MEDIA"
+      ],
+      "CLOSE": 618.35,
+      "CHG_PCT": -0.42,
+      "EMA50_1D": 572.16,
+      "EMA200_1D": 481.95,
+      "SPREAD_1D_PCT": 18.72,
+      "EMA50_1W": 471.46,
+      "EMA200_1W": 404.71,
+      "SPREAD_1W_PCT": 16.5,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NITINSPIN",
+      "SECTORS": [],
+      "CLOSE": 693.65,
+      "CHG_PCT": 2.54,
+      "EMA50_1D": 646.4,
+      "EMA200_1D": 544.68,
+      "SPREAD_1D_PCT": 18.68,
+      "EMA50_1W": 529.85,
+      "EMA200_1W": 404.77,
+      "SPREAD_1W_PCT": 30.9,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ASAHISONG",
+      "SECTORS": [],
+      "CLOSE": 358.85,
+      "CHG_PCT": 1.9,
+      "EMA50_1D": 321.38,
+      "EMA200_1D": 270.85,
+      "SPREAD_1D_PCT": 18.66,
+      "EMA50_1W": 270.54,
+      "EMA200_1W": 259.33,
+      "SPREAD_1W_PCT": 4.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SONACOMS",
+      "SECTORS": [
+        "NIFTY AUTO"
+      ],
+      "CLOSE": 879.0,
+      "CHG_PCT": -0.28,
+      "EMA50_1D": 849.51,
+      "EMA200_1D": 717.44,
+      "SPREAD_1D_PCT": 18.41,
+      "EMA50_1W": 698.69,
+      "EMA200_1W": 569.77,
+      "SPREAD_1W_PCT": 22.63,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MANAKSTEEL",
+      "SECTORS": [],
+      "CLOSE": 107.3,
+      "CHG_PCT": -4.12,
+      "EMA50_1D": 80.9,
+      "EMA200_1D": 68.44,
+      "SPREAD_1D_PCT": 18.21,
+      "EMA50_1W": 67.28,
+      "EMA200_1W": 63.99,
+      "SPREAD_1W_PCT": 5.15,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GHCLTEXTIL",
+      "SECTORS": [],
+      "CLOSE": 150.86,
+      "CHG_PCT": 3.27,
+      "EMA50_1D": 130.64,
+      "EMA200_1D": 110.9,
+      "SPREAD_1D_PCT": 17.8,
+      "EMA50_1W": 108.14,
+      "EMA200_1W": 86.85,
+      "SPREAD_1W_PCT": 24.51,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TCPLPACK",
+      "SECTORS": [],
+      "CLOSE": 4356.0,
+      "CHG_PCT": 0.53,
+      "EMA50_1D": 4187.78,
+      "EMA200_1D": 3556.98,
+      "SPREAD_1D_PCT": 17.73,
+      "EMA50_1W": 3492.32,
+      "EMA200_1W": 3174.02,
+      "SPREAD_1W_PCT": 10.03,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KSHITIJPOL",
+      "SECTORS": [],
+      "CLOSE": 4.57,
+      "CHG_PCT": -4.99,
+      "EMA50_1D": 3.39,
+      "EMA200_1D": 2.89,
+      "SPREAD_1D_PCT": 17.64,
+      "EMA50_1W": 2.9,
+      "EMA200_1W": 2.74,
+      "SPREAD_1W_PCT": 5.75,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SPORTKING",
+      "SECTORS": [],
+      "CLOSE": 249.03,
+      "CHG_PCT": 7.91,
+      "EMA50_1D": 211.92,
+      "EMA200_1D": 180.44,
+      "SPREAD_1D_PCT": 17.45,
+      "EMA50_1W": 173.68,
+      "EMA200_1W": 124.74,
+      "SPREAD_1W_PCT": 39.23,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GRWRHITECH",
+      "SECTORS": [],
+      "CLOSE": 7580.0,
+      "CHG_PCT": 1.78,
+      "EMA50_1D": 7292.41,
+      "EMA200_1D": 6208.8,
+      "SPREAD_1D_PCT": 17.45,
+      "EMA50_1W": 6017.96,
+      "EMA200_1W": 4716.81,
+      "SPREAD_1W_PCT": 27.59,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STYLEBAAZA",
+      "SECTORS": [],
+      "CLOSE": 511.7,
+      "CHG_PCT": -0.6,
+      "EMA50_1D": 424.55,
+      "EMA200_1D": 362.28,
+      "SPREAD_1D_PCT": 17.19,
+      "EMA50_1W": 357.59,
+      "EMA200_1W": 312.92,
+      "SPREAD_1W_PCT": 14.28,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GTECJAINX",
+      "SECTORS": [],
+      "CLOSE": 33.34,
+      "CHG_PCT": -3.56,
+      "EMA50_1D": 27.36,
+      "EMA200_1D": 23.36,
+      "SPREAD_1D_PCT": 17.1,
+      "EMA50_1W": 24.32,
+      "EMA200_1W": 24.07,
+      "SPREAD_1W_PCT": 1.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SONAMLTD",
+      "SECTORS": [],
+      "CLOSE": 67.2,
+      "CHG_PCT": 0.27,
+      "EMA50_1D": 63.96,
+      "EMA200_1D": 54.66,
+      "SPREAD_1D_PCT": 17.02,
+      "EMA50_1W": 54.49,
+      "EMA200_1W": 46.62,
+      "SPREAD_1W_PCT": 16.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EIMCOELECO",
+      "SECTORS": [],
+      "CLOSE": 2647.5,
+      "CHG_PCT": 3.92,
+      "EMA50_1D": 2347.84,
+      "EMA200_1D": 2006.97,
+      "SPREAD_1D_PCT": 16.98,
+      "EMA50_1W": 1976.15,
+      "EMA200_1W": 1748.47,
+      "SPREAD_1W_PCT": 13.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MAKERSL",
+      "SECTORS": [],
+      "CLOSE": 316.92,
+      "CHG_PCT": 1.45,
+      "EMA50_1D": 202.42,
+      "EMA200_1D": 173.19,
+      "SPREAD_1D_PCT": 16.88,
+      "EMA50_1W": 194.36,
+      "EMA200_1W": 188.84,
+      "SPREAD_1W_PCT": 2.92,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MAHESHWARI",
+      "SECTORS": [],
+      "CLOSE": 72.1,
+      "CHG_PCT": 2.96,
+      "EMA50_1D": 67.91,
+      "EMA200_1D": 58.2,
+      "SPREAD_1D_PCT": 16.69,
+      "EMA50_1W": 57.05,
+      "EMA200_1W": 52.38,
+      "SPREAD_1W_PCT": 8.92,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CPCAP",
+      "SECTORS": [],
+      "CLOSE": 169.43,
+      "CHG_PCT": 2.03,
+      "EMA50_1D": 135.73,
+      "EMA200_1D": 116.48,
+      "SPREAD_1D_PCT": 16.53,
+      "EMA50_1W": 116.27,
+      "EMA200_1W": 116.02,
+      "SPREAD_1W_PCT": 0.22,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NGIL",
+      "SECTORS": [],
+      "CLOSE": 44.29,
+      "CHG_PCT": 3.1,
+      "EMA50_1D": 39.96,
+      "EMA200_1D": 34.31,
+      "SPREAD_1D_PCT": 16.45,
+      "EMA50_1W": 34.29,
+      "EMA200_1W": 30.21,
+      "SPREAD_1W_PCT": 13.5,
+      "BADGES": [
+        "1D+1W GC",
+        "5.44x Deliv"
+      ]
+    },
+    {
+      "SYMBOL": "PAYTM",
+      "SECTORS": [],
+      "CLOSE": 1741.9,
+      "CHG_PCT": -1.53,
+      "EMA50_1D": 1715.99,
+      "EMA200_1D": 1475.18,
+      "SPREAD_1D_PCT": 16.32,
+      "EMA50_1W": 1447.57,
+      "EMA200_1W": 1310.57,
+      "SPREAD_1W_PCT": 10.45,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ROLEXRINGS",
+      "SECTORS": [],
+      "CLOSE": 188.9,
+      "CHG_PCT": -1.11,
+      "EMA50_1D": 184.13,
+      "EMA200_1D": 158.43,
+      "SPREAD_1D_PCT": 16.22,
+      "EMA50_1W": 154.56,
+      "EMA200_1W": 122.8,
+      "SPREAD_1W_PCT": 25.86,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AVTNPL",
+      "SECTORS": [],
+      "CLOSE": 100.25,
+      "CHG_PCT": 3.79,
+      "EMA50_1D": 94.0,
+      "EMA200_1D": 80.99,
+      "SPREAD_1D_PCT": 16.07,
+      "EMA50_1W": 79.7,
+      "EMA200_1W": 71.78,
+      "SPREAD_1W_PCT": 11.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ARIS",
+      "SECTORS": [],
+      "CLOSE": 187.36,
+      "CHG_PCT": 0.76,
+      "EMA50_1D": 147.75,
+      "EMA200_1D": 127.43,
+      "SPREAD_1D_PCT": 15.94,
+      "EMA50_1W": 128.2,
+      "EMA200_1W": 111.08,
+      "SPREAD_1W_PCT": 15.41,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHYAMMETL",
+      "SECTORS": [],
+      "CLOSE": 1305.4,
+      "CHG_PCT": 0.96,
+      "EMA50_1D": 1196.51,
+      "EMA200_1D": 1032.59,
+      "SPREAD_1D_PCT": 15.87,
+      "EMA50_1W": 1017.46,
+      "EMA200_1W": 889.36,
+      "SPREAD_1W_PCT": 14.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LENSKART",
+      "SECTORS": [],
+      "CLOSE": 718.35,
+      "CHG_PCT": 0.22,
+      "EMA50_1D": 686.78,
+      "EMA200_1D": 592.78,
+      "SPREAD_1D_PCT": 15.86,
+      "EMA50_1W": 582.09,
+      "EMA200_1W": 478.42,
+      "SPREAD_1W_PCT": 21.67,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KAPSTON",
+      "SECTORS": [],
+      "CLOSE": 531.25,
+      "CHG_PCT": -0.67,
+      "EMA50_1D": 529.46,
+      "EMA200_1D": 457.0,
+      "SPREAD_1D_PCT": 15.86,
+      "EMA50_1W": 446.94,
+      "EMA200_1W": 372.41,
+      "SPREAD_1W_PCT": 20.01,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UGARSUGAR",
+      "SECTORS": [],
+      "CLOSE": 57.81,
+      "CHG_PCT": -7.19,
+      "EMA50_1D": 51.58,
+      "EMA200_1D": 44.53,
+      "SPREAD_1D_PCT": 15.83,
+      "EMA50_1W": 44.68,
+      "EMA200_1W": 41.71,
+      "SPREAD_1W_PCT": 7.11,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SEJALLTD",
+      "SECTORS": [],
+      "CLOSE": 934.0,
+      "CHG_PCT": 5.04,
+      "EMA50_1D": 814.93,
+      "EMA200_1D": 703.84,
+      "SPREAD_1D_PCT": 15.78,
+      "EMA50_1W": 714.01,
+      "EMA200_1W": 699.12,
+      "SPREAD_1W_PCT": 2.13,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LUMAXTECH",
+      "SECTORS": [],
+      "CLOSE": 2327.8,
+      "CHG_PCT": -0.36,
+      "EMA50_1D": 2104.77,
+      "EMA200_1D": 1821.03,
+      "SPREAD_1D_PCT": 15.58,
+      "EMA50_1W": 1792.02,
+      "EMA200_1W": 1509.69,
+      "SPREAD_1W_PCT": 18.7,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "HMVL",
+      "SECTORS": [],
+      "CLOSE": 102.97,
+      "CHG_PCT": 4.85,
+      "EMA50_1D": 90.47,
+      "EMA200_1D": 78.29,
+      "SPREAD_1D_PCT": 15.55,
+      "EMA50_1W": 77.6,
+      "EMA200_1W": 73.19,
+      "SPREAD_1W_PCT": 6.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PERMAGN",
+      "SECTORS": [],
+      "CLOSE": 1258.15,
+      "CHG_PCT": 3.4,
+      "EMA50_1D": 1029.94,
+      "EMA200_1D": 892.02,
+      "SPREAD_1D_PCT": 15.46,
+      "EMA50_1W": 913.65,
+      "EMA200_1W": 877.59,
+      "SPREAD_1W_PCT": 4.11,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AETHER",
+      "SECTORS": [],
+      "CLOSE": 1761.4,
+      "CHG_PCT": 3.56,
+      "EMA50_1D": 1617.89,
+      "EMA200_1D": 1402.97,
+      "SPREAD_1D_PCT": 15.32,
+      "EMA50_1W": 1371.7,
+      "EMA200_1W": 1082.91,
+      "SPREAD_1W_PCT": 26.67,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NAVINFLUOR",
+      "SECTORS": [],
+      "CLOSE": 10456.5,
+      "CHG_PCT": 1.82,
+      "EMA50_1D": 9014.68,
+      "EMA200_1D": 7822.63,
+      "SPREAD_1D_PCT": 15.24,
+      "EMA50_1W": 7702.45,
+      "EMA200_1W": 6574.34,
+      "SPREAD_1W_PCT": 17.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MEESHO",
+      "SECTORS": [],
+      "CLOSE": 258.44,
+      "CHG_PCT": 2.84,
+      "EMA50_1D": 233.16,
+      "EMA200_1D": 202.35,
+      "SPREAD_1D_PCT": 15.23,
+      "EMA50_1W": 199.2,
+      "EMA200_1W": 176.4,
+      "SPREAD_1W_PCT": 12.93,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KTKBANK",
+      "SECTORS": [],
+      "CLOSE": 335.25,
+      "CHG_PCT": -1.31,
+      "EMA50_1D": 328.76,
+      "EMA200_1D": 285.32,
+      "SPREAD_1D_PCT": 15.22,
+      "EMA50_1W": 278.55,
+      "EMA200_1W": 222.31,
+      "SPREAD_1W_PCT": 25.3,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PTCIL",
+      "SECTORS": [],
+      "CLOSE": 25460.0,
+      "CHG_PCT": 2.35,
+      "EMA50_1D": 23601.49,
+      "EMA200_1D": 20507.53,
+      "SPREAD_1D_PCT": 15.09,
+      "EMA50_1W": 20221.83,
+      "EMA200_1W": 18167.9,
+      "SPREAD_1W_PCT": 11.31,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ACMESOLAR",
+      "SECTORS": [],
+      "CLOSE": 426.35,
+      "CHG_PCT": 2.54,
+      "EMA50_1D": 409.84,
+      "EMA200_1D": 357.06,
+      "SPREAD_1D_PCT": 14.78,
+      "EMA50_1W": 346.04,
+      "EMA200_1W": 276.24,
+      "SPREAD_1W_PCT": 25.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SOUTHBANK",
+      "SECTORS": [],
+      "CLOSE": 58.12,
+      "CHG_PCT": 0.92,
+      "EMA50_1D": 54.29,
+      "EMA200_1D": 47.31,
+      "SPREAD_1D_PCT": 14.76,
+      "EMA50_1W": 46.43,
+      "EMA200_1W": 41.04,
+      "SPREAD_1W_PCT": 13.13,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOLBIO",
+      "SECTORS": [],
+      "CLOSE": 1475.7,
+      "CHG_PCT": -3.16,
+      "EMA50_1D": 1366.54,
+      "EMA200_1D": 1191.38,
+      "SPREAD_1D_PCT": 14.7,
+      "EMA50_1W": 1216.85,
+      "EMA200_1W": 1133.32,
+      "SPREAD_1W_PCT": 7.37,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ORBTEXP",
+      "SECTORS": [],
+      "CLOSE": 245.6,
+      "CHG_PCT": 0.64,
+      "EMA50_1D": 235.73,
+      "EMA200_1D": 206.02,
+      "SPREAD_1D_PCT": 14.42,
+      "EMA50_1W": 204.82,
+      "EMA200_1W": 204.17,
+      "SPREAD_1W_PCT": 0.31,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "IDEAFORGE",
+      "SECTORS": [],
+      "CLOSE": 789.2,
+      "CHG_PCT": 7.94,
+      "EMA50_1D": 702.71,
+      "EMA200_1D": 614.93,
+      "SPREAD_1D_PCT": 14.27,
+      "EMA50_1W": 606.5,
+      "EMA200_1W": 519.07,
+      "SPREAD_1W_PCT": 16.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AARTIPHARM",
+      "SECTORS": [],
+      "CLOSE": 1015.15,
+      "CHG_PCT": -0.68,
+      "EMA50_1D": 921.52,
+      "EMA200_1D": 806.69,
+      "SPREAD_1D_PCT": 14.23,
+      "EMA50_1W": 793.19,
+      "EMA200_1W": 725.97,
+      "SPREAD_1W_PCT": 9.26,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SMSPHARMA",
+      "SECTORS": [],
+      "CLOSE": 480.5,
+      "CHG_PCT": -1.1,
+      "EMA50_1D": 464.07,
+      "EMA200_1D": 406.31,
+      "SPREAD_1D_PCT": 14.21,
+      "EMA50_1W": 400.39,
+      "EMA200_1W": 329.24,
+      "SPREAD_1W_PCT": 21.61,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ALIVUS",
+      "SECTORS": [],
+      "CLOSE": 1413.0,
+      "CHG_PCT": -0.36,
+      "EMA50_1D": 1391.4,
+      "EMA200_1D": 1218.29,
+      "SPREAD_1D_PCT": 14.21,
+      "EMA50_1W": 1189.76,
+      "EMA200_1W": 1004.22,
+      "SPREAD_1W_PCT": 18.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VISAKAIND",
+      "SECTORS": [],
+      "CLOSE": 90.98,
+      "CHG_PCT": -4.02,
+      "EMA50_1D": 89.47,
+      "EMA200_1D": 78.34,
+      "SPREAD_1D_PCT": 14.21,
+      "EMA50_1W": 77.09,
+      "EMA200_1W": 71.61,
+      "SPREAD_1W_PCT": 7.65,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HONASA",
+      "SECTORS": [],
+      "CLOSE": 512.55,
+      "CHG_PCT": -3.88,
+      "EMA50_1D": 481.62,
+      "EMA200_1D": 421.82,
+      "SPREAD_1D_PCT": 14.18,
+      "EMA50_1W": 410.47,
+      "EMA200_1W": 331.42,
+      "SPREAD_1W_PCT": 23.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CEMPRO",
+      "SECTORS": [],
+      "CLOSE": 1405.6,
+      "CHG_PCT": -1.36,
+      "EMA50_1D": 1290.35,
+      "EMA200_1D": 1130.51,
+      "SPREAD_1D_PCT": 14.14,
+      "EMA50_1W": 1096.73,
+      "EMA200_1W": 883.93,
+      "SPREAD_1W_PCT": 24.07,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "21STCENMGM",
+      "SECTORS": [],
+      "CLOSE": 60.56,
+      "CHG_PCT": -4.99,
+      "EMA50_1D": 45.57,
+      "EMA200_1D": 39.98,
+      "SPREAD_1D_PCT": 13.99,
+      "EMA50_1W": 40.11,
+      "EMA200_1W": 39.11,
+      "SPREAD_1W_PCT": 2.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CRAFTSMAN",
+      "SECTORS": [],
+      "CLOSE": 12005.0,
+      "CHG_PCT": 1.22,
+      "EMA50_1D": 10950.36,
+      "EMA200_1D": 9633.0,
+      "SPREAD_1D_PCT": 13.68,
+      "EMA50_1W": 9416.59,
+      "EMA200_1W": 7736.48,
+      "SPREAD_1W_PCT": 21.72,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "APOLLO",
+      "SECTORS": [],
+      "CLOSE": 435.5,
+      "CHG_PCT": 1.56,
+      "EMA50_1D": 418.83,
+      "EMA200_1D": 368.45,
+      "SPREAD_1D_PCT": 13.68,
+      "EMA50_1W": 358.42,
+      "EMA200_1W": 300.36,
+      "SPREAD_1W_PCT": 19.33,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SHARDUL",
+      "SECTORS": [],
+      "CLOSE": 47.99,
+      "CHG_PCT": -1.94,
+      "EMA50_1D": 33.56,
+      "EMA200_1D": 29.55,
+      "SPREAD_1D_PCT": 13.56,
+      "EMA50_1W": 29.85,
+      "EMA200_1W": 28.28,
+      "SPREAD_1W_PCT": 5.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LANCORHOL",
+      "SECTORS": [],
+      "CLOSE": 38.02,
+      "CHG_PCT": -5.23,
+      "EMA50_1D": 29.55,
+      "EMA200_1D": 26.03,
+      "SPREAD_1D_PCT": 13.52,
+      "EMA50_1W": 26.6,
+      "EMA200_1W": 25.05,
+      "SPREAD_1W_PCT": 6.18,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EMCURE",
+      "SECTORS": [],
+      "CLOSE": 2308.6,
+      "CHG_PCT": -0.88,
+      "EMA50_1D": 2078.04,
+      "EMA200_1D": 1830.77,
+      "SPREAD_1D_PCT": 13.51,
+      "EMA50_1W": 1804.01,
+      "EMA200_1W": 1523.93,
+      "SPREAD_1W_PCT": 18.38,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "YATHARTH",
+      "SECTORS": [],
+      "CLOSE": 1076.85,
+      "CHG_PCT": -0.24,
+      "EMA50_1D": 1017.25,
+      "EMA200_1D": 896.57,
+      "SPREAD_1D_PCT": 13.46,
+      "EMA50_1W": 882.55,
+      "EMA200_1W": 792.08,
+      "SPREAD_1W_PCT": 11.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "COMSYN",
+      "SECTORS": [],
+      "CLOSE": 271.93,
+      "CHG_PCT": -1.6,
+      "EMA50_1D": 252.28,
+      "EMA200_1D": 222.39,
+      "SPREAD_1D_PCT": 13.44,
+      "EMA50_1W": 218.73,
+      "EMA200_1W": 198.12,
+      "SPREAD_1W_PCT": 10.4,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KALYANKJIL",
+      "SECTORS": [
+        "NIFTY CONSUMER DURABLES"
+      ],
+      "CLOSE": 659.5,
+      "CHG_PCT": 3.08,
+      "EMA50_1D": 594.26,
+      "EMA200_1D": 524.03,
+      "SPREAD_1D_PCT": 13.4,
+      "EMA50_1W": 518.35,
+      "EMA200_1W": 494.07,
+      "SPREAD_1W_PCT": 4.91,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "BALPHARMA",
+      "SECTORS": [],
+      "CLOSE": 106.79,
+      "CHG_PCT": 0.99,
+      "EMA50_1D": 96.49,
+      "EMA200_1D": 85.12,
+      "SPREAD_1D_PCT": 13.37,
+      "EMA50_1W": 84.49,
+      "EMA200_1W": 78.62,
+      "SPREAD_1W_PCT": 7.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INOXINDIA",
+      "SECTORS": [],
+      "CLOSE": 2139.3,
+      "CHG_PCT": -1.09,
+      "EMA50_1D": 2012.4,
+      "EMA200_1D": 1775.46,
+      "SPREAD_1D_PCT": 13.35,
+      "EMA50_1W": 1731.82,
+      "EMA200_1W": 1360.39,
+      "SPREAD_1W_PCT": 27.3,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "ENGINERSIN",
+      "SECTORS": [],
+      "CLOSE": 300.75,
+      "CHG_PCT": 3.3,
+      "EMA50_1D": 285.69,
+      "EMA200_1D": 252.39,
+      "SPREAD_1D_PCT": 13.2,
+      "EMA50_1W": 246.79,
+      "EMA200_1W": 213.76,
+      "SPREAD_1W_PCT": 15.46,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "MGEL",
+      "SECTORS": [],
+      "CLOSE": 18.1,
+      "CHG_PCT": -0.55,
+      "EMA50_1D": 16.82,
+      "EMA200_1D": 14.86,
+      "SPREAD_1D_PCT": 13.2,
+      "EMA50_1W": 14.86,
+      "EMA200_1W": 14.74,
+      "SPREAD_1W_PCT": 0.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DALMIASUG",
+      "SECTORS": [],
+      "CLOSE": 486.05,
+      "CHG_PCT": 7.74,
+      "EMA50_1D": 445.98,
+      "EMA200_1D": 394.35,
+      "SPREAD_1D_PCT": 13.09,
+      "EMA50_1W": 387.02,
+      "EMA200_1W": 338.22,
+      "SPREAD_1W_PCT": 14.43,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CORONA",
+      "SECTORS": [],
+      "CLOSE": 2283.7,
+      "CHG_PCT": -1.13,
+      "EMA50_1D": 2204.64,
+      "EMA200_1D": 1950.7,
+      "SPREAD_1D_PCT": 13.02,
+      "EMA50_1W": 1903.18,
+      "EMA200_1W": 1571.13,
+      "SPREAD_1W_PCT": 21.13,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "PPLPHARMA",
+      "SECTORS": [
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 231.0,
+      "CHG_PCT": -1.95,
+      "EMA50_1D": 221.96,
+      "EMA200_1D": 196.48,
+      "SPREAD_1D_PCT": 12.97,
+      "EMA50_1W": 194.55,
+      "EMA200_1W": 186.95,
+      "SPREAD_1W_PCT": 4.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MENNPIS",
+      "SECTORS": [],
+      "CLOSE": 80.43,
+      "CHG_PCT": -4.57,
+      "EMA50_1D": 72.21,
+      "EMA200_1D": 63.98,
+      "SPREAD_1D_PCT": 12.86,
+      "EMA50_1W": 63.76,
+      "EMA200_1W": 59.64,
+      "SPREAD_1W_PCT": 6.92,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TIPSMUSIC",
+      "SECTORS": [
+        "NIFTY MEDIA"
+      ],
+      "CLOSE": 777.5,
+      "CHG_PCT": -0.03,
+      "EMA50_1D": 743.31,
+      "EMA200_1D": 658.7,
+      "SPREAD_1D_PCT": 12.85,
+      "EMA50_1W": 650.23,
+      "EMA200_1W": 559.15,
+      "SPREAD_1W_PCT": 16.29,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "KWIL",
+      "SECTORS": [],
+      "CLOSE": 41.49,
+      "CHG_PCT": 0.78,
+      "EMA50_1D": 39.45,
+      "EMA200_1D": 35.04,
+      "SPREAD_1D_PCT": 12.58,
+      "EMA50_1W": 34.22,
+      "EMA200_1W": 28.98,
+      "SPREAD_1W_PCT": 18.09,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ABDL",
+      "SECTORS": [],
+      "CLOSE": 838.0,
+      "CHG_PCT": 2.16,
+      "EMA50_1D": 724.82,
+      "EMA200_1D": 643.8,
+      "SPREAD_1D_PCT": 12.58,
+      "EMA50_1W": 639.43,
+      "EMA200_1W": 631.64,
+      "SPREAD_1W_PCT": 1.23,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MMFL",
+      "SECTORS": [],
+      "CLOSE": 631.65,
+      "CHG_PCT": 4.91,
+      "EMA50_1D": 586.63,
+      "EMA200_1D": 521.32,
+      "SPREAD_1D_PCT": 12.53,
+      "EMA50_1W": 512.03,
+      "EMA200_1W": 392.4,
+      "SPREAD_1W_PCT": 30.49,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VSSL",
+      "SECTORS": [],
+      "CLOSE": 370.55,
+      "CHG_PCT": 0.12,
+      "EMA50_1D": 366.19,
+      "EMA200_1D": 325.44,
+      "SPREAD_1D_PCT": 12.52,
+      "EMA50_1W": 320.41,
+      "EMA200_1W": 291.24,
+      "SPREAD_1W_PCT": 10.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GABRIEL",
+      "SECTORS": [],
+      "CLOSE": 1546.8,
+      "CHG_PCT": 0.62,
+      "EMA50_1D": 1440.73,
+      "EMA200_1D": 1280.85,
+      "SPREAD_1D_PCT": 12.48,
+      "EMA50_1W": 1246.67,
+      "EMA200_1W": 1090.84,
+      "SPREAD_1W_PCT": 14.29,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MAXESTATES",
+      "SECTORS": [],
+      "CLOSE": 608.0,
+      "CHG_PCT": -1.24,
+      "EMA50_1D": 545.71,
+      "EMA200_1D": 485.21,
+      "SPREAD_1D_PCT": 12.47,
+      "EMA50_1W": 480.04,
+      "EMA200_1W": 459.84,
+      "SPREAD_1W_PCT": 4.39,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ALGOQUANT",
+      "SECTORS": [],
+      "CLOSE": 78.86,
+      "CHG_PCT": -1.3,
+      "EMA50_1D": 76.17,
+      "EMA200_1D": 67.77,
+      "SPREAD_1D_PCT": 12.39,
+      "EMA50_1W": 67.24,
+      "EMA200_1W": 66.12,
+      "SPREAD_1W_PCT": 1.69,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOTILALOFS",
+      "SECTORS": [],
+      "CLOSE": 1222.15,
+      "CHG_PCT": 0.57,
+      "EMA50_1D": 1086.58,
+      "EMA200_1D": 966.91,
+      "SPREAD_1D_PCT": 12.38,
+      "EMA50_1W": 958.04,
+      "EMA200_1W": 932.5,
+      "SPREAD_1W_PCT": 2.74,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DHOOTTRANS",
+      "SECTORS": [],
+      "CLOSE": 1617.7,
+      "CHG_PCT": 2.2,
+      "EMA50_1D": 1526.86,
+      "EMA200_1D": 1361.02,
+      "SPREAD_1D_PCT": 12.18,
+      "EMA50_1W": 1511.58,
+      "EMA200_1W": 1488.71,
+      "SPREAD_1W_PCT": 1.54,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SATIN",
+      "SECTORS": [],
+      "CLOSE": 255.72,
+      "CHG_PCT": 0.21,
+      "EMA50_1D": 242.6,
+      "EMA200_1D": 216.32,
+      "SPREAD_1D_PCT": 12.15,
+      "EMA50_1W": 211.43,
+      "EMA200_1W": 172.6,
+      "SPREAD_1W_PCT": 22.49,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GALAPREC",
+      "SECTORS": [],
+      "CLOSE": 1164.1,
+      "CHG_PCT": 3.25,
+      "EMA50_1D": 1120.57,
+      "EMA200_1D": 1000.76,
+      "SPREAD_1D_PCT": 11.97,
+      "EMA50_1W": 978.32,
+      "EMA200_1W": 822.87,
+      "SPREAD_1W_PCT": 18.89,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HEG",
+      "SECTORS": [],
+      "CLOSE": 728.25,
+      "CHG_PCT": 2.94,
+      "EMA50_1D": 662.0,
+      "EMA200_1D": 591.6,
+      "SPREAD_1D_PCT": 11.9,
+      "EMA50_1W": 581.73,
+      "EMA200_1W": 531.02,
+      "SPREAD_1W_PCT": 9.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RADICO",
+      "SECTORS": [
+        "NIFTY FMCG"
+      ],
+      "CLOSE": 4646.6,
+      "CHG_PCT": -0.52,
+      "EMA50_1D": 4471.6,
+      "EMA200_1D": 3997.18,
+      "SPREAD_1D_PCT": 11.87,
+      "EMA50_1W": 3922.73,
+      "EMA200_1W": 3466.13,
+      "SPREAD_1W_PCT": 13.17,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "ASKAUTOLTD",
+      "SECTORS": [],
+      "CLOSE": 625.55,
+      "CHG_PCT": -1.46,
+      "EMA50_1D": 610.09,
+      "EMA200_1D": 546.03,
+      "SPREAD_1D_PCT": 11.73,
+      "EMA50_1W": 538.35,
+      "EMA200_1W": 495.36,
+      "SPREAD_1W_PCT": 8.68,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ARIES",
+      "SECTORS": [],
+      "CLOSE": 485.95,
+      "CHG_PCT": -2.83,
+      "EMA50_1D": 407.44,
+      "EMA200_1D": 364.75,
+      "SPREAD_1D_PCT": 11.7,
+      "EMA50_1W": 367.61,
+      "EMA200_1W": 357.13,
+      "SPREAD_1W_PCT": 2.93,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MANCREDIT",
+      "SECTORS": [],
+      "CLOSE": 256.41,
+      "CHG_PCT": 0.51,
+      "EMA50_1D": 239.83,
+      "EMA200_1D": 214.78,
+      "SPREAD_1D_PCT": 11.66,
+      "EMA50_1W": 211.97,
+      "EMA200_1W": 188.06,
+      "SPREAD_1W_PCT": 12.71,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DYNAMATECH",
+      "SECTORS": [],
+      "CLOSE": 13877.0,
+      "CHG_PCT": 4.94,
+      "EMA50_1D": 12800.07,
+      "EMA200_1D": 11474.96,
+      "SPREAD_1D_PCT": 11.55,
+      "EMA50_1W": 11298.88,
+      "EMA200_1W": 9952.42,
+      "SPREAD_1W_PCT": 13.53,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ELPROINTL",
+      "SECTORS": [],
+      "CLOSE": 176.06,
+      "CHG_PCT": -1.11,
+      "EMA50_1D": 171.61,
+      "EMA200_1D": 153.9,
+      "SPREAD_1D_PCT": 11.51,
+      "EMA50_1W": 152.32,
+      "EMA200_1W": 124.53,
+      "SPREAD_1W_PCT": 22.31,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ETERNAL",
+      "SECTORS": [],
+      "CLOSE": 363.0,
+      "CHG_PCT": -1.28,
+      "EMA50_1D": 342.49,
+      "EMA200_1D": 307.33,
+      "SPREAD_1D_PCT": 11.44,
+      "EMA50_1W": 304.29,
+      "EMA200_1W": 297.38,
+      "SPREAD_1W_PCT": 2.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PANACHE",
+      "SECTORS": [],
+      "CLOSE": 439.4,
+      "CHG_PCT": -1.91,
+      "EMA50_1D": 390.45,
+      "EMA200_1D": 350.48,
+      "SPREAD_1D_PCT": 11.4,
+      "EMA50_1W": 334.4,
+      "EMA200_1W": 313.2,
+      "SPREAD_1W_PCT": 6.77,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GREAVESCOT",
+      "SECTORS": [],
+      "CLOSE": 322.69,
+      "CHG_PCT": -0.95,
+      "EMA50_1D": 227.86,
+      "EMA200_1D": 204.61,
+      "SPREAD_1D_PCT": 11.36,
+      "EMA50_1W": 205.02,
+      "EMA200_1W": 200.45,
+      "SPREAD_1W_PCT": 2.28,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UNIVASTU",
+      "SECTORS": [],
+      "CLOSE": 87.73,
+      "CHG_PCT": -4.52,
+      "EMA50_1D": 78.9,
+      "EMA200_1D": 70.86,
+      "SPREAD_1D_PCT": 11.35,
+      "EMA50_1W": 70.22,
+      "EMA200_1W": 67.34,
+      "SPREAD_1W_PCT": 4.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ONWARDTEC",
+      "SECTORS": [],
+      "CLOSE": 436.45,
+      "CHG_PCT": -5.07,
+      "EMA50_1D": 322.23,
+      "EMA200_1D": 289.48,
+      "SPREAD_1D_PCT": 11.32,
+      "EMA50_1W": 290.73,
+      "EMA200_1W": 282.99,
+      "SPREAD_1W_PCT": 2.73,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UYFINCORP",
+      "SECTORS": [],
+      "CLOSE": 21.02,
+      "CHG_PCT": 3.24,
+      "EMA50_1D": 17.02,
+      "EMA200_1D": 15.29,
+      "SPREAD_1D_PCT": 11.3,
+      "EMA50_1W": 15.18,
+      "EMA200_1W": 14.39,
+      "SPREAD_1W_PCT": 5.51,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "WOCKPHARMA",
+      "SECTORS": [
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 2244.4,
+      "CHG_PCT": 0.48,
+      "EMA50_1D": 2027.75,
+      "EMA200_1D": 1823.39,
+      "SPREAD_1D_PCT": 11.21,
+      "EMA50_1W": 1789.1,
+      "EMA200_1W": 1485.47,
+      "SPREAD_1W_PCT": 20.44,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RKFORGE",
+      "SECTORS": [],
+      "CLOSE": 781.25,
+      "CHG_PCT": -0.84,
+      "EMA50_1D": 715.71,
+      "EMA200_1D": 643.66,
+      "SPREAD_1D_PCT": 11.19,
+      "EMA50_1W": 631.75,
+      "EMA200_1W": 566.83,
+      "SPREAD_1W_PCT": 11.45,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ARVEE",
+      "SECTORS": [],
+      "CLOSE": 228.06,
+      "CHG_PCT": 0.21,
+      "EMA50_1D": 200.86,
+      "EMA200_1D": 180.71,
+      "SPREAD_1D_PCT": 11.15,
+      "EMA50_1W": 181.43,
+      "EMA200_1W": 171.24,
+      "SPREAD_1W_PCT": 5.95,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SANGAMIND",
+      "SECTORS": [],
+      "CLOSE": 687.05,
+      "CHG_PCT": 1.63,
+      "EMA50_1D": 624.23,
+      "EMA200_1D": 561.69,
+      "SPREAD_1D_PCT": 11.13,
+      "EMA50_1W": 553.88,
+      "EMA200_1W": 486.41,
+      "SPREAD_1W_PCT": 13.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VIJAYA",
+      "SECTORS": [],
+      "CLOSE": 1552.5,
+      "CHG_PCT": -2.18,
+      "EMA50_1D": 1470.49,
+      "EMA200_1D": 1323.55,
+      "SPREAD_1D_PCT": 11.1,
+      "EMA50_1W": 1298.74,
+      "EMA200_1W": 1109.79,
+      "SPREAD_1W_PCT": 17.03,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SANGINITA",
+      "SECTORS": [],
+      "CLOSE": 15.02,
+      "CHG_PCT": 3.23,
+      "EMA50_1D": 12.22,
+      "EMA200_1D": 11.0,
+      "SPREAD_1D_PCT": 11.08,
+      "EMA50_1W": 10.76,
+      "EMA200_1W": 10.3,
+      "SPREAD_1W_PCT": 4.51,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JBCHEPHARM",
+      "SECTORS": [],
+      "CLOSE": 2408.9,
+      "CHG_PCT": -3.87,
+      "EMA50_1D": 2259.74,
+      "EMA200_1D": 2034.67,
+      "SPREAD_1D_PCT": 11.06,
+      "EMA50_1W": 2007.43,
+      "EMA200_1W": 1823.16,
+      "SPREAD_1W_PCT": 10.11,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DCI",
+      "SECTORS": [],
+      "CLOSE": 352.6,
+      "CHG_PCT": -4.95,
+      "EMA50_1D": 333.68,
+      "EMA200_1D": 300.49,
+      "SPREAD_1D_PCT": 11.05,
+      "EMA50_1W": 300.67,
+      "EMA200_1W": 263.87,
+      "SPREAD_1W_PCT": 13.95,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AMAGI",
+      "SECTORS": [],
+      "CLOSE": 584.65,
+      "CHG_PCT": 0.32,
+      "EMA50_1D": 563.59,
+      "EMA200_1D": 507.55,
+      "SPREAD_1D_PCT": 11.04,
+      "EMA50_1W": 497.72,
+      "EMA200_1W": 418.19,
+      "SPREAD_1W_PCT": 19.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DIFFNKG",
+      "SECTORS": [],
+      "CLOSE": 427.85,
+      "CHG_PCT": 1.16,
+      "EMA50_1D": 423.76,
+      "EMA200_1D": 381.74,
+      "SPREAD_1D_PCT": 11.01,
+      "EMA50_1W": 374.73,
+      "EMA200_1W": 332.91,
+      "SPREAD_1W_PCT": 12.56,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AUROPHARMA",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 1791.8,
+      "CHG_PCT": -1.06,
+      "EMA50_1D": 1722.11,
+      "EMA200_1D": 1551.68,
+      "SPREAD_1D_PCT": 10.98,
+      "EMA50_1W": 1528.0,
+      "EMA200_1W": 1322.03,
+      "SPREAD_1W_PCT": 15.58,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BOSCHLTD",
+      "SECTORS": [
+        "NIFTY AUTO"
+      ],
+      "CLOSE": 49170.0,
+      "CHG_PCT": 0.7,
+      "EMA50_1D": 47635.33,
+      "EMA200_1D": 42923.1,
+      "SPREAD_1D_PCT": 10.98,
+      "EMA50_1W": 42263.13,
+      "EMA200_1W": 38309.01,
+      "SPREAD_1W_PCT": 10.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KARURVYSYA",
+      "SECTORS": [],
+      "CLOSE": 371.1,
+      "CHG_PCT": 0.3,
+      "EMA50_1D": 356.88,
+      "EMA200_1D": 321.6,
+      "SPREAD_1D_PCT": 10.97,
+      "EMA50_1W": 316.3,
+      "EMA200_1W": 273.93,
+      "SPREAD_1W_PCT": 15.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ARYAMAN",
+      "SECTORS": [],
+      "CLOSE": 834.7,
+      "CHG_PCT": -0.37,
+      "EMA50_1D": 705.05,
+      "EMA200_1D": 636.41,
+      "SPREAD_1D_PCT": 10.79,
+      "EMA50_1W": 640.5,
+      "EMA200_1W": 618.3,
+      "SPREAD_1W_PCT": 3.59,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KRONOX",
+      "SECTORS": [],
+      "CLOSE": 186.14,
+      "CHG_PCT": -9.36,
+      "EMA50_1D": 158.89,
+      "EMA200_1D": 143.57,
+      "SPREAD_1D_PCT": 10.67,
+      "EMA50_1W": 144.52,
+      "EMA200_1W": 142.3,
+      "SPREAD_1W_PCT": 1.56,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SANATHAN",
+      "SECTORS": [],
+      "CLOSE": 564.35,
+      "CHG_PCT": 3.02,
+      "EMA50_1D": 533.34,
+      "EMA200_1D": 482.33,
+      "SPREAD_1D_PCT": 10.57,
+      "EMA50_1W": 480.36,
+      "EMA200_1W": 478.97,
+      "SPREAD_1W_PCT": 0.29,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DAICHI",
+      "SECTORS": [],
+      "CLOSE": 364.8,
+      "CHG_PCT": -1.34,
+      "EMA50_1D": 304.7,
+      "EMA200_1D": 275.69,
+      "SPREAD_1D_PCT": 10.52,
+      "EMA50_1W": 275.01,
+      "EMA200_1W": 265.04,
+      "SPREAD_1W_PCT": 3.76,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SECMARK",
+      "SECTORS": [],
+      "CLOSE": 151.68,
+      "CHG_PCT": 0.45,
+      "EMA50_1D": 146.84,
+      "EMA200_1D": 132.9,
+      "SPREAD_1D_PCT": 10.49,
+      "EMA50_1W": 131.21,
+      "EMA200_1W": 119.62,
+      "SPREAD_1W_PCT": 9.7,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HINDOILEXP",
+      "SECTORS": [],
+      "CLOSE": 218.15,
+      "CHG_PCT": 2.41,
+      "EMA50_1D": 182.05,
+      "EMA200_1D": 164.82,
+      "SPREAD_1D_PCT": 10.46,
+      "EMA50_1W": 163.72,
+      "EMA200_1W": 151.09,
+      "SPREAD_1W_PCT": 8.36,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SUNSHINE",
+      "SECTORS": [],
+      "CLOSE": 529.95,
+      "CHG_PCT": 0.79,
+      "EMA50_1D": 444.87,
+      "EMA200_1D": 402.82,
+      "SPREAD_1D_PCT": 10.44,
+      "EMA50_1W": 434.2,
+      "EMA200_1W": 430.8,
+      "SPREAD_1W_PCT": 0.79,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ANTHEM",
+      "SECTORS": [],
+      "CLOSE": 984.15,
+      "CHG_PCT": 0.89,
+      "EMA50_1D": 896.69,
+      "EMA200_1D": 812.15,
+      "SPREAD_1D_PCT": 10.41,
+      "EMA50_1W": 799.4,
+      "EMA200_1W": 695.31,
+      "SPREAD_1W_PCT": 14.97,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "NYKAA",
+      "SECTORS": [],
+      "CLOSE": 350.65,
+      "CHG_PCT": -0.67,
+      "EMA50_1D": 345.25,
+      "EMA200_1D": 312.87,
+      "SPREAD_1D_PCT": 10.35,
+      "EMA50_1W": 308.89,
+      "EMA200_1W": 280.78,
+      "SPREAD_1W_PCT": 10.01,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "FLUOROCHEM",
+      "SECTORS": [],
+      "CLOSE": 4824.5,
+      "CHG_PCT": 0.91,
+      "EMA50_1D": 4596.05,
+      "EMA200_1D": 4168.83,
+      "SPREAD_1D_PCT": 10.25,
+      "EMA50_1W": 4097.69,
+      "EMA200_1W": 3680.15,
+      "SPREAD_1W_PCT": 11.35,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INDHOTEL",
+      "SECTORS": [
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "CLOSE": 884.8,
+      "CHG_PCT": -0.21,
+      "EMA50_1D": 816.55,
+      "EMA200_1D": 741.02,
+      "SPREAD_1D_PCT": 10.19,
+      "EMA50_1W": 740.41,
+      "EMA200_1W": 726.91,
+      "SPREAD_1W_PCT": 1.86,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DIGJAMLMTD",
+      "SECTORS": [],
+      "CLOSE": 67.0,
+      "CHG_PCT": 2.97,
+      "EMA50_1D": 52.07,
+      "EMA200_1D": 47.28,
+      "SPREAD_1D_PCT": 10.13,
+      "EMA50_1W": 49.46,
+      "EMA200_1W": 48.61,
+      "SPREAD_1W_PCT": 1.75,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CHEMBOND",
+      "SECTORS": [],
+      "CLOSE": 210.1,
+      "CHG_PCT": 0.21,
+      "EMA50_1D": 189.9,
+      "EMA200_1D": 172.45,
+      "SPREAD_1D_PCT": 10.12,
+      "EMA50_1W": 172.2,
+      "EMA200_1W": 168.39,
+      "SPREAD_1W_PCT": 2.26,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DHANBANK",
+      "SECTORS": [],
+      "CLOSE": 38.93,
+      "CHG_PCT": 5.9,
+      "EMA50_1D": 34.7,
+      "EMA200_1D": 31.53,
+      "SPREAD_1D_PCT": 10.07,
+      "EMA50_1W": 31.22,
+      "EMA200_1W": 28.14,
+      "SPREAD_1W_PCT": 10.97,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BIRLAPREC",
+      "SECTORS": [],
+      "CLOSE": 54.5,
+      "CHG_PCT": -6.23,
+      "EMA50_1D": 41.38,
+      "EMA200_1D": 37.6,
+      "SPREAD_1D_PCT": 10.07,
+      "EMA50_1W": 37.61,
+      "EMA200_1W": 34.65,
+      "SPREAD_1W_PCT": 8.56,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INDGN",
+      "SECTORS": [],
+      "CLOSE": 670.6,
+      "CHG_PCT": 1.98,
+      "EMA50_1D": 614.29,
+      "EMA200_1D": 558.35,
+      "SPREAD_1D_PCT": 10.02,
+      "EMA50_1W": 553.23,
+      "EMA200_1W": 521.59,
+      "SPREAD_1W_PCT": 6.07,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DBSTOCKBRO",
+      "SECTORS": [],
+      "CLOSE": 32.73,
+      "CHG_PCT": -1.48,
+      "EMA50_1D": 31.57,
+      "EMA200_1D": 28.74,
+      "SPREAD_1D_PCT": 9.86,
+      "EMA50_1W": 28.54,
+      "EMA200_1W": 25.95,
+      "SPREAD_1W_PCT": 9.95,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BBOX",
+      "SECTORS": [],
+      "CLOSE": 860.7,
+      "CHG_PCT": 0.84,
+      "EMA50_1D": 843.74,
+      "EMA200_1D": 768.09,
+      "SPREAD_1D_PCT": 9.85,
+      "EMA50_1W": 750.47,
+      "EMA200_1W": 604.89,
+      "SPREAD_1W_PCT": 24.07,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "SINGERIND",
+      "SECTORS": [],
+      "CLOSE": 88.36,
+      "CHG_PCT": -1.25,
+      "EMA50_1D": 84.02,
+      "EMA200_1D": 76.48,
+      "SPREAD_1D_PCT": 9.85,
+      "EMA50_1W": 76.14,
+      "EMA200_1W": 71.89,
+      "SPREAD_1W_PCT": 5.9,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DHAMPURSUG",
+      "SECTORS": [],
+      "CLOSE": 195.46,
+      "CHG_PCT": 8.58,
+      "EMA50_1D": 170.44,
+      "EMA200_1D": 155.26,
+      "SPREAD_1D_PCT": 9.78,
+      "EMA50_1W": 152.97,
+      "EMA200_1W": 137.13,
+      "SPREAD_1W_PCT": 11.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KMCSHIL",
+      "SECTORS": [],
+      "CLOSE": 185.95,
+      "CHG_PCT": -0.96,
+      "EMA50_1D": 166.13,
+      "EMA200_1D": 151.53,
+      "SPREAD_1D_PCT": 9.64,
+      "EMA50_1W": 150.42,
+      "EMA200_1W": 144.1,
+      "SPREAD_1W_PCT": 4.39,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MAHABANK",
+      "SECTORS": [
+        "NIFTY PSU BANK"
+      ],
+      "CLOSE": 95.73,
+      "CHG_PCT": 1.62,
+      "EMA50_1D": 86.87,
+      "EMA200_1D": 79.4,
+      "SPREAD_1D_PCT": 9.42,
+      "EMA50_1W": 78.29,
+      "EMA200_1W": 66.37,
+      "SPREAD_1W_PCT": 17.96,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SIGIND",
+      "SECTORS": [],
+      "CLOSE": 68.55,
+      "CHG_PCT": -5.13,
+      "EMA50_1D": 57.31,
+      "EMA200_1D": 52.39,
+      "SPREAD_1D_PCT": 9.39,
+      "EMA50_1W": 52.64,
+      "EMA200_1W": 52.55,
+      "SPREAD_1W_PCT": 0.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PAR",
+      "SECTORS": [],
+      "CLOSE": 164.95,
+      "CHG_PCT": -1.96,
+      "EMA50_1D": 105.05,
+      "EMA200_1D": 96.11,
+      "SPREAD_1D_PCT": 9.3,
+      "EMA50_1W": 96.38,
+      "EMA200_1W": 93.38,
+      "SPREAD_1W_PCT": 3.21,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MODIS",
+      "SECTORS": [],
+      "CLOSE": 455.45,
+      "CHG_PCT": 2.49,
+      "EMA50_1D": 412.47,
+      "EMA200_1D": 377.63,
+      "SPREAD_1D_PCT": 9.23,
+      "EMA50_1W": 375.18,
+      "EMA200_1W": 371.45,
+      "SPREAD_1W_PCT": 1.0,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "IGIL",
+      "SECTORS": [],
+      "CLOSE": 429.65,
+      "CHG_PCT": 1.52,
+      "EMA50_1D": 385.47,
+      "EMA200_1D": 352.98,
+      "SPREAD_1D_PCT": 9.21,
+      "EMA50_1W": 351.99,
+      "EMA200_1W": 334.65,
+      "SPREAD_1W_PCT": 5.18,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "GYFTR",
+      "SECTORS": [],
+      "CLOSE": 219.12,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 190.74,
+      "EMA200_1D": 174.67,
+      "SPREAD_1D_PCT": 9.2,
+      "EMA50_1W": 174.7,
+      "EMA200_1W": 170.48,
+      "SPREAD_1W_PCT": 2.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ACE",
+      "SECTORS": [],
+      "CLOSE": 1325.7,
+      "CHG_PCT": 2.37,
+      "EMA50_1D": 1151.01,
+      "EMA200_1D": 1054.49,
+      "SPREAD_1D_PCT": 9.15,
+      "EMA50_1W": 1044.02,
+      "EMA200_1W": 979.6,
+      "SPREAD_1W_PCT": 6.58,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "HALDER",
+      "SECTORS": [],
+      "CLOSE": 341.6,
+      "CHG_PCT": -0.39,
+      "EMA50_1D": 287.83,
+      "EMA200_1D": 263.8,
+      "SPREAD_1D_PCT": 9.11,
+      "EMA50_1W": 262.83,
+      "EMA200_1W": 253.49,
+      "SPREAD_1W_PCT": 3.68,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "URBANCO",
+      "SECTORS": [],
+      "CLOSE": 174.92,
+      "CHG_PCT": 2.46,
+      "EMA50_1D": 160.29,
+      "EMA200_1D": 146.98,
+      "SPREAD_1D_PCT": 9.05,
+      "EMA50_1W": 145.89,
+      "EMA200_1W": 141.66,
+      "SPREAD_1W_PCT": 2.99,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VRLLOG",
+      "SECTORS": [],
+      "CLOSE": 314.75,
+      "CHG_PCT": -0.05,
+      "EMA50_1D": 304.27,
+      "EMA200_1D": 279.06,
+      "SPREAD_1D_PCT": 9.03,
+      "EMA50_1W": 276.59,
+      "EMA200_1W": 270.16,
+      "SPREAD_1W_PCT": 2.38,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AEROPLANE",
+      "SECTORS": [],
+      "CLOSE": 243.33,
+      "CHG_PCT": 4.15,
+      "EMA50_1D": 221.45,
+      "EMA200_1D": 203.15,
+      "SPREAD_1D_PCT": 9.01,
+      "EMA50_1W": 201.64,
+      "EMA200_1W": 191.79,
+      "SPREAD_1W_PCT": 5.14,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NPST",
+      "SECTORS": [],
+      "CLOSE": 1772.5,
+      "CHG_PCT": 0.36,
+      "EMA50_1D": 1717.43,
+      "EMA200_1D": 1576.26,
+      "SPREAD_1D_PCT": 8.96,
+      "EMA50_1W": 1564.03,
+      "EMA200_1W": 1549.79,
+      "SPREAD_1W_PCT": 0.92,
+      "BADGES": [
+        "1D+1W GC",
+        "4.81x Deliv"
+      ]
+    },
+    {
+      "SYMBOL": "RACLGEAR",
+      "SECTORS": [],
+      "CLOSE": 1649.1,
+      "CHG_PCT": 2.54,
+      "EMA50_1D": 1511.99,
+      "EMA200_1D": 1391.21,
+      "SPREAD_1D_PCT": 8.68,
+      "EMA50_1W": 1372.75,
+      "EMA200_1W": 1189.18,
+      "SPREAD_1W_PCT": 15.44,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ADROITINFO",
+      "SECTORS": [],
+      "CLOSE": 14.67,
+      "CHG_PCT": 3.09,
+      "EMA50_1D": 11.01,
+      "EMA200_1D": 10.14,
+      "SPREAD_1D_PCT": 8.59,
+      "EMA50_1W": 10.12,
+      "EMA200_1W": 10.02,
+      "SPREAD_1W_PCT": 0.97,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ACSTECH",
+      "SECTORS": [],
+      "CLOSE": 50.96,
+      "CHG_PCT": -0.84,
+      "EMA50_1D": 44.51,
+      "EMA200_1D": 41.01,
+      "SPREAD_1D_PCT": 8.55,
+      "EMA50_1W": 41.57,
+      "EMA200_1W": 41.06,
+      "SPREAD_1W_PCT": 1.24,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEULANDLAB",
+      "SECTORS": [],
+      "CLOSE": 21435.0,
+      "CHG_PCT": 1.5,
+      "EMA50_1D": 20735.02,
+      "EMA200_1D": 19108.66,
+      "SPREAD_1D_PCT": 8.51,
+      "EMA50_1W": 18753.9,
+      "EMA200_1W": 17115.45,
+      "SPREAD_1W_PCT": 9.57,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SUNTV",
+      "SECTORS": [
+        "NIFTY MEDIA"
+      ],
+      "CLOSE": 640.75,
+      "CHG_PCT": -1.59,
+      "EMA50_1D": 605.49,
+      "EMA200_1D": 558.76,
+      "SPREAD_1D_PCT": 8.36,
+      "EMA50_1W": 556.71,
+      "EMA200_1W": 544.55,
+      "SPREAD_1W_PCT": 2.23,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TEXINFRA",
+      "SECTORS": [],
+      "CLOSE": 125.86,
+      "CHG_PCT": 2.94,
+      "EMA50_1D": 119.93,
+      "EMA200_1D": 110.7,
+      "SPREAD_1D_PCT": 8.34,
+      "EMA50_1W": 109.8,
+      "EMA200_1W": 102.97,
+      "SPREAD_1W_PCT": 6.63,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GLENMARK",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 2834.9,
+      "CHG_PCT": 3.46,
+      "EMA50_1D": 2475.91,
+      "EMA200_1D": 2285.55,
+      "SPREAD_1D_PCT": 8.33,
+      "EMA50_1W": 2265.88,
+      "EMA200_1W": 2012.73,
+      "SPREAD_1W_PCT": 12.58,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "TVSMOTOR",
+      "SECTORS": [
+        "NIFTY AUTO"
+      ],
+      "CLOSE": 4526.5,
+      "CHG_PCT": -0.52,
+      "EMA50_1D": 4285.97,
+      "EMA200_1D": 3956.51,
+      "SPREAD_1D_PCT": 8.33,
+      "EMA50_1W": 3919.09,
+      "EMA200_1W": 3616.18,
+      "SPREAD_1W_PCT": 8.38,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "OMFREIGHT",
+      "SECTORS": [],
+      "CLOSE": 122.25,
+      "CHG_PCT": 8.66,
+      "EMA50_1D": 99.69,
+      "EMA200_1D": 92.04,
+      "SPREAD_1D_PCT": 8.31,
+      "EMA50_1W": 92.28,
+      "EMA200_1W": 92.17,
+      "SPREAD_1W_PCT": 0.11,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GRAPHITE",
+      "SECTORS": [],
+      "CLOSE": 792.0,
+      "CHG_PCT": 0.03,
+      "EMA50_1D": 766.96,
+      "EMA200_1D": 708.71,
+      "SPREAD_1D_PCT": 8.22,
+      "EMA50_1W": 696.52,
+      "EMA200_1W": 611.46,
+      "SPREAD_1W_PCT": 13.91,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STYLAMIND",
+      "SECTORS": [],
+      "CLOSE": 3248.8,
+      "CHG_PCT": -1.5,
+      "EMA50_1D": 3218.91,
+      "EMA200_1D": 2976.3,
+      "SPREAD_1D_PCT": 8.15,
+      "EMA50_1W": 2901.75,
+      "EMA200_1W": 2344.57,
+      "SPREAD_1W_PCT": 23.76,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MLKFOOD",
+      "SECTORS": [],
+      "CLOSE": 101.84,
+      "CHG_PCT": -0.16,
+      "EMA50_1D": 92.59,
+      "EMA200_1D": 85.63,
+      "SPREAD_1D_PCT": 8.14,
+      "EMA50_1W": 90.1,
+      "EMA200_1W": 90.06,
+      "SPREAD_1W_PCT": 0.03,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TECHM",
+      "SECTORS": [
+        "NIFTY IT"
+      ],
+      "CLOSE": 1813.9,
+      "CHG_PCT": -2.2,
+      "EMA50_1D": 1710.85,
+      "EMA200_1D": 1583.14,
+      "SPREAD_1D_PCT": 8.07,
+      "EMA50_1W": 1578.95,
+      "EMA200_1W": 1502.43,
+      "SPREAD_1W_PCT": 5.09,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "FEDERALBNK",
+      "SECTORS": [
+        "NIFTY BANK"
+      ],
+      "CLOSE": 360.0,
+      "CHG_PCT": 0.88,
+      "EMA50_1D": 346.86,
+      "EMA200_1D": 321.02,
+      "SPREAD_1D_PCT": 8.05,
+      "EMA50_1W": 316.26,
+      "EMA200_1W": 273.09,
+      "SPREAD_1W_PCT": 15.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MUKKA",
+      "SECTORS": [],
+      "CLOSE": 29.53,
+      "CHG_PCT": -5.93,
+      "EMA50_1D": 26.43,
+      "EMA200_1D": 24.47,
+      "SPREAD_1D_PCT": 8.03,
+      "EMA50_1W": 24.62,
+      "EMA200_1W": 24.48,
+      "SPREAD_1W_PCT": 0.57,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PHOENIXLTD",
+      "SECTORS": [
+        "NIFTY REALTY"
+      ],
+      "CLOSE": 2229.7,
+      "CHG_PCT": -2.68,
+      "EMA50_1D": 2062.81,
+      "EMA200_1D": 1910.12,
+      "SPREAD_1D_PCT": 7.99,
+      "EMA50_1W": 1894.57,
+      "EMA200_1W": 1767.29,
+      "SPREAD_1W_PCT": 7.2,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "REGAAL",
+      "SECTORS": [],
+      "CLOSE": 95.25,
+      "CHG_PCT": -3.32,
+      "EMA50_1D": 90.61,
+      "EMA200_1D": 83.92,
+      "SPREAD_1D_PCT": 7.98,
+      "EMA50_1W": 83.53,
+      "EMA200_1W": 83.48,
+      "SPREAD_1W_PCT": 0.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NELCAST",
+      "SECTORS": [],
+      "CLOSE": 147.85,
+      "CHG_PCT": 2.65,
+      "EMA50_1D": 138.0,
+      "EMA200_1D": 127.88,
+      "SPREAD_1D_PCT": 7.91,
+      "EMA50_1W": 127.21,
+      "EMA200_1W": 116.46,
+      "SPREAD_1W_PCT": 9.23,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KRISHNADEF",
+      "SECTORS": [],
+      "CLOSE": 1284.6,
+      "CHG_PCT": 7.16,
+      "EMA50_1D": 1192.4,
+      "EMA200_1D": 1107.56,
+      "SPREAD_1D_PCT": 7.66,
+      "EMA50_1W": 1088.55,
+      "EMA200_1W": 925.49,
+      "SPREAD_1W_PCT": 17.62,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "SHAILY",
+      "SECTORS": [],
+      "CLOSE": 3350.5,
+      "CHG_PCT": -0.86,
+      "EMA50_1D": 3106.37,
+      "EMA200_1D": 2887.01,
+      "SPREAD_1D_PCT": 7.6,
+      "EMA50_1W": 2840.49,
+      "EMA200_1W": 2579.24,
+      "SPREAD_1W_PCT": 10.13,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DCBBANK",
+      "SECTORS": [],
+      "CLOSE": 223.66,
+      "CHG_PCT": -1.55,
+      "EMA50_1D": 213.25,
+      "EMA200_1D": 198.22,
+      "SPREAD_1D_PCT": 7.58,
+      "EMA50_1W": 197.11,
+      "EMA200_1W": 188.79,
+      "SPREAD_1W_PCT": 4.41,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JSWINFRA",
+      "SECTORS": [],
+      "CLOSE": 355.5,
+      "CHG_PCT": -2.78,
+      "EMA50_1D": 339.06,
+      "EMA200_1D": 315.31,
+      "SPREAD_1D_PCT": 7.53,
+      "EMA50_1W": 310.9,
+      "EMA200_1W": 283.52,
+      "SPREAD_1W_PCT": 9.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ARTEMISMED",
+      "SECTORS": [],
+      "CLOSE": 326.4,
+      "CHG_PCT": 2.42,
+      "EMA50_1D": 316.79,
+      "EMA200_1D": 294.74,
+      "SPREAD_1D_PCT": 7.48,
+      "EMA50_1W": 291.71,
+      "EMA200_1W": 279.37,
+      "SPREAD_1W_PCT": 4.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AKCAPIT",
+      "SECTORS": [],
+      "CLOSE": 2090.2,
+      "CHG_PCT": -3.46,
+      "EMA50_1D": 1845.14,
+      "EMA200_1D": 1718.64,
+      "SPREAD_1D_PCT": 7.36,
+      "EMA50_1W": 1701.9,
+      "EMA200_1W": 1590.88,
+      "SPREAD_1W_PCT": 6.98,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KMSUGAR",
+      "SECTORS": [],
+      "CLOSE": 32.93,
+      "CHG_PCT": 1.95,
+      "EMA50_1D": 31.31,
+      "EMA200_1D": 29.16,
+      "SPREAD_1D_PCT": 7.35,
+      "EMA50_1W": 29.01,
+      "EMA200_1W": 27.67,
+      "SPREAD_1W_PCT": 4.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UNIONBANK",
+      "SECTORS": [
+        "NIFTY BANK",
+        "NIFTY PSU BANK"
+      ],
+      "CLOSE": 211.1,
+      "CHG_PCT": 0.43,
+      "EMA50_1D": 191.13,
+      "EMA200_1D": 178.13,
+      "SPREAD_1D_PCT": 7.3,
+      "EMA50_1W": 176.76,
+      "EMA200_1W": 161.58,
+      "SPREAD_1W_PCT": 9.39,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KANORICHEM",
+      "SECTORS": [],
+      "CLOSE": 92.22,
+      "CHG_PCT": -6.29,
+      "EMA50_1D": 81.13,
+      "EMA200_1D": 75.73,
+      "SPREAD_1D_PCT": 7.12,
+      "EMA50_1W": 76.26,
+      "EMA200_1W": 75.85,
+      "SPREAD_1W_PCT": 0.54,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PHARMABEES",
+      "SECTORS": [],
+      "CLOSE": 29.71,
+      "CHG_PCT": -0.54,
+      "EMA50_1D": 28.06,
+      "EMA200_1D": 26.22,
+      "SPREAD_1D_PCT": 7.04,
+      "EMA50_1W": 25.97,
+      "EMA200_1W": 24.12,
+      "SPREAD_1W_PCT": 7.67,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWW",
+      "SECTORS": [],
+      "CLOSE": 222.41,
+      "CHG_PCT": 1.09,
+      "EMA50_1D": 205.98,
+      "EMA200_1D": 192.67,
+      "SPREAD_1D_PCT": 6.91,
+      "EMA50_1W": 190.21,
+      "EMA200_1W": 170.47,
+      "SPREAD_1W_PCT": 11.58,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "PNBHOUSING",
+      "SECTORS": [],
+      "CLOSE": 1162.0,
+      "CHG_PCT": -0.77,
+      "EMA50_1D": 1131.92,
+      "EMA200_1D": 1059.86,
+      "SPREAD_1D_PCT": 6.8,
+      "EMA50_1W": 1043.14,
+      "EMA200_1W": 942.56,
+      "SPREAD_1W_PCT": 10.67,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ADANIPORTS",
+      "SECTORS": [
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "CLOSE": 1880.0,
+      "CHG_PCT": -1.64,
+      "EMA50_1D": 1833.76,
+      "EMA200_1D": 1717.01,
+      "SPREAD_1D_PCT": 6.8,
+      "EMA50_1W": 1701.94,
+      "EMA200_1W": 1560.25,
+      "SPREAD_1W_PCT": 9.08,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ITL",
+      "SECTORS": [],
+      "CLOSE": 378.3,
+      "CHG_PCT": -0.04,
+      "EMA50_1D": 363.62,
+      "EMA200_1D": 340.47,
+      "SPREAD_1D_PCT": 6.8,
+      "EMA50_1W": 340.66,
+      "EMA200_1W": 327.45,
+      "SPREAD_1W_PCT": 4.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GRAVISSHO",
+      "SECTORS": [],
+      "CLOSE": 42.37,
+      "CHG_PCT": -9.79,
+      "EMA50_1D": 31.43,
+      "EMA200_1D": 29.44,
+      "SPREAD_1D_PCT": 6.76,
+      "EMA50_1W": 29.75,
+      "EMA200_1W": 28.26,
+      "SPREAD_1W_PCT": 5.26,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "UDS",
+      "SECTORS": [],
+      "CLOSE": 210.57,
+      "CHG_PCT": -0.03,
+      "EMA50_1D": 209.13,
+      "EMA200_1D": 196.15,
+      "SPREAD_1D_PCT": 6.62,
+      "EMA50_1W": 194.0,
+      "EMA200_1W": 189.63,
+      "SPREAD_1W_PCT": 2.3,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GESHIP",
+      "SECTORS": [],
+      "CLOSE": 1550.6,
+      "CHG_PCT": 1.27,
+      "EMA50_1D": 1501.54,
+      "EMA200_1D": 1410.43,
+      "SPREAD_1D_PCT": 6.46,
+      "EMA50_1W": 1390.58,
+      "EMA200_1W": 1218.16,
+      "SPREAD_1W_PCT": 14.15,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TGVSL",
+      "SECTORS": [],
+      "CLOSE": 123.28,
+      "CHG_PCT": -0.1,
+      "EMA50_1D": 118.36,
+      "EMA200_1D": 111.4,
+      "SPREAD_1D_PCT": 6.25,
+      "EMA50_1W": 110.66,
+      "EMA200_1W": 107.26,
+      "SPREAD_1W_PCT": 3.17,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PRECOT",
+      "SECTORS": [],
+      "CLOSE": 702.5,
+      "CHG_PCT": 0.98,
+      "EMA50_1D": 661.02,
+      "EMA200_1D": 622.85,
+      "SPREAD_1D_PCT": 6.13,
+      "EMA50_1W": 612.52,
+      "EMA200_1W": 519.15,
+      "SPREAD_1W_PCT": 17.98,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MEDANTA",
+      "SECTORS": [],
+      "CLOSE": 1473.7,
+      "CHG_PCT": -2.5,
+      "EMA50_1D": 1392.48,
+      "EMA200_1D": 1312.21,
+      "SPREAD_1D_PCT": 6.12,
+      "EMA50_1W": 1302.83,
+      "EMA200_1W": 1242.72,
+      "SPREAD_1W_PCT": 4.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ITAXIS",
+      "SECTORS": [],
+      "CLOSE": 365.9,
+      "CHG_PCT": -0.19,
+      "EMA50_1D": 343.54,
+      "EMA200_1D": 323.82,
+      "SPREAD_1D_PCT": 6.09,
+      "EMA50_1W": 323.04,
+      "EMA200_1W": 308.61,
+      "SPREAD_1W_PCT": 4.68,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STEL",
+      "SECTORS": [],
+      "CLOSE": 624.05,
+      "CHG_PCT": 0.61,
+      "EMA50_1D": 580.33,
+      "EMA200_1D": 547.14,
+      "SPREAD_1D_PCT": 6.07,
+      "EMA50_1W": 543.67,
+      "EMA200_1W": 506.04,
+      "SPREAD_1W_PCT": 7.44,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "FINEORG",
+      "SECTORS": [],
+      "CLOSE": 5707.5,
+      "CHG_PCT": 2.7,
+      "EMA50_1D": 5292.18,
+      "EMA200_1D": 4991.5,
+      "SPREAD_1D_PCT": 6.02,
+      "EMA50_1W": 4940.74,
+      "EMA200_1W": 4659.49,
+      "SPREAD_1W_PCT": 6.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MITCON",
+      "SECTORS": [],
+      "CLOSE": 79.0,
+      "CHG_PCT": -1.56,
+      "EMA50_1D": 77.66,
+      "EMA200_1D": 73.25,
+      "SPREAD_1D_PCT": 6.01,
+      "EMA50_1W": 73.05,
+      "EMA200_1W": 71.91,
+      "SPREAD_1W_PCT": 1.6,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VIJSOLX",
+      "SECTORS": [],
+      "CLOSE": 863.7,
+      "CHG_PCT": -0.14,
+      "EMA50_1D": 743.47,
+      "EMA200_1D": 701.44,
+      "SPREAD_1D_PCT": 5.99,
+      "EMA50_1W": 703.49,
+      "EMA200_1W": 695.44,
+      "SPREAD_1W_PCT": 1.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PETRONET",
+      "SECTORS": [
+        "NIFTY OIL & GAS",
+        "NIFTY ENERGY"
+      ],
+      "CLOSE": 322.35,
+      "CHG_PCT": -1.26,
+      "EMA50_1D": 306.38,
+      "EMA200_1D": 289.14,
+      "SPREAD_1D_PCT": 5.96,
+      "EMA50_1W": 287.91,
+      "EMA200_1W": 279.45,
+      "SPREAD_1W_PCT": 3.03,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BEML",
+      "SECTORS": [],
+      "CLOSE": 2346.1,
+      "CHG_PCT": 14.99,
+      "EMA50_1D": 2011.65,
+      "EMA200_1D": 1900.14,
+      "SPREAD_1D_PCT": 5.87,
+      "EMA50_1W": 1893.42,
+      "EMA200_1W": 1875.67,
+      "SPREAD_1W_PCT": 0.95,
+      "BADGES": [
+        "1D+1W GC",
+        "19.41x Deliv"
+      ]
+    },
+    {
+      "SYMBOL": "TRANSPEK",
+      "SECTORS": [],
+      "CLOSE": 1283.2,
+      "CHG_PCT": 1.04,
+      "EMA50_1D": 1213.55,
+      "EMA200_1D": 1146.43,
+      "SPREAD_1D_PCT": 5.85,
+      "EMA50_1W": 1161.36,
+      "EMA200_1W": 1152.66,
+      "SPREAD_1W_PCT": 0.75,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MINDACORP",
+      "SECTORS": [],
+      "CLOSE": 711.55,
+      "CHG_PCT": 0.37,
+      "EMA50_1D": 686.9,
+      "EMA200_1D": 649.26,
+      "SPREAD_1D_PCT": 5.8,
+      "EMA50_1W": 644.07,
+      "EMA200_1W": 608.33,
+      "SPREAD_1W_PCT": 5.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RBZJEWEL",
+      "SECTORS": [],
+      "CLOSE": 190.71,
+      "CHG_PCT": -4.97,
+      "EMA50_1D": 150.14,
+      "EMA200_1D": 142.06,
+      "SPREAD_1D_PCT": 5.69,
+      "EMA50_1W": 142.87,
+      "EMA200_1W": 140.96,
+      "SPREAD_1W_PCT": 1.35,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KPRMILL",
+      "SECTORS": [],
+      "CLOSE": 1217.3,
+      "CHG_PCT": 2.25,
+      "EMA50_1D": 1136.77,
+      "EMA200_1D": 1075.74,
+      "SPREAD_1D_PCT": 5.67,
+      "EMA50_1W": 1069.88,
+      "EMA200_1W": 1063.38,
+      "SPREAD_1W_PCT": 0.61,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HEALTHCARE",
+      "SECTORS": [],
+      "CLOSE": 23.14,
+      "CHG_PCT": -0.56,
+      "EMA50_1D": 21.81,
+      "EMA200_1D": 20.65,
+      "SPREAD_1D_PCT": 5.66,
+      "EMA50_1W": 20.47,
+      "EMA200_1W": 19.14,
+      "SPREAD_1W_PCT": 6.97,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "RBLBANK",
+      "SECTORS": [],
+      "CLOSE": 390.0,
+      "CHG_PCT": 0.19,
+      "EMA50_1D": 383.82,
+      "EMA200_1D": 363.3,
+      "SPREAD_1D_PCT": 5.65,
+      "EMA50_1W": 360.65,
+      "EMA200_1W": 329.27,
+      "SPREAD_1W_PCT": 9.53,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ICICIBANK",
+      "SECTORS": [
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "CLOSE": 1593.4,
+      "CHG_PCT": -1.09,
+      "EMA50_1D": 1477.01,
+      "EMA200_1D": 1399.64,
+      "SPREAD_1D_PCT": 5.53,
+      "EMA50_1W": 1398.02,
+      "EMA200_1W": 1373.21,
+      "SPREAD_1W_PCT": 1.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TI",
+      "SECTORS": [],
+      "CLOSE": 536.85,
+      "CHG_PCT": -2.43,
+      "EMA50_1D": 523.33,
+      "EMA200_1D": 496.21,
+      "SPREAD_1D_PCT": 5.47,
+      "EMA50_1W": 493.07,
+      "EMA200_1W": 482.93,
+      "SPREAD_1W_PCT": 2.1,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOHEALTH",
+      "SECTORS": [],
+      "CLOSE": 54.88,
+      "CHG_PCT": -0.24,
+      "EMA50_1D": 52.01,
+      "EMA200_1D": 49.37,
+      "SPREAD_1D_PCT": 5.35,
+      "EMA50_1W": 49.0,
+      "EMA200_1W": 46.28,
+      "SPREAD_1W_PCT": 5.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ORCHPHARMA",
+      "SECTORS": [],
+      "CLOSE": 992.35,
+      "CHG_PCT": 1.14,
+      "EMA50_1D": 933.81,
+      "EMA200_1D": 887.04,
+      "SPREAD_1D_PCT": 5.27,
+      "EMA50_1W": 875.42,
+      "EMA200_1W": 851.71,
+      "SPREAD_1W_PCT": 2.78,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AEGISVOPAK",
+      "SECTORS": [
+        "NIFTY OIL & GAS"
+      ],
+      "CLOSE": 284.47,
+      "CHG_PCT": 2.8,
+      "EMA50_1D": 270.61,
+      "EMA200_1D": 257.09,
+      "SPREAD_1D_PCT": 5.26,
+      "EMA50_1W": 255.06,
+      "EMA200_1W": 253.85,
+      "SPREAD_1W_PCT": 0.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SIKKO",
+      "SECTORS": [],
+      "CLOSE": 6.11,
+      "CHG_PCT": 1.33,
+      "EMA50_1D": 4.65,
+      "EMA200_1D": 4.42,
+      "SPREAD_1D_PCT": 5.21,
+      "EMA50_1W": 4.48,
+      "EMA200_1W": 4.31,
+      "SPREAD_1W_PCT": 3.97,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BI",
+      "SECTORS": [],
+      "CLOSE": 77.78,
+      "CHG_PCT": -0.27,
+      "EMA50_1D": 67.55,
+      "EMA200_1D": 64.21,
+      "SPREAD_1D_PCT": 5.21,
+      "EMA50_1W": 64.61,
+      "EMA200_1W": 63.47,
+      "SPREAD_1W_PCT": 1.79,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AGARWALEYE",
+      "SECTORS": [],
+      "CLOSE": 581.35,
+      "CHG_PCT": 1.53,
+      "EMA50_1D": 518.5,
+      "EMA200_1D": 492.91,
+      "SPREAD_1D_PCT": 5.19,
+      "EMA50_1W": 492.07,
+      "EMA200_1W": 489.14,
+      "SPREAD_1W_PCT": 0.6,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWWCAPM",
+      "SECTORS": [],
+      "CLOSE": 12.78,
+      "CHG_PCT": 1.11,
+      "EMA50_1D": 11.64,
+      "EMA200_1D": 11.07,
+      "SPREAD_1D_PCT": 5.12,
+      "EMA50_1W": 11.04,
+      "EMA200_1W": 10.46,
+      "SPREAD_1W_PCT": 5.54,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MANKIND",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 2689.4,
+      "CHG_PCT": 0.16,
+      "EMA50_1D": 2511.83,
+      "EMA200_1D": 2390.82,
+      "SPREAD_1D_PCT": 5.06,
+      "EMA50_1W": 2371.99,
+      "EMA200_1W": 2279.85,
+      "SPREAD_1W_PCT": 4.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BSE",
+      "SECTORS": [
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "CLOSE": 3945.0,
+      "CHG_PCT": -1.14,
+      "EMA50_1D": 3594.38,
+      "EMA200_1D": 3425.3,
+      "SPREAD_1D_PCT": 4.94,
+      "EMA50_1W": 3390.38,
+      "EMA200_1W": 3065.27,
+      "SPREAD_1W_PCT": 10.61,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 7/8"
+      ]
+    },
+    {
+      "SYMBOL": "BELRISE",
+      "SECTORS": [],
+      "CLOSE": 241.04,
+      "CHG_PCT": -0.01,
+      "EMA50_1D": 228.54,
+      "EMA200_1D": 217.8,
+      "SPREAD_1D_PCT": 4.93,
+      "EMA50_1W": 213.72,
+      "EMA200_1W": 182.49,
+      "SPREAD_1W_PCT": 17.12,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PKTEA",
+      "SECTORS": [],
+      "CLOSE": 921.25,
+      "CHG_PCT": -1.68,
+      "EMA50_1D": 816.27,
+      "EMA200_1D": 777.96,
+      "SPREAD_1D_PCT": 4.92,
+      "EMA50_1W": 778.41,
+      "EMA200_1W": 770.99,
+      "SPREAD_1W_PCT": 0.96,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOCAPITAL",
+      "SECTORS": [],
+      "CLOSE": 60.31,
+      "CHG_PCT": -0.17,
+      "EMA50_1D": 55.39,
+      "EMA200_1D": 52.8,
+      "SPREAD_1D_PCT": 4.9,
+      "EMA50_1W": 52.43,
+      "EMA200_1W": 49.3,
+      "SPREAD_1W_PCT": 6.35,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KOVAI",
+      "SECTORS": [],
+      "CLOSE": 6566.5,
+      "CHG_PCT": -1.08,
+      "EMA50_1D": 6168.32,
+      "EMA200_1D": 5883.03,
+      "SPREAD_1D_PCT": 4.85,
+      "EMA50_1W": 5909.47,
+      "EMA200_1W": 5738.18,
+      "SPREAD_1W_PCT": 2.99,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "QUINT",
+      "SECTORS": [],
+      "CLOSE": 76.73,
+      "CHG_PCT": 9.58,
+      "EMA50_1D": 44.04,
+      "EMA200_1D": 42.01,
+      "SPREAD_1D_PCT": 4.83,
+      "EMA50_1W": 41.8,
+      "EMA200_1W": 39.19,
+      "SPREAD_1W_PCT": 6.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DRAGARWQ",
+      "SECTORS": [],
+      "CLOSE": 5834.0,
+      "CHG_PCT": -2.69,
+      "EMA50_1D": 5360.91,
+      "EMA200_1D": 5117.5,
+      "SPREAD_1D_PCT": 4.76,
+      "EMA50_1W": 5183.9,
+      "EMA200_1W": 5059.39,
+      "SPREAD_1W_PCT": 2.46,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HEALTHIETF",
+      "SECTORS": [],
+      "CLOSE": 182.86,
+      "CHG_PCT": -0.06,
+      "EMA50_1D": 171.61,
+      "EMA200_1D": 163.88,
+      "SPREAD_1D_PCT": 4.72,
+      "EMA50_1W": 162.87,
+      "EMA200_1W": 155.37,
+      "SPREAD_1W_PCT": 4.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MARICO",
+      "SECTORS": [
+        "NIFTY FMCG"
+      ],
+      "CLOSE": 922.3,
+      "CHG_PCT": -1.79,
+      "EMA50_1D": 857.06,
+      "EMA200_1D": 818.65,
+      "SPREAD_1D_PCT": 4.69,
+      "EMA50_1W": 811.93,
+      "EMA200_1W": 767.16,
+      "SPREAD_1W_PCT": 5.84,
+      "BADGES": [
+        "1D+1W GC",
+        "Mom 6/8"
+      ]
+    },
+    {
+      "SYMBOL": "RAYMONDREL",
+      "SECTORS": [],
+      "CLOSE": 651.6,
+      "CHG_PCT": 5.26,
+      "EMA50_1D": 604.69,
+      "EMA200_1D": 577.63,
+      "SPREAD_1D_PCT": 4.68,
+      "EMA50_1W": 570.29,
+      "EMA200_1W": 528.66,
+      "SPREAD_1W_PCT": 7.87,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HEALTHY",
+      "SECTORS": [],
+      "CLOSE": 18.25,
+      "CHG_PCT": -0.76,
+      "EMA50_1D": 17.19,
+      "EMA200_1D": 16.43,
+      "SPREAD_1D_PCT": 4.67,
+      "EMA50_1W": 16.3,
+      "EMA200_1W": 15.52,
+      "SPREAD_1W_PCT": 5.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LGEINDIA",
+      "SECTORS": [
+        "NIFTY CONSUMER DURABLES"
+      ],
+      "CLOSE": 1770.9,
+      "CHG_PCT": 0.73,
+      "EMA50_1D": 1709.62,
+      "EMA200_1D": 1633.71,
+      "SPREAD_1D_PCT": 4.65,
+      "EMA50_1W": 1629.04,
+      "EMA200_1W": 1622.14,
+      "SPREAD_1W_PCT": 0.43,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ABCAPITAL",
+      "SECTORS": [],
+      "CLOSE": 410.3,
+      "CHG_PCT": -0.77,
+      "EMA50_1D": 394.2,
+      "EMA200_1D": 376.8,
+      "SPREAD_1D_PCT": 4.62,
+      "EMA50_1W": 373.61,
+      "EMA200_1W": 344.28,
+      "SPREAD_1W_PCT": 8.52,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DATAPATTNS",
+      "SECTORS": [],
+      "CLOSE": 4336.9,
+      "CHG_PCT": 4.39,
+      "EMA50_1D": 4175.03,
+      "EMA200_1D": 3995.3,
+      "SPREAD_1D_PCT": 4.5,
+      "EMA50_1W": 3918.16,
+      "EMA200_1W": 3357.28,
+      "SPREAD_1W_PCT": 16.71,
+      "BADGES": [
+        "1D+1W GC",
+        "4.61x Deliv"
+      ]
+    },
+    {
+      "SYMBOL": "WEWORK",
+      "SECTORS": [],
+      "CLOSE": 695.0,
+      "CHG_PCT": 2.46,
+      "EMA50_1D": 673.55,
+      "EMA200_1D": 645.02,
+      "SPREAD_1D_PCT": 4.42,
+      "EMA50_1W": 638.51,
+      "EMA200_1W": 619.35,
+      "SPREAD_1W_PCT": 3.09,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ICDSLTD",
+      "SECTORS": [],
+      "CLOSE": 61.26,
+      "CHG_PCT": -9.0,
+      "EMA50_1D": 45.75,
+      "EMA200_1D": 43.89,
+      "SPREAD_1D_PCT": 4.25,
+      "EMA50_1W": 44.7,
+      "EMA200_1W": 44.11,
+      "SPREAD_1W_PCT": 1.34,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JMA",
+      "SECTORS": [],
+      "CLOSE": 104.32,
+      "CHG_PCT": 1.39,
+      "EMA50_1D": 92.33,
+      "EMA200_1D": 88.62,
+      "SPREAD_1D_PCT": 4.18,
+      "EMA50_1W": 88.76,
+      "EMA200_1W": 87.69,
+      "SPREAD_1W_PCT": 1.21,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HAL",
+      "SECTORS": [
+        "NIFTY PSE"
+      ],
+      "CLOSE": 5074.0,
+      "CHG_PCT": 3.35,
+      "EMA50_1D": 4838.39,
+      "EMA200_1D": 4650.18,
+      "SPREAD_1D_PCT": 4.05,
+      "EMA50_1W": 4618.12,
+      "EMA200_1W": 4559.75,
+      "SPREAD_1W_PCT": 1.28,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SASKEN",
+      "SECTORS": [],
+      "CLOSE": 1896.4,
+      "CHG_PCT": -0.99,
+      "EMA50_1D": 1781.19,
+      "EMA200_1D": 1713.02,
+      "SPREAD_1D_PCT": 3.98,
+      "EMA50_1W": 1679.97,
+      "EMA200_1W": 1476.67,
+      "SPREAD_1W_PCT": 13.77,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEPHROPLUS",
+      "SECTORS": [],
+      "CLOSE": 668.65,
+      "CHG_PCT": 1.41,
+      "EMA50_1D": 649.57,
+      "EMA200_1D": 624.8,
+      "SPREAD_1D_PCT": 3.97,
+      "EMA50_1W": 611.42,
+      "EMA200_1W": 515.35,
+      "SPREAD_1W_PCT": 18.64,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TORNTPHARM",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 5034.0,
+      "CHG_PCT": 0.3,
+      "EMA50_1D": 4747.38,
+      "EMA200_1D": 4566.1,
+      "SPREAD_1D_PCT": 3.97,
+      "EMA50_1W": 4502.18,
+      "EMA200_1W": 4014.41,
+      "SPREAD_1W_PCT": 12.15,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ITDC",
+      "SECTORS": [],
+      "CLOSE": 674.0,
+      "CHG_PCT": 2.85,
+      "EMA50_1D": 652.39,
+      "EMA200_1D": 627.73,
+      "SPREAD_1D_PCT": 3.93,
+      "EMA50_1W": 622.1,
+      "EMA200_1W": 594.13,
+      "SPREAD_1W_PCT": 4.71,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ISGEC",
+      "SECTORS": [],
+      "CLOSE": 1016.35,
+      "CHG_PCT": -1.16,
+      "EMA50_1D": 930.99,
+      "EMA200_1D": 895.96,
+      "SPREAD_1D_PCT": 3.91,
+      "EMA50_1W": 893.31,
+      "EMA200_1W": 863.74,
+      "SPREAD_1W_PCT": 3.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PVTBKGROWW",
+      "SECTORS": [],
+      "CLOSE": 31.1,
+      "CHG_PCT": -0.86,
+      "EMA50_1D": 28.77,
+      "EMA200_1D": 27.7,
+      "SPREAD_1D_PCT": 3.88,
+      "EMA50_1W": 27.62,
+      "EMA200_1W": 26.85,
+      "SPREAD_1W_PCT": 2.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CINELINE",
+      "SECTORS": [],
+      "CLOSE": 95.22,
+      "CHG_PCT": -0.21,
+      "EMA50_1D": 90.8,
+      "EMA200_1D": 87.42,
+      "SPREAD_1D_PCT": 3.86,
+      "EMA50_1W": 86.95,
+      "EMA200_1W": 84.84,
+      "SPREAD_1W_PCT": 2.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "DRREDDY",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 1381.7,
+      "CHG_PCT": -0.74,
+      "EMA50_1D": 1308.62,
+      "EMA200_1D": 1261.25,
+      "SPREAD_1D_PCT": 3.76,
+      "EMA50_1W": 1260.52,
+      "EMA200_1W": 1250.42,
+      "SPREAD_1W_PCT": 0.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ROTO",
+      "SECTORS": [],
+      "CLOSE": 69.98,
+      "CHG_PCT": 1.89,
+      "EMA50_1D": 65.59,
+      "EMA200_1D": 63.27,
+      "SPREAD_1D_PCT": 3.66,
+      "EMA50_1W": 62.97,
+      "EMA200_1W": 60.2,
+      "SPREAD_1W_PCT": 4.61,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ADANIPOWER",
+      "SECTORS": [
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY ENERGY",
+        "NIFTY COMMODITIES"
+      ],
+      "CLOSE": 205.25,
+      "CHG_PCT": -1.46,
+      "EMA50_1D": 202.08,
+      "EMA200_1D": 195.12,
+      "SPREAD_1D_PCT": 3.57,
+      "EMA50_1W": 192.11,
+      "EMA200_1W": 166.05,
+      "SPREAD_1W_PCT": 15.7,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HALEOSLABS",
+      "SECTORS": [],
+      "CLOSE": 1657.0,
+      "CHG_PCT": 5.46,
+      "EMA50_1D": 1524.08,
+      "EMA200_1D": 1471.67,
+      "SPREAD_1D_PCT": 3.56,
+      "EMA50_1W": 1470.61,
+      "EMA200_1W": 1418.64,
+      "SPREAD_1W_PCT": 3.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BANK10ADD",
+      "SECTORS": [],
+      "CLOSE": 19.02,
+      "CHG_PCT": -0.68,
+      "EMA50_1D": 17.47,
+      "EMA200_1D": 16.88,
+      "SPREAD_1D_PCT": 3.5,
+      "EMA50_1W": 16.82,
+      "EMA200_1W": 16.4,
+      "SPREAD_1W_PCT": 2.56,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "APOLLOHOSP",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "CLOSE": 9128.0,
+      "CHG_PCT": -1.02,
+      "EMA50_1D": 8560.29,
+      "EMA200_1D": 8275.36,
+      "SPREAD_1D_PCT": 3.44,
+      "EMA50_1W": 8231.0,
+      "EMA200_1W": 7696.33,
+      "SPREAD_1W_PCT": 6.95,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "VCL",
+      "SECTORS": [],
+      "CLOSE": 1.98,
+      "CHG_PCT": 4.76,
+      "EMA50_1D": 1.43,
+      "EMA200_1D": 1.38,
+      "SPREAD_1D_PCT": 3.36,
+      "EMA50_1W": 1.45,
+      "EMA200_1W": 1.45,
+      "SPREAD_1W_PCT": 0.0,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AXISHCETF",
+      "SECTORS": [],
+      "CLOSE": 164.72,
+      "CHG_PCT": 0.92,
+      "EMA50_1D": 157.39,
+      "EMA200_1D": 152.3,
+      "SPREAD_1D_PCT": 3.34,
+      "EMA50_1W": 152.06,
+      "EMA200_1W": 150.74,
+      "SPREAD_1W_PCT": 0.88,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PVTBANK",
+      "SECTORS": [],
+      "CLOSE": 31.06,
+      "CHG_PCT": -1.11,
+      "EMA50_1D": 28.81,
+      "EMA200_1D": 27.89,
+      "SPREAD_1D_PCT": 3.31,
+      "EMA50_1W": 27.88,
+      "EMA200_1W": 27.54,
+      "SPREAD_1W_PCT": 1.24,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KAJARIACER",
+      "SECTORS": [
+        "NIFTY CONSUMER DURABLES"
+      ],
+      "CLOSE": 1205.3,
+      "CHG_PCT": -1.48,
+      "EMA50_1D": 1190.93,
+      "EMA200_1D": 1152.94,
+      "SPREAD_1D_PCT": 3.3,
+      "EMA50_1W": 1142.97,
+      "EMA200_1W": 1094.64,
+      "SPREAD_1W_PCT": 4.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWWPSUBK",
+      "SECTORS": [],
+      "CLOSE": 95.45,
+      "CHG_PCT": -0.26,
+      "EMA50_1D": 87.8,
+      "EMA200_1D": 85.03,
+      "SPREAD_1D_PCT": 3.25,
+      "EMA50_1W": 85.04,
+      "EMA200_1W": 83.64,
+      "SPREAD_1W_PCT": 1.68,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ZENTEC",
+      "SECTORS": [],
+      "CLOSE": 1793.2,
+      "CHG_PCT": 1.42,
+      "EMA50_1D": 1694.38,
+      "EMA200_1D": 1642.65,
+      "SPREAD_1D_PCT": 3.15,
+      "EMA50_1W": 1624.12,
+      "EMA200_1W": 1491.7,
+      "SPREAD_1W_PCT": 8.88,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOBANK10",
+      "SECTORS": [],
+      "CLOSE": 19.01,
+      "CHG_PCT": -1.25,
+      "EMA50_1D": 17.49,
+      "EMA200_1D": 16.96,
+      "SPREAD_1D_PCT": 3.15,
+      "EMA50_1W": 17.02,
+      "EMA200_1W": 16.82,
+      "SPREAD_1W_PCT": 1.21,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BAJFINANCE",
+      "SECTORS": [
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "CLOSE": 1080.0,
+      "CHG_PCT": -1.63,
+      "EMA50_1D": 1036.11,
+      "EMA200_1D": 1005.36,
+      "SPREAD_1D_PCT": 3.06,
+      "EMA50_1W": 1005.18,
+      "EMA200_1W": 998.37,
+      "SPREAD_1W_PCT": 0.68,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ABB",
+      "SECTORS": [
+        "NIFTY ENERGY"
+      ],
+      "CLOSE": 7060.0,
+      "CHG_PCT": 1.43,
+      "EMA50_1D": 6910.67,
+      "EMA200_1D": 6713.03,
+      "SPREAD_1D_PCT": 2.94,
+      "EMA50_1W": 6612.77,
+      "EMA200_1W": 5720.47,
+      "SPREAD_1W_PCT": 15.6,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JYOTIRES",
+      "SECTORS": [],
+      "CLOSE": 992.25,
+      "CHG_PCT": 1.88,
+      "EMA50_1D": 889.89,
+      "EMA200_1D": 864.9,
+      "SPREAD_1D_PCT": 2.89,
+      "EMA50_1W": 861.72,
+      "EMA200_1W": 852.75,
+      "SPREAD_1W_PCT": 1.05,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JSWSTEEL",
+      "SECTORS": [
+        "NIFTY METAL",
+        "NIFTY COMMODITIES"
+      ],
+      "CLOSE": 1321.2,
+      "CHG_PCT": 1.4,
+      "EMA50_1D": 1290.0,
+      "EMA200_1D": 1254.98,
+      "SPREAD_1D_PCT": 2.79,
+      "EMA50_1W": 1244.34,
+      "EMA200_1W": 1182.06,
+      "SPREAD_1W_PCT": 5.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GLAXO",
+      "SECTORS": [],
+      "CLOSE": 2770.4,
+      "CHG_PCT": -0.34,
+      "EMA50_1D": 2655.79,
+      "EMA200_1D": 2583.68,
+      "SPREAD_1D_PCT": 2.79,
+      "EMA50_1W": 2565.96,
+      "EMA200_1W": 2512.06,
+      "SPREAD_1W_PCT": 2.15,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "STARHEALTH",
+      "SECTORS": [],
+      "CLOSE": 570.45,
+      "CHG_PCT": 1.0,
+      "EMA50_1D": 554.5,
+      "EMA200_1D": 539.55,
+      "SPREAD_1D_PCT": 2.77,
+      "EMA50_1W": 534.28,
+      "EMA200_1W": 504.87,
+      "SPREAD_1W_PCT": 5.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SML100CASE",
+      "SECTORS": [],
+      "CLOSE": 11.08,
+      "CHG_PCT": 0.64,
+      "EMA50_1D": 10.93,
+      "EMA200_1D": 10.64,
+      "SPREAD_1D_PCT": 2.71,
+      "EMA50_1W": 10.56,
+      "EMA200_1W": 10.2,
+      "SPREAD_1W_PCT": 3.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SMALLCAP",
+      "SECTORS": [],
+      "CLOSE": 48.47,
+      "CHG_PCT": 0.71,
+      "EMA50_1D": 47.65,
+      "EMA200_1D": 46.39,
+      "SPREAD_1D_PCT": 2.71,
+      "EMA50_1W": 46.1,
+      "EMA200_1W": 45.08,
+      "SPREAD_1W_PCT": 2.26,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PRIVISCL",
+      "SECTORS": [],
+      "CLOSE": 3666.0,
+      "CHG_PCT": 0.61,
+      "EMA50_1D": 3455.22,
+      "EMA200_1D": 3364.79,
+      "SPREAD_1D_PCT": 2.69,
+      "EMA50_1W": 3337.69,
+      "EMA200_1W": 3198.52,
+      "SPREAD_1W_PCT": 4.35,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JAYBARMARU",
+      "SECTORS": [],
+      "CLOSE": 128.28,
+      "CHG_PCT": 0.56,
+      "EMA50_1D": 124.83,
+      "EMA200_1D": 121.56,
+      "SPREAD_1D_PCT": 2.68,
+      "EMA50_1W": 118.77,
+      "EMA200_1W": 101.27,
+      "SPREAD_1W_PCT": 17.28,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EPL",
+      "SECTORS": [],
+      "CLOSE": 235.59,
+      "CHG_PCT": -0.06,
+      "EMA50_1D": 232.82,
+      "EMA200_1D": 226.95,
+      "SPREAD_1D_PCT": 2.59,
+      "EMA50_1W": 225.01,
+      "EMA200_1W": 209.42,
+      "SPREAD_1W_PCT": 7.44,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "FREDUN",
+      "SECTORS": [],
+      "CLOSE": 1694.8,
+      "CHG_PCT": -2.66,
+      "EMA50_1D": 1509.88,
+      "EMA200_1D": 1472.88,
+      "SPREAD_1D_PCT": 2.51,
+      "EMA50_1W": 1452.17,
+      "EMA200_1W": 1438.85,
+      "SPREAD_1W_PCT": 0.93,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PSUBANKADD",
+      "SECTORS": [],
+      "CLOSE": 95.7,
+      "CHG_PCT": -0.85,
+      "EMA50_1D": 88.53,
+      "EMA200_1D": 86.44,
+      "SPREAD_1D_PCT": 2.42,
+      "EMA50_1W": 86.41,
+      "EMA200_1W": 85.18,
+      "SPREAD_1W_PCT": 1.44,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BANKPSU",
+      "SECTORS": [],
+      "CLOSE": 95.67,
+      "CHG_PCT": -0.58,
+      "EMA50_1D": 88.34,
+      "EMA200_1D": 86.28,
+      "SPREAD_1D_PCT": 2.39,
+      "EMA50_1W": 86.28,
+      "EMA200_1W": 85.16,
+      "SPREAD_1W_PCT": 1.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "WINDMACHIN",
+      "SECTORS": [],
+      "CLOSE": 311.45,
+      "CHG_PCT": 1.04,
+      "EMA50_1D": 298.81,
+      "EMA200_1D": 291.95,
+      "SPREAD_1D_PCT": 2.35,
+      "EMA50_1W": 289.88,
+      "EMA200_1W": 283.43,
+      "SPREAD_1W_PCT": 2.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EBANK10",
+      "SECTORS": [],
+      "CLOSE": 18.76,
+      "CHG_PCT": -1.47,
+      "EMA50_1D": 17.36,
+      "EMA200_1D": 16.97,
+      "SPREAD_1D_PCT": 2.31,
+      "EMA50_1W": 17.02,
+      "EMA200_1W": 16.96,
+      "SPREAD_1W_PCT": 0.36,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PSUBNKBEES",
+      "SECTORS": [],
+      "CLOSE": 105.68,
+      "CHG_PCT": -0.7,
+      "EMA50_1D": 97.75,
+      "EMA200_1D": 95.55,
+      "SPREAD_1D_PCT": 2.3,
+      "EMA50_1W": 95.53,
+      "EMA200_1W": 94.28,
+      "SPREAD_1W_PCT": 1.32,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HDFCPSUBK",
+      "SECTORS": [],
+      "CLOSE": 95.99,
+      "CHG_PCT": -0.41,
+      "EMA50_1D": 88.44,
+      "EMA200_1D": 86.46,
+      "SPREAD_1D_PCT": 2.29,
+      "EMA50_1W": 86.49,
+      "EMA200_1W": 85.28,
+      "SPREAD_1W_PCT": 1.42,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PSUBNKIETF",
+      "SECTORS": [],
+      "CLOSE": 95.96,
+      "CHG_PCT": -0.29,
+      "EMA50_1D": 88.69,
+      "EMA200_1D": 86.74,
+      "SPREAD_1D_PCT": 2.25,
+      "EMA50_1W": 86.7,
+      "EMA200_1W": 85.56,
+      "SPREAD_1W_PCT": 1.33,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SMALLADD",
+      "SECTORS": [],
+      "CLOSE": 17.99,
+      "CHG_PCT": 0.56,
+      "EMA50_1D": 17.78,
+      "EMA200_1D": 17.41,
+      "SPREAD_1D_PCT": 2.15,
+      "EMA50_1W": 17.3,
+      "EMA200_1W": 16.68,
+      "SPREAD_1W_PCT": 3.74,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EICHERMOT",
+      "SECTORS": [
+        "NIFTY AUTO"
+      ],
+      "CLOSE": 8003.5,
+      "CHG_PCT": -2.16,
+      "EMA50_1D": 7593.6,
+      "EMA200_1D": 7434.43,
+      "SPREAD_1D_PCT": 2.14,
+      "EMA50_1W": 7431.77,
+      "EMA200_1W": 7250.18,
+      "SPREAD_1W_PCT": 2.5,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "INDIANB",
+      "SECTORS": [
+        "NIFTY PSU BANK"
+      ],
+      "CLOSE": 929.85,
+      "CHG_PCT": -0.34,
+      "EMA50_1D": 884.74,
+      "EMA200_1D": 866.97,
+      "SPREAD_1D_PCT": 2.05,
+      "EMA50_1W": 866.84,
+      "EMA200_1W": 857.84,
+      "SPREAD_1W_PCT": 1.05,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "IDFCFIRSTB",
+      "SECTORS": [
+        "NIFTY BANK"
+      ],
+      "CLOSE": 86.8,
+      "CHG_PCT": 0.1,
+      "EMA50_1D": 80.86,
+      "EMA200_1D": 79.27,
+      "SPREAD_1D_PCT": 2.01,
+      "EMA50_1W": 79.01,
+      "EMA200_1W": 78.3,
+      "SPREAD_1W_PCT": 0.91,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AERONEU",
+      "SECTORS": [],
+      "CLOSE": 94.51,
+      "CHG_PCT": 1.94,
+      "EMA50_1D": 81.49,
+      "EMA200_1D": 79.92,
+      "SPREAD_1D_PCT": 1.97,
+      "EMA50_1W": 80.35,
+      "EMA200_1W": 77.73,
+      "SPREAD_1W_PCT": 3.38,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CUBEXTUB",
+      "SECTORS": [],
+      "CLOSE": 167.46,
+      "CHG_PCT": 10.0,
+      "EMA50_1D": 90.71,
+      "EMA200_1D": 88.96,
+      "SPREAD_1D_PCT": 1.96,
+      "EMA50_1W": 93.36,
+      "EMA200_1W": 89.91,
+      "SPREAD_1W_PCT": 3.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "POWERINDIA",
+      "SECTORS": [
+        "NIFTY ENERGY"
+      ],
+      "CLOSE": 31120.0,
+      "CHG_PCT": 2.59,
+      "EMA50_1D": 30082.36,
+      "EMA200_1D": 29513.45,
+      "SPREAD_1D_PCT": 1.93,
+      "EMA50_1W": 29051.84,
+      "EMA200_1W": 24556.11,
+      "SPREAD_1W_PCT": 18.31,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "OBEROIRLTY",
+      "SECTORS": [
+        "NIFTY REALTY"
+      ],
+      "CLOSE": 1889.2,
+      "CHG_PCT": -0.84,
+      "EMA50_1D": 1768.81,
+      "EMA200_1D": 1735.37,
+      "SPREAD_1D_PCT": 1.93,
+      "EMA50_1W": 1726.45,
+      "EMA200_1W": 1675.22,
+      "SPREAD_1W_PCT": 3.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CHOLAFIN",
+      "SECTORS": [
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "CLOSE": 1802.0,
+      "CHG_PCT": -2.22,
+      "EMA50_1D": 1737.45,
+      "EMA200_1D": 1705.68,
+      "SPREAD_1D_PCT": 1.86,
+      "EMA50_1W": 1698.41,
+      "EMA200_1W": 1670.67,
+      "SPREAD_1W_PCT": 1.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "J&KBANK",
+      "SECTORS": [],
+      "CLOSE": 166.39,
+      "CHG_PCT": 2.19,
+      "EMA50_1D": 140.36,
+      "EMA200_1D": 137.82,
+      "SPREAD_1D_PCT": 1.84,
+      "EMA50_1W": 135.73,
+      "EMA200_1W": 117.28,
+      "SPREAD_1W_PCT": 15.73,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GRASIM",
+      "SECTORS": [
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY COMMODITIES"
+      ],
+      "CLOSE": 3124.2,
+      "CHG_PCT": -1.72,
+      "EMA50_1D": 3082.1,
+      "EMA200_1D": 3026.33,
+      "SPREAD_1D_PCT": 1.84,
+      "EMA50_1W": 3003.06,
+      "EMA200_1W": 2837.89,
+      "SPREAD_1W_PCT": 5.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BANK10BETF",
+      "SECTORS": [],
+      "CLOSE": 23.35,
+      "CHG_PCT": -3.19,
+      "EMA50_1D": 21.5,
+      "EMA200_1D": 21.12,
+      "SPREAD_1D_PCT": 1.82,
+      "EMA50_1W": 21.07,
+      "EMA200_1W": 20.99,
+      "SPREAD_1W_PCT": 0.39,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "IVZBANKNF",
+      "SECTORS": [],
+      "CLOSE": 62.83,
+      "CHG_PCT": -1.16,
+      "EMA50_1D": 58.43,
+      "EMA200_1D": 57.43,
+      "SPREAD_1D_PCT": 1.73,
+      "EMA50_1W": 57.55,
+      "EMA200_1W": 57.46,
+      "SPREAD_1W_PCT": 0.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LTFOODS",
+      "SECTORS": [],
+      "CLOSE": 421.15,
+      "CHG_PCT": -0.58,
+      "EMA50_1D": 415.52,
+      "EMA200_1D": 408.77,
+      "SPREAD_1D_PCT": 1.65,
+      "EMA50_1W": 407.66,
+      "EMA200_1W": 407.02,
+      "SPREAD_1W_PCT": 0.16,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOSMALL250",
+      "SECTORS": [],
+      "CLOSE": 17.94,
+      "CHG_PCT": 0.79,
+      "EMA50_1D": 17.73,
+      "EMA200_1D": 17.45,
+      "SPREAD_1D_PCT": 1.57,
+      "EMA50_1W": 17.35,
+      "EMA200_1W": 16.94,
+      "SPREAD_1W_PCT": 2.38,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BNKETFAXIS",
+      "SECTORS": [],
+      "CLOSE": 651.48,
+      "CHG_PCT": -0.63,
+      "EMA50_1D": 603.92,
+      "EMA200_1D": 594.87,
+      "SPREAD_1D_PCT": 1.52,
+      "EMA50_1W": 597.03,
+      "EMA200_1W": 596.97,
+      "SPREAD_1W_PCT": 0.01,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HAWKINCOOK",
+      "SECTORS": [],
+      "CLOSE": 8299.0,
+      "CHG_PCT": -0.17,
+      "EMA50_1D": 8085.94,
+      "EMA200_1D": 7972.04,
+      "SPREAD_1D_PCT": 1.43,
+      "EMA50_1W": 7928.42,
+      "EMA200_1W": 7637.46,
+      "SPREAD_1W_PCT": 3.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ELIQUID",
+      "SECTORS": [],
+      "CLOSE": 1059.66,
+      "CHG_PCT": 0.05,
+      "EMA50_1D": 1053.66,
+      "EMA200_1D": 1039.61,
+      "SPREAD_1D_PCT": 1.35,
+      "EMA50_1W": 1037.77,
+      "EMA200_1W": 1019.5,
+      "SPREAD_1W_PCT": 1.79,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AXISBANK",
+      "SECTORS": [
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "CLOSE": 1380.1,
+      "CHG_PCT": -1.98,
+      "EMA50_1D": 1297.42,
+      "EMA200_1D": 1280.08,
+      "SPREAD_1D_PCT": 1.35,
+      "EMA50_1W": 1286.44,
+      "EMA200_1W": 1280.38,
+      "SPREAD_1W_PCT": 0.47,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "KIMS",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX"
+      ],
+      "CLOSE": 785.5,
+      "CHG_PCT": 0.45,
+      "EMA50_1D": 745.17,
+      "EMA200_1D": 735.31,
+      "SPREAD_1D_PCT": 1.34,
+      "EMA50_1W": 732.0,
+      "EMA200_1W": 692.79,
+      "SPREAD_1W_PCT": 5.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SBIN",
+      "SECTORS": [
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY PSU BANK"
+      ],
+      "CLOSE": 1123.9,
+      "CHG_PCT": -1.12,
+      "EMA50_1D": 1038.25,
+      "EMA200_1D": 1024.59,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1024.93,
+      "EMA200_1W": 998.0,
+      "SPREAD_1W_PCT": 2.7,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUID1",
+      "SECTORS": [],
+      "CLOSE": 1134.35,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1128.33,
+      "EMA200_1D": 1113.54,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1111.54,
+      "EMA200_1W": 1091.54,
+      "SPREAD_1W_PCT": 1.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUIDPLUS",
+      "SECTORS": [],
+      "CLOSE": 1115.11,
+      "CHG_PCT": 0.05,
+      "EMA50_1D": 1109.04,
+      "EMA200_1D": 1094.45,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1092.5,
+      "EMA200_1W": 1072.9,
+      "SPREAD_1W_PCT": 1.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "AONELIQUID",
+      "SECTORS": [],
+      "CLOSE": 1088.25,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1082.43,
+      "EMA200_1D": 1068.26,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1066.36,
+      "EMA200_1W": 1047.29,
+      "SPREAD_1W_PCT": 1.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CASHIETF",
+      "SECTORS": [],
+      "CLOSE": 1091.14,
+      "CHG_PCT": 0.05,
+      "EMA50_1D": 1085.2,
+      "EMA200_1D": 1070.95,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1069.05,
+      "EMA200_1W": 1049.91,
+      "SPREAD_1W_PCT": 1.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SBILIQETF",
+      "SECTORS": [],
+      "CLOSE": 1067.18,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1061.45,
+      "EMA200_1D": 1047.55,
+      "SPREAD_1D_PCT": 1.33,
+      "EMA50_1W": 1045.69,
+      "EMA200_1W": 1027.02,
+      "SPREAD_1W_PCT": 1.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUIDCASE",
+      "SECTORS": [],
+      "CLOSE": 117.16,
+      "CHG_PCT": 0.05,
+      "EMA50_1D": 116.52,
+      "EMA200_1D": 115.01,
+      "SPREAD_1D_PCT": 1.32,
+      "EMA50_1W": 114.8,
+      "EMA200_1W": 112.76,
+      "SPREAD_1W_PCT": 1.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HDFCLIQUID",
+      "SECTORS": [],
+      "CLOSE": 1089.5,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1083.58,
+      "EMA200_1D": 1069.47,
+      "SPREAD_1D_PCT": 1.32,
+      "EMA50_1W": 1067.6,
+      "EMA200_1W": 1048.85,
+      "SPREAD_1W_PCT": 1.79,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUIDADD",
+      "SECTORS": [],
+      "CLOSE": 1156.85,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1150.66,
+      "EMA200_1D": 1135.75,
+      "SPREAD_1D_PCT": 1.31,
+      "EMA50_1W": 1133.75,
+      "EMA200_1W": 1113.71,
+      "SPREAD_1W_PCT": 1.8,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUIDBETF",
+      "SECTORS": [],
+      "CLOSE": 1110.1,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1104.33,
+      "EMA200_1D": 1090.29,
+      "SPREAD_1D_PCT": 1.29,
+      "EMA50_1W": 1088.4,
+      "EMA200_1W": 1069.51,
+      "SPREAD_1W_PCT": 1.77,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQGRWBEES",
+      "SECTORS": [],
+      "CLOSE": 1066.6,
+      "CHG_PCT": 0.05,
+      "EMA50_1D": 1060.91,
+      "EMA200_1D": 1047.65,
+      "SPREAD_1D_PCT": 1.27,
+      "EMA50_1W": 1045.89,
+      "EMA200_1W": 1028.14,
+      "SPREAD_1W_PCT": 1.73,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "PIDILITIND",
+      "SECTORS": [
+        "NIFTY COMMODITIES"
+      ],
+      "CLOSE": 1594.8,
+      "CHG_PCT": -0.63,
+      "EMA50_1D": 1545.18,
+      "EMA200_1D": 1526.02,
+      "SPREAD_1D_PCT": 1.26,
+      "EMA50_1W": 1520.87,
+      "EMA200_1W": 1486.51,
+      "SPREAD_1W_PCT": 2.31,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LIQUIDSHRI",
+      "SECTORS": [],
+      "CLOSE": 1132.87,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1127.04,
+      "EMA200_1D": 1113.02,
+      "SPREAD_1D_PCT": 1.26,
+      "EMA50_1W": 1111.14,
+      "EMA200_1W": 1092.24,
+      "SPREAD_1W_PCT": 1.73,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWWLIQID",
+      "SECTORS": [],
+      "CLOSE": 111.87,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 111.3,
+      "EMA200_1D": 109.92,
+      "SPREAD_1D_PCT": 1.26,
+      "EMA50_1W": 109.73,
+      "EMA200_1W": 107.88,
+      "SPREAD_1W_PCT": 1.72,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "TVSSCS",
+      "SECTORS": [],
+      "CLOSE": 126.42,
+      "CHG_PCT": 0.15,
+      "EMA50_1D": 124.6,
+      "EMA200_1D": 123.09,
+      "SPREAD_1D_PCT": 1.23,
+      "EMA50_1W": 121.84,
+      "EMA200_1W": 116.74,
+      "SPREAD_1W_PCT": 4.37,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MIDSELIETF",
+      "SECTORS": [],
+      "CLOSE": 19.56,
+      "CHG_PCT": 0.72,
+      "EMA50_1D": 19.02,
+      "EMA200_1D": 18.79,
+      "SPREAD_1D_PCT": 1.23,
+      "EMA50_1W": 18.71,
+      "EMA200_1W": 18.43,
+      "SPREAD_1W_PCT": 1.55,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HEALTHAXIS",
+      "SECTORS": [],
+      "CLOSE": 179.63,
+      "CHG_PCT": -0.76,
+      "EMA50_1D": 170.06,
+      "EMA200_1D": 167.99,
+      "SPREAD_1D_PCT": 1.23,
+      "EMA50_1W": 168.01,
+      "EMA200_1W": 167.56,
+      "SPREAD_1W_PCT": 0.27,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MIDSMALL",
+      "SECTORS": [],
+      "CLOSE": 52.05,
+      "CHG_PCT": 0.39,
+      "EMA50_1D": 50.77,
+      "EMA200_1D": 50.16,
+      "SPREAD_1D_PCT": 1.21,
+      "EMA50_1W": 49.97,
+      "EMA200_1W": 49.31,
+      "SPREAD_1W_PCT": 1.33,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT50ADD",
+      "SECTORS": [],
+      "CLOSE": 73.29,
+      "CHG_PCT": -0.3,
+      "EMA50_1D": 71.71,
+      "EMA200_1D": 70.99,
+      "SPREAD_1D_PCT": 1.01,
+      "EMA50_1W": 70.85,
+      "EMA200_1W": 69.37,
+      "SPREAD_1W_PCT": 2.14,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT50ETF",
+      "SECTORS": [],
+      "CLOSE": 73.49,
+      "CHG_PCT": -0.05,
+      "EMA50_1D": 71.84,
+      "EMA200_1D": 71.19,
+      "SPREAD_1D_PCT": 0.91,
+      "EMA50_1W": 71.04,
+      "EMA200_1W": 69.75,
+      "SPREAD_1W_PCT": 1.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT50BETA",
+      "SECTORS": [],
+      "CLOSE": 78.7,
+      "CHG_PCT": 0.24,
+      "EMA50_1D": 76.84,
+      "EMA200_1D": 76.15,
+      "SPREAD_1D_PCT": 0.9,
+      "EMA50_1W": 75.97,
+      "EMA200_1W": 74.6,
+      "SPREAD_1W_PCT": 1.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT50",
+      "SECTORS": [],
+      "CLOSE": 750.58,
+      "CHG_PCT": -0.32,
+      "EMA50_1D": 734.95,
+      "EMA200_1D": 728.69,
+      "SPREAD_1D_PCT": 0.86,
+      "EMA50_1W": 725.86,
+      "EMA200_1W": 712.31,
+      "SPREAD_1W_PCT": 1.9,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWWNXT50",
+      "SECTORS": [],
+      "CLOSE": 73.21,
+      "CHG_PCT": -0.44,
+      "EMA50_1D": 71.58,
+      "EMA200_1D": 70.99,
+      "SPREAD_1D_PCT": 0.83,
+      "EMA50_1W": 70.77,
+      "EMA200_1W": 69.49,
+      "SPREAD_1W_PCT": 1.83,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MONEXT50",
+      "SECTORS": [],
+      "CLOSE": 72.73,
+      "CHG_PCT": 0.26,
+      "EMA50_1D": 71.17,
+      "EMA200_1D": 70.59,
+      "SPREAD_1D_PCT": 0.82,
+      "EMA50_1W": 70.32,
+      "EMA200_1W": 69.06,
+      "SPREAD_1W_PCT": 1.82,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "JUNIORBEES",
+      "SECTORS": [],
+      "CLOSE": 786.6,
+      "CHG_PCT": -0.16,
+      "EMA50_1D": 769.82,
+      "EMA200_1D": 763.6,
+      "SPREAD_1D_PCT": 0.81,
+      "EMA50_1W": 760.56,
+      "EMA200_1W": 746.5,
+      "SPREAD_1W_PCT": 1.88,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT50IETF",
+      "SECTORS": [],
+      "CLOSE": 76.63,
+      "CHG_PCT": -0.23,
+      "EMA50_1D": 75.13,
+      "EMA200_1D": 74.54,
+      "SPREAD_1D_PCT": 0.8,
+      "EMA50_1W": 74.25,
+      "EMA200_1W": 72.91,
+      "SPREAD_1W_PCT": 1.84,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "HDFCNEXT50",
+      "SECTORS": [],
+      "CLOSE": 74.54,
+      "CHG_PCT": -0.11,
+      "EMA50_1D": 72.7,
+      "EMA200_1D": 72.15,
+      "SPREAD_1D_PCT": 0.77,
+      "EMA50_1W": 71.86,
+      "EMA200_1W": 70.6,
+      "SPREAD_1W_PCT": 1.79,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GSEC5IETF",
+      "SECTORS": [],
+      "CLOSE": 66.24,
+      "CHG_PCT": 0.5,
+      "EMA50_1D": 65.89,
+      "EMA200_1D": 65.42,
+      "SPREAD_1D_PCT": 0.72,
+      "EMA50_1W": 65.31,
+      "EMA200_1W": 64.3,
+      "SPREAD_1W_PCT": 1.58,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EBBETF0431",
+      "SECTORS": [],
+      "CLOSE": 1432.61,
+      "CHG_PCT": -0.6,
+      "EMA50_1D": 1430.63,
+      "EMA200_1D": 1420.89,
+      "SPREAD_1D_PCT": 0.69,
+      "EMA50_1W": 1419.28,
+      "EMA200_1W": 1404.84,
+      "SPREAD_1W_PCT": 1.03,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "XPROINDIA",
+      "SECTORS": [],
+      "CLOSE": 1239.3,
+      "CHG_PCT": 4.6,
+      "EMA50_1D": 1144.37,
+      "EMA200_1D": 1136.59,
+      "SPREAD_1D_PCT": 0.68,
+      "EMA50_1W": 1134.2,
+      "EMA200_1W": 1062.36,
+      "SPREAD_1W_PCT": 6.76,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SUNPHARMA",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "CLOSE": 1899.9,
+      "CHG_PCT": -0.82,
+      "EMA50_1D": 1843.92,
+      "EMA200_1D": 1831.88,
+      "SPREAD_1D_PCT": 0.66,
+      "EMA50_1W": 1824.53,
+      "EMA200_1W": 1792.72,
+      "SPREAD_1W_PCT": 1.77,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MSCI360",
+      "SECTORS": [],
+      "CLOSE": 10.5,
+      "CHG_PCT": -0.85,
+      "EMA50_1D": 10.05,
+      "EMA200_1D": 9.99,
+      "SPREAD_1D_PCT": 0.66,
+      "EMA50_1W": 9.98,
+      "EMA200_1W": 9.93,
+      "SPREAD_1W_PCT": 0.5,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ASTERDM",
+      "SECTORS": [],
+      "CLOSE": 756.85,
+      "CHG_PCT": -1.49,
+      "EMA50_1D": 729.53,
+      "EMA200_1D": 725.02,
+      "SPREAD_1D_PCT": 0.62,
+      "EMA50_1W": 719.87,
+      "EMA200_1W": 676.05,
+      "SPREAD_1W_PCT": 6.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NIFTY100EW",
+      "SECTORS": [],
+      "CLOSE": 35.61,
+      "CHG_PCT": -0.45,
+      "EMA50_1D": 34.47,
+      "EMA200_1D": 34.28,
+      "SPREAD_1D_PCT": 0.56,
+      "EMA50_1W": 34.24,
+      "EMA200_1W": 34.08,
+      "SPREAD_1W_PCT": 0.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "BBETF0432",
+      "SECTORS": [],
+      "CLOSE": 1343.04,
+      "CHG_PCT": 0.04,
+      "EMA50_1D": 1337.77,
+      "EMA200_1D": 1331.32,
+      "SPREAD_1D_PCT": 0.48,
+      "EMA50_1W": 1329.68,
+      "EMA200_1W": 1316.55,
+      "SPREAD_1W_PCT": 1.0,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ABGSEC",
+      "SECTORS": [],
+      "CLOSE": 113.7,
+      "CHG_PCT": -0.13,
+      "EMA50_1D": 113.41,
+      "EMA200_1D": 112.9,
+      "SPREAD_1D_PCT": 0.45,
+      "EMA50_1W": 112.93,
+      "EMA200_1W": 111.91,
+      "SPREAD_1W_PCT": 0.91,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "ALPHAETF",
+      "SECTORS": [],
+      "CLOSE": 26.2,
+      "CHG_PCT": -0.3,
+      "EMA50_1D": 25.8,
+      "EMA200_1D": 25.69,
+      "SPREAD_1D_PCT": 0.44,
+      "EMA50_1W": 25.62,
+      "EMA200_1W": 25.53,
+      "SPREAD_1W_PCT": 0.36,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GSEC10ABSL",
+      "SECTORS": [],
+      "CLOSE": 112.35,
+      "CHG_PCT": -0.09,
+      "EMA50_1D": 111.65,
+      "EMA200_1D": 111.21,
+      "SPREAD_1D_PCT": 0.39,
+      "EMA50_1W": 111.28,
+      "EMA200_1W": 110.75,
+      "SPREAD_1W_PCT": 0.48,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "NEXT30ADD",
+      "SECTORS": [],
+      "CLOSE": 42.87,
+      "CHG_PCT": -0.79,
+      "EMA50_1D": 41.7,
+      "EMA200_1D": 41.55,
+      "SPREAD_1D_PCT": 0.37,
+      "EMA50_1W": 41.49,
+      "EMA200_1W": 40.64,
+      "SPREAD_1W_PCT": 2.07,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SNXT30BEES",
+      "SECTORS": [],
+      "CLOSE": 42.72,
+      "CHG_PCT": -1.23,
+      "EMA50_1D": 41.59,
+      "EMA200_1D": 41.44,
+      "SPREAD_1D_PCT": 0.37,
+      "EMA50_1W": 41.36,
+      "EMA200_1W": 40.61,
+      "SPREAD_1W_PCT": 1.85,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "CAPITALSFB",
+      "SECTORS": [],
+      "CLOSE": 282.35,
+      "CHG_PCT": -1.83,
+      "EMA50_1D": 277.55,
+      "EMA200_1D": 276.58,
+      "SPREAD_1D_PCT": 0.35,
+      "EMA50_1W": 275.99,
+      "EMA200_1W": 275.68,
+      "SPREAD_1W_PCT": 0.12,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MANIPALHOS",
+      "SECTORS": [],
+      "CLOSE": 703.75,
+      "CHG_PCT": -0.74,
+      "EMA50_1D": 683.69,
+      "EMA200_1D": 681.45,
+      "SPREAD_1D_PCT": 0.33,
+      "EMA50_1W": 685.21,
+      "EMA200_1W": 680.63,
+      "SPREAD_1W_PCT": 0.67,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EVINDIA",
+      "SECTORS": [],
+      "CLOSE": 32.11,
+      "CHG_PCT": -0.65,
+      "EMA50_1D": 31.31,
+      "EMA200_1D": 31.21,
+      "SPREAD_1D_PCT": 0.33,
+      "EMA50_1W": 31.15,
+      "EMA200_1W": 31.14,
+      "SPREAD_1W_PCT": 0.06,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GROWWEV",
+      "SECTORS": [],
+      "CLOSE": 31.97,
+      "CHG_PCT": -0.56,
+      "EMA50_1D": 31.21,
+      "EMA200_1D": 31.1,
+      "SPREAD_1D_PCT": 0.32,
+      "EMA50_1W": 31.07,
+      "EMA200_1W": 31.06,
+      "SPREAD_1W_PCT": 0.04,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "SBIMIDMOM",
+      "SECTORS": [],
+      "CLOSE": 62.83,
+      "CHG_PCT": 0.29,
+      "EMA50_1D": 61.85,
+      "EMA200_1D": 61.67,
+      "SPREAD_1D_PCT": 0.29,
+      "EMA50_1W": 61.55,
+      "EMA200_1W": 60.54,
+      "SPREAD_1W_PCT": 1.66,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "LTGILTCASE",
+      "SECTORS": [],
+      "CLOSE": 30.35,
+      "CHG_PCT": -0.07,
+      "EMA50_1D": 30.17,
+      "EMA200_1D": 30.09,
+      "SPREAD_1D_PCT": 0.27,
+      "EMA50_1W": 30.07,
+      "EMA200_1W": 29.83,
+      "SPREAD_1W_PCT": 0.81,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "GSEC10YEAR",
+      "SECTORS": [],
+      "CLOSE": 30.49,
+      "CHG_PCT": 0.79,
+      "EMA50_1D": 30.11,
+      "EMA200_1D": 30.04,
+      "SPREAD_1D_PCT": 0.26,
+      "EMA50_1W": 30.04,
+      "EMA200_1W": 29.77,
+      "SPREAD_1W_PCT": 0.91,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "EVIETF",
+      "SECTORS": [],
+      "CLOSE": 31.94,
+      "CHG_PCT": -0.99,
+      "EMA50_1D": 31.29,
+      "EMA200_1D": 31.21,
+      "SPREAD_1D_PCT": 0.24,
+      "EMA50_1W": 31.17,
+      "EMA200_1W": 31.17,
+      "SPREAD_1W_PCT": 0.02,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    },
+    {
+      "SYMBOL": "MOMGF",
+      "SECTORS": [],
+      "CLOSE": 160.0,
+      "CHG_PCT": 0.63,
+      "EMA50_1D": 156.88,
+      "EMA200_1D": 156.58,
+      "SPREAD_1D_PCT": 0.19,
+      "EMA50_1W": 156.25,
+      "EMA200_1W": 153.19,
+      "SPREAD_1W_PCT": 1.99,
+      "BADGES": [
+        "1D+1W GC"
+      ]
+    }
+  ]
+}
