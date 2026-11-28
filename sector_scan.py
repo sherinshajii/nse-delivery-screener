@@ -217,33 +217,50 @@ def enrich_sector_with_policy_and_cycle(row):
     return row
 
 
+def _normalize_index_df(df, dt):
+    df.columns = [c.strip() for c in df.columns]
+    cols_upper = {c.upper(): c for c in df.columns}
+    c_name = cols_upper.get("INDEX NAME") or cols_upper.get("INDEX") or cols_upper.get("SYMBOL")
+    c_close = cols_upper.get("CLOSING INDEX VALUE") or cols_upper.get("CLOSE") or cols_upper.get("CLOSE_PRICE")
+    if not c_name or not c_close:
+        return None
+    out = pd.DataFrame({
+        "Index Name": df[c_name].astype(str).str.strip().str.upper(),
+        "DATE": dt.strftime("%Y-%m-%d"),
+        "Closing Index Value": pd.to_numeric(df[c_close].astype(str).str.replace(",", "").str.strip(), errors="coerce"),
+    }).dropna(subset=["Index Name", "Closing Index Value"])
+    out = out[out["Closing Index Value"] > 0]
+    return out if not out.empty else None
+
+
 def fetch_nse_index_bhavcopy(dt):
     date_str = dt.strftime("%d%m%Y")
     cache_path = os.path.join(CACHE_DIR, f"ind_{date_str}.csv")
     if os.path.exists(cache_path):
-        df = pd.read_csv(cache_path)
-        df["Index Name"] = df["Index Name"].astype(str).str.strip().str.upper()
-        return df
+        try:
+            df = pd.read_csv(cache_path)
+            norm = _normalize_index_df(df, dt)
+            if norm is not None:
+                return norm
+        except Exception:
+            pass
 
     url = f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{date_str}.csv"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36",
         "Accept": "text/csv,text/plain,*/*",
-        "Referer": "https://www.nseindia.com/"
+        "Referer": "https://www.nseindia.com/",
     }
     for _ in range(2):
         try:
             time.sleep(0.12)
             r = requests.get(url, headers=headers, timeout=15)
-            if r.status_code == 200 and "Index Name" in r.text[:300]:
+            if r.status_code == 200 and "Index Name" in r.text[:400]:
                 df = pd.read_csv(io.StringIO(r.text))
-                df.columns = df.columns.str.strip()
-                df["Index Name"] = df["Index Name"].astype(str).str.strip().str.upper()
-                df["DATE"] = dt.strftime("%Y-%m-%d")
-                df["Closing Index Value"] = pd.to_numeric(df["Closing Index Value"], errors="coerce")
-                clean = df[["Index Name", "DATE", "Closing Index Value"]].dropna()
-                clean.to_csv(cache_path, index=False)
-                return clean
+                clean = _normalize_index_df(df, dt)
+                if clean is not None:
+                    clean.to_csv(cache_path, index=False)
+                    return clean
             elif r.status_code == 404:
                 break
         except Exception:
@@ -331,7 +348,7 @@ def compute_nse_roro(pivot_df, lookback=21):
             "factor": label,
             "chg_21d_pct": round(float(roc.iloc[-1] * 100), 2),
             "z_score": round(directed_z, 2),
-            "vote": "Risk-On" if directed_z > 0.15 else ("Risk-Off" if directed_z < -0.15 else "Neutral")
+            "vote": "Risk-On" if directed_z > 0.15 else ("Risk-Off" if directed_z < -0.15 else "Neutral"),
         })
 
     roro_df = pd.DataFrame(factors, columns=["factor", "chg_21d_pct", "z_score", "vote"])
@@ -553,9 +570,9 @@ def run_sector_analysis():
             "composite_score": roro_score,
             "regime": regime_label,
             "favored_style": favored_style,
-            "factors": roro_df.to_dict(orient="records")
+            "factors": roro_df.to_dict(orient="records"),
         },
-        "rrg_finding": rrg_df.drop(columns=["tail_r", "tail_m"]).to_dict(orient="records")
+        "rrg_finding": rrg_df.drop(columns=["tail_r", "tail_m"]).to_dict(orient="records"),
     }
     with open(os.path.join(OUTPUT_DIR, "sector_results.json"), "w") as f:
         json.dump(payload, f, indent=2)
