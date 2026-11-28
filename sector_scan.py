@@ -19,7 +19,6 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 BENCHMARK = "NIFTY 50"
 
-# Official NSE Sectoral Indices (keys in UPPERCASE to match NSE CSV exactly) & Constituent Slugs
 OFFICIAL_SECTOR_SLUGS = {
     "NIFTY AUTO": "niftyautolist",
     "NIFTY BANK": "niftybanklist",
@@ -95,7 +94,7 @@ def fetch_nse_index_bhavcopy(dt):
         "Accept": "text/csv,text/plain,*/*",
         "Referer": "https://www.nseindia.com/"
     }
-    for attempt in range(2):
+    for _ in range(2):
         try:
             time.sleep(0.12)
             r = requests.get(url, headers=headers, timeout=15)
@@ -149,7 +148,7 @@ def build_symbol_to_sectors_map():
             json.dump(sym_map, f)
     return sym_map
 
-def cleanup_old_cache(keep_days=210):
+def cleanup_old_cache(keep_days=280):
     cutoff = datetime.now() - timedelta(days=keep_days)
     for fname in os.listdir(CACHE_DIR):
         if fname.startswith("ind_") and fname.endswith(".csv"):
@@ -218,12 +217,14 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5):
     pivot_df.index = pd.to_datetime(pivot_df.index)
     weekly = pivot_df.resample("W-FRI").last().dropna(how="all")
 
-    # Find Nifty 50 benchmark robustly
     bench_col = BENCHMARK if BENCHMARK in weekly.columns else next((c for c in weekly.columns if c == "NIFTY 50"), None)
     if not bench_col:
         raise RuntimeError(f"Benchmark NIFTY 50 missing. Sample columns: {list(weekly.columns[:15])}")
 
-    window = 10 if len(weekly) >= 26 else max(4, len(weekly) // 3)
+    # 4 passes of WMA requires (4 * window - 3 + tail_weeks) weekly rows
+    # For 27 weekly rows, window=5 requires 22 rows -> leaves 6 valid weekly points
+    window = max(4, min(10, (len(weekly) - tail_weeks + 3) // 4))
+    min_needed = 4 * window - 3 + tail_weeks
     bench = weekly[bench_col].dropna()
     sector_keys = set(OFFICIAL_SECTOR_SLUGS.keys())
     rows = []
@@ -232,7 +233,7 @@ def compute_all_nse_rrg(pivot_df, tail_weeks=5):
         if idx_name in [bench_col, "INDIA VIX"]:
             continue
         df = pd.DataFrame({"sec": weekly[idx_name], "bench": bench}).dropna()
-        if len(df) < (window * 2 + tail_weeks):
+        if len(df) < min_needed:
             continue
 
         rs = 100 * (df["sec"] / df["bench"])
@@ -351,7 +352,7 @@ def generate_dual_chart(roro_df, roro_score, regime_label, rrg_df, latest_date):
 
 def run_sector_analysis():
     today = datetime.now()
-    dates = [today - timedelta(days=i) for i in range(190) if (today - timedelta(days=i)).weekday() < 5]
+    dates = [today - timedelta(days=i) for i in range(260) if (today - timedelta(days=i)).weekday() < 5]
 
     with ThreadPoolExecutor(max_workers=3) as executor:
         results = list(executor.map(fetch_nse_index_bhavcopy, dates))
