@@ -1,0 +1,361 @@
+{
+  "updated_at_utc": "2026-11-28 20:04 UTC",
+  "india_macro": {
+    "rbi_stance": "Calibrated tightening / MPC rate & inflation watch",
+    "cpi_note": "Tracking CPI / WPI / RBI WSS rates & liquidity dynamically",
+    "gdp_note": "Domestic growth & credit cycle tracked via RBI / macro feeds",
+    "rate_pressure": "HIGH"
+  },
+  "global_macro": {
+    "fed_stance": "Tracking US Fed Funds, Treasury curve (DGS10/DGS2), DXY & Brent via FRED & yfinance",
+    "rate_pressure": "ELEVATED",
+    "tariff_note": "US tariff & trade friction impacting export-heavy manufacturing/IT"
+  },
+  "budget_and_pli": {
+    "budget_capex": "Union Budget FY27 \u20b912.2L Cr public capex; defence, rail, freight & BESS/electronics push",
+    "pli_status": "PLI-Auto, electronics, pharma & specialty steel active; export/tariff watch ongoing"
+  },
+  "live_market_macro": {
+    "us_10y": {
+      "ticker": "^TNX",
+      "last": 4.94,
+      "chg_1d_pct": 1.82,
+      "chg_1m_pct": -1.06
+    },
+    "dxy": {
+      "ticker": "DX-Y.NYB",
+      "last": 104.01,
+      "chg_1d_pct": 0.33,
+      "chg_1m_pct": 1.93
+    },
+    "usdinr": {
+      "ticker": "USDINR=X",
+      "last": 92.99,
+      "chg_1d_pct": 0.58,
+      "chg_1m_pct": -2.02
+    },
+    "brent": {
+      "ticker": "BZ=F",
+      "last": 95.44,
+      "chg_1d_pct": 0.88,
+      "chg_1m_pct": -16.92
+    }
+  },
+  "fred_macro": {
+    "us_10y_fred": {
+      "series_id": "DGS10",
+      "date": "2026-11-25",
+      "last": 4.85,
+      "chg_approx_1m_pct": -3.96,
+      "source": "FRED API"
+    },
+    "us_2y_fred": {
+      "series_id": "DGS2",
+      "date": "2026-11-25",
+      "last": 4.61,
+      "chg_approx_1m_pct": -1.28,
+      "source": "FRED API"
+    },
+    "fed_funds": {
+      "series_id": "FEDFUNDS",
+      "date": "2026-10-01",
+      "last": 3.88,
+      "chg_approx_1m_pct": -10.39,
+      "source": "FRED API"
+    },
+    "us_cpi": {
+      "series_id": "CPIAUCSL",
+      "date": "2026-10-01",
+      "last": 337.48,
+      "chg_approx_1m_pct": 5.57,
+      "source": "FRED API"
+    },
+    "us_m2": {
+      "series_id": "M2SL",
+      "date": "2026-10-01",
+      "last": 23532.8,
+      "chg_approx_1m_pct": 8.66,
+      "source": "FRED API"
+    }
+  },
+  "rbi_data": {
+    "source": "RBI Weekly Statistical Supplement (WSS)",
+    "wss_index_url": "https://m.rbi.org.in/scripts/BS_viewWss.aspx",
+    "latest_wss_url": null,
+    "rates_extracted": {},
+    "headlines": [
+      {
+        "title": "MONETARY POLICY - Reserve Bank of India",
+        "published": "Fri, 28 Apr 2017 00:37:01 GMT"
+      },
+      {
+        "title": "RBI Bulletin - Reserve Bank of India",
+        "published": "Fri, 23 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Press Releases - Reserve Bank of India",
+        "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Reserve Bank of India - Reserve Bank of India",
+        "published": "Wed, 25 Sep 2024 21:08:38 GMT"
+      },
+      {
+        "title": "Press Releases - Reserve Bank of India",
+        "published": "Fri, 05 Dec 2025 08:00:00 GMT"
+      }
+    ]
+  },
+  "sector_rules": {
+    "NIFTY AUTO": {
+      "policy_tag": "PLI-Auto & EV/BESS + RBI Rate Watch",
+      "bias": "TAILWIND",
+      "horizon": "Medium-Term Policy Support / Rate-Watch",
+      "reason": "Active PLI disbursements & BESS/EV push support domestic leaders; watch rate-sensitive auto credit."
+    },
+    "NIFTY INDIA DEFENCE": {
+      "policy_tag": "Budget \u20b912.2L Cr Capex & Indigenization",
+      "bias": "TAILWIND",
+      "horizon": "Multi-Year Capex Cycle",
+      "reason": "Sovereign defence & infrastructure capex insulates order books from private rate hikes."
+    },
+    "NIFTY INFRA": {
+      "policy_tag": "Budget \u20b912.2L Cr Public Capex",
+      "bias": "TAILWIND",
+      "horizon": "Multi-Year Capex Cycle",
+      "reason": "Public roads, rail, freight corridors & grid capex underpin execution."
+    },
+    "NIFTY CPSE": {
+      "policy_tag": "Public Capex & PSU Order Book",
+      "bias": "TAILWIND",
+      "horizon": "Medium-to-Long Term",
+      "reason": "Government capex & power/energy investment support PSU earnings visibility."
+    },
+    "NIFTY PHARMA": {
+      "policy_tag": "PLI-Pharma & Rate-Insulated Defensive",
+      "bias": "DEFENSIVE",
+      "horizon": "Defensive / All-Weather",
+      "reason": "Low sensitivity to RBI/Fed rate hikes; supported by API/CDMO/bulk drug PLI."
+    },
+    "NIFTY FMCG": {
+      "policy_tag": "Defensive Consumption vs Input Inflation",
+      "bias": "DEFENSIVE",
+      "horizon": "Defensive / Margin-Watch",
+      "reason": "Defensive demand profile, though food/crude inflation affects gross margins."
+    },
+    "NIFTY PSU BANK": {
+      "policy_tag": "Domestic Credit & Capex Lending",
+      "bias": "TAILWIND",
+      "horizon": "Cycle-Dependent",
+      "reason": "Benefits from strong domestic credit demand and floating-rate loan yields."
+    },
+    "NIFTY REALTY": {
+      "policy_tag": "RBI Repo Hike / EMI Sensitivity",
+      "bias": "HEADWIND",
+      "horizon": "Rate-Sensitive Caution",
+      "reason": "Higher/rising interest rates increase home loan EMIs and developer financing costs."
+    },
+    "NIFTY IT": {
+      "policy_tag": "US Fed Rates & Global Tech Spend",
+      "bias": "HEADWIND",
+      "horizon": "Global Macro Dependent",
+      "reason": "Elevated US rates & cautious US enterprise/BFSI IT budgets weigh on near-term growth."
+    }
+  },
+  "live_headlines": [
+    {
+      "title": "MONETARY POLICY - Reserve Bank of India",
+      "source": "RBI",
+      "published": "Fri, 28 Apr 2017 00:37:01 GMT"
+    },
+    {
+      "title": "RBI Bulletin - Reserve Bank of India",
+      "source": "RBI",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Press Releases - Reserve Bank of India",
+      "source": "RBI",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Reserve Bank of India - Reserve Bank of India",
+      "source": "RBI",
+      "published": "Wed, 25 Sep 2024 21:08:38 GMT"
+    },
+    {
+      "title": "The Manufacturing Transformation Powered by PLI - www.pib.gov.in",
+      "source": "www.pib.gov.in",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Auto PLI scheme disburses \u20b94,385 crore in first eight months of FY27 - Business Standard",
+      "source": "Business Standard",
+      "published": "Wed, 25 Nov 2026 12:24:05 GMT"
+    },
+    {
+      "title": "PLI\u2019s gains, gaps and unfinished agenda - The New Indian Express",
+      "source": "The New Indian Express",
+      "published": "Fri, 20 Nov 2026 13:47:55 GMT"
+    },
+    {
+      "title": "Union Budget 2027: Industry Seeks PLI Push, LTCG Relief And Manufacturing Incentives - Kotak Neo",
+      "source": "Kotak Neo",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "India Manufacturing Tracker 2026 - India Briefing",
+      "source": "India Briefing",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "RBI MPC December 2026: 25 bps repo rate hike emerges as base case, what it means for borrowers - SME Futures",
+      "source": "SME Futures",
+      "published": "Fri, 27 Nov 2026 18:00:00 GMT"
+    },
+    {
+      "title": "RBI MPC Poll | Economists unanimously expect 25 bps December rate hike as inflation tops 6% - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "published": "Mon, 23 Nov 2026 08:19:33 GMT"
+    },
+    {
+      "title": "Nomura Breaks Ranks With Street, Projects 50 bps RBI Rate Hike In December - Outlook Business",
+      "source": "Outlook Business",
+      "published": "Fri, 27 Nov 2026 09:08:55 GMT"
+    }
+  ],
+  "sector_alerts": [
+    {
+      "title": "RBI Bulletin - Reserve Bank of India",
+      "source": "RBI",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "stance": "RATE_INFLATION_WATCH",
+      "sectors": [
+        "NIFTY FMCG",
+        "NIFTY PSU BANK",
+        "NIFTY REALTY"
+      ]
+    },
+    {
+      "title": "The Manufacturing Transformation Powered by PLI - www.pib.gov.in",
+      "source": "www.pib.gov.in",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "stance": "POLICY_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY INFRA"
+      ]
+    },
+    {
+      "title": "Auto PLI scheme disburses \u20b94,385 crore in first eight months of FY27 - Business Standard",
+      "source": "Business Standard",
+      "published": "Wed, 25 Nov 2026 12:24:05 GMT",
+      "stance": "POLICY_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY INFRA"
+      ]
+    },
+    {
+      "title": "PLI\u2019s gains, gaps and unfinished agenda - The New Indian Express",
+      "source": "The New Indian Express",
+      "published": "Fri, 20 Nov 2026 13:47:55 GMT",
+      "stance": "POLICY_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY INFRA"
+      ]
+    },
+    {
+      "title": "Union Budget 2027: Industry Seeks PLI Push, LTCG Relief And Manufacturing Incentives - Kotak Neo",
+      "source": "Kotak Neo",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "stance": "GLOBAL_MACRO_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY CPSE",
+        "NIFTY INDIA DEFENCE",
+        "NIFTY INFRA",
+        "NIFTY IT",
+        "NIFTY PHARMA"
+      ]
+    },
+    {
+      "title": "RBI MPC December 2026: 25 bps repo rate hike emerges as base case, what it means for borrowers - SME Futures",
+      "source": "SME Futures",
+      "published": "Fri, 27 Nov 2026 18:00:00 GMT",
+      "stance": "RATE_INFLATION_WATCH",
+      "sectors": [
+        "NIFTY FMCG",
+        "NIFTY PSU BANK",
+        "NIFTY REALTY"
+      ]
+    },
+    {
+      "title": "RBI MPC Poll | Economists unanimously expect 25 bps December rate hike as inflation tops 6% - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "published": "Mon, 23 Nov 2026 08:19:33 GMT",
+      "stance": "RATE_INFLATION_WATCH",
+      "sectors": [
+        "NIFTY FMCG",
+        "NIFTY PSU BANK",
+        "NIFTY REALTY"
+      ]
+    },
+    {
+      "title": "Nomura Breaks Ranks With Street, Projects 50 bps RBI Rate Hike In December - Outlook Business",
+      "source": "Outlook Business",
+      "published": "Fri, 27 Nov 2026 09:08:55 GMT",
+      "stance": "RATE_INFLATION_WATCH",
+      "sectors": [
+        "NIFTY FMCG",
+        "NIFTY PSU BANK",
+        "NIFTY REALTY"
+      ]
+    },
+    {
+      "title": "RBI Repo Rate Outlook: Goldman Sachs Projects 75 Basis Points of Further Hikes as Inflation Pressures Persist - Kotak Neo",
+      "source": "Kotak Neo",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "stance": "RATE_INFLATION_WATCH",
+      "sectors": [
+        "NIFTY FMCG",
+        "NIFTY PSU BANK",
+        "NIFTY REALTY"
+      ]
+    },
+    {
+      "title": "Crypto on notice as hawkish Fed risks December \u2018meltdown\u2019 - TradingView",
+      "source": "TradingView",
+      "published": "Thu, 26 Nov 2026 17:39:53 GMT",
+      "stance": "GLOBAL_MACRO_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY IT",
+        "NIFTY PHARMA"
+      ]
+    },
+    {
+      "title": "Dollar edges off 19-month high - The Daily Star",
+      "source": "The Daily Star",
+      "published": "Fri, 27 Nov 2026 12:35:56 GMT",
+      "stance": "GLOBAL_MACRO_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY IT",
+        "NIFTY PHARMA"
+      ]
+    },
+    {
+      "title": "US dollar outlook: DXY finds fresh support as risk aversion deepens - FOREX.com",
+      "source": "FOREX.com",
+      "published": "Wed, 25 Nov 2026 15:33:14 GMT",
+      "stance": "GLOBAL_MACRO_WATCH",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY IT",
+        "NIFTY PHARMA"
+      ]
+    }
+  ]
+}

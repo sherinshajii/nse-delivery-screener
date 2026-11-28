@@ -61,6 +61,10 @@
       "rs_momentum": 101.77,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -73,6 +77,10 @@
       "rs_momentum": 101.77,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -85,6 +93,10 @@
       "rs_momentum": 100.43,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -97,6 +109,10 @@
       "rs_momentum": 100.38,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Domestic Credit & Capex Financer",
+      "policy_bias": "TAILWIND",
+      "macro_note": "Domestic growth & PSU capex lending; floating-rate books absorb repo shifts",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -109,6 +125,10 @@
       "rs_momentum": 100.33,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -121,6 +141,10 @@
       "rs_momentum": 100.27,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "RBI Rate-Sensitive Leverage",
+      "policy_bias": "HEADWIND",
+      "macro_note": "Higher/rising interest rates raise mortgage EMIs & developer borrowing costs",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -133,6 +157,10 @@
       "rs_momentum": 100.14,
       "quadrant": "Improving",
       "heading_ne": true,
+      "macro_policy_tag": "PLI-Auto & ACC Battery Tailwind",
+      "policy_bias": "TAILWIND",
+      "macro_note": "PLI-Auto + EV/BESS Budget duty cuts support margins; watch RBI rate decision",
+      "cycle_stage": "Early Forward Inflection \u2197",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -145,6 +173,10 @@
       "rs_momentum": 100.11,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -157,6 +189,10 @@
       "rs_momentum": 100.09,
       "quadrant": "Leading",
       "heading_ne": true,
+      "macro_policy_tag": "RBI Rate-Sensitive Credit",
+      "policy_bias": "RATE_SENSITIVE",
+      "macro_note": "NBFC & credit funding costs sensitive to RBI policy stance",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "STRONG BUY (Macro + RRG NE)"
     },
     {
@@ -169,6 +205,10 @@
       "rs_momentum": 100.28,
       "quadrant": "Leading",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "ALIGNED (Macro + RRG)"
     },
     {
@@ -181,6 +221,10 @@
       "rs_momentum": 100.14,
       "quadrant": "Leading",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "ALIGNED (Macro + RRG)"
     },
     {
@@ -193,6 +237,10 @@
       "rs_momentum": 100.02,
       "quadrant": "Leading",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Confirmed Trend (Accelerating)",
       "verdict": "ALIGNED (Macro + RRG)"
     },
     {
@@ -205,6 +253,10 @@
       "rs_momentum": 99.98,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -217,6 +269,10 @@
       "rs_momentum": 99.98,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -229,6 +285,10 @@
       "rs_momentum": 99.98,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -241,6 +301,10 @@
       "rs_momentum": 99.97,
       "quadrant": "Weakening",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Fading Past Leader \u2198",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -253,6 +317,10 @@
       "rs_momentum": 99.96,
       "quadrant": "Weakening",
       "heading_ne": true,
+      "macro_policy_tag": "Domestic Credit Cycle",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Asset quality strong, though RBI rate & deposit cost dynamics matter",
+      "cycle_stage": "Fading Past Leader \u2198",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -265,6 +333,10 @@
       "rs_momentum": 99.96,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -277,6 +349,10 @@
       "rs_momentum": 99.95,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -289,6 +365,10 @@
       "rs_momentum": 99.95,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -301,6 +381,10 @@
       "rs_momentum": 99.92,
       "quadrant": "Weakening",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Fading Past Leader \u2198",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -313,6 +397,10 @@
       "rs_momentum": 99.9,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -325,6 +413,10 @@
       "rs_momentum": 99.86,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -337,6 +429,10 @@
       "rs_momentum": 99.85,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Union Budget Public Capex",
+      "policy_bias": "TAILWIND",
+      "macro_note": "\u20b912.2L Cr public infrastructure outlay supports order books despite global yields",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -349,6 +445,10 @@
       "rs_momentum": 99.84,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -361,6 +461,10 @@
       "rs_momentum": 99.84,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -373,6 +477,10 @@
       "rs_momentum": 99.84,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -385,6 +493,10 @@
       "rs_momentum": 99.83,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -397,6 +509,10 @@
       "rs_momentum": 99.83,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -409,6 +525,10 @@
       "rs_momentum": 99.83,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -421,6 +541,10 @@
       "rs_momentum": 99.82,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -433,6 +557,10 @@
       "rs_momentum": 99.82,
       "quadrant": "Weakening",
       "heading_ne": false,
+      "macro_policy_tag": "Credit & Deposit Cost Watch",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Balanced credit growth; watch rate & deposit repricing dynamics",
+      "cycle_stage": "Fading Past Leader \u2198",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -445,6 +573,10 @@
       "rs_momentum": 99.82,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -457,6 +589,10 @@
       "rs_momentum": 99.82,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -469,6 +605,10 @@
       "rs_momentum": 99.8,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -481,6 +621,10 @@
       "rs_momentum": 99.79,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Defensive Domestic Consumption",
+      "policy_bias": "DEFENSIVE",
+      "macro_note": "Low debt sensitivity; watch food/crude input inflation",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -493,6 +637,10 @@
       "rs_momentum": 99.78,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -505,6 +653,10 @@
       "rs_momentum": 99.77,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -517,6 +669,10 @@
       "rs_momentum": 99.76,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -529,6 +685,10 @@
       "rs_momentum": 99.76,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -541,6 +701,10 @@
       "rs_momentum": 99.75,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -553,6 +717,10 @@
       "rs_momentum": 99.74,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -565,6 +733,10 @@
       "rs_momentum": 99.73,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -577,6 +749,10 @@
       "rs_momentum": 99.7,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -589,6 +765,10 @@
       "rs_momentum": 99.66,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -601,6 +781,10 @@
       "rs_momentum": 99.64,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -613,6 +797,10 @@
       "rs_momentum": 99.64,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -625,6 +813,10 @@
       "rs_momentum": 99.62,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -637,6 +829,10 @@
       "rs_momentum": 99.61,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -649,6 +845,10 @@
       "rs_momentum": 99.61,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -661,6 +861,10 @@
       "rs_momentum": 99.6,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -673,6 +877,10 @@
       "rs_momentum": 99.6,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "US Fed Rate-Exposed Export",
+      "policy_bias": "HEADWIND",
+      "macro_note": "Elevated US rates squeeze US enterprise discretionary tech spend",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -685,6 +893,10 @@
       "rs_momentum": 99.59,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -697,6 +909,10 @@
       "rs_momentum": 99.58,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -709,6 +925,10 @@
       "rs_momentum": 99.58,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -721,6 +941,10 @@
       "rs_momentum": 99.57,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -733,6 +957,10 @@
       "rs_momentum": 99.57,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Crude & Geopolitical Volatility",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Crude oil swings impact upstream vs OMC marketing margins",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -745,6 +973,10 @@
       "rs_momentum": 99.56,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -757,6 +989,10 @@
       "rs_momentum": 99.54,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -769,6 +1005,10 @@
       "rs_momentum": 99.53,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -781,6 +1021,10 @@
       "rs_momentum": 99.51,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -793,6 +1037,10 @@
       "rs_momentum": 99.51,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -805,6 +1053,10 @@
       "rs_momentum": 99.5,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -817,6 +1069,10 @@
       "rs_momentum": 99.48,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -829,6 +1085,10 @@
       "rs_momentum": 99.48,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -841,6 +1101,10 @@
       "rs_momentum": 99.47,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -853,6 +1117,10 @@
       "rs_momentum": 99.46,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -865,6 +1133,10 @@
       "rs_momentum": 99.43,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -877,6 +1149,10 @@
       "rs_momentum": 99.43,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -889,6 +1165,10 @@
       "rs_momentum": 99.41,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -901,6 +1181,10 @@
       "rs_momentum": 99.4,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -913,6 +1197,10 @@
       "rs_momentum": 99.39,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -925,6 +1213,10 @@
       "rs_momentum": 99.36,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -937,6 +1229,10 @@
       "rs_momentum": 99.35,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -949,6 +1245,10 @@
       "rs_momentum": 99.34,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Defensive & Rate-Insulated",
+      "policy_bias": "DEFENSIVE",
+      "macro_note": "Non-discretionary demand shields against Fed/RBI tightening",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -961,6 +1261,10 @@
       "rs_momentum": 99.34,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -973,6 +1277,10 @@
       "rs_momentum": 99.32,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "PLI & Budget Capex Beneficiary",
+      "policy_bias": "TAILWIND",
+      "macro_note": "PLI schemes & domestic capex support industrial scaling despite global rate drag",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -985,6 +1293,10 @@
       "rs_momentum": 99.31,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -997,6 +1309,10 @@
       "rs_momentum": 99.3,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1009,6 +1325,10 @@
       "rs_momentum": 99.28,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1021,6 +1341,10 @@
       "rs_momentum": 99.28,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1033,6 +1357,10 @@
       "rs_momentum": 99.27,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1045,6 +1373,10 @@
       "rs_momentum": 99.26,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1057,6 +1389,10 @@
       "rs_momentum": 99.25,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1069,6 +1405,10 @@
       "rs_momentum": 99.24,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1081,6 +1421,10 @@
       "rs_momentum": 99.23,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1093,6 +1437,10 @@
       "rs_momentum": 99.23,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1105,6 +1453,10 @@
       "rs_momentum": 99.22,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1117,6 +1469,10 @@
       "rs_momentum": 99.19,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1129,6 +1485,10 @@
       "rs_momentum": 99.19,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "PLI-Pharma & Defensive Hedge",
+      "policy_bias": "DEFENSIVE",
+      "macro_note": "Rate-insulated export/domestic healthcare + API/CDMO PLI support",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1141,6 +1501,10 @@
       "rs_momentum": 99.18,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1153,6 +1517,10 @@
       "rs_momentum": 99.17,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1165,6 +1533,10 @@
       "rs_momentum": 99.16,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1177,6 +1549,10 @@
       "rs_momentum": 99.16,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1189,6 +1565,10 @@
       "rs_momentum": 99.13,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1201,6 +1581,10 @@
       "rs_momentum": 99.12,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1213,6 +1597,10 @@
       "rs_momentum": 99.12,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1225,6 +1613,10 @@
       "rs_momentum": 99.05,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1237,6 +1629,10 @@
       "rs_momentum": 99.04,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1249,6 +1645,10 @@
       "rs_momentum": 99.04,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Public Capex & PSU Order Book",
+      "policy_bias": "TAILWIND",
+      "macro_note": "State-backed capex cycle offsets domestic rate tightening",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1261,6 +1661,10 @@
       "rs_momentum": 98.98,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1273,6 +1677,10 @@
       "rs_momentum": 98.97,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1285,6 +1693,10 @@
       "rs_momentum": 98.96,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1297,6 +1709,10 @@
       "rs_momentum": 98.95,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1309,6 +1725,10 @@
       "rs_momentum": 98.95,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1321,6 +1741,10 @@
       "rs_momentum": 98.92,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Public Capex & PSU Order Book",
+      "policy_bias": "TAILWIND",
+      "macro_note": "Government capex & power/grid spending anchor earnings visibility",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1333,6 +1757,10 @@
       "rs_momentum": 98.92,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1345,6 +1773,10 @@
       "rs_momentum": 98.91,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1357,6 +1789,10 @@
       "rs_momentum": 98.9,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1369,6 +1805,10 @@
       "rs_momentum": 98.89,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1381,6 +1821,10 @@
       "rs_momentum": 98.89,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1393,6 +1837,10 @@
       "rs_momentum": 98.83,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1405,6 +1853,10 @@
       "rs_momentum": 98.82,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1417,6 +1869,10 @@
       "rs_momentum": 98.78,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1429,6 +1885,10 @@
       "rs_momentum": 98.76,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1441,6 +1901,10 @@
       "rs_momentum": 98.74,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1453,6 +1917,10 @@
       "rs_momentum": 98.74,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1465,6 +1933,10 @@
       "rs_momentum": 98.7,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1477,6 +1949,10 @@
       "rs_momentum": 98.55,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1489,6 +1965,10 @@
       "rs_momentum": 98.54,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1501,6 +1981,10 @@
       "rs_momentum": 98.53,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Union Budget \u20b912.2L Cr Capex",
+      "policy_bias": "TAILWIND",
+      "macro_note": "Sovereign defense capex & indigenization orders insulate from private rate hikes",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1513,6 +1997,10 @@
       "rs_momentum": 98.52,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1525,6 +2013,10 @@
       "rs_momentum": 98.5,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1537,6 +2029,10 @@
       "rs_momentum": 98.49,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1549,6 +2045,10 @@
       "rs_momentum": 98.49,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1561,6 +2061,10 @@
       "rs_momentum": 98.49,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1573,6 +2077,10 @@
       "rs_momentum": 98.49,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "PLI Specialty Steel vs Global Yields",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Domestic infra/PLI steel demand balanced against strong USD & global rates",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1585,6 +2093,10 @@
       "rs_momentum": 98.46,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1597,6 +2109,10 @@
       "rs_momentum": 98.44,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1609,6 +2125,10 @@
       "rs_momentum": 98.44,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1621,6 +2141,10 @@
       "rs_momentum": 98.43,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1633,6 +2157,10 @@
       "rs_momentum": 98.41,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1645,6 +2173,10 @@
       "rs_momentum": 98.37,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1657,6 +2189,10 @@
       "rs_momentum": 98.35,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1669,6 +2205,10 @@
       "rs_momentum": 98.31,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1681,6 +2221,10 @@
       "rs_momentum": 98.3,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1693,6 +2237,10 @@
       "rs_momentum": 98.26,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1705,6 +2253,10 @@
       "rs_momentum": 98.26,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1717,6 +2269,10 @@
       "rs_momentum": 98.25,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1729,6 +2285,10 @@
       "rs_momentum": 98.22,
       "quadrant": "Lagging",
       "heading_ne": true,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1741,6 +2301,10 @@
       "rs_momentum": 98.08,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1753,6 +2317,10 @@
       "rs_momentum": 97.96,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1765,6 +2333,10 @@
       "rs_momentum": 97.43,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1777,6 +2349,10 @@
       "rs_momentum": 96.56,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     },
     {
@@ -1789,6 +2365,10 @@
       "rs_momentum": 96.55,
       "quadrant": "Lagging",
       "heading_ne": false,
+      "macro_policy_tag": "Broad Market / Macro Neutral",
+      "policy_bias": "NEUTRAL",
+      "macro_note": "Evaluate via RORO risk regime and RRG quadrant",
+      "cycle_stage": "Lagging / Downtrend",
       "verdict": "AVOID / WAIT"
     }
   ]
