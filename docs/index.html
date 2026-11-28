@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSE Sector RORO/RRG, Delivery, Momentum & Golden Cross</title>
+  <title>NSE Sector RORO/RRG, RS Rank, Signal History & Simulator</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -14,7 +14,6 @@
       min-height: 100vh;
     }
 
-    /* TOP APP BAR (GEMINI STYLE) */
     .app-header {
       position: sticky;
       top: 0;
@@ -53,11 +52,9 @@
       align-items: center;
       white-space: nowrap;
     }
-    .brand-logo:hover { opacity: 0.88; }
     .header-title { font-size: 1.05rem; font-weight: 600; color: #f8fafc; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .header-sub { font-size: 0.75rem; color: #94a3b8; margin-left: auto; white-space: nowrap; }
 
-    /* BACKDROP & SLIDE-OVER DRAWER */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -74,15 +71,15 @@
       top: 0;
       left: 0;
       bottom: 0;
-      width: 295px;
-      max-width: 84vw;
+      width: 305px;
+      max-width: 85vw;
       background: #090d16;
       border-right: 1px solid #1e293b;
       z-index: 40;
       padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
       transform: translateX(-100%);
       transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
       overflow-y: auto;
@@ -98,9 +95,9 @@
       background: transparent;
       border: none;
       color: #cbd5e1;
-      padding: 11px 14px;
+      padding: 10px 14px;
       border-radius: 999px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 500;
       text-align: left;
       cursor: pointer;
@@ -110,18 +107,17 @@
     }
     .drawer-item:hover { background: #161e2e; }
     .drawer-item.active { background: #1e293b; color: #ffffff; font-weight: 600; }
-    .count-pill { background: #0f172a; color: #38bdf8; padding: 2px 8px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
+    .count-pill { background: #0f172a; color: #38bdf8; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
 
     .drawer-links { margin-top: auto; border-top: 1px solid #1e293b; padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
-    .dl-link { color: #94a3b8; text-decoration: none; font-size: 0.82rem; padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; }
+    .dl-link { color: #94a3b8; text-decoration: none; font-size: 0.8rem; padding: 7px 12px; border-radius: 8px; display: flex; justify-content: space-between; }
     .dl-link:hover { background: #161e2e; color: #f8fafc; }
 
-    /* WORKSPACE & CARDS */
     .workspace { max-width: 1280px; margin: 0 auto; padding: 14px; }
     .meta { color: #94a3b8; font-size: 0.8rem; margin-bottom: 12px; }
     .card { background: #131b2e; border-radius: 12px; padding: 14px; margin-bottom: 16px; border: 1px solid #1e293b; }
     h2 { margin: 0 0 8px; font-size: 1.02rem; color: #f1f5f9; }
-    .table-wrap { overflow-x: auto; max-height: 560px; }
+    .table-wrap { overflow-x: auto; max-height: 540px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
     th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid #1e293b; white-space: nowrap; }
     th { background: #0b0f19; color: #94a3b8; position: sticky; top: 0; z-index: 2; }
@@ -129,7 +125,11 @@
     .pos { color: #4ade80; font-weight: 600; }
     .neg { color: #f87171; font-weight: 600; }
 
-    /* CLICKABLE SECTOR ROW & EXPANDED INLINE STRATEGY PANEL */
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    .kpi-box { background: #0b1120; border: 1px solid #1e293b; border-radius: 10px; padding: 10px 12px; }
+    .kpi-label { font-size: 0.72rem; color: #94a3b8; margin-bottom: 4px; }
+    .kpi-val { font-size: 1.05rem; font-weight: 700; color: #f8fafc; }
+
     tr.sec-row { cursor: pointer; transition: background 0.15s ease; }
     tr.sec-row:hover { background: #1a253c; }
     tr.sec-row.expanded { background: #1e293b; }
@@ -159,7 +159,6 @@
 </head>
 <body>
 
-  <!-- OVERLAY & SLIDE-OVER DRAWER -->
   <div class="drawer-backdrop" id="backdrop" onclick="toggleDrawer(false)"></div>
 
   <aside class="nav-drawer" id="drawer">
@@ -168,11 +167,23 @@
       <button class="close-btn" onclick="toggleDrawer(false)" aria-label="Close menu">✕</button>
     </div>
 
-    <div class="drawer-section-label">Screeners &amp; Views</div>
+    <div class="drawer-section-label">Screeners &amp; Analytics</div>
     <nav class="drawer-nav">
       <button class="drawer-item active" onclick="openSection('sectors', 'Sector Rotation (RORO + RRG)', this)">
         <span>Sector Rotation (RORO + RRG)</span>
         <span class="count-pill" id="cnt-sec">145</span>
+      </button>
+      <button class="drawer-item" onclick="openSection('rsrank', 'Relative Strength vs Nifty 500', this)">
+        <span>RS Ranking vs Nifty 500</span>
+        <span class="count-pill" id="cnt-rs">0</span>
+      </button>
+      <button class="drawer-item" onclick="openSection('history', 'Signal History Ledger', this)">
+        <span>Signal History</span>
+        <span class="count-pill" id="cnt-hist">0</span>
+      </button>
+      <button class="drawer-item" onclick="openSection('simulator', 'Portfolio & Drawdown Simulator', this)">
+        <span>Portfolio Simulator</span>
+        <span class="count-pill" id="cnt-sim">0</span>
       </button>
       <button class="drawer-item" onclick="openSection('delivery', 'High Delivery Breakouts (>4x)', this)">
         <span>Finding High Delivery Stocks</span>
@@ -195,6 +206,8 @@
     <div class="drawer-section-label">Excel Exports</div>
     <div class="drawer-links">
       <a class="dl-link" href="nse_sector_roro_rrg.xlsx" download><span>Sector RORO + RRG</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="nse_rs_ranking.xlsx" download><span>RS vs Nifty 500</span><span>↓ .xlsx</span></a>
+      <a class="dl-link" href="nse_signal_history.xlsx" download><span>Signal History</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="latest_high_delivery.xlsx" download><span>High Delivery (>4x)</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="automated_screener_momentum_report.xlsx" download><span>Momentum 0–8 Report</span><span>↓ .xlsx</span></a>
       <a class="dl-link" href="nse_multibaggers_report.xlsx" download><span>Multibaggers Report</span><span>↓ .xlsx</span></a>
@@ -202,7 +215,6 @@
     </div>
   </aside>
 
-  <!-- TOP HEADER WITH '=' BUTTON & 'billionaire' LOGO -->
   <header class="app-header">
     <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="Open menu">=</button>
     <button class="brand-logo" onclick="goHome()" title="Go to homepage">billionaire</button>
@@ -210,14 +222,31 @@
     <span class="header-sub" id="header-date"></span>
   </header>
 
-  <!-- FULL-SCREEN CONTENT AREA -->
   <main class="workspace">
     <div class="meta" id="top-meta">Loading official NSE data...</div>
 
-    <!-- VIEW 1: SECTORS -->
+    <!-- VIEW 1: SECTORS + INDEPENDENT RORO x RRG DECISION MATRIX -->
     <div id="view-sectors">
       <div class="card">
-        <h2>1. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
+        <h2>1. Independent RORO &times; RRG Decision Matrix</h2>
+        <div class="meta" style="margin-bottom:8px;">Wagner &amp; Pedicelli (RORO) evaluates macro risk appetite; JdK RRG evaluates sector relative strength &amp; momentum. Kept independent rather than conflated.</div>
+        <div class="table-wrap" style="max-height:240px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Sector</th>
+                <th>RORO Macro Stance</th>
+                <th>JdK RRG Quadrant</th>
+                <th>Independent Decision Matrix</th>
+              </tr>
+            </thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
         <div id="roro-banner" style="margin: 4px 0 10px; font-weight: 700; color: #4ade80; font-size: 0.88rem;"></div>
         <img class="chart" id="rrg-img" src="roro_rrg_chart.png" alt="Dual RORO and RRG Sector Chart" />
 
@@ -233,7 +262,7 @@
       </div>
 
       <div class="card">
-        <h2>2. Top Performing Sectors (Tap Any Sector to View MarketNerve 220 EMA + ATH Stocks)</h2>
+        <h2>3. Top Performing Sectors (Tap Any Sector to View MarketNerve 220 EMA + ATH Stocks)</h2>
         <div class="filters">
           <button class="f-btn active" onclick="setSecMode('SECTORS_TOP', this)">Top Sectors (Aligned)</button>
           <button class="f-btn" onclick="setSecMode('ALL_SECTORS', this)">All NSE Sectors</button>
@@ -260,7 +289,106 @@
       </div>
     </div>
 
-    <!-- VIEW 2: HIGH DELIVERY BREAKOUT STOCKS -->
+    <!-- VIEW 2: RELATIVE STRENGTH RANKING VS NIFTY 500 -->
+    <div id="view-rsrank" class="hidden">
+      <div class="card">
+        <h2>Relative Strength Ranking vs. Nifty 500 (Mansfield RS &amp; 1–99 Rank)</h2>
+        <div class="filters">
+          <button class="f-btn active" onclick="setRsFilter('ALL', this)">All Ranked</button>
+          <button class="f-btn" onclick="setRsFilter('RANK_80', this)">RS Rank &ge; 80</button>
+          <button class="f-btn" onclick="setRsFilter('MRS_POS', this)">Mansfield RS &gt; 0</button>
+          <button class="f-btn" onclick="setRsFilter('RS_HIGH', this)">RS New High ★</button>
+          <input class="search" id="rs-search" placeholder="Search symbol..." oninput="renderRsTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol (Chart)</th>
+                <th>RS Rank</th>
+                <th>Mansfield RS</th>
+                <th>1M RS Slope</th>
+                <th>3M Alpha vs N500</th>
+                <th>1Y Alpha vs N500</th>
+                <th>Close</th>
+                <th>Sectors / Flags</th>
+              </tr>
+            </thead>
+            <tbody id="rs-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 3: SIGNAL HISTORY LEDGER -->
+    <div id="view-history" class="hidden">
+      <div class="card">
+        <h2>Signal History Ledger (First Signal Date &amp; Post-Signal Performance)</h2>
+        <div class="filters">
+          <button class="f-btn active" onclick="setHistFilter('ACTIVE', this)">Active Signals</button>
+          <button class="f-btn" onclick="setHistFilter('ALL', this)">All (Active + Closed)</button>
+          <input class="search" id="hist-search" placeholder="Search symbol/screener..." oninput="renderHistTable()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol (Chart)</th>
+                <th>Screener</th>
+                <th>Status</th>
+                <th>First Signal Date</th>
+                <th>Days Active</th>
+                <th>Entry Price</th>
+                <th>Current</th>
+                <th>Return Since Signal</th>
+                <th>Max Drawdown</th>
+              </tr>
+            </thead>
+            <tbody id="hist-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 4: PORTFOLIO & DRAWDOWN SIMULATOR -->
+    <div id="view-simulator" class="hidden">
+      <div class="card">
+        <h2>Portfolio &amp; Drawdown Simulator (Signal Ledger Backtest)</h2>
+        <div class="kpi-grid" id="sim-kpis"></div>
+        <div class="table-wrap" style="max-height:220px;margin-bottom:14px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Portfolio Equity</th>
+                <th>Drawdown %</th>
+              </tr>
+            </thead>
+            <tbody id="sim-curve-body"></tbody>
+          </table>
+        </div>
+        <h2>Simulated Trades</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Screener</th>
+                <th>Entry Date</th>
+                <th>Exit Date</th>
+                <th>Entry ₹</th>
+                <th>Exit ₹</th>
+                <th>P&amp;L %</th>
+                <th>Exit Reason</th>
+              </tr>
+            </thead>
+            <tbody id="sim-trades-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 5: HIGH DELIVERY BREAKOUT STOCKS -->
     <div id="view-delivery" class="hidden">
       <div class="card">
         <h2>High Delivery Breakout Stocks (&gt;4x 5D Avg)</h2>
@@ -290,7 +418,7 @@
       </div>
     </div>
 
-    <!-- VIEW 3: MOMENTUM STOCKS -->
+    <!-- VIEW 6: MOMENTUM STOCKS -->
     <div id="view-momentum" class="hidden">
       <div class="card">
         <h2>Momentum Stocks (ROE &amp; ROCE &ge; 20% | 0–8 Score)</h2>
@@ -326,7 +454,7 @@
       </div>
     </div>
 
-    <!-- VIEW 4: MULTIBAGGERS -->
+    <!-- VIEW 7: MULTIBAGGERS -->
     <div id="view-multibaggers" class="hidden">
       <div class="card">
         <h2>Multibaggers (Screener #4080390)</h2>
@@ -363,7 +491,7 @@
       </div>
     </div>
 
-    <!-- VIEW 5: GOLDEN CROSS (1D & 1W 50 EMA > 200 EMA + CANDLES > 50 EMA) -->
+    <!-- VIEW 8: GOLDEN CROSS -->
     <div id="view-goldencross" class="hidden">
       <div class="card">
         <h2>Golden Cross (1D &amp; 1W: 50 EMA &gt; 200 EMA &amp; Candle &gt; 50 EMA)</h2>
@@ -398,6 +526,9 @@
 
   <script>
     let allRrgData = [];
+    let allRsStocks = [];
+    let allHistSignals = [];
+    let simData = null;
     let allStocks = [];
     let allMomStocks = [];
     let allMbStocks = [];
@@ -406,19 +537,17 @@
     let expandedSector = null;
     let topSectorSet = new Set();
     let secMode = "SECTORS_TOP";
+    let rsMode = "ALL";
+    let histMode = "ACTIVE";
     let stockMode = "ALL";
     let momMode = "ALL";
     let mbMode = "ALL";
     let gcTopEmaMode = false;
     let gcSelectedSector = "";
 
-    const excludedSectorPatterns = [
-      "LEVERAGE",
-      "USD",
-      "CORPORATE GROUP",
-      "EQUAL WEIGHT",
-      "25/50"
-    ];
+    const excludedSectorPatterns = ["LEVERAGE", "USD", "CORPORATE GROUP", "EQUAL WEIGHT", "25/50"];
+
+    const views = ["sectors", "rsrank", "history", "simulator", "delivery", "momentum", "multibaggers", "goldencross"];
 
     function toggleDrawer(open) {
       document.getElementById("drawer").classList.toggle("open", open);
@@ -429,11 +558,9 @@
       document.querySelectorAll(".drawer-item").forEach(b => b.classList.remove("active"));
       if (btn) btn.classList.add("active");
       document.getElementById("active-page-title").innerText = title;
-      document.getElementById("view-sectors").classList.toggle("hidden", view !== "sectors");
-      document.getElementById("view-delivery").classList.toggle("hidden", view !== "delivery");
-      document.getElementById("view-momentum").classList.toggle("hidden", view !== "momentum");
-      document.getElementById("view-multibaggers").classList.toggle("hidden", view !== "multibaggers");
-      document.getElementById("view-goldencross").classList.toggle("hidden", view !== "goldencross");
+      views.forEach(v => {
+        document.getElementById("view-" + v).classList.toggle("hidden", view !== v);
+      });
       toggleDrawer(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -463,9 +590,7 @@
         } else {
           const normSec = String(sec).toUpperCase().replace(/\s+INDEX$/i, "").trim();
           topList.forEach(t => {
-            if (String(t).toUpperCase().replace(/\s+INDEX$/i, "").trim() === normSec) {
-              matched.add(t);
-            }
+            if (String(t).toUpperCase().replace(/\s+INDEX$/i, "").trim() === normSec) matched.add(t);
           });
         }
       });
@@ -473,20 +598,63 @@
       const upperSym = String(sym || "").toUpperCase();
       Object.entries(sectorStocksMap || {}).forEach(([secName, stList]) => {
         if (topSectorSet.has(secName) && Array.isArray(stList)) {
-          if (stList.some(item => String(item.SYMBOL || "").toUpperCase() === upperSym)) {
-            matched.add(secName);
-          }
+          if (stList.some(item => String(item.SYMBOL || "").toUpperCase() === upperSym)) matched.add(secName);
         }
       });
 
       return Array.from(matched);
     }
 
+    function classifyRoroStance(regimeStr, macroStyle) {
+      const reg = String(regimeStr || "").toUpperCase();
+      const style = String(macroStyle || "").toUpperCase();
+      if (style.includes("DEFENSIVE") || reg.includes("RISK-OFF") || reg.includes("DEFENSIVE")) {
+        return "Defensive / Risk-Off";
+      }
+      if (reg.includes("BEARISH")) {
+        return "Bearish / Rate Drag";
+      }
+      return "Bullish / Risk-On";
+    }
+
+    function matrixDecision(roroStance, quadrant) {
+      const q = String(quadrant || "").toUpperCase();
+      const isStrongRrg = q.includes("LEADING") || q.includes("IMPROVING");
+      if (roroStance.startsWith("Bullish") && isStrongRrg) {
+        return { label: "Strong Candidate", cls: "b-buy", note: "Macro tailwind + rising relative strength" };
+      }
+      if (roroStance.startsWith("Bullish") && !isStrongRrg) {
+        return { label: "Monitor / Tighten Stops", cls: "b-warn", note: "Macro supportive, relative momentum fading" };
+      }
+      if (roroStance.startsWith("Defensive") && isStrongRrg) {
+        return { label: "Potential Opportunity", cls: "b-align", note: "Defensive rotation gaining relative traction" };
+      }
+      return { label: "Avoid for Now", cls: "b-avoid", note: "Macro headwind + weak relative quadrant" };
+    }
+
+    function renderMatrixTable(regimeStr) {
+      const sectorsOnly = allRrgData.filter(r => {
+        const up = String(r.index_name || "").toUpperCase();
+        return r.is_sector && !excludedSectorPatterns.some(p => up.includes(p));
+      }).slice(0, 12);
+
+      document.getElementById("matrix-body").innerHTML = sectorsOnly.map(r => {
+        const stance = classifyRoroStance(regimeStr, r.macro_style);
+        const dec = matrixDecision(stance, r.quadrant);
+        return `
+          <tr>
+            <td><strong>${r.index_name.replace("NIFTY ", "")}</strong></td>
+            <td>${stance}</td>
+            <td>${r.quadrant}</td>
+            <td><span class="badge ${dec.cls}">${dec.label}</span> <span style="color:#94a3b8;font-size:0.74rem;">${dec.note}</span></td>
+          </tr>`;
+      }).join("");
+    }
+
     function buildGcTopSectorPills() {
       const container = document.getElementById("gc-sector-pills");
       if (!container) return;
-      const topArr = Array.from(topSectorSet);
-      container.innerHTML = topArr.map(sec => {
+      container.innerHTML = Array.from(topSectorSet).map(sec => {
         const shortLabel = sec.replace("NIFTY ", "").replace(" INDEX", "");
         const safeSec = sec.replace(/'/g, "\\'");
         return `<button class="f-btn" data-sec="${sec}" onclick="selectGcSector('${safeSec}', this)">${shortLabel} ★</button>`;
@@ -499,13 +667,19 @@
       fetch("momentum_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], total_matches: 0 })),
       fetch("strategy_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ sector_stocks: {} })),
       fetch("multibagger_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
-      fetch("golden_cross_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 }))
-    ]).then(([secData, delivData, momData, stratData, mbData, gcData]) => {
+      fetch("golden_cross_results.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
+      fetch("rs_ranking.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ stocks: [], count: 0 })),
+      fetch("signal_history.json?t=" + Date.now()).then(r => r.json()).catch(() => ({ signals: [], active_count: 0 })),
+      fetch("simulation_results.json?t=" + Date.now()).then(r => r.json()).catch(() => null)
+    ]).then(([secData, delivData, momData, stratData, mbData, gcData, rsData, histData, simRes]) => {
       document.getElementById("header-date").innerText = secData.scan_date || "";
       document.getElementById("top-meta").innerText =
-        `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 2 to inspect stocks matching MarketNerve (220 EMA + ATH)`;
+        `Index Date: ${secData.scan_date} | Bhavcopy: ${delivData.scan_date} | Tap any sector in Section 3 for MarketNerve (220 EMA + ATH) stocks`;
 
       document.getElementById("cnt-sec").innerText = secData.total_indices_analyzed || 0;
+      document.getElementById("cnt-rs").innerText = rsData.count || 0;
+      document.getElementById("cnt-hist").innerText = histData.active_count || 0;
+      document.getElementById("cnt-sim").innerText = simRes ? `${simRes.total_return_pct}%` : "0%";
       document.getElementById("cnt-deliv").innerText = delivData.count || 0;
       document.getElementById("cnt-mom").innerText = momData.total_matches || 0;
       document.getElementById("cnt-mb").innerText = mbData.count || 0;
@@ -513,11 +687,11 @@
 
       document.getElementById("rrg-img").src = "roro_rrg_chart.png?t=" + Date.now();
 
-      const rf = secData.roro_finding;
+      const rf = secData.roro_finding || { regime: "Neutral", composite_score: 0, factors: [] };
       document.getElementById("roro-banner").innerText =
         `Wagner & Pedicelli Regime: ${rf.regime} | Composite Z-Score: ${rf.composite_score > 0 ? "+" : ""}${rf.composite_score}`;
 
-      document.getElementById("roro-body").innerHTML = rf.factors.map(f => `
+      document.getElementById("roro-body").innerHTML = (rf.factors || []).map(f => `
         <tr>
           <td>${f.factor}</td>
           <td class="${f.chg_21d_pct >= 0 ? 'pos' : 'neg'}">${f.chg_21d_pct}%</td>
@@ -542,6 +716,9 @@
         dd.appendChild(opt);
       });
 
+      allRsStocks = rsData.stocks || [];
+      allHistSignals = histData.signals || [];
+      simData = simRes;
       allStocks = delivData.stocks || [];
       allMomStocks = momData.stocks || [];
       allMbStocks = mbData.stocks || [];
@@ -553,13 +730,111 @@
           `Filter: ${momData.fundamental_filter} | Total: ${momData.total_matches} (Created Leaders: ${momData.created_count} | Creating Ignition: ${momData.creating_count})`;
       }
 
+      renderMatrixTable(rf.regime);
       buildGcTopSectorPills();
       renderSectorTable();
+      renderRsTable();
+      renderHistTable();
+      renderSimulator();
       renderStockTable();
       renderMomTable();
       renderMbTable();
       renderGcTable();
     });
+
+    function setRsFilter(mode, btn) {
+      rsMode = mode;
+      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderRsTable();
+    }
+
+    function renderRsTable() {
+      const q = document.getElementById("rs-search").value.toLowerCase();
+      const filtered = allRsStocks.filter(s => {
+        if (q && !s.SYMBOL.toLowerCase().includes(q)) return false;
+        if (rsMode === "RANK_80" && s.RS_RANK < 80) return false;
+        if (rsMode === "MRS_POS" && s.MANSFIELD_RS <= 0) return false;
+        if (rsMode === "RS_HIGH" && !s.RS_NEW_HIGH) return false;
+        return true;
+      }).slice(0, 150);
+
+      document.getElementById("rs-body").innerHTML = filtered.map(s => `
+        <tr>
+          <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${s.SYMBOL}" target="_blank">${s.SYMBOL} ↗</a></td>
+          <td><strong>${s.RS_RANK} / 99</strong></td>
+          <td class="${s.MANSFIELD_RS >= 0 ? 'pos' : 'neg'}">${s.MANSFIELD_RS > 0 ? '+' : ''}${s.MANSFIELD_RS}%</td>
+          <td class="${s.RS_SLOPE_1M >= 0 ? 'pos' : 'neg'}">${s.RS_SLOPE_1M > 0 ? '+' : ''}${s.RS_SLOPE_1M}</td>
+          <td class="${s.ALPHA_3M_PCT >= 0 ? 'pos' : 'neg'}">${s.ALPHA_3M_PCT > 0 ? '+' : ''}${s.ALPHA_3M_PCT}%</td>
+          <td class="${s.ALPHA_1Y_PCT >= 0 ? 'pos' : 'neg'}">${s.ALPHA_1Y_PCT > 0 ? '+' : ''}${s.ALPHA_1Y_PCT}%</td>
+          <td>₹${s.CLOSE}</td>
+          <td>${renderSectorTagsHtml(s.SECTORS)}${s.RS_NEW_HIGH ? '<span class="conf-tag">RS High ★</span>' : ''}</td>
+        </tr>`).join("");
+    }
+
+    function setHistFilter(mode, btn) {
+      histMode = mode;
+      btn.parentElement.querySelectorAll(".f-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderHistTable();
+    }
+
+    function renderHistTable() {
+      const q = document.getElementById("hist-search").value.toLowerCase();
+      const filtered = allHistSignals.filter(item => {
+        if (histMode === "ACTIVE" && item.status !== "ACTIVE") return false;
+        if (q && !item.symbol.toLowerCase().includes(q) && !item.screener.toLowerCase().includes(q)) return false;
+        return true;
+      }).slice(0, 150);
+
+      document.getElementById("hist-body").innerHTML = filtered.map(item => {
+        const stCls = item.status === "ACTIVE" ? "b-buy" : "b-avoid";
+        return `
+          <tr>
+            <td><a class="sym" href="https://in.tradingview.com/chart/?symbol=NSE%3A${item.symbol}" target="_blank">${item.symbol} ↗</a></td>
+            <td>${item.screener}</td>
+            <td><span class="badge ${stCls}">${item.status}</span></td>
+            <td><strong>${item.first_signal_date}</strong></td>
+            <td>${item.days_active}d</td>
+            <td>₹${item.entry_price}</td>
+            <td>₹${item.current_price}</td>
+            <td class="${item.return_since_signal_pct >= 0 ? 'pos' : 'neg'}">${item.return_since_signal_pct > 0 ? '+' : ''}${item.return_since_signal_pct}%</td>
+            <td class="neg">${item.max_drawdown_pct}%</td>
+          </tr>`;
+      }).join("");
+    }
+
+    function renderSimulator() {
+      if (!simData) {
+        document.getElementById("sim-kpis").innerHTML = `<div class="kpi-box"><div class="kpi-label">Simulator</div><div class="kpi-val">Run portfolio_sim.py</div></div>`;
+        return;
+      }
+      document.getElementById("sim-kpis").innerHTML = `
+        <div class="kpi-box"><div class="kpi-label">Final Value</div><div class="kpi-val">₹${Number(simData.final_value).toLocaleString("en-IN")}</div></div>
+        <div class="kpi-box"><div class="kpi-label">Total Return</div><div class="kpi-val ${simData.total_return_pct >= 0 ? 'pos' : 'neg'}">${simData.total_return_pct > 0 ? '+' : ''}${simData.total_return_pct}%</div></div>
+        <div class="kpi-box"><div class="kpi-label">Max Drawdown</div><div class="kpi-val neg">${simData.max_drawdown_pct}%</div></div>
+        <div class="kpi-box"><div class="kpi-label">Win Rate</div><div class="kpi-val">${simData.win_rate_pct}% (${simData.total_trades} trades)</div></div>
+      `;
+
+      document.getElementById("sim-curve-body").innerHTML = (simData.equity_curve || []).slice(-25).reverse().map(pt => `
+        <tr>
+          <td>${pt.date}</td>
+          <td>₹${Number(pt.equity).toLocaleString("en-IN")}</td>
+          <td class="${pt.drawdown_pct < 0 ? 'neg' : ''}">${pt.drawdown_pct}%</td>
+        </tr>`).join("");
+
+      document.getElementById("sim-trades-body").innerHTML = (simData.trades || []).map(t => `
+        <tr>
+          <td><strong>${t.symbol}</strong></td>
+          <td>${t.screener}</td>
+          <td>${t.entry_date}</td>
+          <td>${t.exit_date}</td>
+          <td>₹${t.entry_price}</td>
+          <td>₹${t.exit_price}</td>
+          <td class="${t.pnl_pct >= 0 ? 'pos' : 'neg'}">${t.pnl_pct > 0 ? '+' : ''}${t.pnl_pct}%</td>
+          <td>${t.exit_reason}</td>
+        </tr>`).join("");
+    }
 
     function signalBadgeClass(sig) {
       if (sig.includes("LONG BREAKOUT")) return "b-buy";
