@@ -3,3 +3,4 @@ requests
 openpyxl
 lxml
 matplotlib
+beautifulsoup4
