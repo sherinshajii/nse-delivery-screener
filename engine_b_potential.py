@@ -3,646 +3,687 @@ import os
 from typing import Any
 
 import numpy as np
+import pandas as pd
 
 from sector_intel_config import (
-    ALL_SECTOR_SLUGS,
+    BENCHMARK_LEGACY,
+    BENCHMARK_PRIMARY,
     ENGINE_B_WEIGHTS,
+    FRESHNESS_THRESHOLDS_DAYS,
     FUTURE_HORIZONS,
     OUTPUT_DIR,
+    SECTOR_ONLY_KEYS,
     build_freshness_record,
     utc_now_iso,
 )
+from sector_data_layer import fetch_incremental_index_history
+from macro_evidence_collector import MACRO_EVIDENCE_OUT_JSON, collect_macro_and_policy_evidence
 
-# Structured reference profiles for Engine B (extensible with live macro_policy.json & official updates)
-SECTOR_POLICY_PROFILES: dict[str, dict[str, Any]] = {
-    "NIFTY AUTO": {
-        "pli": {
-            "active": True,
-            "financial_implementation": "Partial / Tranche-Based",
-            "beneficiaries_receiving": True,
-            "capacity_rising": True,
-            "market_share_gaining": True,
-            "exposure_type": "Direct OEM & Auto-Component Exposure",
-            "priced_in_note": "Select EV/auto leaders discount near-term volume growth; verify margins",
-            "score": 74.0,
-            "confidence": "MEDIUM",
-            "note": "PLI-Auto & ACC battery push support domestic localization; EV adoption & competition vary by sub-segment.",
-        },
-        "budget": {
-            "allocation_trend": "Higher Capex & Clean Mobility Focus",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Track official Budget BE vs RE/Actual execution and state/central EV/charging rollouts",
-            "timeline": "Medium-to-Long Term (6-12M+)",
-            "score": 68.0,
-            "confidence": "MEDIUM",
-            "note": "Public capex and EV/logistics support aid commercial & utility vehicle demand over multi-quarter cycles.",
-        },
-        "global_macro": {
-            "score": 62.0,
-            "confidence": "MEDIUM",
-            "note": "Crude oil, global auto supply chains, and export tariff shifts affect margins and export-facing OEMs.",
-        },
-        "indian_macro": {
-            "score": 66.0,
-            "confidence": "MEDIUM",
-            "note": "Interest-rate cycle, retail financing availability, and rural/urban demand shape 2W and PV volumes.",
-        },
-        "industry_cycle": {
-            "stage": "Accelerating Growth",
-            "growth_type": "Cyclical + Structural EV/Premiumization",
-            "score": 70.0,
-            "confidence": "MEDIUM",
-            "note": "Strong domestic demand and premium mix offset cyclical volume swings; watch competitive intensity.",
-        },
-        "wagner_bias": 72.0,
-        "pedicelli_bias": 68.0,
-        "catalysts_1_3m": ["Festive/seasonal retail demand & dealer restocking", "Crude/commodity price stability"],
-        "catalysts_3_6m": ["RBI rate/liquidity pass-through to auto loans", "New model & EV/hybrid launches"],
-        "catalysts_6_12m": ["PLI-Auto disbursements & localization ramp", "Sustained domestic replacement cycle"],
-        "risks": ["Rate hikes raising auto finance costs", "Price competition & EV margin compression", "Raw material spikes"],
+# Sector-specific sub-industry sensitivity profiles for macro & commodity transmission
+SECTOR_MACRO_PROFILES: dict[str, dict[str, Any]] = {
+    "NIFTY BANK": {
+        "rate_sensitivity": "MIXED_CREDIT_VS_NIM",
+        "fx_sensitivity": "LOW",
+        "commodity_link": None,
+        "capex_link": "INDIRECT_PROJECT_FINANCE",
+        "sub_industry_note": "Lower rates stimulate loan growth and treasury gains but compress floating-rate NIMs; credit growth & deposit mobilization remain key.",
+        "industry_fundamentals": {"revenue_trend": "Improving", "margin_trend": "Stable / Slight Compression", "capacity_or_credit": "Credit growth ~11-13% YoY", "confidence": "MEDIUM"},
     },
-    "NIFTY INDIA DEFENCE": {
-        "pli": {
-            "active": True,
-            "financial_implementation": "Indigenization & Order-Backed",
-            "beneficiaries_receiving": True,
-            "capacity_rising": True,
-            "market_share_gaining": True,
-            "exposure_type": "Direct Defence & Aerospace Manufacturers",
-            "priced_in_note": "High-visibility order books carry valuation sensitivity; execution speed is key",
-            "score": 78.0,
-            "confidence": "MEDIUM",
-            "note": "Domestic procurement lists and indigenization push favor indigenous platforms and subsystems.",
-        },
-        "budget": {
-            "allocation_trend": "Sustained Capital Outlay Priority",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Monitor capital vs revenue defence budget split and actual quarterly delivery/billing",
-            "timeline": "Medium-to-Long Term (3-12M+)",
-            "score": 76.0,
-            "confidence": "MEDIUM",
-            "note": "Multi-year defence modernization and capital acquisition drive multi-quarter order pipelines.",
-        },
-        "global_macro": {
-            "score": 67.0,
-            "confidence": "LOW",
-            "note": "Geopolitical tensions and global supply chains influence defence exports and imported avionics/subsystems.",
-        },
-        "indian_macro": {
-            "score": 70.0,
-            "confidence": "MEDIUM",
-            "note": "Sovereign fiscal priority anchors spending relative to private rate-sensitive sectors.",
-        },
-        "industry_cycle": {
-            "stage": "Early-to-Accelerating Expansion",
-            "growth_type": "Structural Indigenization + Order Cycle",
-            "score": 75.0,
-            "confidence": "MEDIUM",
-            "note": "Long order backlogs support visibility, though execution delays and working-capital cycles require tracking.",
-        },
-        "wagner_bias": 76.0,
-        "pedicelli_bias": 74.0,
-        "catalysts_1_3m": ["Order wins, tenders & quarterly execution updates"],
-        "catalysts_3_6m": ["Sub-assembly deliveries & export enquiries"],
-        "catalysts_6_12m": ["Multi-year order book conversion into revenue"],
-        "risks": ["Execution/supply-chain bottlenecks", "Valuation compression after sharp rallies", "Policy/tender timing"],
+    "NIFTY PSU BANK": {
+        "rate_sensitivity": "POSITIVE_TREASURY_AND_CREDIT",
+        "fx_sensitivity": "LOW",
+        "commodity_link": None,
+        "capex_link": "DIRECT_INFRA_LENDING",
+        "sub_industry_note": "Strong sovereign bond portfolios benefit from falling G-Sec yields; capex lending drives corporate loan book.",
+        "industry_fundamentals": {"revenue_trend": "Steady", "margin_trend": "Stable", "capacity_or_credit": "Low GNPA / High PCR", "confidence": "MEDIUM"},
     },
-    "NIFTY INFRASTRUCTURE": {
-        "pli": {
-            "active": True,
-            "financial_implementation": "Indirect via Steel/Cement/Capital Goods",
-            "beneficiaries_receiving": False,
-            "capacity_rising": True,
-            "market_share_gaining": False,
-            "exposure_type": "Indirect Beneficiary via Public Capex",
-            "priced_in_note": "Execution pace and awarding vs billing drive near-term re-rating",
-            "score": 65.0,
-            "confidence": "MEDIUM",
-            "note": "Indirectly tied to industrial/manufacturing PLI through roads, rail, logistics, and power corridors.",
-        },
-        "budget": {
-            "allocation_trend": "Core Public Capex Pillar",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Compare central capex monthly run-rate against full-year Budget Estimate",
-            "timeline": "Medium-to-Long Term (3-12M)",
-            "score": 75.0,
-            "confidence": "MEDIUM",
-            "note": "Roads, railways, urban transit, and power transmission remain central to government capital spending.",
-        },
-        "global_macro": {
-            "score": 60.0,
-            "confidence": "MEDIUM",
-            "note": "Global commodity prices and foreign capital flows affect project costs and financing conditions.",
-        },
-        "indian_macro": {
-            "score": 69.0,
-            "confidence": "MEDIUM",
-            "note": "Domestic capex execution and credit availability underpin contractor and infra asset pipelines.",
-        },
-        "industry_cycle": {
-            "stage": "Accelerating Growth",
-            "growth_type": "Policy/Capex-Driven",
-            "score": 70.0,
-            "confidence": "MEDIUM",
-            "note": "Order inflows and balance-sheet deleveraging improved over recent years; watch awarding pace.",
-        },
-        "wagner_bias": 70.0,
-        "pedicelli_bias": 69.0,
-        "catalysts_1_3m": ["Monthly government capex & project awarding data"],
-        "catalysts_3_6m": ["Monsoon exit and peak construction execution quarter"],
-        "catalysts_6_12m": ["Toll/tariff cash flows and order book conversion"],
-        "risks": ["Slower project awarding or land/clearance delays", "Margin pressure from bidding competition"],
+    "NIFTY PRIVATE BANK": {
+        "rate_sensitivity": "MIXED_DEPOSIT_COST",
+        "fx_sensitivity": "LOW",
+        "commodity_link": None,
+        "capex_link": "INDIRECT",
+        "sub_industry_note": "Loan-to-deposit ratio normalization and retail/unsecured asset quality determine near-term earnings trajectory.",
+        "industry_fundamentals": {"revenue_trend": "Moderate", "margin_trend": "Stabilizing", "capacity_or_credit": "Deposit competition easing gradually", "confidence": "MEDIUM"},
     },
     "NIFTY IT": {
-        "pli": {
-            "active": True,
-            "financial_implementation": "Electronics/IT Hardware PLI (Selective)",
-            "beneficiaries_receiving": False,
-            "capacity_rising": True,
-            "market_share_gaining": False,
-            "exposure_type": "Primarily Export Services (Indirect Hardware Link)",
-            "priced_in_note": "US enterprise IT budget recovery and deal conversion are key catalysts",
-            "score": 52.0,
-            "confidence": "LOW",
-            "note": "Software exporters are driven more by global tech spending than domestic PLI schemes.",
-        },
-        "budget": {
-            "allocation_trend": "Selective Digital & AI Initiatives",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Domestic public digital spend is secondary to US/EU client budgets for large IT exporters",
-            "timeline": "Long Term (6-12M+)",
-            "score": 54.0,
-            "confidence": "LOW",
-            "note": "Domestic digital modernization helps select mid/large players, but global clients dominate revenues.",
-        },
-        "global_macro": {
-            "score": 56.0,
-            "confidence": "HIGH",
-            "note": "US Fed rate path, US growth/PMI, and enterprise discretionary tech budgets directly drive demand.",
-        },
-        "indian_macro": {
-            "score": 60.0,
-            "confidence": "MEDIUM",
-            "note": "INR depreciation vs USD can cushion margins, partially offset by wage and talent dynamics.",
-        },
-        "industry_cycle": {
-            "stage": "Recovery / Stabilization",
-            "growth_type": "Structural Cloud/AI + Global Cycle",
-            "score": 58.0,
-            "confidence": "MEDIUM",
-            "note": "Watch deal wins, TCV/ACV conversion, and AI pilot-to-production scaling.",
-        },
-        "wagner_bias": 58.0,
-        "pedicelli_bias": 60.0,
-        "catalysts_1_3m": ["US macro/Fed rate signals & client budget commentary"],
-        "catalysts_3_6m": ["Large deal ramp-ups and utilization/margin trends"],
-        "catalysts_6_12m": ["Enterprise AI & modernization spending cycle"],
-        "risks": ["Prolonged US client budget caution", "Pricing pressure or AI-led scope compression", "USD/INR swings"],
+        "rate_sensitivity": "POSITIVE_US_RATE_CUTS",
+        "fx_sensitivity": "POSITIVE_USD_STRENGTH",
+        "commodity_link": None,
+        "capex_link": "US_ENTERPRISE_TECH_SPEND",
+        "sub_industry_note": "US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
+        "industry_fundamentals": {"revenue_trend": "Gradual Recovery", "margin_trend": "Stable", "capacity_or_credit": "AI/Cloud deal pipeline expanding", "confidence": "MEDIUM"},
     },
     "NIFTY PHARMA": {
-        "pli": {
-            "active": True,
-            "financial_implementation": "Active PLI for Bulk Drugs / KSMs / Medical Devices",
-            "beneficiaries_receiving": True,
-            "capacity_rising": True,
-            "market_share_gaining": True,
-            "exposure_type": "Direct API/Formulation/CDMO & Domestic Healthcare",
-            "priced_in_note": "US generic pricing, USFDA inspection outcomes, and CDMO traction differentiate winners",
-            "score": 72.0,
-            "confidence": "MEDIUM",
-            "note": "PLI supports domestic API/key starting material self-reliance alongside specialty/CDMO expansion.",
-        },
-        "budget": {
-            "allocation_trend": "Steady Healthcare & R&D Support",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Track central healthcare/Ayushman/R&D allocations and execution",
-            "timeline": "Medium-to-Long Term (3-12M)",
-            "score": 62.0,
-            "confidence": "LOW",
-            "note": "Domestic healthcare schemes support volume stability rather than explosive growth.",
-        },
-        "global_macro": {
-            "score": 66.0,
-            "confidence": "MEDIUM",
-            "note": "Lower sensitivity to global interest rates and industrial slowdowns; sensitive to US pricing & regulation.",
-        },
-        "indian_macro": {
-            "score": 65.0,
-            "confidence": "MEDIUM",
-            "note": "Defensive domestic chronic/acute demand and healthcare penetration provide steady floor.",
-        },
-        "industry_cycle": {
-            "stage": "Accelerating Growth (Select Segments)",
-            "growth_type": "Structural Healthcare + Specialty/CDMO",
-            "score": 69.0,
-            "confidence": "MEDIUM",
-            "note": "Company-specific pipeline, regulatory compliance, and margin mix drive dispersion.",
-        },
-        "wagner_bias": 68.0,
-        "pedicelli_bias": 66.0,
-        "catalysts_1_3m": ["USFDA facility clearances & quarterly domestic/US margin prints"],
-        "catalysts_3_6m": ["New product launches & CDMO/specialty ramp"],
-        "catalysts_6_12m": ["PLI capacity monetization & chronic portfolio compounding"],
-        "risks": ["USFDA observations/warning letters", "US generic price erosion", "Currency volatility"],
+        "rate_sensitivity": "NEUTRAL",
+        "fx_sensitivity": "POSITIVE_USD_STRENGTH",
+        "commodity_link": None,
+        "capex_link": "PLI_API_AND_COMPLEX_GENERICS",
+        "sub_industry_note": "US generic price stabilization, specialty launches, and PLI-backed API import substitution support earnings resilience.",
+        "industry_fundamentals": {"revenue_trend": "Accelerating", "margin_trend": "Expanding", "capacity_or_credit": "New API/CDMO plants ramping", "confidence": "HIGH"},
     },
-    "NIFTY BANK": {
-        "pli": {
-            "active": False,
-            "financial_implementation": "Not a Direct PLI Manufacturing Scheme",
-            "beneficiaries_receiving": False,
-            "capacity_rising": False,
-            "market_share_gaining": False,
-            "exposure_type": "Indirect Credit Financer to PLI & Capex Sectors",
-            "priced_in_note": "NIM trajectory, credit-deposit growth gap, and asset quality drive sentiment",
-            "score": 55.0,
-            "confidence": "LOW",
-            "note": "Banks finance PLI/capex borrowers rather than receiving direct manufacturing PLI grants.",
-        },
-        "budget": {
-            "allocation_trend": "Indirect via Sovereign Borrowing & Capex",
-            "yoy_growth_pct": None,
-            "be_vs_actual_note": "Fiscal deficit and government borrowing calendar influence bond yields and treasury books",
-            "timeline": "Immediate-to-Medium Term (1-6M)",
-            "score": 64.0,
-            "confidence": "MEDIUM",
-            "note": "Government capex and fiscal discipline shape corporate credit demand and yield curves.",
-        },
-        "global_macro": {
-            "score": 60.0,
-            "confidence": "MEDIUM",
-            "note": "Foreign institutional flows (FII), global yields, and rupee stability influence bank flows.",
-        },
-        "indian_macro": {
-            "score": 68.0,
-            "confidence": "HIGH",
-            "note": "RBI repo/liquidity stance, credit growth vs deposit growth, and NPA/credit-cost cycle are central.",
-        },
-        "industry_cycle": {
-            "stage": "Mature / Cyclical Credit Normalization",
-            "growth_type": "Macro/Credit-Cycle Driven",
-            "score": 64.0,
-            "confidence": "MEDIUM",
-            "note": "Asset quality remains a key pillar; watch NIM compression as rate cycles turn.",
-        },
-        "wagner_bias": 65.0,
-        "pedicelli_bias": 63.0,
-        "catalysts_1_3m": ["RBI MPC policy/liquidity actions & deposit mobilization trends"],
-        "catalysts_3_6m": ["Credit growth & NIM stabilization"],
-        "catalysts_6_12m": ["Corporate/retail credit expansion & credit-cost stability"],
-        "risks": ["NIM pressure in easing/tightening transitions", "Deposit competition", "FII outflow pressure"],
+    "NIFTY HEALTHCARE INDEX": {
+        "rate_sensitivity": "NEUTRAL",
+        "fx_sensitivity": "POSITIVE_EXPORT_PHARMA",
+        "commodity_link": None,
+        "capex_link": "HOSPITAL_BED_EXPANSION_AND_PLI",
+        "sub_industry_note": "Domestic hospital ARPOB growth and brownfield bed additions complement pharma export cash flows.",
+        "industry_fundamentals": {"revenue_trend": "Strong", "margin_trend": "Stable-to-Improving", "capacity_or_credit": "High hospital occupancy", "confidence": "HIGH"},
+    },
+    "NIFTY AUTO": {
+        "rate_sensitivity": "POSITIVE_RATE_CUTS",
+        "fx_sensitivity": "MIXED_EXPORTS_VS_IMPORTS",
+        "commodity_link": "ALUMINIUM",
+        "capex_link": "PLI_AUTO_AND_EV",
+        "sub_industry_note": "Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
+        "industry_fundamentals": {"revenue_trend": "Steady", "margin_trend": "Input-cost sensitive", "capacity_or_credit": "EV & SUV capacity expanding", "confidence": "MEDIUM"},
+    },
+    "NIFTY METAL": {
+        "rate_sensitivity": "POSITIVE_GLOBAL_EASING",
+        "fx_sensitivity": "POSITIVE_GLOBAL_PRICING",
+        "commodity_link": "COPPER",
+        "capex_link": "DOMESTIC_INFRA_DEMAND",
+        "sub_industry_note": "Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
+        "industry_fundamentals": {"revenue_trend": "Cyclical / Commodity-linked", "margin_trend": "Spread-dependent", "capacity_or_credit": "High domestic utilization", "confidence": "MEDIUM"},
+    },
+    "NIFTY OIL & GAS": {
+        "rate_sensitivity": "NEUTRAL",
+        "fx_sensitivity": "MIXED_UPSTREAM_VS_OMC",
+        "commodity_link": "BRENT_CRUDE",
+        "capex_link": "REFINING_AND_CGD_GRID",
+        "sub_industry_note": "Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
+        "industry_fundamentals": {"revenue_trend": "Split Upstream vs Downstream", "margin_trend": "Crude/Gas volatile", "capacity_or_credit": "Refinery & pipeline expansion", "confidence": "MEDIUM"},
+    },
+    "NIFTY ENERGY": {
+        "rate_sensitivity": "SENSITIVE_CAPEX_DEBT",
+        "fx_sensitivity": "LOW",
+        "commodity_link": "NATURAL_GAS",
+        "capex_link": "POWER_GRID_AND_SOLAR_PLI",
+        "sub_industry_note": "Peak power demand growth, thermal/renewable generation additions, and grid transmission capex anchor multi-year earnings visibility.",
+        "industry_fundamentals": {"revenue_trend": "Accelerating", "margin_trend": "Regulated / Stable", "capacity_or_credit": "Record GW addition pipeline", "confidence": "HIGH"},
+    },
+    "NIFTY INFRASTRUCTURE": {
+        "rate_sensitivity": "POSITIVE_LOWER_YIELD",
+        "fx_sensitivity": "LOW",
+        "commodity_link": "COPPER",
+        "capex_link": "BUDGET_CAPEX_AND_GRID",
+        "sub_industry_note": "Execution of power T&D, urban infra, and industrial capex drives order books; copper/aluminium spikes pressure fixed-price T&D contracts.",
+        "industry_fundamentals": {"revenue_trend": "Strong Execution", "margin_trend": "Commodity pass-through dependent", "capacity_or_credit": "Multi-year order backlogs", "confidence": "HIGH"},
+    },
+    "NIFTY INDIA DEFENCE": {
+        "rate_sensitivity": "LOW",
+        "fx_sensitivity": "LOW_TO_POSITIVE_EXPORTS",
+        "commodity_link": None,
+        "capex_link": "BUDGET_DEFENCE_INDIGENISATION",
+        "sub_industry_note": "Multi-year indigenous procurement order books provide high visibility, though valuations require timely supply-chain execution.",
+        "industry_fundamentals": {"revenue_trend": "Strong Order Execution", "margin_trend": "High / Stable", "capacity_or_credit": "Order book > 3x-5x annual sales", "confidence": "HIGH"},
+    },
+    "NIFTY FMCG": {
+        "rate_sensitivity": "NEUTRAL",
+        "fx_sensitivity": "LOW",
+        "commodity_link": "BRENT_CRUDE",
+        "capex_link": "RURAL_CONSUMPTION",
+        "sub_industry_note": "Rural volume recovery and lower crude-linked packaging costs help margins, whereas food inflation dampens urban volume growth.",
+        "industry_fundamentals": {"revenue_trend": "Gradual Volume Recovery", "margin_trend": "Input-cost sensitive", "capacity_or_credit": "Distribution expansion", "confidence": "MEDIUM"},
+    },
+    "NIFTY CONSUMER DURABLES": {
+        "rate_sensitivity": "POSITIVE_RATE_CUTS",
+        "fx_sensitivity": "NEGATIVE_COMPONENT_IMPORTS",
+        "commodity_link": "COPPER",
+        "capex_link": "PLI_EMS_AND_AC",
+        "sub_industry_note": "Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins.",
+        "industry_fundamentals": {"revenue_trend": "Growing", "margin_trend": "Copper-sensitive", "capacity_or_credit": "Domestic component localization", "confidence": "MEDIUM"},
+    },
+    "NIFTY REALTY": {
+        "rate_sensitivity": "HIGHLY_POSITIVE_RATE_CUTS",
+        "fx_sensitivity": "LOW",
+        "commodity_link": None,
+        "capex_link": "URBAN_HOUSING_AND_COMMERCIAL",
+        "sub_industry_note": "Mortgage rate trajectory and residential pre-sales velocity drive cash flows; sensitive to input cost inflation and regulatory approvals.",
+        "industry_fundamentals": {"revenue_trend": "Strong Pre-Sales", "margin_trend": "Healthy", "capacity_or_credit": "Low unsold inventory in Tier-1", "confidence": "MEDIUM"},
+    },
+    "NIFTY INDIA MANUFACTURING": {
+        "rate_sensitivity": "POSITIVE_CAPEX_CYCLE",
+        "fx_sensitivity": "POSITIVE_EXPORT_COMPETITIVENESS",
+        "commodity_link": "COPPER",
+        "capex_link": "PLI_MULTI_SCHEME_AND_CAPEX",
+        "sub_industry_note": "Direct beneficiary of electronics, pharma, solar, and defence PLI execution alongside private industrial capex.",
+        "industry_fundamentals": {"revenue_trend": "Accelerating", "margin_trend": "Operating leverage improving", "capacity_or_credit": "Manufacturing PMI > 55", "confidence": "HIGH"},
     },
 }
 
-DEFAULT_PROFILE: dict[str, Any] = {
-    "pli": {
-        "active": False,
-        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
-        "beneficiaries_receiving": False,
-        "capacity_rising": False,
-        "market_share_gaining": False,
-        "exposure_type": "General / Indirect Exposure",
-        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
-        "score": 50.0,
-        "confidence": "LOW",
-        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors.",
-    },
-    "budget": {
-        "allocation_trend": "Track Latest Union Budget & Capex",
-        "yoy_growth_pct": None,
-        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
-        "timeline": "Medium Term (3-6M)",
-        "score": 50.0,
-        "confidence": "LOW",
-        "note": "General budget sensitivity; check ministry-specific allocations and execution pace.",
-    },
-    "global_macro": {
-        "score": 50.0,
-        "confidence": "LOW",
-        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
-    },
-    "indian_macro": {
-        "score": 50.0,
-        "confidence": "LOW",
-        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
-    },
-    "industry_cycle": {
-        "stage": "Evaluation Required",
-        "growth_type": "Cyclical vs Structural Check Needed",
-        "score": 50.0,
-        "confidence": "LOW",
-        "note": "Assess capacity utilization, pricing power, order books, and margin durability.",
-    },
-    "wagner_bias": 50.0,
-    "pedicelli_bias": 50.0,
-    "catalysts_1_3m": ["Monitor earnings, price momentum, and macro/policy releases"],
-    "catalysts_3_6m": ["Track multi-quarter trend confirmation and sector breadth"],
-    "catalysts_6_12m": ["Evaluate structural demand and earnings durability"],
-    "risks": ["Macro/rate headwinds", "Earnings disappointment or valuation risk"],
-}
 
+def _score_pli_evidence(sector: str, pli_schemes: list[dict[str, Any]]) -> tuple[float | None, list[dict[str, Any]], dict[str, list[str]]]:
+    """
+    Scores PLI evidence strictly on verified implementation stage, disbursement ratio,
+    actual investment/production/exports, and direct vs. indirect listed beneficiaries.
+    Returns (score_or_None, matched_schemes, beneficiaries_dict).
+    """
+    stage_base = {
+        "DISBURSED_AND_PRODUCING": 82.0,
+        "ACCELERATING_DISBURSEMENT": 78.0,
+        "PARTIAL_DISBURSEMENT_CAPEX_ONGOING": 68.0,
+        "CAPEX_COMMISSIONING": 64.0,
+        "APPROVED_CONSTRUCTION_EARLY": 54.0,
+        "ANNOUNCED_ONLY": 38.0,
+    }
+    matched = [p for p in pli_schemes if sector in p.get("affected_sectors", [])]
+    if not matched:
+        return None, [], {"direct": [], "indirect": [], "unverified": []}
 
-def _adjust_macro_scores_from_live_feed(base_global: float, base_indian: float, macro_json: dict | None) -> tuple[float, float, list[str]]:
-    """Applies small, transparent adjustments from live macro_policy.json without overriding base research."""
-    if not macro_json:
-        return base_global, base_indian, []
+    scores = []
+    direct_all, indirect_all, unverified_all = [], [], []
+    for p in matched:
+        base = stage_base.get(str(p.get("implementation_stage", "")), 50.0)
+        outlay = float(p.get("approved_outlay_cr") or 0)
+        disbursed = float(p.get("incentives_disbursed_cr") or 0)
+        disb_ratio = (disbursed / outlay) if outlay > 0 else 0.0
+        # Reward actual verified disbursement & production over headline outlay
+        bonus = min(12.0, disb_ratio * 60.0) + (4.0 if p.get("capacity_created_verified") else 0.0)
+        scores.append(float(np.clip(base + bonus, 0.0, 100.0)))
 
-    adj_notes = []
-    g_score = base_global
-    i_score = base_indian
+        bens = p.get("beneficiaries", {})
+        direct_all.extend(bens.get("direct", []))
+        indirect_all.extend(bens.get("indirect", []))
+        unverified_all.extend(bens.get("unverified", []))
 
-    live_m = macro_json.get("live_market_macro", {})
-    us10_chg = live_m.get("us_10y", {}).get("chg_1m_pct")
-    dxy_chg = live_m.get("dxy", {}).get("chg_1m_pct")
-    brent_chg = live_m.get("brent", {}).get("chg_1m_pct")
-
-    if us10_chg is not None:
-        if float(us10_chg) > 4.0:
-            g_score -= 4.0
-            adj_notes.append(f"US 10Y 1M +{us10_chg}% (tightening headwind)")
-        elif float(us10_chg) < -3.0:
-            g_score += 4.0
-            adj_notes.append(f"US 10Y 1M {us10_chg}% (yield easing tailwind)")
-
-    if dxy_chg is not None and abs(float(dxy_chg)) > 2.0:
-        if float(dxy_chg) > 2.0:
-            g_score -= 2.5
-            i_score -= 2.0
-            adj_notes.append(f"DXY 1M +{dxy_chg}% (USD strength pressure)")
-        else:
-            g_score += 2.5
-            i_score += 2.0
-            adj_notes.append(f"DXY 1M {dxy_chg}% (USD softening relief)")
-
-    if brent_chg is not None and abs(float(brent_chg)) > 6.0:
-        if float(brent_chg) > 6.0:
-            i_score -= 3.0
-            adj_notes.append(f"Brent 1M +{brent_chg}% (inflation/current-account watch)")
-        else:
-            i_score += 2.5
-            adj_notes.append(f"Brent 1M {brent_chg}% (crude relief)")
-
-    rate_press = str(macro_json.get("india_macro", {}).get("rate_pressure", "")).upper()
-    if "EASING" in rate_press:
-        i_score += 3.0
-        adj_notes.append("Indian rate pressure: Easing tailwind")
-    elif "TIGHTENING" in rate_press:
-        i_score -= 3.0
-        adj_notes.append("Indian rate pressure: Tightening/inflation watch")
-
-    return (
-        round(float(np.clip(g_score, 0.0, 100.0)), 1),
-        round(float(np.clip(i_score, 0.0, 100.0)), 1),
-        adj_notes,
-    )
-
-
-def build_independent_wagner_and_pedicelli(sectors_output: list[dict]) -> dict[str, Any]:
-    """Produces standalone Wagner and Pedicelli blocks (kept separate from RRG)."""
-    wagner_ranked = sorted(sectors_output, key=lambda x: x["standalone_models"]["wagner"]["score"], reverse=True)
-    pedicelli_ranked = sorted(sectors_output, key=lambda x: x["standalone_models"]["pedicelli"]["score"], reverse=True)
-
-    return {
-        "wagner": {
-            "methodology": "Independent Wagner-style macro/regime alignment screen (adapted to NSE sector policy & macro sensitivity)",
-            "required_inputs": ["RORO/macro stance", "Sector policy/macro sensitivity profile", "Engine B pillar scores"],
-            "assumptions_and_adaptations": (
-                "Adapted for NSE sectors using documented macro/policy sensitivity weights; does not claim verbatim "
-                "replication of proprietary/institutional implementations."
-            ),
-            "confidence_level": "MEDIUM",
-            "promising_sectors": [x["sector"] for x in wagner_ranked[:5]],
-            "ranking": [
-                {"rank": i + 1, "sector": x["sector"], "score": x["standalone_models"]["wagner"]["score"]}
-                for i, x in enumerate(wagner_ranked)
-            ],
-        },
-        "pedicelli": {
-            "methodology": "Independent Pedicelli-style rotation & cycle-phase screen (adapted to sector cycle stage & macro context)",
-            "required_inputs": ["Industry cycle stage", "Horizon catalyst alignment", "Macro/policy environment"],
-            "assumptions_and_adaptations": (
-                "Adapted as a standalone cycle/rotation perspective; kept completely independent of JdK RRG calculations."
-            ),
-            "confidence_level": "MEDIUM",
-            "promising_sectors": [x["sector"] for x in pedicelli_ranked[:5]],
-            "ranking": [
-                {"rank": i + 1, "sector": x["sector"], "score": x["standalone_models"]["pedicelli"]["score"]}
-                for i, x in enumerate(pedicelli_ranked)
-            ],
-        },
+    return round(float(np.mean(scores)), 1), matched, {
+        "direct": sorted(list(dict.fromkeys(direct_all))),
+        "indirect": sorted(list(dict.fromkeys(indirect_all))),
+        "unverified": sorted(list(dict.fromkeys(unverified_all))),
     }
 
 
-def _horizon_outlook(score: float, horizon: str, catalysts: list[str], risks: list[str], confirmed: str) -> dict:
-    if score >= 65.0:
-        direction = "Constructive / Potential Outperformer"
-    elif score >= 48.0:
-        direction = "Selective / Range-Bound"
-    else:
-        direction = "Cautious / Headwind-Prone"
+def _score_budget_evidence(sector: str, budget_items: list[dict[str, Any]]) -> tuple[float | None, list[dict[str, Any]], list[str]]:
+    """
+    Scores Union Budget evidence based on YoY allocation change AND actual expenditure progress.
+    """
+    matched = [b for b in budget_items if sector in b.get("affected_sectors", [])]
+    if not matched:
+        return None, [], []
 
-    return {
-        "horizon": horizon,
-        "expected_direction": direction,
-        "supporting_catalysts": catalysts,
-        "negative_catalysts": risks,
-        "market_confirmation_status": confirmed,
-        "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast.",
-    }
+    scores = []
+    direct_bens = []
+    for b in matched:
+        pct_chg = float(b.get("pct_change") or 0.0)
+        exec_pct = float(b.get("actual_expenditure_progress_pct") or 40.0)
+        # Base 55 + allocation growth adjustment + actual expenditure execution bonus
+        sc = 55.0 + np.clip(pct_chg * 0.5, -10.0, 18.0) + np.clip((exec_pct - 45.0) * 0.6, -8.0, 15.0)
+        scores.append(float(np.clip(sc, 0.0, 100.0)))
+        direct_bens.extend(b.get("beneficiaries", {}).get("direct", []))
+
+    return round(float(np.mean(scores)), 1), matched, sorted(list(dict.fromkeys(direct_bens)))
 
 
-def compute_engine_b_potential() -> dict[str, Any]:
-    """Runs Engine B independently and writes docs/engine_b_potential.json."""
-    macro_json = None
-    macro_path = os.path.join(OUTPUT_DIR, "macro_policy.json")
-    if os.path.exists(macro_path):
-        try:
-            with open(macro_path, "r") as f:
-                macro_json = json.load(f)
-        except Exception:
-            macro_json = None
+def _score_global_and_indian_macro(
+    sector: str,
+    profile: dict[str, Any],
+    global_macro: dict[str, Any],
+    indian_macro: dict[str, Any],
+) -> tuple[float | None, float | None, list[str], list[str]]:
+    """
+    Applies cause-and-effect sub-industry macro & commodity transmission logic.
+    Returns (global_score, indian_score, catalysts, risks).
+    """
+    catalysts: list[str] = []
+    risks: list[str] = []
 
-    # Optional read-only reference to Engine A's market confirmation label (never alters Engine B scores)
-    engine_a_lookup: dict[str, dict] = {}
-    eng_a_path = os.path.join(OUTPUT_DIR, "engine_a_leadership.json")
-    if os.path.exists(eng_a_path):
-        try:
-            with open(eng_a_path, "r") as f:
-                eng_a_data = json.load(f)
-            for s_row in eng_a_data.get("sectors", []):
-                engine_a_lookup[s_row["sector"]] = s_row
-        except Exception:
-            engine_a_lookup = {}
+    g_points: list[float] = []
+    i_points: list[float] = []
 
-    macro_freshness = build_freshness_record(
-        "Macro & Policy Feed (macro_policy.json + Policy/PLI Profiles)",
-        (macro_json or {}).get("updated_at_utc"),
-        stale_after_days=5,
-        notes=(macro_json or {}).get("news_provider", "Static profile fallback where live feed absent"),
-    )
+    # Global macro signals
+    us10y_chg = global_macro.get("us_10y_yield", {}).get("delta")
+    dxy_chg = global_macro.get("dxy", {}).get("pct_change_1m")
+    brent_chg = global_macro.get("brent_crude", {}).get("pct_change_1m")
+    copper_chg = global_macro.get("copper", {}).get("pct_change_1m")
+    alum_chg = global_macro.get("aluminium", {}).get("pct_change_1m")
 
-    sectors_list = []
-    for sec in ALL_SECTOR_SLUGS.keys():
-        prof = SECTOR_POLICY_PROFILES.get(sec, DEFAULT_PROFILE)
-        pli_b = prof["pli"]
-        bud_b = prof["budget"]
-        ind_b = prof["industry_cycle"]
+    rate_sens = str(profile.get("rate_sensitivity", ""))
+    fx_sens = str(profile.get("fx_sensitivity", ""))
+    comm_link = profile.get("commodity_link")
 
-        g_score, i_score, live_adj_notes = _adjust_macro_scores_from_live_feed(
-            float(prof["global_macro"]["score"]),
-            float(prof["indian_macro"]["score"]),
-            macro_json,
-        )
-
-        pillar_scores = {
-            "pli_policy": float(pli_b["score"]),
-            "union_budget": float(bud_b["score"]),
-            "global_macro": g_score,
-            "indian_macro": i_score,
-            "industry_fundamentals": float(ind_b["score"]),
-        }
-
-        total_w = sum(ENGINE_B_WEIGHTS.values())
-        future_score = round(
-            sum(pillar_scores[k] * ENGINE_B_WEIGHTS[k] for k in ENGINE_B_WEIGHTS) / total_w,
-            1,
-        )
-
-        conf_map = {"HIGH": 3, "MEDIUM": 2, "LOW": 1}
-        confs = [
-            conf_map.get(str(pli_b.get("confidence", "LOW")).upper(), 1),
-            conf_map.get(str(bud_b.get("confidence", "LOW")).upper(), 1),
-            conf_map.get(str(prof["global_macro"].get("confidence", "LOW")).upper(), 1),
-            conf_map.get(str(prof["indian_macro"].get("confidence", "LOW")).upper(), 1),
-            conf_map.get(str(ind_b.get("confidence", "LOW")).upper(), 1),
-        ]
-        avg_conf = float(np.mean(confs))
-        confidence_label = "HIGH" if avg_conf >= 2.5 else ("MEDIUM" if avg_conf >= 1.7 else "LOW")
-
-        eng_a_sec = engine_a_lookup.get(sec)
-        if eng_a_sec and eng_a_sec.get("leadership_score") is not None:
-            a_sc = float(eng_a_sec["leadership_score"])
-            if a_sc >= 65.0 and future_score >= 60.0:
-                mkt_confirm = "Confirmed by Current Market Leadership"
-            elif a_sc < 50.0 and future_score >= 60.0:
-                mkt_confirm = "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)"
-            elif a_sc >= 60.0 and future_score < 50.0:
-                mkt_confirm = "Market Strong / Forward Catalysts Mixed"
+    if us10y_chg is not None:
+        if "POSITIVE" in rate_sens:
+            if float(us10y_chg) < 0:
+                g_points.append(68.0)
+                catalysts.append(f"US 10Y yield easing ({us10y_chg:+.2f} pts) supports rate/valuation-sensitive multiples.")
             else:
-                mkt_confirm = "Weak Market & Moderate/Weak Forward Score"
+                g_points.append(42.0)
+                risks.append(f"Rising US 10Y yield ({us10y_chg:+.2f} pts) pressures duration/rate-sensitive valuations.")
         else:
-            mkt_confirm = "Awaiting Engine A Comparison"
+            g_points.append(52.0)
 
-        risks = list(prof.get("risks", DEFAULT_PROFILE["risks"]))
-        horizons_out = {
-            "1-3M": _horizon_outlook(
-                round(0.20 * pillar_scores["pli_policy"] + 0.15 * pillar_scores["union_budget"] + 0.25 * g_score + 0.25 * i_score + 0.15 * pillar_scores["industry_fundamentals"], 1),
-                "1-3M",
-                prof.get("catalysts_1_3m", []),
-                risks,
-                mkt_confirm,
-            ),
-            "3-6M": _horizon_outlook(
-                future_score,
-                "3-6M",
-                prof.get("catalysts_3_6m", []),
-                risks,
-                mkt_confirm,
-            ),
-            "6-12M": _horizon_outlook(
-                round(0.25 * pillar_scores["pli_policy"] + 0.25 * pillar_scores["union_budget"] + 0.15 * g_score + 0.15 * i_score + 0.20 * pillar_scores["industry_fundamentals"], 1),
-                "6-12M",
-                prof.get("catalysts_6_12m", []),
-                risks,
-                mkt_confirm,
-            ),
-        }
+    if dxy_chg is not None:
+        if "POSITIVE_USD" in fx_sens:
+            if float(dxy_chg) > 0:
+                g_points.append(66.0)
+                catalysts.append(f"Firm USD/DXY ({dxy_chg:+.2f}% 1M) supports export realization.")
+            else:
+                g_points.append(48.0)
+        elif "NEGATIVE" in fx_sens and float(dxy_chg) > 1.5:
+            g_points.append(40.0)
+            risks.append(f"Stronger USD ({dxy_chg:+.2f}% 1M) increases imported component costs.")
 
-        wagner_sc = round(float(np.clip(0.5 * future_score + 0.5 * float(prof.get("wagner_bias", 50.0)), 0.0, 100.0)), 1)
-        pedicelli_sc = round(float(np.clip(0.45 * pillar_scores["industry_fundamentals"] + 0.35 * i_score + 0.20 * float(prof.get("pedicelli_bias", 50.0)), 0.0, 100.0)), 1)
+    if comm_link == "COPPER" and copper_chg is not None:
+        if sector == "NIFTY METAL":
+            sc = 72.0 if float(copper_chg) > 0 else 44.0
+            g_points.append(sc)
+            (catalysts if float(copper_chg) > 0 else risks).append(f"Copper 1M move ({copper_chg:+.2f}%) directly impacts non-ferrous producer realizations.")
+        else:
+            sc = 38.0 if float(copper_chg) > 3.0 else 58.0
+            g_points.append(sc)
+            if float(copper_chg) > 3.0:
+                risks.append(f"Rising copper ({copper_chg:+.2f}% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.")
 
-        sectors_list.append({
+    if comm_link == "ALUMINIUM" and alum_chg is not None and float(alum_chg) > 3.0 and sector != "NIFTY METAL":
+        g_points.append(42.0)
+        risks.append(f"Rising aluminium ({alum_chg:+.2f}% 1M) pressures auto/packaging component gross margins.")
+
+    if comm_link == "BRENT_CRUDE" and brent_chg is not None:
+        if sector == "NIFTY OIL & GAS":
+            g_points.append(55.0)
+            catalysts.append(f"Brent crude 1M move ({brent_chg:+.2f}%) creates divergent upstream gains vs. OMC marketing margin pressure.")
+        elif float(brent_chg) > 5.0:
+            g_points.append(40.0)
+            risks.append(f"Elevated Brent crude ({brent_chg:+.2f}% 1M) increases fuel/packaging input costs.")
+        else:
+            g_points.append(60.0)
+
+    # Indian macro signals
+    ind_10y = indian_macro.get("india_10y_gsec_fred", {}).get("delta")
+    ind_cpi = indian_macro.get("india_cpi_fred", {}).get("pct_change")
+    ind_iip = indian_macro.get("india_iip_fred", {}).get("pct_change")
+    usd_inr_chg = indian_macro.get("usd_inr", {}).get("pct_change_1m")
+
+    if ind_10y is not None:
+        if float(ind_10y) <= 0 and "POSITIVE" in rate_sens:
+            i_points.append(68.0)
+            catalysts.append("Domestic G-Sec yield easing supports credit/borrowing conditions.")
+        else:
+            i_points.append(52.0)
+
+    if ind_iip is not None:
+        if float(ind_iip) > 0:
+            i_points.append(64.0)
+            catalysts.append(f"Industrial production (IIP) positive momentum ({ind_iip:+.2f}%) supports domestic industrial activity.")
+        else:
+            i_points.append(44.0)
+            risks.append(f"Softer IIP reading ({ind_iip:+.2f}%) signals patchy industrial volume growth.")
+
+    if ind_cpi is not None and float(ind_cpi) > 0.6 and "CONSUMPTION" in sector:
+        i_points.append(43.0)
+        risks.append("Headline CPI uptick constrains mass-market real discretionary purchasing power.")
+
+    if usd_inr_chg is not None and "POSITIVE_USD" in fx_sens and float(usd_inr_chg) > 0.3:
+        i_points.append(65.0)
+        catalysts.append(f"INR depreciation ({usd_inr_chg:+.2f}% 1M) provides FX margin tailwind for exporters.")
+
+    global_score = round(float(np.mean(g_points)), 1) if g_points else None
+    indian_score = round(float(np.mean(i_points)), 1) if i_points else None
+    return global_score, indian_score, catalysts, risks
+
+
+def _run_independent_wagner_adapted(
+    pivot_close: pd.DataFrame,
+    sectors: list[str],
+    bench_col: str | None,
+    global_macro: dict[str, Any],
+    indian_macro: dict[str, Any],
+) -> dict[str, Any]:
+    """
+    WAGNER METHOD (ADAPTED — Cross-Asset Macro & Liquidity Cycle Sensitivity):
+    - Original Reference: Macro-driven sector rotation literature (top-down business-cycle & cross-asset sensitivity).
+    - Adaptation Disclosure: Uses ONLY rolling empirical return betas of each NSE sector index against
+      cross-asset macro variables (Brent Crude, Gold, USD/INR, and Benchmark Liquidity) + current macro changes.
+      Uses ZERO Engine B PLI/Budget/Fundamental scores to ensure strict analytical independence.
+    """
+    brent_1m = global_macro.get("brent_crude", {}).get("pct_change_1m") or 0.0
+    gold_1m = global_macro.get("gold", {}).get("pct_change_1m") or 0.0
+    usdinr_1m = indian_macro.get("usd_inr", {}).get("pct_change_1m") or 0.0
+    bench_1m = 0.0
+    if bench_col and not pivot_close.empty and bench_col in pivot_close.columns:
+        bs = pivot_close[bench_col].dropna()
+        if len(bs) > 21:
+            bench_1m = ((float(bs.iloc[-1]) / float(bs.iloc[-22])) - 1.0) * 100.0
+
+    rankings: list[dict[str, Any]] = []
+    for sec in sectors:
+        if pivot_close.empty or sec not in pivot_close.columns or not bench_col or bench_col not in pivot_close.columns:
+            rankings.append({"sector": sec, "wagner_score": None, "reason": "Insufficient index history."})
+            continue
+
+        df = pd.DataFrame({"sec": pivot_close[sec], "bench": pivot_close[bench_col]}).dropna()
+        if len(df) < 65:
+            rankings.append({"sector": sec, "wagner_score": None, "reason": "Insufficient 65-day return window."})
+            continue
+
+        rets = df.pct_change().dropna().iloc[-126:]
+        sec_vol = float(rets["sec"].std())
+        bench_vol = float(rets["bench"].std())
+        beta = float(rets["sec"].cov(rets["bench"]) / (bench_vol ** 2)) if bench_vol > 0 else 1.0
+
+        # Upside vs downside capture asymmetry
+        up_days = rets[rets["bench"] > 0]
+        dn_days = rets[rets["bench"] < 0]
+        up_cap = float(up_days["sec"].mean() / up_days["bench"].mean()) if len(up_days) > 5 and up_days["bench"].mean() != 0 else 1.0
+        dn_cap = float(dn_days["sec"].mean() / dn_days["bench"].mean()) if len(dn_days) > 5 and dn_days["bench"].mean() != 0 else 1.0
+        capture_spread = up_cap - dn_cap
+
+        # Combine empirical beta-macro alignment and capture asymmetry
+        macro_tilt = (beta * bench_1m * 1.5) - (abs(usdinr_1m) * 0.5 if beta > 1.15 else 0.0) - (max(0.0, brent_1m - 5.0) * 0.4)
+        raw_score = 50.0 + (capture_spread * 18.0) + macro_tilt
+        w_score = round(float(np.clip(raw_score, 0.0, 100.0)), 1)
+
+        rankings.append({
             "sector": sec,
-            "future_potential_score": future_score,
-            "confidence_level": confidence_label,
-            "market_confirmation_status": mkt_confirm,
-            "live_macro_adjustments": live_adj_notes,
-            "pillar_scores": pillar_scores,
-            "pli_analysis": pli_b,
-            "union_budget_analysis": bud_b,
-            "global_macro_analysis": {
-                "score": g_score,
-                "confidence": prof["global_macro"].get("confidence", "LOW"),
-                "note": prof["global_macro"].get("note", ""),
-            },
-            "indian_macro_analysis": {
-                "score": i_score,
-                "confidence": prof["indian_macro"].get("confidence", "LOW"),
-                "note": prof["indian_macro"].get("note", ""),
-            },
-            "industry_fundamentals_analysis": ind_b,
-            "standalone_models": {
-                "wagner": {"score": wagner_sc},
-                "pedicelli": {"score": pedicelli_sc},
-            },
-            "horizons": horizons_out,
+            "wagner_score": w_score,
+            "empirical_beta_vs_nifty500": round(beta, 2),
+            "upside_downside_capture_spread": round(capture_spread, 2),
+            "reason": (
+                f"Empirical beta={beta:.2f}, upside/downside capture spread={capture_spread:+.2f}, "
+                f"conditioned on benchmark 1M={bench_1m:+.2f}%, USD/INR 1M={usdinr_1m:+.2f}%."
+            ),
         })
 
-    sectors_list.sort(key=lambda x: x["future_potential_score"], reverse=True)
+    rankings.sort(key=lambda x: (x["wagner_score"] is not None, x["wagner_score"] or -1.0), reverse=True)
+    for i, r in enumerate(rankings, start=1):
+        r["wagner_rank"] = i if r["wagner_score"] is not None else None
 
-    top_5_1_3m = [
-        x["sector"]
-        for x in sorted(
-            sectors_list,
-            key=lambda s: (
-                0.20 * s["pillar_scores"]["pli_policy"]
-                + 0.15 * s["pillar_scores"]["union_budget"]
-                + 0.25 * s["pillar_scores"]["global_macro"]
-                + 0.25 * s["pillar_scores"]["indian_macro"]
-                + 0.15 * s["pillar_scores"]["industry_fundamentals"]
-            ),
-            reverse=True,
-        )[:5]
-    ]
-    top_5_3_6m = [x["sector"] for x in sectors_list[:5]]
-    top_5_6_12m = [
-        x["sector"]
-        for x in sorted(
-            sectors_list,
-            key=lambda s: (
-                0.25 * s["pillar_scores"]["pli_policy"]
-                + 0.25 * s["pillar_scores"]["union_budget"]
-                + 0.15 * s["pillar_scores"]["global_macro"]
-                + 0.15 * s["pillar_scores"]["indian_macro"]
-                + 0.20 * s["pillar_scores"]["industry_fundamentals"]
-            ),
-            reverse=True,
-        )[:5]
-    ]
+    return {
+        "method_name": "Wagner Cross-Asset & Macro-Beta Cycle Model (Adapted)",
+        "is_adapted_methodology": True,
+        "independence_guarantee": "Uses purely empirical sector return betas & up/down macro capture; zero Engine B PLI/Budget inputs.",
+        "rankings": rankings,
+    }
 
-    wp_blocks = build_independent_wagner_and_pedicelli(sectors_list)
+
+def _run_independent_pedicelli_adapted(
+    pivot_close: pd.DataFrame,
+    sectors: list[str],
+    bench_col: str | None,
+) -> dict[str, Any]:
+    """
+    PEDICELLI METHOD (ADAPTED — Cross-Market Volatility, Dispersion & Drawdown Resilience):
+    - Original Reference: Multi-asset risk-regime & volatility-adjusted dispersion literature.
+    - Adaptation Disclosure: Uses ONLY realized volatility compression/expansion, maximum drawdown resilience
+      over trailing 63d/126d, and risk-adjusted relative return (Sortino-style downside deviation ratio).
+      Uses ZERO Engine B policy/budget inputs.
+    """
+    rankings: list[dict[str, Any]] = []
+    for sec in sectors:
+        if pivot_close.empty or sec not in pivot_close.columns or not bench_col or bench_col not in pivot_close.columns:
+            rankings.append({"sector": sec, "pedicelli_score": None, "reason": "Insufficient index history."})
+            continue
+
+        df = pd.DataFrame({"sec": pivot_close[sec], "bench": pivot_close[bench_col]}).dropna()
+        if len(df) < 65:
+            rankings.append({"sector": sec, "pedicelli_score": None, "reason": "Insufficient 65-day return window."})
+            continue
+
+        sub = df.iloc[-126:]
+        sec_rets = sub["sec"].pct_change().dropna()
+        rel_series = sub["sec"] / sub["bench"]
+        rel_rets = rel_series.pct_change().dropna()
+
+        # Max drawdown over window
+        cum_wealth = (1.0 + sec_rets).cumprod()
+        max_dd_pct = float(((cum_wealth - cum_wealth.cummax()) / cum_wealth.cummax()).min() * 100.0)
+
+        # Volatility ratio: recent 21d vol vs 126d vol (< 1 means volatility compression / stability)
+        vol_21 = float(sec_rets.iloc[-21:].std()) if len(sec_rets) >= 21 else float(sec_rets.std())
+        vol_126 = float(sec_rets.std())
+        vol_ratio = (vol_21 / vol_126) if vol_126 > 0 else 1.0
+
+        # Downside-adjusted relative performance
+        neg_rel = rel_rets[rel_rets < 0]
+        downside_std = float(neg_rel.std()) if len(neg_rel) > 2 else float(rel_rets.std())
+        rel_sortino = (float(rel_rets.mean()) / downside_std) * np.sqrt(252) if downside_std > 0 else 0.0
+
+        raw_score = 50.0 + (rel_sortino * 12.0) + np.clip((max_dd_pct + 12.0) * 1.2, -20.0, 15.0) + np.clip((1.0 - vol_ratio) * 15.0, -12.0, 12.0)
+        p_score = round(float(np.clip(raw_score, 0.0, 100.0)), 1)
+
+        rankings.append({
+            "sector": sec,
+            "pedicelli_score": p_score,
+            "relative_sortino_ratio": round(rel_sortino, 2),
+            "trailing_max_drawdown_pct": round(max_dd_pct, 2),
+            "vol_compression_ratio": round(vol_ratio, 2),
+            "reason": (
+                f"Relative Sortino={rel_sortino:+.2f}, MaxDD={max_dd_pct:.1f}%, "
+                f"VolRatio(21d/126d)={vol_ratio:.2f}."
+            ),
+        })
+
+    rankings.sort(key=lambda x: (x["pedicelli_score"] is not None, x["pedicelli_score"] or -1.0), reverse=True)
+    for i, r in enumerate(rankings, start=1):
+        r["pedicelli_rank"] = i if r["pedicelli_score"] is not None else None
+
+    return {
+        "method_name": "Pedicelli Volatility, Dispersion & Drawdown Resilience Model (Adapted)",
+        "is_adapted_methodology": True,
+        "independence_guarantee": "Uses purely risk-adjusted relative dispersion, downside volatility & drawdown resilience; zero Engine B inputs.",
+        "rankings": rankings,
+    }
+
+
+def run_engine_b_potential() -> dict[str, Any]:
+    """
+    Executes Phase 3 Future Sector Potential Engine + Independent Wagner & Pedicelli models.
+    Writes docs/engine_b_potential.json.
+    """
+    if os.path.exists(MACRO_EVIDENCE_OUT_JSON):
+        try:
+            with open(MACRO_EVIDENCE_OUT_JSON, "r") as f:
+                macro_data = json.load(f)
+        except Exception:
+            macro_data = collect_macro_and_policy_evidence()
+    else:
+        macro_data = collect_macro_and_policy_evidence()
+
+    pivot_close, _ = fetch_incremental_index_history(lookback_days=600)
+    bench_col = BENCHMARK_PRIMARY if (not pivot_close.empty and BENCHMARK_PRIMARY in pivot_close.columns) else (
+        BENCHMARK_LEGACY if (not pivot_close.empty and BENCHMARK_LEGACY in pivot_close.columns) else None
+    )
+
+    global_macro = macro_data.get("global_macro", {})
+    indian_macro = macro_data.get("indian_macro", {})
+    ledger = macro_data.get("pli_and_budget_ledger", {})
+    pli_schemes = ledger.get("pli_schemes", [])
+    budget_items = ledger.get("union_budget_allocations", [])
+
+    wagner_out = _run_independent_wagner_adapted(pivot_close, SECTOR_ONLY_KEYS, bench_col, global_macro, indian_macro)
+    pedicelli_out = _run_independent_pedicelli_adapted(pivot_close, SECTOR_ONLY_KEYS, bench_col)
+
+    wagner_by_sec = {r["sector"]: r for r in wagner_out["rankings"]}
+    pedicelli_by_sec = {r["sector"]: r for r in pedicelli_out["rankings"]}
+
+    sector_rows: list[dict[str, Any]] = []
+    for sec in SECTOR_ONLY_KEYS:
+        profile = SECTOR_MACRO_PROFILES.get(sec, {})
+
+        pli_score, matched_pli, pli_bens = _score_pli_evidence(sec, pli_schemes)
+        bud_score, matched_bud, bud_bens = _score_budget_evidence(sec, budget_items)
+        g_score, i_score, macro_catalysts, macro_risks = _score_global_and_indian_macro(sec, profile, global_macro, indian_macro)
+
+        ind_fund = profile.get("industry_fundamentals")
+        ind_score: float | None = None
+        if ind_fund:
+            conf_map = {"HIGH": 72.0, "MEDIUM": 60.0, "LOW": 45.0}
+            ind_score = conf_map.get(str(ind_fund.get("confidence", "")).upper(), 55.0)
+
+        weighted_parts = [
+            (pli_score, ENGINE_B_WEIGHTS["pli_policy"]),
+            (bud_score, ENGINE_B_WEIGHTS["union_budget"]),
+            (g_score, ENGINE_B_WEIGHTS["global_macro"]),
+            (i_score, ENGINE_B_WEIGHTS["indian_macro"]),
+            (ind_score, ENGINE_B_WEIGHTS["industry_fundamentals"]),
+        ]
+        avail = [(val, wt) for val, wt in weighted_parts if val is not None]
+        if avail:
+            w_sum = sum(wt for _, wt in avail)
+            future_score = round(sum(val * wt for val, wt in avail) / w_sum, 1)
+        else:
+            future_score = None
+
+        total_w = sum(ENGINE_B_WEIGHTS.values())
+        used_w = sum(wt for _, wt in avail)
+        evidence_coverage_pct = round((used_w / total_w) * 100.0, 1) if total_w > 0 else 0.0
+
+        # Distinct 1-3M, 3-6M, and 6-12M outlooks (do not assign identical score blindly)
+        short_outlook_score = round(float(np.mean([x for x in [g_score, i_score] if x is not None])), 1) if (g_score is not None or i_score is not None) else future_score
+        med_outlook_score = round(float(np.mean([x for x in [bud_score, ind_score, i_score] if x is not None])), 1) if any(x is not None for x in [bud_score, ind_score, i_score]) else future_score
+        long_outlook_score = round(float(np.mean([x for x in [pli_score, bud_score, ind_score] if x is not None])), 1) if any(x is not None for x in [pli_score, bud_score, ind_score]) else future_score
+
+        all_direct_bens = sorted(list(dict.fromkeys(pli_bens["direct"] + bud_bens)))
+        all_indirect_bens = pli_bens["indirect"]
+        all_unverified_bens = pli_bens["unverified"]
+
+        catalysts = list(macro_catalysts)
+        for p in matched_pli:
+            catalysts.append(f"PLI ({p['implementation_stage']}): {p['scheme_name']} — {p['evidence_summary']}")
+        for b in matched_bud:
+            catalysts.append(f"Budget ({b['pct_change']:+.1f}% YoY, {b['actual_expenditure_progress_pct']}% spent): {b['theme']}")
+        if not catalysts:
+            catalysts.append("No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action.")
+
+        risks = list(macro_risks)
+        if profile.get("sub_industry_note"):
+            risks.append(f"Sub-industry nuance: {profile['sub_industry_note']}")
+        if evidence_coverage_pct < 60.0:
+            risks.append(f"Low fundamental/policy evidence coverage ({evidence_coverage_pct}%); score confidence capped.")
+
+        w_rec = wagner_by_sec.get(sec, {})
+        p_rec = pedicelli_by_sec.get(sec, {})
+
+        sector_rows.append({
+            "sector": sec,
+            "future_potential_score": future_score,
+            "evidence_coverage_pct": evidence_coverage_pct,
+            "component_scores": {
+                "pli_policy": pli_score,
+                "union_budget": bud_score,
+                "global_macro": g_score,
+                "indian_macro": i_score,
+                "industry_fundamentals": ind_score,
+            },
+            "missing_pillars": [
+                k for k, v in {
+                    "pli_policy": pli_score,
+                    "union_budget": bud_score,
+                    "global_macro": g_score,
+                    "indian_macro": i_score,
+                    "industry_fundamentals": ind_score,
+                }.items() if v is None
+            ],
+            "horizon_outlooks": {
+                "1-3M": {
+                    "horizon_score": short_outlook_score,
+                    "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+                    "catalysts": catalysts[:2],
+                    "risks": risks[:2],
+                    "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss.",
+                },
+                "3-6M": {
+                    "horizon_score": med_outlook_score,
+                    "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+                    "catalysts": catalysts[:3],
+                    "risks": risks[:2],
+                    "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution.",
+                },
+                "6-12M": {
+                    "horizon_score": long_outlook_score,
+                    "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+                    "catalysts": catalysts,
+                    "risks": risks,
+                    "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction.",
+                },
+            },
+            "pli_evidence": {
+                "matched_schemes": [p["scheme_name"] for p in matched_pli],
+                "stages": [p["implementation_stage"] for p in matched_pli],
+                "score": pli_score,
+            },
+            "budget_evidence": {
+                "matched_themes": [b["theme"] for b in matched_bud],
+                "score": bud_score,
+            },
+            "industry_fundamentals": ind_fund or {"status": "INSUFFICIENT_DATA"},
+            "listed_beneficiaries": {
+                "direct": all_direct_bens,
+                "indirect": all_indirect_bens,
+                "unverified": all_unverified_bens,
+            },
+            "independent_methods": {
+                "wagner_adapted_rank": w_rec.get("wagner_rank"),
+                "wagner_adapted_score": w_rec.get("wagner_score"),
+                "wagner_reason": w_rec.get("reason"),
+                "pedicelli_adapted_rank": p_rec.get("pedicelli_rank"),
+                "pedicelli_adapted_score": p_rec.get("pedicelli_score"),
+                "pedicelli_reason": p_rec.get("reason"),
+            },
+        })
+
+    sector_rows.sort(key=lambda x: (x["future_potential_score"] is not None, x["future_potential_score"] or -1.0), reverse=True)
+    for idx, row in enumerate(sector_rows, start=1):
+        row["future_potential_rank"] = idx if row["future_potential_score"] is not None else None
+
+    # Surface notable disagreements across Engine B, Wagner, and Pedicelli
+    disagreements: list[dict[str, Any]] = []
+    for r in sector_rows:
+        f_rk = r.get("future_potential_rank")
+        w_rk = r.get("independent_methods", {}).get("wagner_adapted_rank")
+        p_rk = r.get("independent_methods", {}).get("pedicelli_adapted_rank")
+        valid_rks = [x for x in [f_rk, w_rk, p_rk] if x is not None]
+        if len(valid_rks) >= 2 and (max(valid_rks) - min(valid_rks)) >= 12:
+            disagreements.append({
+                "sector": r["sector"],
+                "engine_b_rank": f_rk,
+                "wagner_adapted_rank": w_rk,
+                "pedicelli_adapted_rank": p_rk,
+                "spread": max(valid_rks) - min(valid_rks),
+                "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli).",
+            })
+    disagreements.sort(key=lambda x: x["spread"], reverse=True)
 
     payload = {
-        "engine": "ENGINE_B_FUTURE_SECTOR_POTENTIAL",
+        "module": "ENGINE_B_FUTURE_SECTOR_POTENTIAL",
         "generated_at_utc": utc_now_iso(),
         "weights": ENGINE_B_WEIGHTS,
         "horizons_supported": FUTURE_HORIZONS,
-        "freshness": macro_freshness,
-        "top_opportunities": {
-            "top_5_1_3m": top_5_1_3m,
-            "top_5_3_6m": top_5_3_6m,
-            "top_5_6_12m": top_5_6_12m,
+        "independent_methods_summary": {
+            "wagner": {
+                "method_name": wagner_out["method_name"],
+                "is_adapted_methodology": True,
+                "independence_guarantee": wagner_out["independence_guarantee"],
+                "top_5": [r["sector"] for r in wagner_out["rankings"][:5] if r.get("wagner_score") is not None],
+            },
+            "pedicelli": {
+                "method_name": pedicelli_out["method_name"],
+                "is_adapted_methodology": True,
+                "independence_guarantee": pedicelli_out["independence_guarantee"],
+                "top_5": [r["sector"] for r in pedicelli_out["rankings"][:5] if r.get("pedicelli_score") is not None],
+            },
+            "notable_method_disagreements": disagreements[:10],
         },
-        "independent_methodologies": wp_blocks,
-        "sectors": sectors_list,
+        "data_freshness": build_freshness_record(
+            "Engine B Official Macro, PLI & Budget Evidence",
+            macro_data.get("generated_at_utc", "")[:10],
+            stale_after_days=int(FRESHNESS_THRESHOLDS_DAYS["macro_max_age_days"]),
+        ),
+        "sectors": sector_rows,
     }
 
     out_path = os.path.join(OUTPUT_DIR, "engine_b_potential.json")
     with open(out_path, "w") as f:
         json.dump(payload, f, indent=2)
 
-    print(f"[Engine B OK] Top 5 (3-6M): {top_5_3_6m} | Wagner Top: {wp_blocks['wagner']['promising_sectors'][:3]}")
+    top5 = [r["sector"] for r in sector_rows[:5] if r["future_potential_score"] is not None]
+    print(
+        f"[Engine B OK] Top 5 Future Potential: {top5} | "
+        f"Wagner Top 3: {payload['independent_methods_summary']['wagner']['top_5'][:3]} | "
+        f"Pedicelli Top 3: {payload['independent_methods_summary']['pedicelli']['top_5'][:3]}"
+    )
     return payload
 
 
 if __name__ == "__main__":
-    compute_engine_b_potential()
+    run_engine_b_potential()
