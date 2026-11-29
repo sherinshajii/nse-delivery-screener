@@ -5,48 +5,318 @@
     "composite_score": -0.18,
     "regime": "NEUTRAL / TRANSITION (Selective Rotation)",
     "favored_style": "Neutral",
+    "blended_score_10_21_42": -0.39,
+    "trajectory": "Weakening \u2193",
+    "trajectory_delta": -0.38,
+    "agreement_pct": 42.9,
+    "risk_on_count": 3,
+    "risk_off_count": 3,
+    "conflict_detected": true,
+    "conflict_note": "Conflict: 3 Risk-On vs 3 Risk-Off factors \u2014 reduce sizing & require RRG confirmation",
+    "history": [
+      {
+        "date": "2026-09-22",
+        "score": -0.51,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-23",
+        "score": -0.32,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-24",
+        "score": -0.79,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-25",
+        "score": -0.97,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-28",
+        "score": -1.14,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-29",
+        "score": -1.25,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-09-30",
+        "score": -0.95,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-01",
+        "score": -0.88,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-05",
+        "score": -0.82,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-06",
+        "score": -0.96,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-07",
+        "score": -1.11,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-08",
+        "score": -1.22,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-09",
+        "score": -1.13,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-12",
+        "score": -0.89,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-13",
+        "score": -0.67,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-14",
+        "score": -0.59,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-15",
+        "score": -0.26,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-16",
+        "score": -0.1,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-10-19",
+        "score": -0.31,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-21",
+        "score": -0.79,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-22",
+        "score": -0.68,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-23",
+        "score": -0.77,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-26",
+        "score": -0.77,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-27",
+        "score": -0.62,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-28",
+        "score": -0.66,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-29",
+        "score": -0.3,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-10-30",
+        "score": -0.41,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-02",
+        "score": -0.38,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-03",
+        "score": -0.52,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-04",
+        "score": -0.39,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-05",
+        "score": -0.14,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-06",
+        "score": -0.22,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-09",
+        "score": -0.17,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-11",
+        "score": -0.12,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-12",
+        "score": 0.09,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-13",
+        "score": -0.08,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-16",
+        "score": -0.21,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-17",
+        "score": -0.19,
+        "regime": "NEUTRAL"
+      },
+      {
+        "date": "2026-11-18",
+        "score": -0.44,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-19",
+        "score": -0.48,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-20",
+        "score": -0.22,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-23",
+        "score": -0.47,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-25",
+        "score": -0.47,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-26",
+        "score": -0.3,
+        "regime": "RISK-OFF"
+      },
+      {
+        "date": "2026-11-27",
+        "score": -0.18,
+        "regime": "NEUTRAL"
+      }
+    ],
     "factors": [
       {
         "factor": "Nifty 50 vs Nifty 10 yr G-Sec (Equity/Bond)",
+        "chg_10d_pct": 1.15,
         "chg_21d_pct": 10.62,
+        "chg_42d_pct": 10.95,
+        "z_10d": 0.13,
         "z_score": 2.08,
-        "vote": "Risk-On"
+        "z_42d": 2.37,
+        "vote": "Risk-On",
+        "contribution_pct": 166.4
       },
       {
         "factor": "Nifty Bank vs Nifty FMCG (Cyclical/Defensive)",
+        "chg_10d_pct": -2.47,
         "chg_21d_pct": 2.33,
+        "chg_42d_pct": 5.73,
+        "z_10d": -1.38,
         "z_score": 0.11,
-        "vote": "Neutral"
+        "z_42d": 0.51,
+        "vote": "Neutral",
+        "contribution_pct": 8.8
       },
       {
         "factor": "Nifty Metal vs Nifty Pharma (High-Beta/Defensive)",
+        "chg_10d_pct": -7.96,
         "chg_21d_pct": -8.79,
+        "chg_42d_pct": -15.04,
+        "z_10d": -2.35,
         "z_score": -1.45,
-        "vote": "Risk-Off"
+        "z_42d": -1.66,
+        "vote": "Risk-Off",
+        "contribution_pct": -116.0
       },
       {
         "factor": "Nifty Smallcap 250 vs Nifty 50 (Risk Appetite)",
+        "chg_10d_pct": -2.11,
         "chg_21d_pct": -6.46,
+        "chg_42d_pct": -11.55,
+        "z_10d": -0.51,
         "z_score": -1.17,
-        "vote": "Risk-Off"
+        "z_42d": -2.13,
+        "vote": "Risk-Off",
+        "contribution_pct": -93.6
       },
       {
         "factor": "Nifty High Beta 50 vs Low Volatility 30",
+        "chg_10d_pct": -3.88,
         "chg_21d_pct": 0.57,
+        "chg_42d_pct": -5.2,
+        "z_10d": -1.43,
         "z_score": 0.43,
-        "vote": "Risk-On"
+        "z_42d": -1.5,
+        "vote": "Risk-On",
+        "contribution_pct": 34.4
       },
       {
         "factor": "Nifty IT vs India Consumption (Growth/Domestic)",
+        "chg_10d_pct": -0.33,
         "chg_21d_pct": -9.31,
+        "chg_42d_pct": 7.44,
+        "z_10d": -0.22,
         "z_score": -1.59,
-        "vote": "Risk-Off"
+        "z_42d": 0.45,
+        "vote": "Risk-Off",
+        "contribution_pct": -127.2
       },
       {
         "factor": "India VIX (Inverted Official Volatility)",
+        "chg_10d_pct": -0.42,
         "chg_21d_pct": 0.91,
+        "chg_42d_pct": 30.42,
+        "z_10d": 0.34,
         "z_score": 0.34,
-        "vote": "Risk-On"
+        "z_42d": -0.83,
+        "vote": "Risk-On",
+        "contribution_pct": 27.2
       }
     ]
   },
