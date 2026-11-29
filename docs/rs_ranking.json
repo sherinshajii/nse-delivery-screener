@@ -342,8 +342,8 @@
     {
       "SYMBOL": "LAURUSLABS",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2504.4,
       "MANSFIELD_RS": 101.12,
@@ -657,8 +657,8 @@
     {
       "SYMBOL": "DIVISLAB",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 11560.0,
       "MANSFIELD_RS": 83.75,
@@ -1348,8 +1348,8 @@
     {
       "SYMBOL": "GLAND",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 3362.0,
       "MANSFIELD_RS": 74.83,
@@ -3111,8 +3111,8 @@
     {
       "SYMBOL": "GLENMARK",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2834.9,
       "MANSFIELD_RS": 53.11,
@@ -3188,8 +3188,8 @@
     {
       "SYMBOL": "DLF",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY REALTY"
+        "NIFTY REALTY",
+        "NIFTY INFRASTRUCTURE"
       ],
       "CLOSE": 805.45,
       "MANSFIELD_RS": 50.21,
@@ -3253,8 +3253,8 @@
     {
       "SYMBOL": "AUROPHARMA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1791.8,
       "MANSFIELD_RS": 47.41,
@@ -4683,8 +4683,8 @@
     {
       "SYMBOL": "MANKIND",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2689.4,
       "MANSFIELD_RS": 39.24,
@@ -6153,8 +6153,8 @@
     {
       "SYMBOL": "DRREDDY",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1381.7,
       "MANSFIELD_RS": 32.44,
@@ -6487,8 +6487,8 @@
     {
       "SYMBOL": "ZYDUSLIFE",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1156.9,
       "MANSFIELD_RS": 34.17,
@@ -6697,8 +6697,8 @@
     {
       "SYMBOL": "TORNTPHARM",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 5034.0,
       "MANSFIELD_RS": 36.09,
@@ -7448,8 +7448,8 @@
     {
       "SYMBOL": "GAIL",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY PSE"
       ],
@@ -9264,8 +9264,8 @@
     {
       "SYMBOL": "IPCALAB",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1782.9,
       "MANSFIELD_RS": 28.35,
@@ -10382,8 +10382,8 @@
     {
       "SYMBOL": "SUNPHARMA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1899.9,
       "MANSFIELD_RS": 26.51,
@@ -10433,8 +10433,8 @@
     {
       "SYMBOL": "CIPLA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1439.9,
       "MANSFIELD_RS": 25.4,
@@ -11137,8 +11137,8 @@
     {
       "SYMBOL": "RELIANCE",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES"
       ],
@@ -11205,8 +11205,8 @@
     {
       "SYMBOL": "ABBOTINDIA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 27145.0,
       "MANSFIELD_RS": 21.95,
@@ -13958,8 +13958,8 @@
       "SECTORS": [
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 75.65,
       "MANSFIELD_RS": 18.27,
@@ -14587,8 +14587,8 @@
     {
       "SYMBOL": "BEL",
       "SECTORS": [
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 411.45,
       "MANSFIELD_RS": 20.66,
@@ -14703,8 +14703,8 @@
     {
       "SYMBOL": "IOC",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
         "NIFTY PSE"
@@ -15041,8 +15041,8 @@
     {
       "SYMBOL": "HINDPETRO",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
         "NIFTY PSE"
@@ -16523,8 +16523,8 @@
       "SECTORS": [
         "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 268.2,
       "MANSFIELD_RS": 16.1,
@@ -16610,8 +16610,8 @@
     {
       "SYMBOL": "ALKEM",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 5130.0,
       "MANSFIELD_RS": 13.89,
@@ -17185,8 +17185,8 @@
     {
       "SYMBOL": "BPCL",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
         "NIFTY PSE"
@@ -18380,8 +18380,8 @@
       "SECTORS": [
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 388.85,
       "MANSFIELD_RS": 10.44,
@@ -18568,8 +18568,8 @@
         "NIFTY OIL & GAS",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 433.45,
       "MANSFIELD_RS": 14.69,
@@ -19420,8 +19420,8 @@
     {
       "SYMBOL": "LUPIN",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2016.0,
       "MANSFIELD_RS": 10.51,
@@ -20730,8 +20730,8 @@
         "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 319.75,
       "MANSFIELD_RS": 10.7,
@@ -21519,12 +21519,12 @@
     {
       "SYMBOL": "ONGC",
       "SECTORS": [
-        "NIFTY INFRASTRUCTURE",
         "NIFTY OIL & GAS",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY ENERGY",
         "NIFTY COMMODITIES",
-        "NIFTY PSE",
-        "NIFTY CPSE"
+        "NIFTY CPSE",
+        "NIFTY PSE"
       ],
       "CLOSE": 224.31,
       "MANSFIELD_RS": 8.05,
@@ -22104,8 +22104,8 @@
     {
       "SYMBOL": "BIOCON",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 362.0,
       "MANSFIELD_RS": 12.48,

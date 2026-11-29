@@ -668,8 +668,8 @@
     {
       "SYMBOL": "LAURUSLABS",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2504.4,
       "CHG_PCT": -0.02,
@@ -1169,8 +1169,8 @@
     {
       "SYMBOL": "DIVISLAB",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 11560.0,
       "CHG_PCT": -0.61,
@@ -1250,8 +1250,8 @@
     {
       "SYMBOL": "GLAND",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 3362.0,
       "CHG_PCT": -0.26,
@@ -3022,8 +3022,8 @@
     {
       "SYMBOL": "AUROPHARMA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1791.8,
       "CHG_PCT": -1.06,
@@ -3668,8 +3668,8 @@
     {
       "SYMBOL": "GLENMARK",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2834.9,
       "CHG_PCT": 3.46,
@@ -4506,8 +4506,8 @@
     {
       "SYMBOL": "MANKIND",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 2689.4,
       "CHG_PCT": 0.16,
@@ -4835,8 +4835,8 @@
     {
       "SYMBOL": "TORNTPHARM",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 5034.0,
       "CHG_PCT": 0.3,
@@ -4913,8 +4913,8 @@
     {
       "SYMBOL": "DRREDDY",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1381.7,
       "CHG_PCT": -0.74,
@@ -6188,8 +6188,8 @@
     {
       "SYMBOL": "SUNPHARMA",
       "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
+        "NIFTY PHARMA",
+        "NIFTY HEALTHCARE INDEX"
       ],
       "CLOSE": 1899.9,
       "CHG_PCT": -0.82,

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29 05:49 UTC",
+  "updated_at_utc": "2026-11-29 08:17 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -56,6 +56,16 @@
   },
   "sector_alerts": [
     {
+      "published": "2026-11-29 07:04",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nc0VpNTJmRXBxTmJpaFNoZnpaQ3c2MzBYdmtzaVZPUU1vUEhyME92QmRUb2ptODRtSjBDZUgyUmw2NnFVY0hKT3ppQmluYl8wVG10UkMwQ3VySE5iUlFPNFEzejQtUQ?oc=5"
+    },
+    {
       "published": "2026-11-29 05:25",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
@@ -76,14 +86,14 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEY1WDdSU21ia2cyTkpZVE1JSnVxS3p0aHY1Yl9VYlR1OHdpckdqOWI2V0F6NmhVSGlqUVRrZHdWWUh2Sm5lOWtlQm4wdXUwZkV4LS1sUk5zWGtmQ1ZIak1wYXBJNGVMODVlWnhZR25FaWh0LUtRM2xVWUh2WHN3eXRZUTFEMHZSTDQ0UE1OUGxLMkZsN3pUdGRIQWN4blU2b3IwcDFXZlpOb3FPd3ZnZ09GM1JLTGhIWVhubGFpN1AzSFpoak1DNnpYZnE1Y2fSAdQBQVVfeXFMTnBvbmFsTXhYUXBGaHdDcVI0STN6Z1RqR20xYnF5RzNUcEgwMmx3bG1IMDV0Q1ZqNjVZNmdQcEVVMEdwRWswcEtpSm1Rcl9LRGR5Nzg2UHViOTY1QVZHbzVaTW5FZUxyZy1hYVBvalNVYmNBeGlXdk5oSlBQYUQycXFRMGZwTUJjTmMzUzFLMHZWZnY2aTRpTUN4Wk55VnRLeHo4TGllb1o1V3dvZWZyZ2t0ZEJvTGg1NVlqam80OFhBY3ZTS05RZnJTcDFQUV8zblhnZjY?oc=5"
     },
     {
-      "published": "2026-11-29 04:38",
+      "published": "2026-11-29 03:51",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "India's Finance Ministry flags more inflation risk days before RBI rate call - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmlpRzc2MHZwMW5HSDVPNURXZGJFekp4TmV6WmM0Mi1vNVBNWm9vazY2T3hvSXBjS3hlVnJxV2FXWkV4dnpxcmo0dEcyT2dheHE5Q2xRQzIyb0N5UjQ2eGdSZzZKdWFKOThyckJOTGh3c3lIOV9Lck9DNWlhMnRfZVZUb3ZULVFmMXhqbWM2aHRnSU04OWtQLW1Qbm42UjBsdzhIRGJn?oc=5"
+      "title": "RBI MPC meeting begins; inflation, growth outlook in focus - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5"
     },
     {
       "published": "2026-11-29 03:18",
@@ -106,26 +116,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNHUlFaVlNrOElnTDlRUGxXbXI1TWEzbHJqVVFXV2ZRMVltdzhYQjhFSEFjZEJyQkZ0dmdNbi12RG9YVEpYdmFZelllaDlnb0x5SG8tNTduRkRpTDNZTmRyOVdBU3lPaXd4Q2NnY0RQU2R1V19DNGU2WVBwT1R5Q0dXYkFCaWhMcjgzZzI4My05Zw?oc=5"
     },
     {
-      "published": "2026-11-28 11:43",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5"
-    },
-    {
-      "published": "2026-11-28 11:37",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Indian rupee strengthens fastest in Asia, gains 2.58%: How did China and Japan fall behind? - Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmw5dkRCRXQzYy1TallFSnZlYXlONGR6QlFoN1ZVVGEycTdPVDZRNTJUX3piODZZRlZPMjNzUm1aQkpteUdqalIwNE5kOXA0RzJKSF8zLVZTeGlEQ3htcXlvbDZqLW54Q0JHNkdjeWRhbXdmOWFVQVVnNHdIZ1BNRXYyc2xlaVlCdFBoQ0d3WjF6SEF6c1JFSi1JTEJudlRVaFJGeVo2NHJMakdORzlrXzhmNkF2bXg2S0pFUTY3c9IBxAFBVV95cUxOQUFrdDhRZXU5cWpJbElqZWNLZjFzS3p6eExLeUpaMUNTYXE0aUhOSDdBYnNiLVNXRDZhUjloZUs0RWpDV3MtRHdZQS1pTUx6Wjc0cG9abEtsSHlrbzIydXltRHZ6blZxX1d2dkptVHR1OS02RU9XSXJzRE9DclNEUTR5TGdQdkMxbHlNUDZWcUFxMEZUdEV5MVd2a09CN3A3R09Va1lpeXVtX2J1ek5mQ1lzRV9CMjZVT29DT0xKM0xPejhR?oc=5"
-    },
-    {
       "published": "2026-11-28 11:31",
       "source": "Google News IN",
       "stance": "HEADWIND",
@@ -134,16 +124,6 @@
       ],
       "title": "Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQX0V5ODhCSGpMRmxtM2xZbEZkaS1XbVN2XzdYT3A1UTFQaTh1RlVoV04zMUZUOFp3UWtCYVhhU094RW1uMDNWaDd0Vld3UkF2bzN6VmlQWnhwdTNhRnFFcS1TYnlXMVA5VkE2amxod2ViRWFlSWpRamZmMkF4VVlGbXJaSTk4SUhOMUxGNTJfc2s3Y0xvZGt2V2Y4UTRqUFZwVFB4R0VnSTJ3N1BwQ1diWmY4QjdpQlJCMVVoWENPMnZUQVZQbWZQaWZlWTVrSVA3dU9sYi1FdjlFd3djM25UMU9pRnZzcjJJM2k5S3VQVmF0b3B1UWlDdkN4LV82ekXSAYQCQVVfeXFMTjBqbTJrQmF6T3RFWjRvTmN3dkFTWWh4ZGVqMDNMTllqMVZaOF9QRHpTa0pweWdmSDRtRmZiWTVERExQTERLaVBDeXBaUkwxWU5pMXEtSnlQQlllOVVYNnBWcmtVeXhlZUV4ZE1sd2hvS1RVRjRlUVcybXFlay14ZHV2Y3kzMXJzTmtkYnNnaW9DLXRwMk9yRGpuOVZ6U0ppUm0xZ2FOQ1RuQURxNUZtNVdZem1BVk9TNmRZVjk2bDFXdlMySFVsNVdtbHFJUnUzVUtKX0VfSkFoa0pQbXlEc1lJNTVOeThXWnJYNTRnR2ZFWFV0TDBWcEIwbEx0ME9lNmFzSmE?oc=5"
-    },
-    {
-      "published": "2026-11-28 11:04",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Have a gold loan? Why your repayment burden could increase amid RBI\u2019s crackdown - The Week",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWpBTTdsN2Z4Q3p6ekZqY3BpX0FoNERlU3Vfa2NKb2dTSHVSZkVwYnE1YmZ6cmd6V3YzT1pMbi1wSEloQUtwRUhMdk5KYmNTNmFhMUd2TGdXUjNfNkdicjcxVXZGVnUtcHdTSlk1Y0NvV3Zqd2tMVmFza3d2d2oyMVZETXlJYnY2YVBVVjlGRDFBVHllM0YzRmRvXzc5RlhwUDAxaEoxVl9RanRaR1ZmSEpuZGZpSXR3Z2NyLTNEdTl6eGMyMHM5Vkxn0gHPAUFVX3lxTE02bWFHbEtGN3FSQ1RJckNNdEFSY3ZJbDFJY2ZqSFF1U0EzZlNlVUN0TVhBeW96ZFZnTU1UZzJLY1NWRXd1RW9LcURMdTZibkhXVGNreGJ2NlQyUGRrdU81TDBaaWdndnFsb1B1Vy00TUc3T0NwWU1UWVVpTzVDd2FORnIwMlBHTFhUVDJodzRCamVYcmxkSFpKSXBGeGxES0VFUXY5R0NaTnYtS0xzaE50QjExbHViQ0NaNHY0cjBVRzg3VXptMWI4R201U3lBQQ?oc=5"
     },
     {
       "published": "2026-11-28 10:54",
@@ -174,9 +154,33 @@
       ],
       "title": "RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHVNWVUySGtaUjRGQy10UnN6elJLbW1UU0xWbU1HRDBvdS05aVFEUEJoRHFSSUF3ZGxzNkMyelVCaGNITWFvWnp0dUt0Y0dXcGR1UjI0UjgxN01WTUJjNlY2dFhrSzlVNVJ6bDFUQnNHRWRZVEdwU2VDVC1TY042YmlmUHBGNkp5UjhrTGhpeV8zQQ?oc=5"
+    },
+    {
+      "published": "2026-11-28 09:46",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVXVXMGNQcXpzeVFwSW9PaW03RktzMXNUTFBxd25XVkh4a2thQWpkdkgtWnZxdTloTXVONnRzb0dNZnZEZzdkZG9vZEFRbkplSEd3b2pHc3VNUWRpNGo5UDQzSlQ0bXdtTVRF?oc=5"
+    },
+    {
+      "published": "2026-11-28 09:13",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTXZfcHo2bDZJRlF0TkcxOGUyRmVIZV9qTndEUVBwQlZMTEJ6NHBZRVd1d29qTWFQUEpTYkZKYkloZ000ZDMzWWY3QlAzZzMwRG9pU1FSbENscUYyYWpMc0ctYzF6Y25BY3hhRWgwNGgwZkhmU2lQZDAyR0x0ZllRcEZhUk03RjRhWWFSUk9fdWkyTDNKR3NzNTM2RWJ4cFZlemZyd3lKbWJwcXE1Zkh1QmJIcmE1V0wxWFZnbFpFdEVYcFJsV1ZuaU1Obmo5cHRLTm1OQ1ZyVXBXMklmOUJXeENlejh2ZnpoUkx0bG5qZ3V1b0M4YzQ5LXByT1lrdjV5S29hQTdxbVh4UG9ObU9kbXR6S1RvNnZqUkJxN0VB0gGjAkFVX3lxTE5Ya0ZKZ0I5ZG5XRV9MVWtnQm9CVTRSSzhvdUtnQXBrUzRFWkFrTnZyRlRKSndjRlVFZU5WQ3R3MXNRaDhOWENBMXdCMFNGeWRvYmpzclV3eWcyU0tSN2ZrN0NnQmgtalFZTWRDc3RSUkVoSkJEa2hCZmthenZTeFRvZllsNEw5bW0yeWp4enlXMHgzMDh5Y0k3ZmRBUHVFOTNwQmp3N0JvRzJ6aFNRMzJoWDkzOWFobl9EV2dzV29kVUN1TDNEc2xHOEhfWnBiWFFNZHBxTG9BV2R3ZmE2LWJLT2JwdHE1X3ZhYVZKNEJQUnlodDIzemZEUllLdzA5NGFhVm5kcTY1LXRUUzlfYnBmMzQ3NlJocDlqQ0xqWG5wNU0yOA?oc=5"
     }
   ],
   "live_headlines": [
+    {
+      "published": "2026-11-29 07:04",
+      "title": "[Google News IN] RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI"
+    },
     {
       "published": "2026-11-29 05:25",
       "title": "[Google News IN] Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox"
@@ -186,8 +190,8 @@
       "title": "[Google News IN] FPIs make record \u20b91.54 trillion investment in Indian equities in Nov - Business Standard"
     },
     {
-      "published": "2026-11-29 04:38",
-      "title": "[Google News IN] India's Finance Ministry flags more inflation risk days before RBI rate call - Startup Fortune"
+      "published": "2026-11-29 03:51",
+      "title": "[Google News IN] RBI MPC meeting begins; inflation, growth outlook in focus - DD News"
     },
     {
       "published": "2026-11-29 03:18",
@@ -198,20 +202,8 @@
       "title": "[Google News IN] India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance"
     },
     {
-      "published": "2026-11-28 11:43",
-      "title": "[Google News IN] Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo"
-    },
-    {
-      "published": "2026-11-28 11:37",
-      "title": "[Google News IN] Indian rupee strengthens fastest in Asia, gains 2.58%: How did China and Japan fall behind? - Bhaskar English"
-    },
-    {
       "published": "2026-11-28 11:31",
       "title": "[Google News IN] Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks - Livemint"
-    },
-    {
-      "published": "2026-11-28 11:04",
-      "title": "[Google News IN] Have a gold loan? Why your repayment burden could increase amid RBI\u2019s crackdown - The Week"
     },
     {
       "published": "2026-11-28 10:54",
@@ -224,6 +216,14 @@
     {
       "published": "2026-11-28 10:17",
       "title": "[Google News IN] RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance"
+    },
+    {
+      "published": "2026-11-28 09:46",
+      "title": "[Google News IN] RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI"
+    },
+    {
+      "published": "2026-11-28 09:13",
+      "title": "[Google News IN] Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
     }
   ]
 }

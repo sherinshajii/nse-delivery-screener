@@ -1,35 +1,354 @@
 {
-  "generated_at_utc": "2026-11-29T05:50:30Z",
-  "latest_index_date": "2026-11-27",
-  "trading_days_available": 282,
-  "benchmarks": {
-    "NIFTY 500": true,
-    "NIFTY 50": true
+  "module": "SECTOR_DATA_FOUNDATION_HEALTH",
+  "generated_at_utc": "2026-11-29T08:18:52Z",
+  "as_of_date": "0202-11-27",
+  "coverage_distinction_notice": "Index price coverage (e.g. 38/38 sectors) measures index-level closes only and is NOT equivalent to constituent-level coverage or breadth readiness.",
+  "index_coverage": {
+    "trading_days": 1,
+    "sectors_present": 38,
+    "sectors_expected": 38,
+    "nifty_500_present": true,
+    "nifty_50_present": true,
+    "last_data_date": "0202-11-27"
   },
-  "sector_coverage": {
-    "tracked_count": 38,
-    "available_count": 38,
-    "coverage_pct": 100.0,
-    "missing_sectors": []
+  "constituent_coverage": {
+    "sectors_with_constituents": 18,
+    "sectors_total": 38,
+    "constituent_list_coverage_pct": 47.4,
+    "sufficient_breadth_sectors_count": 18,
+    "insufficient_breadth_sectors": [
+      "NIFTY PRIVATE BANK",
+      "NIFTY FINANCIAL SERVICES",
+      "NIFTY OIL & GAS",
+      "NIFTY INDIA DEFENCE",
+      "NIFTY INDIA TOURISM",
+      "NIFTY CAPITAL MARKETS",
+      "NIFTY CHEMICALS",
+      "NIFTY INDIA MANUFACTURING",
+      "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+      "NIFTY SERVICES SECTOR",
+      "NIFTY MIDSMALL FINANCIAL SERVICES",
+      "NIFTY MIDSMALL HEALTHCARE",
+      "NIFTY MIDSMALL IT & TELECOM",
+      "NIFTY FINANCIAL SERVICES EX-BANK",
+      "NIFTY TRANSPORTATION & LOGISTICS",
+      "NIFTY HOUSING",
+      "NIFTY MOBILITY",
+      "NIFTY INDIA NEW AGE CONSUMPTION",
+      "NIFTY INDIA DIGITAL",
+      "NIFTY INDIA INTERNET"
+    ],
+    "archive_csv_backfilled_count": 20,
+    "stock_ohlcv_symbols_available": 209,
+    "stock_ohlcv_symbols_requested": 209,
+    "stock_ohlcv_last_date": "2026-11-27",
+    "per_sector": {
+      "NIFTY BANK": {
+        "constituents_available": 14,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY AUTO": {
+        "constituents_available": 15,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY IT": {
+        "constituents_available": 10,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY PHARMA": {
+        "constituents_available": 20,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY FMCG": {
+        "constituents_available": 15,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY METAL": {
+        "constituents_available": 15,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY REALTY": {
+        "constituents_available": 10,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY ENERGY": {
+        "constituents_available": 40,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY INFRASTRUCTURE": {
+        "constituents_available": 30,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY PSE": {
+        "constituents_available": 20,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY PSU BANK": {
+        "constituents_available": 12,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY PRIVATE BANK": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY FINANCIAL SERVICES": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY MEDIA": {
+        "constituents_available": 10,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY HEALTHCARE INDEX": {
+        "constituents_available": 20,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY CONSUMER DURABLES": {
+        "constituents_available": 14,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY OIL & GAS": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA DEFENCE": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA TOURISM": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY CAPITAL MARKETS": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY CHEMICALS": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA MANUFACTURING": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA INFRASTRUCTURE & LOGISTICS": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY SERVICES SECTOR": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY COMMODITIES": {
+        "constituents_available": 30,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY INDIA CONSUMPTION": {
+        "constituents_available": 30,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY CPSE": {
+        "constituents_available": 11,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY MNC": {
+        "constituents_available": 30,
+        "constituents_expected_min": 5,
+        "coverage_pct": 100.0,
+        "has_sufficient_constituents": true,
+        "status": "OK"
+      },
+      "NIFTY MIDSMALL FINANCIAL SERVICES": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY MIDSMALL HEALTHCARE": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY MIDSMALL IT & TELECOM": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY FINANCIAL SERVICES EX-BANK": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY TRANSPORTATION & LOGISTICS": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY HOUSING": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY MOBILITY": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA NEW AGE CONSUMPTION": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA DIGITAL": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      },
+      "NIFTY INDIA INTERNET": {
+        "constituents_available": 0,
+        "constituents_expected_min": 5,
+        "coverage_pct": 0.0,
+        "has_sufficient_constituents": false,
+        "status": "INSUFFICIENT DATA"
+      }
+    }
   },
   "data_freshness": {
     "nse_indices": {
-      "source": "NSE India Index Bhavcopy",
-      "last_data_date": "2026-11-27",
-      "recorded_at_utc": "2026-11-29T05:50:25Z",
-      "age_days": 2,
-      "freshness_status": "FRESH",
-      "is_usable": true,
-      "notes": "282 trading-day files | 169 indices"
+      "source": "NSE Official Indices & Cached History",
+      "last_data_date": "0202-11-27",
+      "age_days": 666205,
+      "stale_after_days": 5,
+      "freshness_status": "STALE",
+      "notes": "Index series coverage: 38/38 sectors (separate from constituent coverage: 18/38)."
     },
-    "nse_constituents": {
-      "source": "NSE India Index Constituent CSVs",
-      "last_data_date": "2026-11-29",
-      "recorded_at_utc": "2026-11-29T05:50:30Z",
-      "age_days": 0,
-      "freshness_status": "FRESH",
-      "is_usable": true,
-      "notes": "18/38 sector lists populated"
+    "constituents_and_prices": {
+      "source": "NSE Constituent Lists & Daily Stock Closes",
+      "last_data_date": "2026-11-27",
+      "age_days": 2,
+      "stale_after_days": 5,
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "notes": "Constituent lists populated: 18/38 sectors; stock close series cached: 209/209."
     }
-  }
+  },
+  "missing_data_flags": [
+    "Missing constituent list for NIFTY PRIVATE BANK",
+    "Missing constituent list for NIFTY FINANCIAL SERVICES",
+    "Missing constituent list for NIFTY OIL & GAS",
+    "Missing constituent list for NIFTY INDIA DEFENCE",
+    "Missing constituent list for NIFTY INDIA TOURISM",
+    "Missing constituent list for NIFTY CAPITAL MARKETS",
+    "Missing constituent list for NIFTY CHEMICALS",
+    "Missing constituent list for NIFTY INDIA MANUFACTURING",
+    "Missing constituent list for NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+    "Missing constituent list for NIFTY SERVICES SECTOR",
+    "Missing constituent list for NIFTY MIDSMALL FINANCIAL SERVICES",
+    "Missing constituent list for NIFTY MIDSMALL HEALTHCARE",
+    "Missing constituent list for NIFTY MIDSMALL IT & TELECOM",
+    "Missing constituent list for NIFTY FINANCIAL SERVICES EX-BANK",
+    "Missing constituent list for NIFTY TRANSPORTATION & LOGISTICS",
+    "Missing constituent list for NIFTY HOUSING",
+    "Missing constituent list for NIFTY MOBILITY",
+    "Missing constituent list for NIFTY INDIA NEW AGE CONSUMPTION",
+    "Missing constituent list for NIFTY INDIA DIGITAL",
+    "Missing constituent list for NIFTY INDIA INTERNET"
+  ]
 }

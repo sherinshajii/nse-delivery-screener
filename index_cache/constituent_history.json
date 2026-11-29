@@ -1,0 +1,1363 @@
+{
+  "updated_at_utc": "2026-11-29T08:18:40Z",
+  "historical_point_in_time_note": "Tracks observed constituent snapshots and symbol additions/removals from recorded runs; full historical index reconstitution archives prior to recorded snapshots may be incomplete (survivorship limitation applies if older periods use current constituents).",
+  "sectors": {
+    "NIFTY 500": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 501,
+          "constituents": [
+            "360ONE",
+            "AADHARHFC",
+            "AARTIIND",
+            "AAVAS",
+            "ABB",
+            "ABBOTINDIA",
+            "ABCAPITAL",
+            "ABDL",
+            "ABREL",
+            "ABSLAMC",
+            "ACC",
+            "ACE",
+            "ACMESOLAR",
+            "ACUTAAS",
+            "ADANIENSOL",
+            "ADANIENT",
+            "ADANIGREEN",
+            "ADANIPORTS",
+            "ADANIPOWER",
+            "AEGISLOG",
+            "AEGISVOPAK",
+            "AETHER",
+            "AFCONS",
+            "AFFLE",
+            "AIAENG",
+            "AIIL",
+            "AJANTPHARM",
+            "ALKEM",
+            "AMBER",
+            "AMBUJACEM",
+            "ANANDRATHI",
+            "ANANTRAJ",
+            "ANGELONE",
+            "ANTHEM",
+            "ANURAS",
+            "APARINDS",
+            "APLAPOLLO",
+            "APOLLOHOSP",
+            "APOLLOTYRE",
+            "APTUS",
+            "ARE&M",
+            "ASAHIINDIA",
+            "ASHOKLEY",
+            "ASIANPAINT",
+            "ASTERDM",
+            "ASTRAL",
+            "ATGL",
+            "ATHERENERG",
+            "ATUL",
+            "AUBANK",
+            "AUROPHARMA",
+            "AVANTIFEED",
+            "AWL",
+            "AXISBANK",
+            "AZAD",
+            "BAGMANE",
+            "BAJAJ-AUTO",
+            "BAJAJFINSV",
+            "BAJAJHFL",
+            "BAJAJHLDNG",
+            "BAJFINANCE",
+            "BALKRISIND",
+            "BALRAMCHIN",
+            "BANDHANBNK",
+            "BANKBARODA",
+            "BANKINDIA",
+            "BATAINDIA",
+            "BBOX",
+            "BDL",
+            "BEL",
+            "BELRISE",
+            "BEML",
+            "BERGEPAINT",
+            "BHARATCOAL",
+            "BHARATFORG",
+            "BHARTIARTL",
+            "BHARTIHEXA",
+            "BHEL",
+            "BIOCON",
+            "BIRET",
+            "BLS",
+            "BLUESTARCO",
+            "BOSCHLTD",
+            "BPCL",
+            "BRIGADE",
+            "BRITANNIA",
+            "BSE",
+            "BSOFT",
+            "CAMS",
+            "CANBK",
+            "CANFINHOME",
+            "CANHLIFE",
+            "CAPLIPOINT",
+            "CARBORUNIV",
+            "CARTRADE",
+            "CASTROLIND",
+            "CCL",
+            "CDSL",
+            "CEATLTD",
+            "CEMPRO",
+            "CENTRALBK",
+            "CESC",
+            "CGCL",
+            "CGPOWER",
+            "CHAMBLFERT",
+            "CHENNPETRO",
+            "CHOICEIN",
+            "CHOLAFIN",
+            "CHOLAHLDNG",
+            "CIEINDIA",
+            "CIPLA",
+            "CLEAN",
+            "CLEANMAX",
+            "CMPDI",
+            "COALINDIA",
+            "COCHINSHIP",
+            "COFORGE",
+            "COHANCE",
+            "COLPAL",
+            "CONCOR",
+            "CONCORDBIO",
+            "COROMANDEL",
+            "CPPLUS",
+            "CRAFTSMAN",
+            "CREDITACC",
+            "CRISIL",
+            "CROMPTON",
+            "CUB",
+            "CUMMINSIND",
+            "CUPID",
+            "CYIENT",
+            "DABUR",
+            "DALBHARAT",
+            "DATAPATTNS",
+            "DEEPAKFERT",
+            "DEEPAKNTR",
+            "DELHIVERY",
+            "DEVYANI",
+            "DIVISLAB",
+            "DIXON",
+            "DLF",
+            "DMART",
+            "DOMS",
+            "DRREDDY",
+            "ECLERX",
+            "EICHERMOT",
+            "EIDPARRY",
+            "EIHOTEL",
+            "ELECON",
+            "ELGIEQUIP",
+            "EMAMILTD",
+            "EMBASSY",
+            "EMCURE",
+            "EMMVEE",
+            "ENDURANCE",
+            "ENGINERSIN",
+            "ENRIN",
+            "ESCORTS",
+            "ETERNAL",
+            "EXIDEIND",
+            "FACT",
+            "FEDERALBNK",
+            "FINCABLES",
+            "FIRSTCRY",
+            "FIVESTAR",
+            "FLUOROCHEM",
+            "FORCEMOT",
+            "FORTIS",
+            "FRACTAL",
+            "FSL",
+            "GABRIEL",
+            "GAIL",
+            "GALLANTT",
+            "GESHIP",
+            "GICRE",
+            "GILLETTE",
+            "GLAND",
+            "GLAXO",
+            "GLENMARK",
+            "GMDCLTD",
+            "GMRAIRPORT",
+            "GODFRYPHLP",
+            "GODREJCP",
+            "GODREJIND",
+            "GODREJPROP",
+            "GPIL",
+            "GRANULES",
+            "GRAPHITE",
+            "GRASIM",
+            "GRAVITA",
+            "GROWW",
+            "GRSE",
+            "GVT&D",
+            "HAL",
+            "HAVELLS",
+            "HBLENGINE",
+            "HCLTECH",
+            "HDBFS",
+            "HDFCAMC",
+            "HDFCBANK",
+            "HDFCLIFE",
+            "HEGAM",
+            "HEGRAPHITE",
+            "HEROMOTOCO",
+            "HEXT",
+            "HFCL",
+            "HINDALCO",
+            "HINDCOPPER",
+            "HINDPETRO",
+            "HINDUNILVR",
+            "HINDZINC",
+            "HOMEFIRST",
+            "HONASA",
+            "HONAUT",
+            "HSCL",
+            "HUDCO",
+            "HYUNDAI",
+            "ICICIAMC",
+            "ICICIBANK",
+            "ICICIGI",
+            "ICICILIFE",
+            "IDBI",
+            "IDEA",
+            "IDFCFIRSTB",
+            "IEX",
+            "IFCI",
+            "IGIL",
+            "IGL",
+            "IIFL",
+            "IKS",
+            "INDHOTEL",
+            "INDIACEM",
+            "INDIAMART",
+            "INDIANB",
+            "INDIGO",
+            "INDUSINDBK",
+            "INDUSTOWER",
+            "INFY",
+            "INOXINDIA",
+            "INOXWIND",
+            "INTELLECT",
+            "IOB",
+            "IOC",
+            "IPCALAB",
+            "IRB",
+            "IRCON",
+            "IRCTC",
+            "IREDA",
+            "IRFC",
+            "ITC",
+            "ITCHOTELS",
+            "ITI",
+            "J&KBANK",
+            "JAINREC",
+            "JBMA",
+            "JINDALSAW",
+            "JINDALSTEL",
+            "JIOFIN",
+            "JKCEMENT",
+            "JKTYRE",
+            "JMFINANCIL",
+            "JPPOWER",
+            "JSL",
+            "JSWCEMENT",
+            "JSWENERGY",
+            "JSWINFRA",
+            "JSWSTEEL",
+            "JUBLFOOD",
+            "JUBLINGREA",
+            "JWL",
+            "JYOTICNC",
+            "KAJARIACER",
+            "KALYANKJIL",
+            "KARURVYSYA",
+            "KAYNES",
+            "KEC",
+            "KEI",
+            "KFINTECH",
+            "KIMS",
+            "KIRLOSBROS",
+            "KIRLOSENG",
+            "KOTAKBANK",
+            "KPIL",
+            "KPITTECH",
+            "KPRMILL",
+            "KSB",
+            "LALPATHLAB",
+            "LAURUSLABS",
+            "LEMONTREE",
+            "LENSKART",
+            "LGEINDIA",
+            "LICHSGFIN",
+            "LICI",
+            "LINDEINDIA",
+            "LLOYDSME",
+            "LODHA",
+            "LT",
+            "LTF",
+            "LTFOODS",
+            "LTM",
+            "LTTS",
+            "LUPIN",
+            "M&M",
+            "M&MFIN",
+            "MAHABANK",
+            "MANAPPURAM",
+            "MANKIND",
+            "MARICO",
+            "MARUTI",
+            "MAXHEALTH",
+            "MAZDOCK",
+            "MCX",
+            "MEDANTA",
+            "MEESHO",
+            "MFSL",
+            "MGL",
+            "MINDACORP",
+            "MMTC",
+            "MOTHERSON",
+            "MOTILALOFS",
+            "MPHASIS",
+            "MRF",
+            "MRPL",
+            "MSUMI",
+            "MTARTECH",
+            "MUTHOOTFIN",
+            "NAM-INDIA",
+            "NATCOPHARM",
+            "NATIONALUM",
+            "NAUKRI",
+            "NAVA",
+            "NAVINFLUOR",
+            "NBCC",
+            "NCC",
+            "NESTLEIND",
+            "NETWEB",
+            "NEULANDLAB",
+            "NH",
+            "NHPC",
+            "NIACL",
+            "NLCINDIA",
+            "NMDC",
+            "NSLNISP",
+            "NTPC",
+            "NTPCGREEN",
+            "NUVAMA",
+            "NUVOCO",
+            "NYKAA",
+            "OBEROIRLTY",
+            "OFSS",
+            "OIL",
+            "OLAELEC",
+            "OLECTRA",
+            "ONESOURCE",
+            "ONGC",
+            "PAGEIND",
+            "PARADEEP",
+            "PATANJALI",
+            "PAYTM",
+            "PCBL",
+            "PERSISTENT",
+            "PETRONET",
+            "PFC",
+            "PFOCUS",
+            "PGEL",
+            "PHOENIXLTD",
+            "PIDILITIND",
+            "PIIND",
+            "PINELABS",
+            "PIRAMALFIN",
+            "PNB",
+            "PNBHOUSING",
+            "POLICYBZR",
+            "POLYCAB",
+            "POLYMED",
+            "POONAWALLA",
+            "POWERGRID",
+            "POWERINDIA",
+            "PPLPHARMA",
+            "PREMIERENE",
+            "PRESTIGE",
+            "PRIVISCL",
+            "PTCIL",
+            "PVRINOX",
+            "PWL",
+            "RADICO",
+            "RAILTEL",
+            "RAINBOW",
+            "RAMCOCEM",
+            "RBLBANK",
+            "RECLTD",
+            "REDINGTON",
+            "RELIANCE",
+            "RHIM",
+            "RITES",
+            "RKFORGE",
+            "RPOWER",
+            "RRKABEL",
+            "RUBICON",
+            "RVNL",
+            "SAGILITY",
+            "SAIL",
+            "SAILIFE",
+            "SAMMAANCAP",
+            "SANSERA",
+            "SARDAEN",
+            "SBICARD",
+            "SBILIFE",
+            "SBIN",
+            "SCHAEFFLER",
+            "SCHNEIDER",
+            "SCI",
+            "SHREECEM",
+            "SHRIPISTON",
+            "SHRIRAMFIN",
+            "SHYAMMETL",
+            "SIEMENS",
+            "SIGNATURE",
+            "SJVN",
+            "SOBHA",
+            "SOLARINDS",
+            "SONACOMS",
+            "SRF",
+            "STARHEALTH",
+            "STLTECH",
+            "SUMICHEM",
+            "SUNDARMFIN",
+            "SUNPHARMA",
+            "SUNTV",
+            "SUPREMEIND",
+            "SUZLON",
+            "SWANCORP",
+            "SWIGGY",
+            "SYNGENE",
+            "SYRMA",
+            "TARIL",
+            "TATACAP",
+            "TATACHEM",
+            "TATACOMM",
+            "TATACONSUM",
+            "TATAELXSI",
+            "TATAINVEST",
+            "TATAPOWER",
+            "TATASTEEL",
+            "TATATECH",
+            "TBOTEK",
+            "TCS",
+            "TDPOWERSYS",
+            "TECHM",
+            "TECHNOE",
+            "TEGA",
+            "TEJASNET",
+            "TENNIND",
+            "THANGAMAYL",
+            "THERMAX",
+            "TIINDIA",
+            "TIMKEN",
+            "TITAGARH",
+            "TITAN",
+            "TMCV",
+            "TMPV",
+            "TORNTPHARM",
+            "TORNTPOWER",
+            "TRENT",
+            "TRIDENT",
+            "TRITURBINE",
+            "TTML",
+            "TVSMOTOR",
+            "UBL",
+            "UCOBANK",
+            "ULTRACEMCO",
+            "UNIONBANK",
+            "UNITDSPR",
+            "UNOMINDA",
+            "UPL",
+            "URBANCO",
+            "USHAMART",
+            "UTIAMC",
+            "VAML",
+            "VBL",
+            "VEDL",
+            "VEDPOWER",
+            "VIJAYA",
+            "VISL",
+            "VMM",
+            "VOGL",
+            "VOLTAS",
+            "VTL",
+            "WAAREEENER",
+            "WELCORP",
+            "WELSPUNLIV",
+            "WHIRLPOOL",
+            "WIPRO",
+            "WOCKPHARMA",
+            "YESBANK",
+            "ZEEL",
+            "ZENSARTECH",
+            "ZENTEC",
+            "ZFCVINDIA",
+            "ZYDUSLIFE",
+            "ZYDUSWELL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY 50": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 50,
+          "constituents": [
+            "ADANIENT",
+            "ADANIPORTS",
+            "APOLLOHOSP",
+            "ASIANPAINT",
+            "AXISBANK",
+            "BAJAJ-AUTO",
+            "BAJAJFINSV",
+            "BAJFINANCE",
+            "BEL",
+            "BHARTIARTL",
+            "BSE",
+            "CIPLA",
+            "COALINDIA",
+            "DRREDDY",
+            "EICHERMOT",
+            "ETERNAL",
+            "GRASIM",
+            "HCLTECH",
+            "HDFCBANK",
+            "HDFCLIFE",
+            "HINDALCO",
+            "HINDUNILVR",
+            "ICICIBANK",
+            "INDIGO",
+            "INFY",
+            "ITC",
+            "JIOFIN",
+            "JSWSTEEL",
+            "KOTAKBANK",
+            "LT",
+            "M&M",
+            "MARUTI",
+            "MAXHEALTH",
+            "NESTLEIND",
+            "NTPC",
+            "ONGC",
+            "POWERGRID",
+            "RELIANCE",
+            "SBILIFE",
+            "SBIN",
+            "SHRIRAMFIN",
+            "SUNPHARMA",
+            "TATACONSUM",
+            "TATASTEEL",
+            "TCS",
+            "TECHM",
+            "TITAN",
+            "TMPV",
+            "TRENT",
+            "ULTRACEMCO"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY BANK": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 14,
+          "constituents": [
+            "AUBANK",
+            "AXISBANK",
+            "BANKBARODA",
+            "CANBK",
+            "FEDERALBNK",
+            "HDFCBANK",
+            "ICICIBANK",
+            "IDFCFIRSTB",
+            "INDUSINDBK",
+            "KOTAKBANK",
+            "PNB",
+            "SBIN",
+            "UNIONBANK",
+            "YESBANK"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY AUTO": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 15,
+          "constituents": [
+            "ASHOKLEY",
+            "BAJAJ-AUTO",
+            "BHARATFORG",
+            "BOSCHLTD",
+            "EICHERMOT",
+            "HEROMOTOCO",
+            "HYUNDAI",
+            "M&M",
+            "MARUTI",
+            "MOTHERSON",
+            "SONACOMS",
+            "TIINDIA",
+            "TMPV",
+            "TVSMOTOR",
+            "UNOMINDA"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY IT": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 10,
+          "constituents": [
+            "COFORGE",
+            "HCLTECH",
+            "INFY",
+            "LTM",
+            "MPHASIS",
+            "OFSS",
+            "PERSISTENT",
+            "TCS",
+            "TECHM",
+            "WIPRO"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY PHARMA": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 20,
+          "constituents": [
+            "ABBOTINDIA",
+            "AJANTPHARM",
+            "ALKEM",
+            "AUROPHARMA",
+            "BIOCON",
+            "CIPLA",
+            "DIVISLAB",
+            "DRREDDY",
+            "GLAND",
+            "GLENMARK",
+            "IPCALAB",
+            "LAURUSLABS",
+            "LUPIN",
+            "MANKIND",
+            "PPLPHARMA",
+            "SAILIFE",
+            "SUNPHARMA",
+            "TORNTPHARM",
+            "WOCKPHARMA",
+            "ZYDUSLIFE"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY FMCG": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 15,
+          "constituents": [
+            "BRITANNIA",
+            "COLPAL",
+            "DABUR",
+            "GODFRYPHLP",
+            "GODREJCP",
+            "HINDUNILVR",
+            "ITC",
+            "MARICO",
+            "NESTLEIND",
+            "PATANJALI",
+            "RADICO",
+            "TATACONSUM",
+            "UBL",
+            "UNITDSPR",
+            "VBL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY METAL": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 15,
+          "constituents": [
+            "ADANIENT",
+            "APLAPOLLO",
+            "HINDALCO",
+            "HINDCOPPER",
+            "HINDZINC",
+            "JINDALSTEL",
+            "JSL",
+            "JSWSTEEL",
+            "LLOYDSME",
+            "NATIONALUM",
+            "NMDC",
+            "SAIL",
+            "TATASTEEL",
+            "VAML",
+            "VEDL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY REALTY": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 10,
+          "constituents": [
+            "ABREL",
+            "ANANTRAJ",
+            "BRIGADE",
+            "DLF",
+            "GODREJPROP",
+            "LODHA",
+            "OBEROIRLTY",
+            "PHOENIXLTD",
+            "PRESTIGE",
+            "SOBHA"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY ENERGY": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 40,
+          "constituents": [
+            "ABB",
+            "ADANIENSOL",
+            "ADANIGREEN",
+            "ADANIPOWER",
+            "AEGISLOG",
+            "ATGL",
+            "BHEL",
+            "BPCL",
+            "CASTROLIND",
+            "CESC",
+            "CGPOWER",
+            "COALINDIA",
+            "ENRIN",
+            "GAIL",
+            "GVT&D",
+            "HINDPETRO",
+            "IGL",
+            "INOXWIND",
+            "IOC",
+            "JPPOWER",
+            "JSWENERGY",
+            "MGL",
+            "NAVA",
+            "NHPC",
+            "NLCINDIA",
+            "NTPC",
+            "NTPCGREEN",
+            "OIL",
+            "ONGC",
+            "PETRONET",
+            "POWERGRID",
+            "POWERINDIA",
+            "RELIANCE",
+            "RPOWER",
+            "SIEMENS",
+            "SUZLON",
+            "TATAPOWER",
+            "TDPOWERSYS",
+            "THERMAX",
+            "TORNTPOWER"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INFRASTRUCTURE": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 30,
+          "constituents": [
+            "ADANIGREEN",
+            "ADANIPORTS",
+            "ADANIPOWER",
+            "APOLLOHOSP",
+            "ASHOKLEY",
+            "BHARATFORG",
+            "BHARTIARTL",
+            "BPCL",
+            "CGPOWER",
+            "CUMMINSIND",
+            "DLF",
+            "FORTIS",
+            "GAIL",
+            "GRASIM",
+            "GVT&D",
+            "HINDPETRO",
+            "INDHOTEL",
+            "INDIGO",
+            "INDUSTOWER",
+            "IOC",
+            "LT",
+            "MAXHEALTH",
+            "MOTHERSON",
+            "NTPC",
+            "ONGC",
+            "POWERGRID",
+            "RELIANCE",
+            "SUZLON",
+            "TATAPOWER",
+            "ULTRACEMCO"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY PSE": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 20,
+          "constituents": [
+            "BEL",
+            "BHEL",
+            "BPCL",
+            "COALINDIA",
+            "CONCOR",
+            "GAIL",
+            "HAL",
+            "HINDPETRO",
+            "IOC",
+            "IRFC",
+            "NATIONALUM",
+            "NHPC",
+            "NMDC",
+            "NTPC",
+            "OIL",
+            "ONGC",
+            "PFC",
+            "POWERGRID",
+            "RECLTD",
+            "SAIL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY PSU BANK": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 12,
+          "constituents": [
+            "BANKBARODA",
+            "BANKINDIA",
+            "CANBK",
+            "CENTRALBK",
+            "INDIANB",
+            "IOB",
+            "MAHABANK",
+            "PNB",
+            "PSB",
+            "SBIN",
+            "UCOBANK",
+            "UNIONBANK"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY PRIVATE BANK": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY FINANCIAL SERVICES": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MEDIA": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 10,
+          "constituents": [
+            "DBCORP",
+            "MPSLTD",
+            "NAZARA",
+            "NETWORK18",
+            "PFOCUS",
+            "PVRINOX",
+            "SAREGAMA",
+            "SUNTV",
+            "TIPSMUSIC",
+            "ZEEL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY HEALTHCARE INDEX": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 20,
+          "constituents": [
+            "ABBOTINDIA",
+            "ALKEM",
+            "APOLLOHOSP",
+            "AUROPHARMA",
+            "BIOCON",
+            "CIPLA",
+            "DIVISLAB",
+            "DRREDDY",
+            "FORTIS",
+            "GLAND",
+            "GLENMARK",
+            "IPCALAB",
+            "KIMS",
+            "LAURUSLABS",
+            "LUPIN",
+            "MANKIND",
+            "MAXHEALTH",
+            "SUNPHARMA",
+            "TORNTPHARM",
+            "ZYDUSLIFE"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY CONSUMER DURABLES": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 14,
+          "constituents": [
+            "AMBER",
+            "BATAINDIA",
+            "BLUESTARCO",
+            "CROMPTON",
+            "DIXON",
+            "HAVELLS",
+            "KAJARIACER",
+            "KALYANKJIL",
+            "LGEINDIA",
+            "PGEL",
+            "THANGAMAYL",
+            "TITAN",
+            "VOLTAS",
+            "WHIRLPOOL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY OIL & GAS": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA DEFENCE": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA TOURISM": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY CAPITAL MARKETS": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY CHEMICALS": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA MANUFACTURING": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA INFRASTRUCTURE & LOGISTICS": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY SERVICES SECTOR": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY COMMODITIES": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 30,
+          "constituents": [
+            "ADANIENSOL",
+            "ADANIGREEN",
+            "ADANIPOWER",
+            "AMBUJACEM",
+            "APLAPOLLO",
+            "BPCL",
+            "COALINDIA",
+            "GRASIM",
+            "HINDALCO",
+            "HINDPETRO",
+            "IOC",
+            "JINDALSTEL",
+            "JSWENERGY",
+            "JSWSTEEL",
+            "NHPC",
+            "NMDC",
+            "NTPC",
+            "OIL",
+            "ONGC",
+            "PIDILITIND",
+            "RELIANCE",
+            "SHREECEM",
+            "SRF",
+            "TATAPOWER",
+            "TATASTEEL",
+            "TORNTPOWER",
+            "ULTRACEMCO",
+            "UPL",
+            "VAML",
+            "VEDL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA CONSUMPTION": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 30,
+          "constituents": [
+            "APOLLOHOSP",
+            "ASIANPAINT",
+            "BAJAJ-AUTO",
+            "BHARTIARTL",
+            "BRITANNIA",
+            "DIXON",
+            "DLF",
+            "DMART",
+            "EICHERMOT",
+            "ETERNAL",
+            "FORTIS",
+            "GODREJCP",
+            "HEROMOTOCO",
+            "HINDUNILVR",
+            "INDHOTEL",
+            "INDIGO",
+            "ITC",
+            "M&M",
+            "MARUTI",
+            "MAXHEALTH",
+            "NAUKRI",
+            "NESTLEIND",
+            "TATACONSUM",
+            "TATAPOWER",
+            "TITAN",
+            "TORNTPHARM",
+            "TRENT",
+            "TVSMOTOR",
+            "UNITDSPR",
+            "VBL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY CPSE": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 11,
+          "constituents": [
+            "BEL",
+            "COALINDIA",
+            "COCHINSHIP",
+            "NBCC",
+            "NHPC",
+            "NLCINDIA",
+            "NTPC",
+            "OIL",
+            "ONGC",
+            "POWERGRID",
+            "SJVN"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MNC": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 30,
+          "constituents": [
+            "ABB",
+            "ABBOTINDIA",
+            "AMBUJACEM",
+            "ASHOKLEY",
+            "AWL",
+            "BOSCHLTD",
+            "BRITANNIA",
+            "CASTROLIND",
+            "COLPAL",
+            "CRISIL",
+            "CUMMINSIND",
+            "ENRIN",
+            "ESCORTS",
+            "GLAND",
+            "HINDUNILVR",
+            "HYUNDAI",
+            "LGEINDIA",
+            "LINDEINDIA",
+            "MARUTI",
+            "NAM-INDIA",
+            "NESTLEIND",
+            "OFSS",
+            "POWERINDIA",
+            "SCHAEFFLER",
+            "SIEMENS",
+            "TIMKEN",
+            "UBL",
+            "UNITDSPR",
+            "VAML",
+            "VEDL"
+          ],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MIDSMALL FINANCIAL SERVICES": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MIDSMALL HEALTHCARE": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MIDSMALL IT & TELECOM": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY FINANCIAL SERVICES EX-BANK": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY TRANSPORTATION & LOGISTICS": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY HOUSING": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY MOBILITY": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA NEW AGE CONSUMPTION": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA DIGITAL": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    },
+    "NIFTY INDIA INTERNET": {
+      "snapshots": [
+        {
+          "as_of_date": "2026-11-29",
+          "count": 0,
+          "constituents": [],
+          "weights_available": false
+        }
+      ],
+      "changes": []
+    }
+  }
+}
