@@ -4,7 +4,6 @@ import os
 import time
 from typing import Any
 
-import numpy as np
 import pandas as pd
 import requests
 import yfinance as yf
@@ -29,6 +28,22 @@ INDEX_HISTORY_CACHE_CSV = os.path.join(CACHE_DIR, "sector_index_history.csv")
 CONSTITUENTS_CACHE_JSON = os.path.join(INDEX_CACHE_DIR, "sector_constituents.json")
 CONSTITUENT_HISTORY_JSON = os.path.join(INDEX_CACHE_DIR, "constituent_history.json")
 CONSTITUENT_OHLCV_CSV = os.path.join(CACHE_DIR, "constituent_daily_close.csv")
+
+
+def _parse_nse_date_safe(raw_val: Any) -> pd.Timestamp | None:
+    """Safely parses NSE timestamps ('27-Nov-2026 15:30:00' or '2026-11-27') and rejects malformed years."""
+    if raw_val is None:
+        return None
+    txt = str(raw_val).strip()
+    if not txt:
+        return None
+    date_part = txt.split()[0] if " " in txt else txt
+    dt = pd.to_datetime(date_part, dayfirst=True, errors="coerce")
+    if pd.isna(dt):
+        dt = pd.to_datetime(txt, errors="coerce")
+    if pd.isna(dt) or int(dt.year) < 2000 or int(dt.year) > 2100:
+        return None
+    return pd.Timestamp(dt).tz_localize(None).normalize()
 
 
 def _nse_session() -> requests.Session:
@@ -81,7 +96,9 @@ def _read_cached_index_history() -> pd.DataFrame:
         try:
             df = pd.read_parquet(INDEX_HISTORY_CACHE_PARQUET)
             if not df.empty:
-                df["Date"] = pd.to_datetime(df["Date"])
+                df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
+                df = df.dropna(subset=["Date"])
+                df = df[(df["Date"].dt.year >= 2000) & (df["Date"].dt.year <= 2100)]
                 return df
         except Exception:
             pass
@@ -89,7 +106,9 @@ def _read_cached_index_history() -> pd.DataFrame:
         try:
             df = pd.read_csv(INDEX_HISTORY_CACHE_CSV)
             if not df.empty:
-                df["Date"] = pd.to_datetime(df["Date"])
+                df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
+                df = df.dropna(subset=["Date"])
+                df = df[(df["Date"].dt.year >= 2000) & (df["Date"].dt.year <= 2100)]
                 return df
         except Exception:
             pass
@@ -100,7 +119,11 @@ def _write_cached_index_history(df: pd.DataFrame) -> None:
     if df.empty:
         return
     clean = df.copy()
-    clean["Date"] = pd.to_datetime(clean["Date"])
+    clean["Date"] = pd.to_datetime(clean["Date"], errors="coerce")
+    clean = clean.dropna(subset=["Date"])
+    clean = clean[(clean["Date"].dt.year >= 2000) & (clean["Date"].dt.year <= 2100)]
+    if clean.empty:
+        return
     clean = clean.sort_values(["Date", "Index_Name"]).drop_duplicates(subset=["Date", "Index_Name"], keep="last")
     try:
         clean.to_parquet(INDEX_HISTORY_CACHE_PARQUET, index=False)
@@ -117,14 +140,14 @@ def _load_existing_sector_results_history() -> pd.DataFrame:
         try:
             with open(sec_json_path, "r") as f:
                 data = json.load(f)
-            scan_dt = data.get("scan_date")
-            if scan_dt:
+            dt_parsed = _parse_nse_date_safe(data.get("scan_date"))
+            if dt_parsed is not None:
                 for row in data.get("rrg_finding", []):
                     name = row.get("index_name")
                     close_val = row.get("close")
                     if name and close_val is not None:
                         records.append({
-                            "Date": pd.to_datetime(scan_dt),
+                            "Date": dt_parsed,
                             "Index_Name": str(name).strip().upper(),
                             "Close": float(close_val),
                             "Source": "NSE_SECTOR_RESULTS_JSON",
@@ -140,15 +163,16 @@ def _load_existing_sector_results_history() -> pd.DataFrame:
                     with open(fpath, "r") as f:
                         snap = json.load(f)
                     if isinstance(snap, dict):
-                        dt_str = snap.get("date") or fname.replace(".json", "")
-                        for k, v in snap.items():
-                            if k != "date" and isinstance(v, (int, float)):
-                                records.append({
-                                    "Date": pd.to_datetime(dt_str),
-                                    "Index_Name": str(k).strip().upper(),
-                                    "Close": float(v),
-                                    "Source": "INDEX_CACHE_SNAPSHOT",
-                                })
+                        dt_parsed = _parse_nse_date_safe(snap.get("date") or fname.replace(".json", ""))
+                        if dt_parsed is not None:
+                            for k, v in snap.items():
+                                if k != "date" and isinstance(v, (int, float)):
+                                    records.append({
+                                        "Date": dt_parsed,
+                                        "Index_Name": str(k).strip().upper(),
+                                        "Close": float(v),
+                                        "Source": "INDEX_CACHE_SNAPSHOT",
+                                    })
                 except Exception:
                     pass
 
@@ -158,20 +182,19 @@ def _load_existing_sector_results_history() -> pd.DataFrame:
 
 
 def _fetch_nse_live_index_snapshot(session: requests.Session) -> pd.DataFrame:
-    """Fetches current NSE all-indices snapshot as incremental point-in-time observation."""
+    """Fetches current NSE all-indices snapshot with validated YYYY-MM-DD dates."""
     rows: list[dict[str, Any]] = []
     try:
         resp = session.get("https://www.nseindia.com/api/allIndices", timeout=12)
         if resp.status_code == 200:
             payload = resp.json()
+            dt_parsed = _parse_nse_date_safe(payload.get("timestamp"))
+            if dt_parsed is None:
+                dt_parsed = pd.Timestamp.utcnow().tz_localize(None).normalize()
             for item in payload.get("data", []):
                 idx_name = str(item.get("index") or item.get("indexName") or "").strip().upper()
                 last_val = item.get("last")
                 if idx_name in ALL_SECTOR_SLUGS and last_val is not None:
-                    dt_raw = payload.get("timestamp") or utc_now_iso()[:10]
-                    dt_parsed = pd.to_datetime(str(dt_raw)[:10], errors="coerce")
-                    if pd.isna(dt_parsed):
-                        dt_parsed = pd.Timestamp.utcnow().normalize().tz_localize(None)
                     rows.append({
                         "Date": dt_parsed,
                         "Index_Name": idx_name,
@@ -183,25 +206,70 @@ def _fetch_nse_live_index_snapshot(session: requests.Session) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def _fetch_nse_index_bhavcopy_history(session: requests.Session, max_days: int = 320) -> pd.DataFrame:
+    """Backfills official daily NSE Index Bhavcopy CSVs (ind_close_all_DDMMYYYY.csv) into history cache."""
+    rows: list[dict[str, Any]] = []
+    end_dt = pd.Timestamp.utcnow().tz_localize(None).normalize()
+    bdays = pd.bdate_range(end=end_dt, periods=max_days)
+    for dt in bdays:
+        ddmmyyyy = dt.strftime("%d%m%Y")
+        url = f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{ddmmyyyy}.csv"
+        try:
+            resp = session.get(url, timeout=8)
+            if resp.status_code != 200 or "Index Name" not in resp.text:
+                continue
+            df = pd.read_csv(io.StringIO(resp.text))
+            df.columns = [str(c).strip() for c in df.columns]
+            if "Index Name" not in df.columns or "Closing Index Value" not in df.columns:
+                continue
+            for _, r in df.iterrows():
+                idx_name = str(r["Index Name"]).strip().upper()
+                if idx_name in ALL_SECTOR_SLUGS:
+                    val = pd.to_numeric(r["Closing Index Value"], errors="coerce")
+                    if pd.notna(val) and float(val) > 0:
+                        rows.append({
+                            "Date": pd.Timestamp(dt).tz_localize(None).normalize(),
+                            "Index_Name": idx_name,
+                            "Close": float(val),
+                            "Source": "NSE_INDEX_BHAVCOPY",
+                        })
+        except Exception:
+            continue
+    return pd.DataFrame(rows)
+
+
 def fetch_incremental_index_history(lookback_days: int = 600) -> tuple[pd.DataFrame, dict[str, Any]]:
     """
-    Returns (pivot_close_df, health_summary) using cached history + incremental NSE/yfinance updates.
+    Returns (pivot_close_df, health_summary) using cached history + NSE Bhavcopy & live snapshot updates.
     Never overwrites valid cached history with empty frames on transient network issues.
     """
     cached = _read_cached_index_history()
     legacy_hist = _load_existing_sector_results_history()
     combined = pd.concat([cached, legacy_hist], ignore_index=True)
 
+    if not combined.empty:
+        combined["Date"] = pd.to_datetime(combined["Date"], errors="coerce")
+        combined = combined.dropna(subset=["Date"])
+        combined = combined[(combined["Date"].dt.year >= 2000) & (combined["Date"].dt.year <= 2100)]
+
     session = _nse_session()
+    existing_dates = set(combined["Date"].dt.strftime("%Y-%m-%d").unique()) if not combined.empty else set()
+    if len(existing_dates) < 260:
+        bhav_df = _fetch_nse_index_bhavcopy_history(session, max_days=320)
+        if not bhav_df.empty:
+            combined = pd.concat([combined, bhav_df], ignore_index=True)
+
     live_df = _fetch_nse_live_index_snapshot(session)
     if not live_df.empty:
         combined = pd.concat([combined, live_df], ignore_index=True)
 
     if not combined.empty:
-        combined["Date"] = pd.to_datetime(combined["Date"]).dt.tz_localize(None)
+        combined["Date"] = pd.to_datetime(combined["Date"], errors="coerce").dt.tz_localize(None)
+        combined = combined.dropna(subset=["Date"])
+        combined = combined[(combined["Date"].dt.year >= 2000) & (combined["Date"].dt.year <= 2100)]
         combined["Index_Name"] = combined["Index_Name"].astype(str).str.strip().str.upper()
         combined["Close"] = pd.to_numeric(combined["Close"], errors="coerce")
-        combined = combined.dropna(subset=["Date", "Index_Name", "Close"])
+        combined = combined.dropna(subset=["Index_Name", "Close"])
         combined = combined[combined["Close"] > 0]
         combined = combined.sort_values(["Date", "Index_Name"]).drop_duplicates(subset=["Date", "Index_Name"], keep="last")
         _write_cached_index_history(combined)
@@ -215,6 +283,7 @@ def fetch_incremental_index_history(lookback_days: int = 600) -> tuple[pd.DataFr
             "sectors_present_count": 0,
             "sectors_expected_count": len(SECTOR_ONLY_KEYS),
             "nifty_500_present": False,
+            "nifty_50_present": False,
         }
 
     pivot = combined.pivot(index="Date", columns="Index_Name", values="Close").sort_index()
@@ -338,20 +407,20 @@ def load_sector_constituents(refresh_missing_via_archive: bool = True) -> tuple[
     populated_sectors = [sec for sec in sector_keys if len(constituents.get(sec, [])) > 0]
     missing_constituent_sectors = [sec for sec in sector_keys if len(constituents.get(sec, [])) == 0]
 
-    min_cov = CONSTITUENT_COVERAGE_THRESHOLDS["min_valid_coverage_pct"]
+    min_cov = float(CONSTITUENT_COVERAGE_THRESHOLDS["min_valid_coverage_pct"])
+    min_cnt = int(CONSTITUENT_COVERAGE_THRESHOLDS["min_constituents_for_breadth"])
     per_sector_cov = {}
     sufficient_breadth_sectors = []
     insufficient_breadth_sectors = []
 
     for sec in sector_keys:
         cnt = len(constituents.get(sec, []))
-        # Coverage relative to populated benchmark or minimum expected constituents
-        denom = max(cnt, 10) if cnt > 0 else 10
+        denom = max(cnt, min_cnt) if cnt > 0 else min_cnt
         cov_pct = round((cnt / denom) * 100.0, 1) if cnt > 0 else 0.0
-        has_enough = cnt >= int(CONSTITUENT_COVERAGE_THRESHOLDS["min_constituents_for_breadth"]) and cov_pct >= min_cov
+        has_enough = cnt >= min_cnt and cov_pct >= min_cov
         per_sector_cov[sec] = {
             "constituents_available": cnt,
-            "constituents_expected_min": int(CONSTITUENT_COVERAGE_THRESHOLDS["min_constituents_for_breadth"]),
+            "constituents_expected_min": min_cnt,
             "coverage_pct": cov_pct,
             "has_sufficient_constituents": has_enough,
             "status": "OK" if has_enough else "INSUFFICIENT DATA",
@@ -396,7 +465,8 @@ def fetch_and_cache_constituent_closes(
     if os.path.exists(CONSTITUENT_OHLCV_CSV):
         try:
             cached_df = pd.read_csv(CONSTITUENT_OHLCV_CSV, index_col=0)
-            cached_df.index = pd.to_datetime(cached_df.index)
+            cached_df.index = pd.to_datetime(cached_df.index, errors="coerce")
+            cached_df = cached_df[cached_df.index.notna()]
         except Exception:
             cached_df = pd.DataFrame()
 
@@ -410,7 +480,6 @@ def fetch_and_cache_constituent_closes(
     yf_tickers = [f"{s}.NS" for s in target_syms]
     downloaded_map: dict[str, pd.Series] = {}
 
-    # Download in chunks so mobile/CI environments stay fast and reliable
     chunk_size = 75
     for i in range(0, len(yf_tickers), chunk_size):
         chunk = yf_tickers[i : i + chunk_size]
@@ -444,9 +513,9 @@ def fetch_and_cache_constituent_closes(
 
     if downloaded_map:
         new_df = pd.DataFrame(downloaded_map)
-        new_df.index = pd.to_datetime(new_df.index).tz_localize(None)
+        new_df.index = pd.to_datetime(new_df.index, errors="coerce").tz_localize(None)
         if not cached_df.empty:
-            cached_df.index = pd.to_datetime(cached_df.index).tz_localize(None)
+            cached_df.index = pd.to_datetime(cached_df.index, errors="coerce").tz_localize(None)
             merged = pd.concat([cached_df, new_df], axis=0)
             merged = merged[~merged.index.duplicated(keep="last")].sort_index()
         else:
@@ -466,7 +535,10 @@ def fetch_and_cache_constituent_closes(
 def save_point_in_time_snapshot(pivot_close: pd.DataFrame) -> str | None:
     if pivot_close.empty:
         return None
-    latest_date = str(pivot_close.index.max())[:10]
+    latest_dt = pivot_close.index.max()
+    if pd.isna(latest_dt) or int(latest_dt.year) < 2000:
+        return None
+    latest_date = str(latest_dt)[:10]
     snap_path = os.path.join(INDEX_CACHE_DIR, f"{latest_date}.json")
     row_series = pivot_close.iloc[-1].dropna()
     payload = {"date": latest_date}
