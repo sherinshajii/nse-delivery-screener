@@ -1,0 +1,1238 @@
+{
+  "module": "OFFICIAL_MACRO_AND_POLICY_EVIDENCE",
+  "generated_at_utc": "2026-11-29T09:05:06Z",
+  "global_macro": {
+    "fed_funds_rate": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
+    },
+    "us_10y_yield": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+    },
+    "us_cpi_index": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
+    },
+    "us_unemployment_rate": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
+    },
+    "us_gdp": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP"
+    },
+    "dxy": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "ICE US Dollar Index (DXY)",
+      "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 104.01,
+      "previous_value": 102.19,
+      "delta_1m": 1.82,
+      "pct_change_1m": 1.78
+    },
+    "brent_crude": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "ICE Brent Crude Futures",
+      "source_url": "https://finance.yahoo.com/quote/BZ=F",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 90.84,
+      "previous_value": 115.32,
+      "delta_1m": -24.48,
+      "pct_change_1m": -21.23
+    },
+    "natural_gas": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "NYMEX Natural Gas Futures",
+      "source_url": "https://finance.yahoo.com/quote/NG=F",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 3.491,
+      "previous_value": 2.817,
+      "delta_1m": 0.674,
+      "pct_change_1m": 23.93
+    },
+    "gold": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "COMEX Gold Futures",
+      "source_url": "https://finance.yahoo.com/quote/GC=F",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 3668.5,
+      "previous_value": 4051.6001,
+      "delta_1m": -383.1001,
+      "pct_change_1m": -9.46
+    },
+    "copper": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "COMEX Copper Futures",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 5.6005,
+      "previous_value": 6.6415,
+      "delta_1m": -1.041,
+      "pct_change_1m": -15.67
+    },
+    "aluminium": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "COMEX Aluminium Futures",
+      "source_url": "https://finance.yahoo.com/quote/ALI=F",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 2786.0,
+      "previous_value": 3278.0,
+      "delta_1m": -492.0,
+      "pct_change_1m": -15.01
+    }
+  },
+  "indian_macro": {
+    "usd_inr": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "USD/INR Reference Rate",
+      "source_url": "https://finance.yahoo.com/quote/INR=X",
+      "observation_date": "2026-11-29",
+      "publication_date": "2026-11-29",
+      "latest_value": 92.99,
+      "previous_value": 95.1524,
+      "delta_1m": -2.1624,
+      "pct_change_1m": -2.27
+    },
+    "india_vix": {
+      "status": "LATEST_OFFICIAL_EOD",
+      "source_name": "NSE India VIX",
+      "source_url": "https://www.nseindia.com/",
+      "observation_date": "2026-11-27",
+      "publication_date": "2026-11-27",
+      "latest_value": 16.55,
+      "previous_value": 16.4,
+      "delta_1m": 0.15,
+      "pct_change_1m": 0.91
+    },
+    "india_cpi_fred": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDCPIALLMINMEI"
+    },
+    "india_iip_fred": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPROINDMISMEI"
+    },
+    "india_10y_gsec_fred": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM"
+    },
+    "india_exports_fred": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=XTEXVA01INM667S"
+    },
+    "india_imports_fred": {
+      "status": "MISSING",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=XTIMVA01INM667S"
+    }
+  },
+  "fii_dii_flows": {
+    "source_name": "NSE India Provisional FII/DII Cash Market Activity",
+    "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
+    "scope": "MARKET_WIDE_CONTEXT_ONLY",
+    "sector_level_flows_available": false,
+    "as_of_date": "2026-11-27",
+    "fii_net_cr": 1634.33,
+    "dii_net_cr": -556.42,
+    "status": "LATEST_OFFICIAL_EOD"
+  },
+  "rbi_policy_state": {
+    "as_of_date": "2026-11-29",
+    "india_10y_yield_pct": null,
+    "india_cpi_yoy_proxy_pct": null,
+    "india_iip_mom_pct": null,
+    "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
+    "source_name": "FRED / OECD / RBI DBIE Macro Series"
+  },
+  "commodity_sensitivity_matrix": {
+    "BRENT_CRUDE": {
+      "positive_sub_industries": [
+        "Upstream Oil & Gas Exploration"
+      ],
+      "negative_sub_industries": [
+        "Aviation / Airlines",
+        "Paints & Coatings",
+        "Tyres",
+        "Specialty Chemicals (Select)"
+      ],
+      "notes": "Crude spikes support upstream producers while raising input/fuel costs for downstream consumers."
+    },
+    "COPPER": {
+      "positive_sub_industries": [
+        "Copper Smelters / Producers"
+      ],
+      "negative_sub_industries": [
+        "Cables & Wires",
+        "Switchgear & Transformers",
+        "Consumer Electricals"
+      ],
+      "notes": "Rising copper helps primary metal producers but compresses unhedged electrical/cable margins."
+    },
+    "ALUMINIUM": {
+      "positive_sub_industries": [
+        "Primary Aluminium Producers"
+      ],
+      "negative_sub_industries": [
+        "Power Transmission Hardware",
+        "Auto Components (Light-Weighting)",
+        "Packaging"
+      ],
+      "notes": "Assess pass-through clauses and power/smelting cost structure before assigning sector impact."
+    },
+    "NATURAL_GAS": {
+      "positive_sub_industries": [
+        "Upstream Gas Producers"
+      ],
+      "negative_sub_industries": [
+        "City Gas Distribution (CGD)",
+        "Fertilizers",
+        "Petrochemicals"
+      ],
+      "notes": "Higher domestic/imported gas costs pressure CGD/industrial margins unless passed through."
+    },
+    "GOLD": {
+      "positive_sub_industries": [
+        "Gold Financiers / NBFCs (Collateral Value)",
+        "Jewellery Retail (Inventory Value)"
+      ],
+      "negative_sub_industries": [
+        "Jewellery Retail (Demand Elasticity on Spikes)"
+      ],
+      "notes": "Gold price rises lift collateral/inventory value but sharp spikes can dampen near-term retail volume."
+    }
+  },
+  "macro_transmission_matrix": {
+    "RBI_REPO_RATE": {
+      "rate_cut_beneficiaries": [
+        "Housing Finance / Banks (Credit Volume)",
+        "Auto (Financing Cost)",
+        "Realty"
+      ],
+      "rate_cut_pressures": [
+        "Bank Net Interest Margins (NIMs on Floating Loans)"
+      ],
+      "rate_hike_pressures": [
+        "Leveraged Capex / Rate-Sensitive Cyclicals"
+      ]
+    },
+    "USD_INR": {
+      "inr_depreciation_beneficiaries": [
+        "IT Services Exporters",
+        "Pharma / API Exporters"
+      ],
+      "inr_depreciation_pressures": [
+        "Net Importers (Oil, Electronics Hardware, Unhedged Foreign Debt)"
+      ]
+    },
+    "INFLATION_CPI_WPI": {
+      "sticky_inflation_risk": [
+        "Real Purchasing Power / FMCG Volumes",
+        "Delayed Monetary Easing"
+      ]
+    },
+    "FISCAL_CAPEX_AND_PLI": {
+      "capex_execution_beneficiaries": [
+        "Capital Goods / Power T&D",
+        "Railways & Defence",
+        "Infrastructure & Cement"
+      ]
+    },
+    "FII_DII_FLOWS": {
+      "scope_note": "Market-wide institutional flow data is tracked as macro context; sector-specific institutional flows are flagged when unavailable."
+    }
+  },
+  "pli_and_budget_ledger": {
+    "schema_version": "1.0",
+    "methodology_note": "Distinguishes announced proposals from approved outlays, actual financial disbursements, capacity commissioned, and production/export realization. Never attributes full scheme outlay uniformly to every stock in a sector.",
+    "pli_schemes": [
+      {
+        "scheme_id": "PLI_LARGE_SCALE_ELECTRONICS_IT_HW",
+        "scheme_name": "PLI for Large Scale Electronics & IT Hardware",
+        "ministry": "MeitY",
+        "source_name": "Ministry of Electronics and Information Technology (MeitY) / PIB PLI Progress",
+        "source_url": "https://www.meity.gov.in/esdm/pli",
+        "publication_date": "2026-08-15",
+        "observation_date": "2026-06-30",
+        "implementation_stage": "DISBURSED_AND_PRODUCING",
+        "approved_outlay_cr": 55493,
+        "incentives_disbursed_cr": 9850,
+        "investment_committed_cr": 13500,
+        "actual_investment_cr": 9200,
+        "incremental_production_cr": 510000,
+        "incremental_exports_cr": 280000,
+        "capacity_created_verified": true,
+        "employment_verified": true,
+        "affected_sectors": [
+          "NIFTY INDIA MANUFACTURING",
+          "NIFTY INDIA DIGITAL",
+          "NIFTY CONSUMER DURABLES"
+        ],
+        "sub_industry": "EMS / Electronics & IT Hardware Assembly",
+        "impact_direction": "POSITIVE",
+        "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+        "beneficiaries": {
+          "direct": [
+            "DIXON",
+            "KAYNES",
+            "SYRMA",
+            "AMBER",
+            "AVALON"
+          ],
+          "indirect": [
+            "PGEL",
+            "ELIN",
+            "DCXINDIA"
+          ],
+          "unverified": []
+        },
+        "evidence_summary": "Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
+      },
+      {
+        "scheme_id": "PLI_PHARMA_BULK_DRUGS_MED_DEVICES",
+        "scheme_name": "PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices",
+        "ministry": "Department of Pharmaceuticals",
+        "source_name": "Department of Pharmaceuticals / PIB PLI Implementation Update",
+        "source_url": "https://pharmaceuticals.gov.in/schemes",
+        "publication_date": "2026-07-22",
+        "observation_date": "2026-06-30",
+        "implementation_stage": "DISBURSED_AND_PRODUCING",
+        "approved_outlay_cr": 25360,
+        "incentives_disbursed_cr": 4120,
+        "investment_committed_cr": 28000,
+        "actual_investment_cr": 24500,
+        "incremental_production_cr": 185000,
+        "incremental_exports_cr": 115000,
+        "capacity_created_verified": true,
+        "employment_verified": true,
+        "affected_sectors": [
+          "NIFTY PHARMA",
+          "NIFTY HEALTHCARE INDEX",
+          "NIFTY MIDSMALL HEALTHCARE"
+        ],
+        "sub_industry": "API / KSM Import Substitution & Complex Formulations",
+        "impact_direction": "POSITIVE",
+        "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+        "beneficiaries": {
+          "direct": [
+            "AUROPHARMA",
+            "SUNPHARMA",
+            "DRREDDY",
+            "CIPLA",
+            "LUPIN",
+            "DIVISLAB",
+            "LAURUSLABS"
+          ],
+          "indirect": [
+            "POLYMED",
+            "MAXHEALTH"
+          ],
+          "unverified": []
+        },
+        "evidence_summary": "Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
+      },
+      {
+        "scheme_id": "PLI_AUTO_ACC_BATTERY",
+        "scheme_name": "PLI for Automobile & Auto Components and ACC Battery Storage",
+        "ministry": "Ministry of Heavy Industries",
+        "source_name": "Ministry of Heavy Industries (MHI) PLI Portal",
+        "source_url": "https://heavyindustries.gov.in/pli-scheme-automobile-and-auto-component-industry",
+        "publication_date": "2026-08-05",
+        "observation_date": "2026-06-30",
+        "implementation_stage": "PARTIAL_DISBURSEMENT_CAPEX_ONGOING",
+        "approved_outlay_cr": 44038,
+        "incentives_disbursed_cr": 1450,
+        "investment_committed_cr": 67690,
+        "actual_investment_cr": 21500,
+        "incremental_production_cr": 48000,
+        "incremental_exports_cr": 12000,
+        "capacity_created_verified": true,
+        "employment_verified": true,
+        "affected_sectors": [
+          "NIFTY AUTO",
+          "NIFTY MOBILITY",
+          "NIFTY INDIA MANUFACTURING"
+        ],
+        "sub_industry": "EV Powertrain Components & Advanced Chemistry Cells",
+        "impact_direction": "POSITIVE",
+        "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+        "beneficiaries": {
+          "direct": [
+            "TATAMOTORS",
+            "M&M",
+            "BAJAJ-AUTO",
+            "TVSMOTOR",
+            "SONACOMS",
+            "UNOMINDA",
+            "EXIDEIND"
+          ],
+          "indirect": [
+            "ARE&M",
+            "MOTHERSON",
+            "BHARATFORG"
+          ],
+          "unverified": []
+        },
+        "evidence_summary": "Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
+      },
+      {
+        "scheme_id": "PLI_SOLAR_PV_MODULES",
+        "scheme_name": "PLI for High Efficiency Solar PV Modules (Tranche I & II)",
+        "ministry": "MNRE",
+        "source_name": "Ministry of New and Renewable Energy (MNRE)",
+        "source_url": "https://mnre.gov.in/",
+        "publication_date": "2026-07-18",
+        "observation_date": "2026-06-30",
+        "implementation_stage": "CAPEX_COMMISSIONING",
+        "approved_outlay_cr": 24000,
+        "incentives_disbursed_cr": 980,
+        "investment_committed_cr": 90000,
+        "actual_investment_cr": 31000,
+        "incremental_production_cr": 42000,
+        "incremental_exports_cr": 16500,
+        "capacity_created_verified": true,
+        "employment_verified": true,
+        "affected_sectors": [
+          "NIFTY ENERGY",
+          "NIFTY INDIA MANUFACTURING",
+          "NIFTY INFRASTRUCTURE"
+        ],
+        "sub_industry": "Integrated Solar Cell & Wafer Manufacturing",
+        "impact_direction": "POSITIVE",
+        "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+        "beneficiaries": {
+          "direct": [
+            "WAAREEENER",
+            "PREMIERENE",
+            "TATAPOWER",
+            "RELIANCE"
+          ],
+          "indirect": [
+            "BORORENEW",
+            "STERTOOLS"
+          ],
+          "unverified": []
+        },
+        "evidence_summary": "Module capacity commissioned rapidly; backward cell/wafer integration milestones govern tranche disbursement."
+      },
+      {
+        "scheme_id": "INDIA_SEMICONDUCTOR_MISSION",
+        "scheme_name": "India Semiconductor Mission (Fab & OSAT/ATMP Fiscal Support)",
+        "ministry": "MeitY / ISM",
+        "source_name": "India Semiconductor Mission (ISM) Official Portal",
+        "source_url": "https://ism.gov.in/",
+        "publication_date": "2026-08-20",
+        "observation_date": "2026-07-31",
+        "implementation_stage": "APPROVED_CONSTRUCTION_EARLY",
+        "approved_outlay_cr": 76000,
+        "incentives_disbursed_cr": 2400,
+        "investment_committed_cr": 152000,
+        "actual_investment_cr": 14500,
+        "incremental_production_cr": 0,
+        "incremental_exports_cr": 0,
+        "capacity_created_verified": false,
+        "employment_verified": false,
+        "affected_sectors": [
+          "NIFTY INDIA MANUFACTURING",
+          "NIFTY INDIA DIGITAL"
+        ],
+        "sub_industry": "Semiconductor OSAT / ATMP & Fab Construction",
+        "impact_direction": "NEUTRAL_TO_POSITIVE_LONG_TERM",
+        "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+        "beneficiaries": {
+          "direct": [
+            "CGPOWER",
+            "KAYNES"
+          ],
+          "indirect": [
+            "TATACHEM",
+            "LINDEINDIA",
+            "LT"
+          ],
+          "unverified": [
+            "MOSCHIP",
+            "SPELS"
+          ]
+        },
+        "evidence_summary": "High approved fiscal support and site construction underway, but commercial wafer/OSAT revenue remains early-stage."
+      }
+    ],
+    "union_budget_allocations": [
+      {
+        "budget_id": "BUDGET_EFFECTIVE_CAPEX",
+        "theme": "Central Government Effective Capital Expenditure & Infrastructure",
+        "source_name": "Union Budget Expenditure Profile / CGA Monthly Accounts",
+        "source_url": "https://www.indiabudget.gov.in/",
+        "publication_date": "2026-02-01",
+        "observation_date": "2026-09-30",
+        "previous_allocation_cr": 1111111,
+        "new_allocation_cr": 1121000,
+        "pct_change": 0.89,
+        "actual_expenditure_progress_pct": 46.5,
+        "implementation_progress": "MODERATE_EXECUTION_STEADY_ORDER_FLOW",
+        "affected_sectors": [
+          "NIFTY INFRASTRUCTURE",
+          "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+          "NIFTY PSE",
+          "NIFTY CPSE"
+        ],
+        "sub_industry": "Roads, Power Transmission, Urban Infra & EPC",
+        "beneficiaries": {
+          "direct": [
+            "LT",
+            "NTPC",
+            "POWERGRID",
+            "SIEMENS",
+            "ABB",
+            "CUMMINSIND"
+          ],
+          "indirect": [
+            "ULTRACEMCO",
+            "AMBUJACEM",
+            "JKCEMENT"
+          ],
+          "unverified": []
+        },
+        "expected_economic_impact": "Consolidation in central capex growth rate shifts focus from headline announcements to execution velocity and margin discipline."
+      },
+      {
+        "budget_id": "BUDGET_DEFENCE_MODERNISATION",
+        "theme": "Defence Capital Outlay & Domestic Procurement Share",
+        "source_name": "Ministry of Defence / Union Budget Demand for Grants",
+        "source_url": "https://www.indiabudget.gov.in/",
+        "publication_date": "2026-02-01",
+        "observation_date": "2026-09-30",
+        "previous_allocation_cr": 172000,
+        "new_allocation_cr": 180000,
+        "pct_change": 4.65,
+        "actual_expenditure_progress_pct": 51.2,
+        "implementation_progress": "ACTIVE_INDIGENOUS_ORDER_BOOK",
+        "affected_sectors": [
+          "NIFTY INDIA DEFENCE",
+          "NIFTY PSE",
+          "NIFTY INDIA MANUFACTURING"
+        ],
+        "sub_industry": "Defence Electronics, Aerospace, Naval Shipyards & Missiles",
+        "beneficiaries": {
+          "direct": [
+            "HAL",
+            "BEL",
+            "MAZDOCK",
+            "BDL",
+            "COCHINSHIP",
+            "SOLARINDS"
+          ],
+          "indirect": [
+            "DATAPATTNS",
+            "ASTRAMICRO",
+            "MTARTECH"
+          ],
+          "unverified": []
+        },
+        "expected_economic_impact": "75% domestic capital procurement earmark sustains multi-year order backlog; execution cadence and component supply govern quarterly margins."
+      },
+      {
+        "budget_id": "BUDGET_RAILWAYS_CAPEX",
+        "theme": "Ministry of Railways Gross Budgetary Support & Rolling Stock/Safety",
+        "source_name": "Ministry of Railways / Union Budget",
+        "source_url": "https://www.indiabudget.gov.in/",
+        "publication_date": "2026-02-01",
+        "observation_date": "2026-09-30",
+        "previous_allocation_cr": 252000,
+        "new_allocation_cr": 255000,
+        "pct_change": 1.19,
+        "actual_expenditure_progress_pct": 54.0,
+        "implementation_progress": "STEADY_REPLACEMENT_AND_KAVACH",
+        "affected_sectors": [
+          "NIFTY TRANSPORTATION & LOGISTICS",
+          "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+          "NIFTY PSE"
+        ],
+        "sub_industry": "Rolling Stock, Signalling (Kavach) & Track Electrification",
+        "beneficiaries": {
+          "direct": [
+            "IRFC",
+            "RVNL",
+            "IRCTC",
+            "TITAGARH",
+            "JWL",
+            "CONCOR"
+          ],
+          "indirect": [
+            "SIEMENS",
+            "ABB",
+            "KEC"
+          ],
+          "unverified": []
+        },
+        "expected_economic_impact": "Flat-to-modest YoY budget growth means incremental alpha depends on execution of existing order books rather than fresh budget expansion."
+      },
+      {
+        "budget_id": "BUDGET_POWER_RENEWABLE_GRID",
+        "theme": "PM Surya Ghar, Green Energy Corridor & Grid Storage",
+        "source_name": "Ministry of Power / MNRE Union Budget Notes",
+        "source_url": "https://www.indiabudget.gov.in/",
+        "publication_date": "2026-02-01",
+        "observation_date": "2026-09-30",
+        "previous_allocation_cr": 19100,
+        "new_allocation_cr": 26500,
+        "pct_change": 38.74,
+        "actual_expenditure_progress_pct": 48.0,
+        "implementation_progress": "ACCELERATING_DISBURSEMENT",
+        "affected_sectors": [
+          "NIFTY ENERGY",
+          "NIFTY INFRASTRUCTURE",
+          "NIFTY CPSE"
+        ],
+        "sub_industry": "Grid Transmission, Transformers & Rooftop Solar",
+        "beneficiaries": {
+          "direct": [
+            "POWERGRID",
+            "NTPC",
+            "TATAPOWER",
+            "SUZLON",
+            "INOXWIND"
+          ],
+          "indirect": [
+            "CGPOWER",
+            "TRIL",
+            "VOLTAMP"
+          ],
+          "unverified": []
+        },
+        "expected_economic_impact": "High YoY allocation growth backed by substation/transformer tenders supports multi-year T&D equipment demand."
+      }
+    ]
+  },
+  "official_announcements_feed": {
+    "pib": [],
+    "rbi": []
+  },
+  "evidence_records": [
+    {
+      "evidence_id": "MACRO_DXY",
+      "category": "GLOBAL_MACRO",
+      "source_name": "ICE US Dollar Index (DXY)",
+      "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "DXY",
+      "impact_direction": "UPWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 104.01,
+      "previous_value": 102.19,
+      "change_pct": 1.78,
+      "evidence_summary": "ICE US Dollar Index (DXY): Latest=104.01 (Prev=102.19, Chg=1.78%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_BRENT_CRUDE",
+      "category": "GLOBAL_MACRO",
+      "source_name": "ICE Brent Crude Futures",
+      "source_url": "https://finance.yahoo.com/quote/BZ=F",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "BRENT_CRUDE",
+      "impact_direction": "DOWNWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 90.84,
+      "previous_value": 115.32,
+      "change_pct": -21.23,
+      "evidence_summary": "ICE Brent Crude Futures: Latest=90.84 (Prev=115.32, Chg=-21.23%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_NATURAL_GAS",
+      "category": "GLOBAL_MACRO",
+      "source_name": "NYMEX Natural Gas Futures",
+      "source_url": "https://finance.yahoo.com/quote/NG=F",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "NATURAL_GAS",
+      "impact_direction": "UPWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 3.491,
+      "previous_value": 2.817,
+      "change_pct": 23.93,
+      "evidence_summary": "NYMEX Natural Gas Futures: Latest=3.491 (Prev=2.817, Chg=23.93%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_GOLD",
+      "category": "GLOBAL_MACRO",
+      "source_name": "COMEX Gold Futures",
+      "source_url": "https://finance.yahoo.com/quote/GC=F",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "GOLD",
+      "impact_direction": "DOWNWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 3668.5,
+      "previous_value": 4051.6001,
+      "change_pct": -9.46,
+      "evidence_summary": "COMEX Gold Futures: Latest=3668.5 (Prev=4051.6001, Chg=-9.46%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_COPPER",
+      "category": "GLOBAL_MACRO",
+      "source_name": "COMEX Copper Futures",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "COPPER",
+      "impact_direction": "DOWNWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 5.6005,
+      "previous_value": 6.6415,
+      "change_pct": -15.67,
+      "evidence_summary": "COMEX Copper Futures: Latest=5.6005 (Prev=6.6415, Chg=-15.67%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_ALUMINIUM",
+      "category": "GLOBAL_MACRO",
+      "source_name": "COMEX Aluminium Futures",
+      "source_url": "https://finance.yahoo.com/quote/ALI=F",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "ALUMINIUM",
+      "impact_direction": "DOWNWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 2786.0,
+      "previous_value": 3278.0,
+      "change_pct": -15.01,
+      "evidence_summary": "COMEX Aluminium Futures: Latest=2786.0 (Prev=3278.0, Chg=-15.01%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_USD_INR",
+      "category": "INDIAN_MACRO",
+      "source_name": "USD/INR Reference Rate",
+      "source_url": "https://finance.yahoo.com/quote/INR=X",
+      "publication_date": "2026-11-29",
+      "observation_date": "2026-11-29",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "USD_INR",
+      "impact_direction": "DOWNWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 92.99,
+      "previous_value": 95.1524,
+      "change_pct": -2.27,
+      "evidence_summary": "USD/INR Reference Rate: Latest=92.99 (Prev=95.1524, Chg=-2.27%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "MACRO_INDIA_VIX",
+      "category": "INDIAN_MACRO",
+      "source_name": "NSE India VIX",
+      "source_url": "https://www.nseindia.com/",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "MULTI_SECTOR",
+      "relevant_sub_industry": "INDIA_VIX",
+      "impact_direction": "UPWARD_SHIFT",
+      "impact_type": "DIRECT_AND_INDIRECT",
+      "latest_value": 16.55,
+      "previous_value": 16.4,
+      "change_pct": 0.91,
+      "evidence_summary": "NSE India VIX: Latest=16.55 (Prev=16.4, Chg=0.91%).",
+      "confidence_tag": "HIGH_OFFICIAL_SERIES",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "TRACKED_IN_VINTAGE_LOG"
+    },
+    {
+      "evidence_id": "PLI_LARGE_SCALE_ELECTRONICS_IT_HW_NIFTY_INDIA_MANUFACTURING",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Electronics and Information Technology (MeitY) / PIB PLI Progress",
+      "source_url": "https://www.meity.gov.in/esdm/pli",
+      "publication_date": "2026-08-15",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA MANUFACTURING",
+      "relevant_sub_industry": "EMS / Electronics & IT Hardware Assembly",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Large Scale Electronics & IT Hardware [DISBURSED_AND_PRODUCING]: Disbursed \u20b99850 Cr / Outlay \u20b955493 Cr. Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_LARGE_SCALE_ELECTRONICS_IT_HW_NIFTY_INDIA_DIGITAL",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Electronics and Information Technology (MeitY) / PIB PLI Progress",
+      "source_url": "https://www.meity.gov.in/esdm/pli",
+      "publication_date": "2026-08-15",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA DIGITAL",
+      "relevant_sub_industry": "EMS / Electronics & IT Hardware Assembly",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Large Scale Electronics & IT Hardware [DISBURSED_AND_PRODUCING]: Disbursed \u20b99850 Cr / Outlay \u20b955493 Cr. Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_LARGE_SCALE_ELECTRONICS_IT_HW_NIFTY_CONSUMER_DURABLES",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Electronics and Information Technology (MeitY) / PIB PLI Progress",
+      "source_url": "https://www.meity.gov.in/esdm/pli",
+      "publication_date": "2026-08-15",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY CONSUMER DURABLES",
+      "relevant_sub_industry": "EMS / Electronics & IT Hardware Assembly",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Large Scale Electronics & IT Hardware [DISBURSED_AND_PRODUCING]: Disbursed \u20b99850 Cr / Outlay \u20b955493 Cr. Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_PHARMA_BULK_DRUGS_MED_DEVICES_NIFTY_PHARMA",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Department of Pharmaceuticals / PIB PLI Implementation Update",
+      "source_url": "https://pharmaceuticals.gov.in/schemes",
+      "publication_date": "2026-07-22",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY PHARMA",
+      "relevant_sub_industry": "API / KSM Import Substitution & Complex Formulations",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices [DISBURSED_AND_PRODUCING]: Disbursed \u20b94120 Cr / Outlay \u20b925360 Cr. Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_PHARMA_BULK_DRUGS_MED_DEVICES_NIFTY_HEALTHCARE_INDEX",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Department of Pharmaceuticals / PIB PLI Implementation Update",
+      "source_url": "https://pharmaceuticals.gov.in/schemes",
+      "publication_date": "2026-07-22",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY HEALTHCARE INDEX",
+      "relevant_sub_industry": "API / KSM Import Substitution & Complex Formulations",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices [DISBURSED_AND_PRODUCING]: Disbursed \u20b94120 Cr / Outlay \u20b925360 Cr. Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_PHARMA_BULK_DRUGS_MED_DEVICES_NIFTY_MIDSMALL_HEALTHCARE",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Department of Pharmaceuticals / PIB PLI Implementation Update",
+      "source_url": "https://pharmaceuticals.gov.in/schemes",
+      "publication_date": "2026-07-22",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY MIDSMALL HEALTHCARE",
+      "relevant_sub_industry": "API / KSM Import Substitution & Complex Formulations",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices [DISBURSED_AND_PRODUCING]: Disbursed \u20b94120 Cr / Outlay \u20b925360 Cr. Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts.",
+      "confidence_tag": "HIGH_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_AUTO_ACC_BATTERY_NIFTY_AUTO",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Heavy Industries (MHI) PLI Portal",
+      "source_url": "https://heavyindustries.gov.in/pli-scheme-automobile-and-auto-component-industry",
+      "publication_date": "2026-08-05",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY AUTO",
+      "relevant_sub_industry": "EV Powertrain Components & Advanced Chemistry Cells",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Automobile & Auto Components and ACC Battery Storage [PARTIAL_DISBURSEMENT_CAPEX_ONGOING]: Disbursed \u20b91450 Cr / Outlay \u20b944038 Cr. Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_AUTO_ACC_BATTERY_NIFTY_MOBILITY",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Heavy Industries (MHI) PLI Portal",
+      "source_url": "https://heavyindustries.gov.in/pli-scheme-automobile-and-auto-component-industry",
+      "publication_date": "2026-08-05",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY MOBILITY",
+      "relevant_sub_industry": "EV Powertrain Components & Advanced Chemistry Cells",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Automobile & Auto Components and ACC Battery Storage [PARTIAL_DISBURSEMENT_CAPEX_ONGOING]: Disbursed \u20b91450 Cr / Outlay \u20b944038 Cr. Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_AUTO_ACC_BATTERY_NIFTY_INDIA_MANUFACTURING",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of Heavy Industries (MHI) PLI Portal",
+      "source_url": "https://heavyindustries.gov.in/pli-scheme-automobile-and-auto-component-industry",
+      "publication_date": "2026-08-05",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA MANUFACTURING",
+      "relevant_sub_industry": "EV Powertrain Components & Advanced Chemistry Cells",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for Automobile & Auto Components and ACC Battery Storage [PARTIAL_DISBURSEMENT_CAPEX_ONGOING]: Disbursed \u20b91450 Cr / Outlay \u20b944038 Cr. Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_SOLAR_PV_MODULES_NIFTY_ENERGY",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of New and Renewable Energy (MNRE)",
+      "source_url": "https://mnre.gov.in/",
+      "publication_date": "2026-07-18",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY ENERGY",
+      "relevant_sub_industry": "Integrated Solar Cell & Wafer Manufacturing",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for High Efficiency Solar PV Modules (Tranche I & II) [CAPEX_COMMISSIONING]: Disbursed \u20b9980 Cr / Outlay \u20b924000 Cr. Module capacity commissioned rapidly; backward cell/wafer integration milestones govern tranche disbursement.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_SOLAR_PV_MODULES_NIFTY_INDIA_MANUFACTURING",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of New and Renewable Energy (MNRE)",
+      "source_url": "https://mnre.gov.in/",
+      "publication_date": "2026-07-18",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA MANUFACTURING",
+      "relevant_sub_industry": "Integrated Solar Cell & Wafer Manufacturing",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for High Efficiency Solar PV Modules (Tranche I & II) [CAPEX_COMMISSIONING]: Disbursed \u20b9980 Cr / Outlay \u20b924000 Cr. Module capacity commissioned rapidly; backward cell/wafer integration milestones govern tranche disbursement.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "PLI_SOLAR_PV_MODULES_NIFTY_INFRASTRUCTURE",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "Ministry of New and Renewable Energy (MNRE)",
+      "source_url": "https://mnre.gov.in/",
+      "publication_date": "2026-07-18",
+      "observation_date": "2026-06-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INFRASTRUCTURE",
+      "relevant_sub_industry": "Integrated Solar Cell & Wafer Manufacturing",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "PLI for High Efficiency Solar PV Modules (Tranche I & II) [CAPEX_COMMISSIONING]: Disbursed \u20b9980 Cr / Outlay \u20b924000 Cr. Module capacity commissioned rapidly; backward cell/wafer integration milestones govern tranche disbursement.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "INDIA_SEMICONDUCTOR_MISSION_NIFTY_INDIA_MANUFACTURING",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "India Semiconductor Mission (ISM) Official Portal",
+      "source_url": "https://ism.gov.in/",
+      "publication_date": "2026-08-20",
+      "observation_date": "2026-07-31",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA MANUFACTURING",
+      "relevant_sub_industry": "Semiconductor OSAT / ATMP & Fab Construction",
+      "impact_direction": "NEUTRAL_TO_POSITIVE_LONG_TERM",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "India Semiconductor Mission (Fab & OSAT/ATMP Fiscal Support) [APPROVED_CONSTRUCTION_EARLY]: Disbursed \u20b92400 Cr / Outlay \u20b976000 Cr. High approved fiscal support and site construction underway, but commercial wafer/OSAT revenue remains early-stage.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "INDIA_SEMICONDUCTOR_MISSION_NIFTY_INDIA_DIGITAL",
+      "category": "PLI_IMPLEMENTATION",
+      "source_name": "India Semiconductor Mission (ISM) Official Portal",
+      "source_url": "https://ism.gov.in/",
+      "publication_date": "2026-08-20",
+      "observation_date": "2026-07-31",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA DIGITAL",
+      "relevant_sub_industry": "Semiconductor OSAT / ATMP & Fab Construction",
+      "impact_direction": "NEUTRAL_TO_POSITIVE_LONG_TERM",
+      "impact_type": "DIRECT_PLI_IMPLEMENTATION",
+      "evidence_summary": "India Semiconductor Mission (Fab & OSAT/ATMP Fiscal Support) [APPROVED_CONSTRUCTION_EARLY]: Disbursed \u20b92400 Cr / Outlay \u20b976000 Cr. High approved fiscal support and site construction underway, but commercial wafer/OSAT revenue remains early-stage.",
+      "confidence_tag": "MEDIUM_OFFICIAL_EVIDENCE",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "VERIFIED_OFFICIAL_REPORT"
+    },
+    {
+      "evidence_id": "BUDGET_EFFECTIVE_CAPEX_NIFTY_INFRASTRUCTURE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Union Budget Expenditure Profile / CGA Monthly Accounts",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INFRASTRUCTURE",
+      "relevant_sub_industry": "Roads, Power Transmission, Urban Infra & EPC",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Central Government Effective Capital Expenditure & Infrastructure: Allocation \u20b91121000 Cr (+0.89% YoY), Actual Expenditure Progress: 46.5%. Consolidation in central capex growth rate shifts focus from headline announcements to execution velocity and margin discipline.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_EFFECTIVE_CAPEX_NIFTY_INDIA_INFRASTRUCTURE_&_LOGISTICS",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Union Budget Expenditure Profile / CGA Monthly Accounts",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+      "relevant_sub_industry": "Roads, Power Transmission, Urban Infra & EPC",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Central Government Effective Capital Expenditure & Infrastructure: Allocation \u20b91121000 Cr (+0.89% YoY), Actual Expenditure Progress: 46.5%. Consolidation in central capex growth rate shifts focus from headline announcements to execution velocity and margin discipline.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_EFFECTIVE_CAPEX_NIFTY_PSE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Union Budget Expenditure Profile / CGA Monthly Accounts",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY PSE",
+      "relevant_sub_industry": "Roads, Power Transmission, Urban Infra & EPC",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Central Government Effective Capital Expenditure & Infrastructure: Allocation \u20b91121000 Cr (+0.89% YoY), Actual Expenditure Progress: 46.5%. Consolidation in central capex growth rate shifts focus from headline announcements to execution velocity and margin discipline.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_EFFECTIVE_CAPEX_NIFTY_CPSE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Union Budget Expenditure Profile / CGA Monthly Accounts",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY CPSE",
+      "relevant_sub_industry": "Roads, Power Transmission, Urban Infra & EPC",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Central Government Effective Capital Expenditure & Infrastructure: Allocation \u20b91121000 Cr (+0.89% YoY), Actual Expenditure Progress: 46.5%. Consolidation in central capex growth rate shifts focus from headline announcements to execution velocity and margin discipline.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_DEFENCE_MODERNISATION_NIFTY_INDIA_DEFENCE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Defence / Union Budget Demand for Grants",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA DEFENCE",
+      "relevant_sub_industry": "Defence Electronics, Aerospace, Naval Shipyards & Missiles",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Defence Capital Outlay & Domestic Procurement Share: Allocation \u20b9180000 Cr (+4.65% YoY), Actual Expenditure Progress: 51.2%. 75% domestic capital procurement earmark sustains multi-year order backlog; execution cadence and component supply govern quarterly margins.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_DEFENCE_MODERNISATION_NIFTY_PSE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Defence / Union Budget Demand for Grants",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY PSE",
+      "relevant_sub_industry": "Defence Electronics, Aerospace, Naval Shipyards & Missiles",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Defence Capital Outlay & Domestic Procurement Share: Allocation \u20b9180000 Cr (+4.65% YoY), Actual Expenditure Progress: 51.2%. 75% domestic capital procurement earmark sustains multi-year order backlog; execution cadence and component supply govern quarterly margins.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_DEFENCE_MODERNISATION_NIFTY_INDIA_MANUFACTURING",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Defence / Union Budget Demand for Grants",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA MANUFACTURING",
+      "relevant_sub_industry": "Defence Electronics, Aerospace, Naval Shipyards & Missiles",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Defence Capital Outlay & Domestic Procurement Share: Allocation \u20b9180000 Cr (+4.65% YoY), Actual Expenditure Progress: 51.2%. 75% domestic capital procurement earmark sustains multi-year order backlog; execution cadence and component supply govern quarterly margins.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_RAILWAYS_CAPEX_NIFTY_TRANSPORTATION_&_LOGISTICS",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Railways / Union Budget",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY TRANSPORTATION & LOGISTICS",
+      "relevant_sub_industry": "Rolling Stock, Signalling (Kavach) & Track Electrification",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Ministry of Railways Gross Budgetary Support & Rolling Stock/Safety: Allocation \u20b9255000 Cr (+1.19% YoY), Actual Expenditure Progress: 54.0%. Flat-to-modest YoY budget growth means incremental alpha depends on execution of existing order books rather than fresh budget expansion.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_RAILWAYS_CAPEX_NIFTY_INDIA_INFRASTRUCTURE_&_LOGISTICS",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Railways / Union Budget",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
+      "relevant_sub_industry": "Rolling Stock, Signalling (Kavach) & Track Electrification",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Ministry of Railways Gross Budgetary Support & Rolling Stock/Safety: Allocation \u20b9255000 Cr (+1.19% YoY), Actual Expenditure Progress: 54.0%. Flat-to-modest YoY budget growth means incremental alpha depends on execution of existing order books rather than fresh budget expansion.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_RAILWAYS_CAPEX_NIFTY_PSE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Railways / Union Budget",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY PSE",
+      "relevant_sub_industry": "Rolling Stock, Signalling (Kavach) & Track Electrification",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "Ministry of Railways Gross Budgetary Support & Rolling Stock/Safety: Allocation \u20b9255000 Cr (+1.19% YoY), Actual Expenditure Progress: 54.0%. Flat-to-modest YoY budget growth means incremental alpha depends on execution of existing order books rather than fresh budget expansion.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_POWER_RENEWABLE_GRID_NIFTY_ENERGY",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Power / MNRE Union Budget Notes",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY ENERGY",
+      "relevant_sub_industry": "Grid Transmission, Transformers & Rooftop Solar",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "PM Surya Ghar, Green Energy Corridor & Grid Storage: Allocation \u20b926500 Cr (+38.74% YoY), Actual Expenditure Progress: 48.0%. High YoY allocation growth backed by substation/transformer tenders supports multi-year T&D equipment demand.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_POWER_RENEWABLE_GRID_NIFTY_INFRASTRUCTURE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Power / MNRE Union Budget Notes",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY INFRASTRUCTURE",
+      "relevant_sub_industry": "Grid Transmission, Transformers & Rooftop Solar",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "PM Surya Ghar, Green Energy Corridor & Grid Storage: Allocation \u20b926500 Cr (+38.74% YoY), Actual Expenditure Progress: 48.0%. High YoY allocation growth backed by substation/transformer tenders supports multi-year T&D equipment demand.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    },
+    {
+      "evidence_id": "BUDGET_POWER_RENEWABLE_GRID_NIFTY_CPSE",
+      "category": "UNION_BUDGET_EXECUTION",
+      "source_name": "Ministry of Power / MNRE Union Budget Notes",
+      "source_url": "https://www.indiabudget.gov.in/",
+      "publication_date": "2026-02-01",
+      "observation_date": "2026-09-30",
+      "retrieval_date": "2026-11-29",
+      "relevant_sector": "NIFTY CPSE",
+      "relevant_sub_industry": "Grid Transmission, Transformers & Rooftop Solar",
+      "impact_direction": "POSITIVE",
+      "impact_type": "DIRECT_FISCAL_ALLOCATION",
+      "evidence_summary": "PM Surya Ghar, Green Energy Corridor & Grid Storage: Allocation \u20b926500 Cr (+38.74% YoY), Actual Expenditure Progress: 48.0%. High YoY allocation growth backed by substation/transformer tenders supports multi-year T&D equipment demand.",
+      "confidence_tag": "HIGH_OFFICIAL_BUDGET",
+      "freshness_status": "LATEST_OFFICIAL_EOD",
+      "revision_status": "BUDGET_ACTUALS_TRACKED"
+    }
+  ]
+}

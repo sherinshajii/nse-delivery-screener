@@ -1,0 +1,90 @@
+{
+  "dxy": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 104.01,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "brent_crude": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 90.84,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "natural_gas": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 3.491,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "gold": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 3668.5,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "copper": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 5.6005,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "aluminium": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 2786.0,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "usd_inr": [
+    {
+      "observation_date": "2026-11-29",
+      "original_publication_date": "2026-11-29",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 92.99,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ],
+  "india_vix": [
+    {
+      "observation_date": "2026-11-27",
+      "original_publication_date": "2026-11-27",
+      "retrieval_date": "2026-11-29",
+      "revision_date": null,
+      "original_value": 16.55,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    }
+  ]
+}

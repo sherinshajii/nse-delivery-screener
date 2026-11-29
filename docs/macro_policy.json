@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29 08:32 UTC",
+  "updated_at_utc": "2026-11-29 09:04 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -56,16 +56,6 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-11-29 07:04",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nc0VpNTJmRXBxTmJpaFNoZnpaQ3c2MzBYdmtzaVZPUU1vUEhyME92QmRUb2ptODRtSjBDZUgyUmw2NnFVY0hKT3ppQmluYl8wVG10UkMwQ3VySE5iUlFPNFEzejQtUQ?oc=5"
-    },
-    {
       "published": "2026-11-29 06:44",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
@@ -76,16 +66,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXVxVE5LbTkwOXUzeGlCd1NBMzBDN043ai1sWTJsbTV5eXNhcUJ0bVl1WG9NMkVqMW9PeFFLUVdGOFA4NVpGeWZpQjAxbHZVOUpZWFdOU2ZQUDdVbmhOSV9PZDl5Y3FJYkpfTkJKT3lhSFFJYXVSWV92RXgyV3RaVEZKNzdLOWVtNDkyYVhRTENucDVKMnVIMmFEWHBFWFRYTUR2aVhfamRDa2RaS19WYjRHNlJvejBscnpDT1cwdWdoX0pGc1dzNmJKUlJWZWY1MHJMMVAzWdIB3AFBVV95cUxObDBwV1o5bFJELS16SldOdlIwMTZRblBEYmh2X1IyRFVsaUNiZUM4Q0drOHp3WkwtOWY5eldvS1l0dWExRmNmVVBvUm9OdnBqNk1GcTdZbEx4TDNieFNGLXlMXzBObHhJbGowZGNEdlAtNG11V21fdmE3V3hwbzA3VGpaYzVCUk9DR0xmOGJhWF9UYjJtdDhmQy1qSzV6ejZjdWJkRXhMbHpseTczTzZCUnhfRTJDN0kzZ1Z2ZnNvSTlzT3V2dnpTMUR6MFdvVTFZcnh5YngxdmE2Tnpw?oc=5"
     },
     {
-      "published": "2026-11-29 05:25",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5"
-    },
-    {
       "published": "2026-11-29 05:24",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
@@ -94,36 +74,6 @@
       ],
       "title": "FPIs make record \u20b91.54 trillion investment in Indian equities in Nov - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEY1WDdSU21ia2cyTkpZVE1JSnVxS3p0aHY1Yl9VYlR1OHdpckdqOWI2V0F6NmhVSGlqUVRrZHdWWUh2Sm5lOWtlQm4wdXUwZkV4LS1sUk5zWGtmQ1ZIak1wYXBJNGVMODVlWnhZR25FaWh0LUtRM2xVWUh2WHN3eXRZUTFEMHZSTDQ0UE1OUGxLMkZsN3pUdGRIQWN4blU2b3IwcDFXZlpOb3FPd3ZnZ09GM1JLTGhIWVhubGFpN1AzSFpoak1DNnpYZnE1Y2fSAdQBQVVfeXFMTnBvbmFsTXhYUXBGaHdDcVI0STN6Z1RqR20xYnF5RzNUcEgwMmx3bG1IMDV0Q1ZqNjVZNmdQcEVVMEdwRWswcEtpSm1Rcl9LRGR5Nzg2UHViOTY1QVZHbzVaTW5FZUxyZy1hYVBvalNVYmNBeGlXdk5oSlBQYUQycXFRMGZwTUJjTmMzUzFLMHZWZnY2aTRpTUN4Wk55VnRLeHo4TGllb1o1V3dvZWZyZ2t0ZEJvTGg1NVlqam80OFhBY3ZTS05RZnJTcDFQUV8zblhnZjY?oc=5"
-    },
-    {
-      "published": "2026-11-29 03:51",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI MPC meeting begins; inflation, growth outlook in focus - DD News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5"
-    },
-    {
-      "published": "2026-11-29 03:18",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Growth outlook stays upbeat, but inflation risks mount: Finance Ministry - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVgwOEpYa0Q4cG9xS1doeXlhSjdGVnVSd29fWW1sNFkwNGV4YzJPejlPQm1pVVp2QlVncVRRNFFuUnNuNXhObnI3UW1wa1I3VTlhNlBCUV9HS2g0NFVrUGhoTHNWY1gwbGFRS1VGdkpUSG9OOEpQUFZUUE5MM2NEOEcwNzFMUVU5ekRrQXVXTGszeGtIUkRlT0JKTUZIZ3hIZnVKNDZUVFU1WkpLTkVLenliMXJEdDczU293MGQ4d21XUdIBzwFBVV95cUxNMnZqcUc0WDhlRjl5TjZmYlRtVVExZ2hseGFiUFZWUmFhRWt2S1ZuMlk5QWNqandoSkI3aU1TWXcyS2xvdUdQVXhUV1plQUlqZ3lYenBwcWhjdFlTTE8xZE84bk5JaWI0QWxkQ3hIOTMta3NiWlpmU1U5anpJS3dKSGV6cDVnNjYzWjJiZEcwS3FCRmdQM212a2tWTnd5YnBlM1d0eEVOR2dJaFNIcDBCcWlxVjNQQXE4MmtBT1RvdEwtNnM3Q09KM3p2TUNpdVU?oc=5"
-    },
-    {
-      "published": "2026-11-28 13:00",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE"
-      ],
-      "title": "India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNHUlFaVlNrOElnTDlRUGxXbXI1TWEzbHJqVVFXV2ZRMVltdzhYQjhFSEFjZEJyQkZ0dmdNbi12RG9YVEpYdmFZelllaDlnb0x5SG8tNTduRkRpTDNZTmRyOVdBU3lPaXd4Q2NnY0RQU2R1V19DNGU2WVBwT1R5Q0dXYkFCaWhMcjgzZzI4My05Zw?oc=5"
     },
     {
       "published": "2026-11-28 11:43",
@@ -174,36 +124,66 @@
       ],
       "title": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckNHeldBLXk0dmhoT0MtRUZJdlM0b3JjUDFyOEt3YzVyTmtUWEZOZUZHdlhsUWQxaGgwcmNPWkRnNE1LNEZYRjNZcGVWaXBqa2tySklpZEV4QldBWjNUOFdyX0lmLXRZRWM4WXRiTWF6QVpnUEdvNUs5dXNFLVlOQTBFaXdpellsZlNsZm1qeXRJUjZFZDA1cGhMa1ZBOG1HVGZQV0w2Z3pQTmJVZnJfRjNiOWxadXZBWU0wSzdzUnJtVW10QWxLTmk0djE0dkQ0cHM0cTlxZlnSAd4BQVVfeXFMT1FKeTJ5QUE5eDdJVllOYzMtMzJrNWtDVDBUaVc4dzZHMjd5QkwwOGFBYXJfZ29hc3hOLWVfLVdfNndQRm1tMWt0NFp1bFIySWNzalFCTmtqaVc2ZDBZRG03SmdsczlmR1puT0tMSmZoQXF1bXJ1VVJlSXAwaUpudnNkMnBjd3VSM0dHVkZWWHh4Yk81NU0xMTNwSDdxa0NreXFkWXRVVVJ6T1lZUkxvYnM0V1Q5ZUY4UDY1aXM5ZlF6aGthYVNQei0xMHpYSWFDTFU2cXRsRWtZRDlxVUhB?oc=5"
+    },
+    {
+      "published": "2026-11-28 10:17",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHVNWVUySGtaUjRGQy10UnN6elJLbW1UU0xWbU1HRDBvdS05aVFEUEJoRHFSSUF3ZGxzNkMyelVCaGNITWFvWnp0dUt0Y0dXcGR1UjI0UjgxN01WTUJjNlY2dFhrSzlVNVJ6bDFUQnNHRWRZVEdwU2VDVC1TY042YmlmUHBGNkp5UjhrTGhpeV8zQQ?oc=5"
+    },
+    {
+      "published": "2026-11-28 10:14",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Mint Money Festival | Investors must brace for deeper market corrections, warn fund managers - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlhNeWpqVXBnZXdxa3FoSlh1czhFRU1iNmlfekxaN0NrX2toenZ4RVdtMnIwYnNuZUFTNzFQb2ZYeFhqdkJPd05CRjF6VmtMV0JCcnFjaEEyU1RYTzJ3R0V1UDVnTGNmTG9DaEw5TmN2Q2t5UDhoRWI0V2dudFJuUkJyRGFyRE8zci05MlpMZ1Qzdk1WOHdJY21KcUJhVEpGbTZEdXY4cmQ5VG1mVXhlNC10ZnVYbTVFYVlnR0FxbFJidlRpSm9wVmVZaTlzb1NRcUxxZjl6WlFLRHFHV0I4YXg5X1E0Z9IB6wFBVV95cUxOaUZDd2RsVndnV0wwdVNQTm9rU3o2TlBvNWpMVGliNXE4aVR4RmxIYmhJTmFITS1rcUxCMUxtOURMYkx4dXlxWk9WTDF0emV2NUg3Y1NFZ0FURTNSbnRPVnhydzFHNU0ydHRmV2dNRTNLWUR2RXVJcGRjU3FNTldMd3c2S3d3bjE1NExndVFGcFBRMWFvX3FqZlR3bnhXejVfbGpwT1VNOGFzbVNrdjlRbW9aVFluOFNYUFB6YzlZMUJVMHVhZHN0NTNwbzcyeFRUTlNnNFdFaTcyX1ZZLTBuRVcyblFfYld3c3lV?oc=5"
+    },
+    {
+      "published": "2026-11-28 09:46",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVXVXMGNQcXpzeVFwSW9PaW03RktzMXNUTFBxd25XVkh4a2thQWpkdkgtWnZxdTloTXVONnRzb0dNZnZEZzdkZG9vZEFRbkplSEd3b2pHc3VNUWRpNGo5UDQzSlQ0bXdtTVRF?oc=5"
+    },
+    {
+      "published": "2026-11-28 09:13",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTXZfcHo2bDZJRlF0TkcxOGUyRmVIZV9qTndEUVBwQlZMTEJ6NHBZRVd1d29qTWFQUEpTYkZKYkloZ000ZDMzWWY3QlAzZzMwRG9pU1FSbENscUYyYWpMc0ctYzF6Y25BY3hhRWgwNGgwZkhmU2lQZDAyR0x0ZllRcEZhUk03RjRhWWFSUk9fdWkyTDNKR3NzNTM2RWJ4cFZlemZyd3lKbWJwcXE1Zkh1QmJIcmE1V0wxWFZnbFpFdEVYcFJsV1ZuaU1Obmo5cHRLTm1OQ1ZyVXBXMklmOUJXeENlejh2ZnpoUkx0bG5qZ3V1b0M4YzQ5LXByT1lrdjV5S29hQTdxbVh4UG9ObU9kbXR6S1RvNnZqUkJxN0VB0gGjAkFVX3lxTE5Ya0ZKZ0I5ZG5XRV9MVWtnQm9CVTRSSzhvdUtnQXBrUzRFWkFrTnZyRlRKSndjRlVFZU5WQ3R3MXNRaDhOWENBMXdCMFNGeWRvYmpzclV3eWcyU0tSN2ZrN0NnQmgtalFZTWRDc3RSUkVoSkJEa2hCZmthenZTeFRvZllsNEw5bW0yeWp4enlXMHgzMDh5Y0k3ZmRBUHVFOTNwQmp3N0JvRzJ6aFNRMzJoWDkzOWFobl9EV2dzV29kVUN1TDNEc2xHOEhfWnBiWFFNZHBxTG9BV2R3ZmE2LWJLT2JwdHE1X3ZhYVZKNEJQUnlodDIzemZEUllLdzA5NGFhVm5kcTY1LXRUUzlfYnBmMzQ3NlJocDlqQ0xqWG5wNU0yOA?oc=5"
+    },
+    {
+      "published": "2026-11-28 08:57",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Foreign investors to gain wider access to Indian commodity markets from June 2027 - Hiru News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjlkVU9QXzNZaG95cjVDQTdXa1RHWGVrTjdBYWpCc0psS3RVLWh6TWZHRWh3c3ZoVXBydk9QLVo1dW0yNTc4N2FXZGw4aWppajVXMmtVNlRuWTdmY3pJT2pldTJGRGVvWW1rMVh5UmhHUk92LVpJcHBrYV91MV9HeXlfcGpFMy1WcWVCVV91dGpzYm8yMlRIMmJYT01VZzFUcVZaZ3dfNFJnaS1hVlFyWDBEeHNGOEk?oc=5"
     }
   ],
   "live_headlines": [
-    {
-      "published": "2026-11-29 07:04",
-      "title": "[Google News IN] RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI"
-    },
     {
       "published": "2026-11-29 06:44",
       "title": "[Google News IN] Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - The Hans India"
     },
     {
-      "published": "2026-11-29 05:25",
-      "title": "[Google News IN] Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox"
-    },
-    {
       "published": "2026-11-29 05:24",
       "title": "[Google News IN] FPIs make record \u20b91.54 trillion investment in Indian equities in Nov - Business Standard"
-    },
-    {
-      "published": "2026-11-29 03:51",
-      "title": "[Google News IN] RBI MPC meeting begins; inflation, growth outlook in focus - DD News"
-    },
-    {
-      "published": "2026-11-29 03:18",
-      "title": "[Google News IN] Growth outlook stays upbeat, but inflation risks mount: Finance Ministry - The New Indian Express"
-    },
-    {
-      "published": "2026-11-28 13:00",
-      "title": "[Google News IN] India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance"
     },
     {
       "published": "2026-11-28 11:43",
@@ -224,6 +204,26 @@
     {
       "published": "2026-11-28 10:30",
       "title": "[Google News IN] India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "published": "2026-11-28 10:17",
+      "title": "[Google News IN] RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance"
+    },
+    {
+      "published": "2026-11-28 10:14",
+      "title": "[Google News IN] Mint Money Festival | Investors must brace for deeper market corrections, warn fund managers - Livemint"
+    },
+    {
+      "published": "2026-11-28 09:46",
+      "title": "[Google News IN] RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI"
+    },
+    {
+      "published": "2026-11-28 09:13",
+      "title": "[Google News IN] Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
+    },
+    {
+      "published": "2026-11-28 08:57",
+      "title": "[Google News IN] Foreign investors to gain wider access to Indian commodity markets from June 2027 - Hiru News"
     }
   ]
 }

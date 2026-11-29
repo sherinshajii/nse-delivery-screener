@@ -1,0 +1,8 @@
+{
+  "as_of_date": "2026-11-29",
+  "india_10y_yield_pct": null,
+  "india_cpi_yoy_proxy_pct": null,
+  "india_iip_mom_pct": null,
+  "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
+  "source_name": "FRED / OECD / RBI DBIE Macro Series"
+}
