@@ -316,8 +316,21 @@ def cleanup_old_cache(keep_days=280):
                 pass
 
 
+def _window_z_score(series, lookback, z_window):
+    if len(series) < z_window + lookback:
+        return None, None
+    roc = series.pct_change(lookback)
+    roll_mean = roc.rolling(z_window).mean()
+    roll_std = roc.rolling(z_window).std()
+    std_val = roll_std.iloc[-1]
+    if pd.isna(std_val) or std_val == 0:
+        return None, None
+    z_series = ((roc - roll_mean) / roll_std).clip(-2.5, 2.5)
+    return float(roc.iloc[-1] * 100.0), float(z_series.iloc[-1])
+
+
 def compute_nse_roro(pivot_df, lookback=21):
-    z_window = min(90, max(25, len(pivot_df) - lookback - 5))
+    z_window = min(90, max(25, len(pivot_df) - 42 - 5))
     roro_pairs = [
         ("Nifty 50 vs Nifty 10 yr G-Sec (Equity/Bond)", "NIFTY 50", "NIFTY 10 YR BENCHMARK G-SEC", 1),
         ("Nifty Bank vs Nifty FMCG (Cyclical/Defensive)", "NIFTY BANK", "NIFTY FMCG", 1),
@@ -334,25 +347,59 @@ def compute_nse_roro(pivot_df, lookback=21):
             continue
         series = (pivot_df[col1] / pivot_df[col2]) if col2 else pivot_df[col1]
         series = series.dropna()
-        if len(series) < z_window + lookback:
+        if len(series) < z_window + 42:
             continue
 
-        roc = series.pct_change(lookback)
-        std_val = roc.rolling(z_window).std().iloc[-1]
-        if pd.isna(std_val) or std_val == 0:
+        chg_10d, z_10d = _window_z_score(series, 10, z_window)
+        chg_21d, z_21d = _window_z_score(series, 21, z_window)
+        chg_42d, z_42d = _window_z_score(series, 42, z_window)
+        if z_21d is None:
             continue
-        z = ((roc - roc.rolling(z_window).mean()) / std_val).iloc[-1]
-        directed_z = float(np.clip(z * direction, -2.5, 2.5))
 
+        z_10d_d = round(float(np.clip((z_10d if z_10d is not None else z_21d) * direction, -2.5, 2.5)), 2)
+        z_21d_d = round(float(np.clip(z_21d * direction, -2.5, 2.5)), 2)
+        z_42d_d = round(float(np.clip((z_42d if z_42d is not None else z_21d) * direction, -2.5, 2.5)), 2)
+
+        vote = "Risk-On" if z_21d_d > 0.15 else ("Risk-Off" if z_21d_d < -0.15 else "Neutral")
         factors.append({
             "factor": label,
-            "chg_21d_pct": round(float(roc.iloc[-1] * 100), 2),
-            "z_score": round(directed_z, 2),
-            "vote": "Risk-On" if directed_z > 0.15 else ("Risk-Off" if directed_z < -0.15 else "Neutral"),
+            "chg_10d_pct": round(float(chg_10d or 0.0), 2),
+            "chg_21d_pct": round(float(chg_21d or 0.0), 2),
+            "chg_42d_pct": round(float(chg_42d or 0.0), 2),
+            "z_10d": z_10d_d,
+            "z_score": z_21d_d,
+            "z_42d": z_42d_d,
+            "vote": vote,
         })
 
-    roro_df = pd.DataFrame(factors, columns=["factor", "chg_21d_pct", "z_score", "vote"])
-    composite = round(float(roro_df["z_score"].mean()), 2) if not roro_df.empty else 0.0
+    roro_df = pd.DataFrame(factors)
+    if roro_df.empty:
+        return roro_df, 0.0, "NEUTRAL / TRANSITION (Selective Rotation)", "Neutral", {}
+
+    mean_z = float(roro_df["z_score"].mean())
+    denom = abs(mean_z) * len(roro_df)
+    roro_df["contribution_pct"] = roro_df["z_score"].apply(
+        lambda x: round(float((x / denom) * 100.0), 1) if denom > 1e-6 else 0.0
+    )
+
+    blended_series = (0.25 * roro_df["z_10d"] + 0.45 * roro_df["z_score"] + 0.30 * roro_df["z_42d"])
+    blended_score = round(float(blended_series.mean()), 2)
+    composite = round(mean_z, 2)
+
+    risk_on_cnt = int((roro_df["vote"] == "Risk-On").sum())
+    risk_off_cnt = int((roro_df["vote"] == "Risk-Off").sum())
+    agreement_pct = round(float((max(risk_on_cnt, risk_off_cnt) / len(roro_df)) * 100.0), 1)
+    has_conflict = bool(risk_on_cnt > 0 and risk_off_cnt > 0 and min(risk_on_cnt, risk_off_cnt) >= 2)
+
+    z10_avg = float(roro_df["z_10d"].mean())
+    z42_avg = float(roro_df["z_42d"].mean())
+    delta_traj = round(z10_avg - z42_avg, 2)
+    if delta_traj >= 0.25:
+        trajectory = "Strengthening ↑"
+    elif delta_traj <= -0.25:
+        trajectory = "Weakening ↓"
+    else:
+        trajectory = "Steady / Range-Bound →"
 
     if composite >= 0.20:
         regime = "RISK-ON (Favor Cyclicals, Beta & Growth)"
@@ -364,7 +411,42 @@ def compute_nse_roro(pivot_df, lookback=21):
         regime = "NEUTRAL / TRANSITION (Selective Rotation)"
         favored = "Neutral"
 
-    return roro_df, composite, regime, favored
+    hist_dates = pivot_df.index[-(min(45, max(10, len(pivot_df) - z_window - lookback))):]
+    history = []
+    for dt in hist_dates:
+        sub = pivot_df.loc[:dt]
+        pts = []
+        for _, col1, col2, direction in roro_pairs:
+            if col1 not in sub.columns or (col2 and col2 not in sub.columns):
+                continue
+            s = (sub[col1] / sub[col2]) if col2 else sub[col1]
+            s = s.dropna()
+            _, z_val = _window_z_score(s, lookback, z_window)
+            if z_val is not None:
+                pts.append(float(np.clip(z_val * direction, -2.5, 2.5)))
+        if pts:
+            score_pt = round(float(np.mean(pts)), 2)
+            history.append({
+                "date": str(dt)[:10],
+                "score": score_pt,
+                "regime": "RISK-ON" if score_pt >= 0.20 else ("RISK-OFF" if score_pt <= -0.20 else "NEUTRAL"),
+            })
+
+    meta = {
+        "blended_score_10_21_42": blended_score,
+        "trajectory": trajectory,
+        "trajectory_delta": delta_traj,
+        "agreement_pct": agreement_pct,
+        "risk_on_count": risk_on_cnt,
+        "risk_off_count": risk_off_cnt,
+        "conflict_detected": has_conflict,
+        "conflict_note": (
+            f"Conflict: {risk_on_cnt} Risk-On vs {risk_off_cnt} Risk-Off factors — reduce sizing & require RRG confirmation"
+            if has_conflict else "Cross-asset factors broadly aligned"
+        ),
+        "history": history,
+    }
+    return roro_df, composite, regime, favored, meta
 
 
 def wma(series, window):
@@ -527,7 +609,7 @@ def run_sector_analysis():
     pivot_df = full_df.pivot(index="DATE", columns="Index Name", values="Closing Index Value").sort_index().ffill()
     latest_date = str(pivot_df.index.max())
 
-    roro_df, roro_score, regime_label, favored_style = compute_nse_roro(pivot_df)
+    roro_df, roro_score, regime_label, favored_style, roro_meta = compute_nse_roro(pivot_df)
     rrg_df = compute_all_nse_rrg(pivot_df, tail_weeks=5)
 
     def verdict_fn(row):
@@ -570,6 +652,15 @@ def run_sector_analysis():
             "composite_score": roro_score,
             "regime": regime_label,
             "favored_style": favored_style,
+            "blended_score_10_21_42": roro_meta.get("blended_score_10_21_42", roro_score),
+            "trajectory": roro_meta.get("trajectory", "Steady / Range-Bound →"),
+            "trajectory_delta": roro_meta.get("trajectory_delta", 0.0),
+            "agreement_pct": roro_meta.get("agreement_pct", 0.0),
+            "risk_on_count": roro_meta.get("risk_on_count", 0),
+            "risk_off_count": roro_meta.get("risk_off_count", 0),
+            "conflict_detected": roro_meta.get("conflict_detected", False),
+            "conflict_note": roro_meta.get("conflict_note", ""),
+            "history": roro_meta.get("history", []),
             "factors": roro_df.to_dict(orient="records"),
         },
         "rrg_finding": rrg_df.drop(columns=["tail_r", "tail_m"]).to_dict(orient="records"),
@@ -583,4 +674,3 @@ def run_sector_analysis():
 
 if __name__ == "__main__":
     run_sector_analysis()
- 
