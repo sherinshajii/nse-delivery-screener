@@ -42,13 +42,16 @@ jobs:
           python signal_history.py
           python portfolio_sim.py
 
-      - name: Run Sector Intelligence Engine (Phase 1 Validation)
+      - name: Run Sector Intelligence Engine (Phases 1-2)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
           python sector_data_layer.py
+          python engine_a_leadership.py
 
       - name: Commit results to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ data_cache/ index_cache/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery, sector, macro, strategy & Phase 1 sector data" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery, sector, macro, strategy & Phase 1-2 sector intelligence" && git push)
