@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29 04:30 UTC",
+  "updated_at_utc": "2026-11-29 05:08 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -15,8 +15,8 @@
       "chg_1m_pct": -2.27
     },
     "brent": {
-      "last": 95.44,
-      "chg_1m_pct": -17.24
+      "last": 90.84,
+      "chg_1m_pct": -21.23
     }
   },
   "fred_macro": {
