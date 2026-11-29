@@ -42,9 +42,17 @@ jobs:
           python signal_history.py
           python portfolio_sim.py
 
+      - name: Run Sector Intelligence Engine (Phases 1-5)
+        run: |
+          python sector_data_layer.py
+          python engine_a_leadership.py
+          python engine_b_potential.py
+          python sector_combined_intelligence.py
+          python sector_walkforward_validation.py
+
       - name: Commit results to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ data_cache/ index_cache/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery, sector, macro & strategy scan" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update EOD delivery, sector, macro, strategy & sector intelligence scan" && git push)
