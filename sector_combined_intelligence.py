@@ -2,193 +2,288 @@ import json
 import os
 from typing import Any
 
+import numpy as np
+
 from sector_intel_config import (
-    ALL_SECTOR_SLUGS,
     COMBINED_ENGINE_WEIGHTS,
+    CONFIDENCE_THRESHOLDS,
+    CONSTITUENT_COVERAGE_THRESHOLDS,
     FINAL_CLASSIFICATIONS,
+    FRESHNESS_THRESHOLDS_DAYS,
     OUTPUT_DIR,
+    SECTOR_ONLY_KEYS,
+    build_freshness_record,
     utc_now_iso,
 )
+from sector_data_layer import INDEX_CACHE_DIR, fetch_incremental_index_history
+from engine_a_leadership import run_engine_a_leadership
+from engine_b_potential import run_engine_b_potential
+
+SCORE_HISTORY_JSON = os.path.join(INDEX_CACHE_DIR, "sector_score_history.json")
 
 
-def _classify_sector(
-    a_score: float | None,
-    b_score: float | None,
-    rs_trend: str,
-    rrg_quad: str,
-    breadth_status: str,
-    consistency_label: str,
-) -> tuple[str, list[str], list[str]]:
-    """Classifies a sector into one of the 6 required buckets and surfaces conflicts/reasons."""
-    reasons: list[str] = []
-    conflicts: list[str] = []
+def _determine_confidence_and_classification(
+    sector: str,
+    lead_row: dict[str, Any],
+    pot_row: dict[str, Any],
+) -> tuple[str, str, str]:
+    """
+    Assigns confidence level ('HIGH', 'MEDIUM', 'LOW', 'INSUFFICIENT') and one of the
+    8 required sector classifications without inflating low-coverage sectors.
+    """
+    lead_score = lead_row.get("leadership_score")
+    pot_score = pot_row.get("future_potential_score")
+    lead_cov = float(lead_row.get("evidence_coverage_pct") or 0.0)
+    pot_cov = float(pot_row.get("evidence_coverage_pct") or 0.0)
 
-    if a_score is None and b_score is None:
-        return "LAGGING SECTORS", ["Insufficient Engine A and Engine B data available"], []
+    breadth = lead_row.get("breadth", {})
+    breadth_status = breadth.get("status", "INSUFFICIENT DATA")
+    breadth_cov = float(breadth.get("coverage_pct") or 0.0) if breadth_status == "OK" else 0.0
 
-    a_val = float(a_score) if a_score is not None else 50.0
-    b_val = float(b_score) if b_score is not None else 50.0
+    rs_info = lead_row.get("relative_strength", {})
+    ex_1m = rs_info.get("excess_1m_pct")
+    ex_3m = rs_info.get("excess_3m_pct")
+    ex_6m = rs_info.get("excess_6m_pct")
+    rs_accel = rs_info.get("rs_acceleration_21d_pct")
+    perf_tag = lead_row.get("performance_pattern", "")
+    rrg_quad = lead_row.get("rrg", {}).get("active", {}).get("quadrant", "INSUFFICIENT_DATA")
 
-    if a_val >= 65.0 and b_val < 52.0:
-        conflicts.append(
-            f"Market vs Forward Divergence: Engine A is strong ({a_val:.1f}) while Engine B is moderate/cautious ({b_val:.1f}); verify whether price action is ahead of fundamentals or valuation-stretched."
-        )
-    elif b_val >= 65.0 and a_val < 50.0:
-        conflicts.append(
-            f"Macro/Policy vs Market Lag: Engine B is constructive ({b_val:.1f}) but Engine A lags ({a_val:.1f}); forward catalysts are not yet confirmed by price/breadth."
-        )
+    # Overall evidence coverage across index, breadth, and Engine B pillars
+    min_req_cov = float(CONSTITUENT_COVERAGE_THRESHOLDS["min_valid_coverage_pct"])
+    avg_cov = round(float(np.mean([lead_cov, pot_cov if pot_score is not None else 20.0])), 1)
 
-    if "Spike" in consistency_label and a_val >= 55.0:
-        conflicts.append("Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence.")
+    if lead_score is None and pot_score is None:
+        return "INSUFFICIENT", "INSUFFICIENT DATA", "No valid leadership or future-potential score available."
 
-    if a_score is not None and a_val >= 68.0 and rrg_quad in ("Leading", "Improving") and b_val >= 55.0:
-        label = "STRONG LEADERS"
-        reasons.append(f"Strong Engine A leadership score ({a_val:.1f}) with {rrg_quad} RRG positioning and constructive Engine B support ({b_val:.1f}).")
-        if breadth_status == "Broad-Based":
-            reasons.append("Constituent breadth is broad-based rather than isolated to one or two heavyweights.")
-    elif a_score is not None and (
-        rrg_quad == "Improving"
-        or "Improving RS" in rs_trend
-        or (55.0 <= a_val < 68.0 and b_val >= 55.0)
-    ):
-        label = "EMERGING LEADERS"
-        reasons.append(f"Improving relative strength/rotation ({rs_trend} / RRG: {rrg_quad}) with Engine A at {a_val:.1f} and Engine B at {b_val:.1f}.")
-    elif a_score is not None and a_val >= 60.0 and (rrg_quad == "Weakening" or "Decelerating" in rs_trend or "Weakening" in rs_trend):
-        label = "WEAKENING LEADERS"
-        reasons.append(f"Prior leadership showing momentum/RS deceleration ({rs_trend} / RRG: {rrg_quad}) despite Engine A score of {a_val:.1f}.")
-    elif b_val >= 65.0 and (a_score is None or a_val < 55.0):
-        label = "MACRO-STRONG / MARKET-WEAK"
-        reasons.append(f"Constructive Engine B score ({b_val:.1f}) driven by policy/macro/cycle factors, but Engine A ({a_val:.1f}) has not confirmed leadership yet.")
-    elif b_val >= 60.0 and a_val >= 50.0:
-        label = "FUTURE OPPORTUNITIES"
-        reasons.append(f"Solid forward Engine B potential ({b_val:.1f}) supported by non-weak market posture (Engine A: {a_val:.1f}).")
+    if avg_cov < 35.0 or (lead_score is None and pot_cov < 40.0):
+        return "INSUFFICIENT", "INSUFFICIENT DATA", f"Evidence coverage too low ({avg_cov:.1f}%) for reliable classification."
+
+    if avg_cov >= 75.0 and breadth_status == "OK" and breadth_cov >= 75.0:
+        confidence = "HIGH"
+    elif avg_cov >= min_req_cov:
+        confidence = "MEDIUM"
     else:
-        label = "LAGGING SECTORS"
-        reasons.append(f"Sub-threshold combined leadership and forward potential (Engine A: {a_val:.1f}, Engine B: {b_val:.1f}).")
+        confidence = "LOW"
 
-    if label not in FINAL_CLASSIFICATIONS:
-        label = "LAGGING SECTORS"
+    strong_current = (
+        lead_score is not None
+        and lead_score >= 60.0
+        and ((ex_1m is not None and ex_1m > 0) or (ex_3m is not None and ex_3m > 0))
+    )
+    weak_current = (
+        lead_score is None
+        or lead_score < 48.0
+        or ((ex_3m is not None and ex_3m < -1.5) and (ex_1m is not None and ex_1m < 0))
+    )
+    strong_future = pot_score is not None and pot_score >= 62.0
+    weak_future = pot_score is None or pot_score < 52.0
 
-    return label, reasons, conflicts
+    emerging_signal = (
+        (rrg_quad == "Improving")
+        or (rs_accel is not None and rs_accel > 0.75 and (ex_1m is not None and ex_1m > -1.0))
+        or (breadth.get("participation_pattern") == "Early Breadth Expansion")
+    )
+    weakening_signal = (
+        perf_tag == "Losing Momentum"
+        or rrg_quad == "Weakening"
+        or (lead_score is not None and lead_score >= 55.0 and rs_accel is not None and rs_accel < -1.0)
+    )
+    recovery_signal = (
+        (ex_6m is not None and ex_6m < 0)
+        and ((ex_1m is not None and ex_1m > 0.5) or (rs_accel is not None and rs_accel > 1.0) or rrg_quad == "Improving")
+        and not strong_current
+    )
+
+    if strong_current and not weakening_signal:
+        return confidence, "STRONG LEADERS", "Positive current performance and relative strength vs. benchmark."
+    if weakening_signal and (lead_score is not None and lead_score >= 45.0):
+        return confidence, "WEAKENING LEADERS", "Prior strength showing momentum/RS deceleration or RRG weakening."
+    if emerging_signal and not weak_future:
+        return confidence, "EMERGING LEADERS", "Improving relative strength/acceleration or early breadth expansion ahead of full leadership."
+    if strong_future and weak_current:
+        return confidence, "MACRO-STRONG / MARKET-WEAK", "Constructive policy/macro/fundamental support but current market price action lags."
+    if strong_future and not weak_current:
+        return confidence, "FUTURE OPPORTUNITIES", "Supported by structural policy/budget/macro/fundamental drivers."
+    if recovery_signal:
+        return confidence, "RECOVERY CANDIDATES", "Previously lagging longer-term sector showing early short-term RS/momentum improvement."
+    return confidence, "LAGGING SECTORS", "Weak current leadership and limited near-term fundamental/policy tailwinds."
 
 
-def build_combined_sector_intelligence() -> dict[str, Any]:
-    """Combines Engine A and Engine B outputs transparently into docs/combined_sector_intelligence.json."""
-    eng_a_path = os.path.join(OUTPUT_DIR, "engine_a_leadership.json")
-    eng_b_path = os.path.join(OUTPUT_DIR, "engine_b_potential.json")
+def _append_score_history_snapshot(as_of_date: str | None, rows: list[dict[str, Any]]) -> dict[str, Any]:
+    history: dict[str, list[dict[str, Any]]] = {}
+    if os.path.exists(SCORE_HISTORY_JSON):
+        try:
+            with open(SCORE_HISTORY_JSON, "r") as f:
+                raw = json.load(f)
+            if isinstance(raw, dict):
+                history = raw
+        except Exception:
+            history = {}
 
-    eng_a_data = {}
-    eng_b_data = {}
-
-    if os.path.exists(eng_a_path):
-        with open(eng_a_path, "r") as f:
-            eng_a_data = json.load(f)
-    if os.path.exists(eng_b_path):
-        with open(eng_b_path, "r") as f:
-            eng_b_data = json.load(f)
-
-    a_by_sec = {row["sector"]: row for row in eng_a_data.get("sectors", [])}
-    b_by_sec = {row["sector"]: row for row in eng_b_data.get("sectors", [])}
-
-    w_a = COMBINED_ENGINE_WEIGHTS.get("current_leadership", 0.50)
-    w_b = COMBINED_ENGINE_WEIGHTS.get("future_potential", 0.50)
-    w_sum = (w_a + w_b) if (w_a + w_b) > 0 else 1.0
-
-    combined_rows = []
-    for sec in ALL_SECTOR_SLUGS.keys():
-        a_row = a_by_sec.get(sec, {})
-        b_row = b_by_sec.get(sec, {})
-
-        a_score = a_row.get("leadership_score")
-        b_score = b_row.get("future_potential_score")
-
-        if a_score is not None and b_score is not None:
-            comb_score = round((float(a_score) * w_a + float(b_score) * w_b) / w_sum, 1)
-        elif a_score is not None:
-            comb_score = round(float(a_score), 1)
-        elif b_score is not None:
-            comb_score = round(float(b_score), 1)
-        else:
-            comb_score = None
-
-        rs_trend = a_row.get("relative_strength", {}).get("rs_trend_status", "Unknown")
-        rrg_quad = a_row.get("rrg", {}).get("quadrant", "Unknown")
-        breadth_status = a_row.get("breadth", {}).get("breadth_status", "Unknown")
-        consistency_label = a_row.get("performance", {}).get("consistency_label", "Unknown")
-
-        classification, reasons, conflicts = _classify_sector(
-            a_score=a_score,
-            b_score=b_score,
-            rs_trend=rs_trend,
-            rrg_quad=rrg_quad,
-            breadth_status=breadth_status,
-            consistency_label=consistency_label,
-        )
-
-        a_strong = a_score is not None and float(a_score) >= 62.0
-        b_strong = b_score is not None and float(b_score) >= 62.0
-        if a_strong and b_strong:
-            pairing = "Current Leader + Strong Future Potential"
-        elif a_strong and not b_strong:
-            pairing = "Current Leader + Weakening/Mixed Future Potential"
-        elif (not a_strong) and b_strong and (a_score is None or float(a_score) >= 50.0):
-            pairing = "Emerging/Developing Sector + Strong Future Potential"
-        elif (not a_strong) and b_strong:
-            pairing = "Strong Macro Potential + Weak Market Confirmation"
-        elif a_score is not None and float(a_score) >= 52.0 and b_score is not None and float(b_score) >= 52.0:
-            pairing = "Improving Sector + Constructive Conditions"
-        else:
-            pairing = "Weak/Neutral Market + Cautious/Mixed Conditions"
-
-        pli = b_row.get("pli_analysis", {})
-        bud = b_row.get("union_budget_analysis", {})
-        g_mac = b_row.get("global_macro_analysis", {})
-        i_mac = b_row.get("indian_macro_analysis", {})
-        ind_f = b_row.get("industry_fundamentals_analysis", {})
-        perf = a_row.get("performance", {})
-
-        research_explanation = {
-            "why_performing": (
-                f"1M: {perf.get('ret_1m_pct')}%, 3M: {perf.get('ret_3m_pct')}%, 6M: {perf.get('ret_6m_pct')}%, "
-                f"12M: {perf.get('ret_12m_pct')}% ({consistency_label}); RS status: {rs_trend}; RRG: {rrg_quad}."
-            ),
-            "growth_drivers": f"Cycle: {ind_f.get('stage', 'N/A')} ({ind_f.get('growth_type', 'N/A')}). {ind_f.get('note', '')}",
-            "policy_support": f"PLI ({pli.get('exposure_type', 'N/A')}): {pli.get('note', '')} | Budget: {bud.get('allocation_trend', 'N/A')}.",
-            "global_influences": g_mac.get("note", ""),
-            "indian_macro_influences": i_mac.get("note", ""),
-            "key_risks": b_row.get("horizons", {}).get("3-6M", {}).get("negative_catalysts", []),
-            "invalidation_triggers": [
-                "Sustained breakdown below benchmark relative strength & 50-day trend",
-                "Adverse shift in interest rates, input costs, or policy execution pace",
-            ],
-            "market_confirmation": b_row.get("market_confirmation_status", "Awaiting Comparison"),
+    snap_date = as_of_date or utc_now_iso()[:10]
+    for r in rows:
+        sec = r["sector"]
+        sec_hist = history.setdefault(sec, [])
+        entry = {
+            "date": snap_date,
+            "leadership_score": r.get("leadership_score"),
+            "leadership_rank": r.get("leadership_rank"),
+            "future_potential_score": r.get("future_potential_score"),
+            "future_potential_rank": r.get("future_potential_rank"),
+            "combined_score": r.get("combined_score"),
+            "classification": r.get("classification"),
+            "confidence": r.get("confidence_level"),
         }
+        if sec_hist and sec_hist[-1].get("date") == snap_date:
+            sec_hist[-1] = entry
+        else:
+            sec_hist.append(entry)
+        history[sec] = sec_hist[-120:]
+
+    with open(SCORE_HISTORY_JSON, "w") as f:
+        json.dump(history, f, indent=2)
+
+    return history
+
+
+def run_combined_intelligence() -> dict[str, Any]:
+    """
+    Combines Engine A and Engine B into the 8-class Sector Intelligence report
+    with transparent scoring, confidence gating, horizon outlooks, and score history.
+    Writes docs/combined_sector_intelligence.json.
+    """
+    lead_path = os.path.join(OUTPUT_DIR, "engine_a_leadership.json")
+    pot_path = os.path.join(OUTPUT_DIR, "engine_b_potential.json")
+
+    if os.path.exists(lead_path):
+        with open(lead_path, "r") as f:
+            lead_data = json.load(f)
+    else:
+        lead_data = run_engine_a_leadership()
+
+    if os.path.exists(pot_path):
+        with open(pot_path, "r") as f:
+            pot_data = json.load(f)
+    else:
+        pot_data = run_engine_b_potential()
+
+    lead_map = {row["sector"]: row for row in lead_data.get("sectors", [])}
+    pot_map = {row["sector"]: row for row in pot_data.get("sectors", [])}
+
+    w_lead = float(COMBINED_ENGINE_WEIGHTS.get("current_leadership", 0.50))
+    w_pot = float(COMBINED_ENGINE_WEIGHTS.get("future_potential", 0.50))
+
+    combined_rows: list[dict[str, Any]] = []
+    for sec in SECTOR_ONLY_KEYS:
+        l_row = lead_map.get(sec, {})
+        p_row = pot_map.get(sec, {})
+
+        l_score = l_row.get("leadership_score")
+        p_score = p_row.get("future_potential_score")
+        l_cov = float(l_row.get("evidence_coverage_pct") or 0.0)
+        p_cov = float(p_row.get("evidence_coverage_pct") or 0.0)
+
+        parts = []
+        if l_score is not None:
+            parts.append((float(l_score), w_lead))
+        if p_score is not None:
+            parts.append((float(p_score), w_pot))
+
+        if parts:
+            w_used = sum(w for _, w in parts)
+            combined_score = round(sum(val * w for val, w in parts) / w_used, 1)
+        else:
+            combined_score = None
+
+        conf_level, classification, rationale = _determine_confidence_and_classification(sec, l_row, p_row)
+        overall_cov = round(float(np.mean([l_cov, p_cov])), 1)
 
         combined_rows.append({
             "sector": sec,
-            "combined_score": comb_score,
-            "engine_a_leadership_score": a_score,
-            "engine_b_future_score": b_score,
-            "final_classification": classification,
-            "engine_pairing": pairing,
-            "classification_reasons": reasons,
-            "disagreements_and_flags": conflicts,
-            "research_explanation": research_explanation,
+            "classification": classification,
+            "classification_rationale": rationale,
+            "confidence_level": conf_level,
+            "data_coverage_pct": overall_cov,
+            "leadership_score": l_score,
+            "leadership_rank": l_row.get("leadership_rank"),
+            "leadership_coverage_pct": l_cov,
+            "future_potential_score": p_score,
+            "future_potential_rank": p_row.get("future_potential_rank"),
+            "future_coverage_pct": p_cov,
+            "combined_score": combined_score,
+            "scoring_breakdown": {
+                "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+                "weights_configured": COMBINED_ENGINE_WEIGHTS,
+                "engine_a_components": l_row.get("component_scores", {}),
+                "engine_b_components": p_row.get("component_scores", {}),
+                "missing_pillars_engine_b": p_row.get("missing_pillars", []),
+            },
+            "horizon_outlooks": p_row.get("horizon_outlooks", {}),
+            "listed_beneficiaries": p_row.get("listed_beneficiaries", {}),
+            "independent_methods": p_row.get("independent_methods", {}),
+            "breadth_status": l_row.get("breadth", {}).get("status", "INSUFFICIENT DATA"),
+            "rrg_quadrant": l_row.get("rrg", {}).get("active", {}).get("quadrant", "INSUFFICIENT_DATA"),
+            "rrg_direction": l_row.get("rrg", {}).get("active", {}).get("direction", "Unknown"),
+            "returns_pct": l_row.get("returns_pct", {}),
+            "excess_vs_benchmark_pct": {
+                "1M": l_row.get("relative_strength", {}).get("excess_1m_pct"),
+                "3M": l_row.get("relative_strength", {}).get("excess_3m_pct"),
+                "6M": l_row.get("relative_strength", {}).get("excess_6m_pct"),
+                "12M": l_row.get("relative_strength", {}).get("excess_12m_pct"),
+            },
+            "rs_acceleration_21d_pct": l_row.get("relative_strength", {}).get("rs_acceleration_21d_pct"),
         })
 
-    combined_rows.sort(key=lambda x: (x["combined_score"] is not None, x["combined_score"] or -1), reverse=True)
+    combined_rows.sort(key=lambda x: (x["combined_score"] is not None, x["combined_score"] or -1.0), reverse=True)
+    for idx, r in enumerate(combined_rows, start=1):
+        r["combined_rank"] = idx if r["combined_score"] is not None else None
 
-    grouped = {k: [r["sector"] for r in combined_rows if r["final_classification"] == k] for k in FINAL_CLASSIFICATIONS}
+    as_of_date = lead_data.get("as_of_date")
+    score_history = _append_score_history_snapshot(as_of_date, combined_rows)
+
+    grouped_classifications: dict[str, list[str]] = {c: [] for c in FINAL_CLASSIFICATIONS}
+    for r in combined_rows:
+        grouped_classifications.setdefault(r["classification"], []).append(r["sector"])
+
+    # Matrix intersections: Strong/Weak Current vs Strong/Weak Future
+    matrix_buckets = {
+        "strong_current_strong_future": [
+            r["sector"] for r in combined_rows
+            if (r.get("leadership_score") or 0) >= 60.0 and (r.get("future_potential_score") or 0) >= 60.0
+        ],
+        "strong_current_weak_future": [
+            r["sector"] for r in combined_rows
+            if (r.get("leadership_score") or 0) >= 60.0 and (r.get("future_potential_score") or 0) < 55.0
+        ],
+        "weak_current_strong_future": [
+            r["sector"] for r in combined_rows
+            if (r.get("leadership_score") or 0) < 52.0 and (r.get("future_potential_score") or 0) >= 60.0
+        ],
+        "improving_current_improving_future": [
+            r["sector"] for r in combined_rows
+            if r.get("classification") in ("EMERGING LEADERS", "RECOVERY CANDIDATES") and (r.get("future_potential_score") or 0) >= 55.0
+        ],
+        "weak_current_weak_future": [
+            r["sector"] for r in combined_rows
+            if r.get("classification") == "LAGGING SECTORS"
+        ],
+    }
 
     payload = {
-        "module": "COMBINED_SECTOR_INTELLIGENCE_AND_CLASSIFICATION",
+        "module": "COMBINED_SECTOR_INTELLIGENCE",
         "generated_at_utc": utc_now_iso(),
-        "as_of_date": eng_a_data.get("as_of_date"),
-        "engine_a_generated_at": eng_a_data.get("generated_at_utc"),
-        "engine_b_generated_at": eng_b_data.get("generated_at_utc"),
-        "combined_weights": COMBINED_ENGINE_WEIGHTS,
-        "classification_groups": grouped,
+        "as_of_date": as_of_date,
+        "benchmark": lead_data.get("benchmark", "NIFTY 500"),
+        "roro_regime": lead_data.get("roro_analysis", {}).get("regime", "Neutral"),
+        "classifications_summary": grouped_classifications,
+        "matrix_intersections": matrix_buckets,
+        "data_freshness": build_freshness_record(
+            "Combined Sector Intelligence",
+            as_of_date,
+            stale_after_days=int(FRESHNESS_THRESHOLDS_DAYS["index_max_age_days"]),
+        ),
         "sectors": combined_rows,
+        "score_history_by_sector": score_history,
     }
 
     out_path = os.path.join(OUTPUT_DIR, "combined_sector_intelligence.json")
@@ -196,12 +291,12 @@ def build_combined_sector_intelligence() -> dict[str, Any]:
         json.dump(payload, f, indent=2)
 
     print(
-        f"[Phase 4 OK] Strong Leaders: {grouped.get('STRONG LEADERS', [])} | "
-        f"Emerging: {grouped.get('EMERGING LEADERS', [])} | "
-        f"Macro-Strong/Market-Weak: {grouped.get('MACRO-STRONG / MARKET-WEAK', [])}"
+        f"[Phase 4 OK] Strong Leaders: {grouped_classifications.get('STRONG LEADERS', [])[:3]} | "
+        f"Emerging: {grouped_classifications.get('EMERGING LEADERS', [])[:3]} | "
+        f"Macro-Strong/Market-Weak: {grouped_classifications.get('MACRO-STRONG / MARKET-WEAK', [])[:3]}"
     )
     return payload
 
 
 if __name__ == "__main__":
-    build_combined_sector_intelligence()
+    run_combined_intelligence()
