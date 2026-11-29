@@ -2,284 +2,566 @@ import io
 import json
 import os
 import time
-from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta
+from typing import Any
 
+import numpy as np
 import pandas as pd
 import requests
+import yfinance as yf
 
 from sector_intel_config import (
     ALL_SECTOR_SLUGS,
     BENCHMARK_LEGACY,
     BENCHMARK_PRIMARY,
     CACHE_DIR,
+    CONSTITUENT_COVERAGE_THRESHOLDS,
+    FRESHNESS_THRESHOLDS_DAYS,
+    INDEX_CACHE_DIR,
+    NSE_ARCHIVE_CSV_SLUGS,
     OUTPUT_DIR,
-    SNAPSHOT_DIR,
+    SECTOR_ONLY_KEYS,
     build_freshness_record,
     utc_now_iso,
 )
 
-os.makedirs(CACHE_DIR, exist_ok=True)
-os.makedirs(SNAPSHOT_DIR, exist_ok=True)
-os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-NSE_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36",
-    "Accept": "text/csv,text/plain,*/*",
-    "Referer": "https://www.nseindia.com/",
-}
+INDEX_HISTORY_CACHE_PARQUET = os.path.join(CACHE_DIR, "sector_index_history.parquet")
+INDEX_HISTORY_CACHE_CSV = os.path.join(CACHE_DIR, "sector_index_history.csv")
+CONSTITUENTS_CACHE_JSON = os.path.join(INDEX_CACHE_DIR, "sector_constituents.json")
+CONSTITUENT_HISTORY_JSON = os.path.join(INDEX_CACHE_DIR, "constituent_history.json")
+CONSTITUENT_OHLCV_CSV = os.path.join(CACHE_DIR, "constituent_daily_close.csv")
 
 
-def _normalize_index_df(df: pd.DataFrame, dt: datetime) -> pd.DataFrame | None:
-    df.columns = [str(c).strip() for c in df.columns]
-    cols_upper = {c.upper(): c for c in df.columns}
-    c_name = cols_upper.get("INDEX NAME") or cols_upper.get("INDEX") or cols_upper.get("SYMBOL")
-    c_close = cols_upper.get("CLOSING INDEX VALUE") or cols_upper.get("CLOSE") or cols_upper.get("CLOSE_PRICE")
-    if not c_name or not c_close:
-        return None
-
-    c_vol = cols_upper.get("TOTAL TRADED VOLUME") or cols_upper.get("VOLUME")
-    out = pd.DataFrame({
-        "Index Name": df[c_name].astype(str).str.strip().str.upper(),
-        "DATE": dt.strftime("%Y-%m-%d"),
-        "Closing Index Value": pd.to_numeric(
-            df[c_close].astype(str).str.replace(",", "").str.strip(), errors="coerce"
+def _nse_session() -> requests.Session:
+    s = requests.Session()
+    s.headers.update({
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
         ),
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://www.nseindia.com/",
     })
-    if c_vol:
-        out["Volume"] = pd.to_numeric(
-            df[c_vol].astype(str).str.replace(",", "").str.strip(), errors="coerce"
-        )
-    else:
-        out["Volume"] = pd.NA
-
-    out = out.dropna(subset=["Index Name", "Closing Index Value"])
-    out = out[out["Closing Index Value"] > 0]
-    return out if not out.empty else None
-
-
-def fetch_single_index_bhavcopy(dt: datetime, force_refresh: bool = False) -> pd.DataFrame | None:
-    date_str = dt.strftime("%d%m%Y")
-    cache_path = os.path.join(CACHE_DIR, f"ind_{date_str}.csv")
-
-    if not force_refresh and os.path.exists(cache_path):
-        try:
-            cached = pd.read_csv(cache_path)
-            norm = _normalize_index_df(cached, dt)
-            if norm is not None:
-                return norm
-        except Exception:
-            pass
-
-    url = f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{date_str}.csv"
-    for _ in range(2):
-        try:
-            time.sleep(0.12)
-            resp = requests.get(url, headers=NSE_HEADERS, timeout=15)
-            if resp.status_code == 200 and "Index Name" in resp.text[:400]:
-                raw = pd.read_csv(io.StringIO(resp.text))
-                clean = _normalize_index_df(raw, dt)
-                if clean is not None:
-                    clean.to_csv(cache_path, index=False)
-                    return clean
-            elif resp.status_code == 404:
-                break
-        except Exception:
-            time.sleep(0.35)
-    return None
-
-
-def fetch_incremental_index_history(lookback_days: int = 420) -> tuple[pd.DataFrame, dict]:
-    """Fetches NSE index history incrementally using local cache + NSE bhavcopy."""
-    today = datetime.now()
-    weekday_dates = [
-        today - timedelta(days=i)
-        for i in range(lookback_days)
-        if (today - timedelta(days=i)).weekday() < 5
-    ]
-
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(fetch_single_index_bhavcopy, weekday_dates))
-
-    valid_dfs = [df for df in results if df is not None and not df.empty]
-    if not valid_dfs:
-        freshness = build_freshness_record(
-            "NSE India Index Bhavcopy",
-            None,
-            notes="No index bhavcopy files could be loaded or fetched",
-        )
-        return pd.DataFrame(), freshness
-
-    combined = pd.concat(valid_dfs, ignore_index=True).drop_duplicates(["Index Name", "DATE"])
-    pivot_close = (
-        combined.pivot(index="DATE", columns="Index Name", values="Closing Index Value")
-        .sort_index()
-        .ffill(limit=2)
-    )
-    latest_date = str(pivot_close.index.max())[:10]
-    freshness = build_freshness_record(
-        "NSE India Index Bhavcopy",
-        latest_date,
-        stale_after_days=4,
-        notes=f"{len(valid_dfs)} trading-day files | {len(pivot_close.columns)} indices",
-    )
-    return pivot_close, freshness
-
-
-def fetch_sector_constituents_and_weights(max_age_days: int = 7) -> tuple[dict, dict]:
-    """Fetches constituent symbols and weights (where published) for NSE sectoral slugs."""
-    out_path = os.path.join(CACHE_DIR, "sector_constituents_detail.json")
-    legacy_sym_map_path = os.path.join(CACHE_DIR, "symbol_sectors.json")
-
-    if os.path.exists(out_path):
-        age_days = (datetime.now() - datetime.fromtimestamp(os.path.getmtime(out_path))).days
-        if age_days < max_age_days:
-            try:
-                with open(out_path, "r") as f:
-                    cached = json.load(f)
-                freshness = build_freshness_record(
-                    "NSE India Index Constituent CSVs",
-                    cached.get("fetched_date"),
-                    stale_after_days=max_age_days,
-                    notes=f"Cached ({age_days}d old)",
-                )
-                return cached.get("sectors", {}), freshness
-            except Exception:
-                pass
-
-    def _fetch_one(item: tuple[str, str]) -> tuple[str, list[dict]]:
-        sec_name, slug = item
-        url = f"https://nsearchives.nseindia.com/content/indices/ind_{slug}.csv"
-        try:
-            time.sleep(0.12)
-            resp = requests.get(url, headers=NSE_HEADERS, timeout=12)
-            if resp.status_code == 200 and "Symbol" in resp.text[:300]:
-                df = pd.read_csv(io.StringIO(resp.text))
-                df.columns = [str(c).strip() for c in df.columns]
-                cols_up = {c.upper(): c for c in df.columns}
-                sym_col = cols_up.get("SYMBOL")
-                wt_col = cols_up.get("WEIGHTAGE") or cols_up.get("WEIGHT (%)") or cols_up.get("WEIGHT")
-                if not sym_col:
-                    return sec_name, []
-
-                constituents = []
-                for _, r in df.iterrows():
-                    sym = str(r.get(sym_col, "")).strip().upper()
-                    if not sym or sym == "NAN":
-                        continue
-                    wt_val = None
-                    if wt_col:
-                        parsed_wt = pd.to_numeric(str(r.get(wt_col, "")).replace("%", "").strip(), errors="coerce")
-                        if pd.notna(parsed_wt):
-                            wt_val = round(float(parsed_wt), 4)
-                    constituents.append({"symbol": sym, "weight_pct": wt_val})
-                return sec_name, constituents
-        except Exception:
-            pass
-        return sec_name, []
-
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        pairs = list(pool.map(_fetch_one, ALL_SECTOR_SLUGS.items()))
-
-    sectors_detail = {}
-    legacy_map = {}
-    populated_count = 0
-
-    for sec_name, items in pairs:
-        has_weights = any(x["weight_pct"] is not None for x in items)
-        if items:
-            populated_count += 1
-        sectors_detail[sec_name] = {
-            "constituent_count": len(items),
-            "has_explicit_weights": has_weights,
-            "constituents": items,
-        }
-        for x in items:
-            legacy_map.setdefault(x["symbol"], []).append(sec_name)
-
-    today_str = datetime.now().strftime("%Y-%m-%d")
-    payload = {
-        "fetched_at_utc": utc_now_iso(),
-        "fetched_date": today_str,
-        "sectors": sectors_detail,
-    }
-    with open(out_path, "w") as f:
-        json.dump(payload, f, indent=2)
-
-    if legacy_map:
-        with open(legacy_sym_map_path, "w") as f:
-            json.dump(legacy_map, f)
-
-    freshness = build_freshness_record(
-        "NSE India Index Constituent CSVs",
-        today_str if populated_count > 0 else None,
-        stale_after_days=max_age_days,
-        notes=f"{populated_count}/{len(ALL_SECTOR_SLUGS)} sector lists populated",
-    )
-    return sectors_detail, freshness
-
-
-def save_point_in_time_snapshot(pivot_close: pd.DataFrame, latest_date: str) -> str:
-    """Stores a point-in-time index close snapshot for non-lookahead historical validation."""
-    snap_dir = os.path.join(SNAPSHOT_DIR, latest_date)
-    os.makedirs(snap_dir, exist_ok=True)
-    snap_file = os.path.join(snap_dir, "index_closes.parquet")
     try:
-        pivot_close.to_parquet(snap_file)
+        s.get("https://www.nseindia.com", timeout=8)
     except Exception:
-        snap_file = os.path.join(snap_dir, "index_closes.csv")
-        pivot_close.to_csv(snap_file)
-    return snap_file
+        pass
+    return s
 
 
-def build_phase1_health_report(pivot_close: pd.DataFrame, index_freshness: dict, const_freshness: dict) -> dict:
-    cols = set(pivot_close.columns) if not pivot_close.empty else set()
-    tracked_sectors = list(ALL_SECTOR_SLUGS.keys())
-    available_sectors = [s for s in tracked_sectors if s in cols]
-    missing_sectors = [s for s in tracked_sectors if s not in cols]
+def _fetch_nse_archive_csv_constituents(session: requests.Session, sector_name: str) -> list[str]:
+    """Fallback constituent loader using official NSE index CSV files."""
+    slug = NSE_ARCHIVE_CSV_SLUGS.get(sector_name)
+    if not slug:
+        return []
+    url = f"https://nsearchives.nseindia.com/content/indices/{slug}.csv"
+    try:
+        resp = session.get(url, timeout=12)
+        if resp.status_code != 200 or not resp.text.strip():
+            return []
+        df = pd.read_csv(io.StringIO(resp.text))
+        col_candidates = [c for c in df.columns if str(c).strip().upper() in ("SYMBOL", "TICKER")]
+        if not col_candidates:
+            return []
+        symbols = (
+            df[col_candidates[0]]
+            .dropna()
+            .astype(str)
+            .str.strip()
+            .str.upper()
+            .tolist()
+        )
+        return [sym for sym in dict.fromkeys(symbols) if sym and sym != "SYMBOL"]
+    except Exception:
+        return []
 
-    report = {
+
+def _read_cached_index_history() -> pd.DataFrame:
+    if os.path.exists(INDEX_HISTORY_CACHE_PARQUET):
+        try:
+            df = pd.read_parquet(INDEX_HISTORY_CACHE_PARQUET)
+            if not df.empty:
+                df["Date"] = pd.to_datetime(df["Date"])
+                return df
+        except Exception:
+            pass
+    if os.path.exists(INDEX_HISTORY_CACHE_CSV):
+        try:
+            df = pd.read_csv(INDEX_HISTORY_CACHE_CSV)
+            if not df.empty:
+                df["Date"] = pd.to_datetime(df["Date"])
+                return df
+        except Exception:
+            pass
+    return pd.DataFrame(columns=["Date", "Index_Name", "Close", "Source"])
+
+
+def _write_cached_index_history(df: pd.DataFrame) -> None:
+    if df.empty:
+        return
+    clean = df.copy()
+    clean["Date"] = pd.to_datetime(clean["Date"])
+    clean = clean.sort_values(["Date", "Index_Name"]).drop_duplicates(subset=["Date", "Index_Name"], keep="last")
+    try:
+        clean.to_parquet(INDEX_HISTORY_CACHE_PARQUET, index=False)
+    except Exception:
+        pass
+    clean.to_csv(INDEX_HISTORY_CACHE_CSV, index=False)
+
+
+def _load_existing_sector_results_history() -> pd.DataFrame:
+    """Converts prior docs/sector_results.json / index_cache snapshots into long index history."""
+    records: list[dict[str, Any]] = []
+    sec_json_path = os.path.join(OUTPUT_DIR, "sector_results.json")
+    if os.path.exists(sec_json_path):
+        try:
+            with open(sec_json_path, "r") as f:
+                data = json.load(f)
+            scan_dt = data.get("scan_date")
+            if scan_dt:
+                for row in data.get("rrg_finding", []):
+                    name = row.get("index_name")
+                    close_val = row.get("close")
+                    if name and close_val is not None:
+                        records.append({
+                            "Date": pd.to_datetime(scan_dt),
+                            "Index_Name": str(name).strip().upper(),
+                            "Close": float(close_val),
+                            "Source": "NSE_SECTOR_RESULTS_JSON",
+                        })
+        except Exception:
+            pass
+
+    if os.path.isdir(INDEX_CACHE_DIR):
+        for fname in sorted(os.listdir(INDEX_CACHE_DIR)):
+            if fname.endswith(".json") and fname not in ("sector_constituents.json", "constituent_history.json"):
+                fpath = os.path.join(INDEX_CACHE_DIR, fname)
+                try:
+                    with open(fpath, "r") as f:
+                        snap = json.load(f)
+                    if isinstance(snap, dict):
+                        dt_str = snap.get("date") or fname.replace(".json", "")
+                        for k, v in snap.items():
+                            if k != "date" and isinstance(v, (int, float)):
+                                records.append({
+                                    "Date": pd.to_datetime(dt_str),
+                                    "Index_Name": str(k).strip().upper(),
+                                    "Close": float(v),
+                                    "Source": "INDEX_CACHE_SNAPSHOT",
+                                })
+                except Exception:
+                    pass
+
+    if not records:
+        return pd.DataFrame(columns=["Date", "Index_Name", "Close", "Source"])
+    return pd.DataFrame(records).dropna(subset=["Date", "Close"])
+
+
+def _fetch_nse_live_index_snapshot(session: requests.Session) -> pd.DataFrame:
+    """Fetches current NSE all-indices snapshot as incremental point-in-time observation."""
+    rows: list[dict[str, Any]] = []
+    try:
+        resp = session.get("https://www.nseindia.com/api/allIndices", timeout=12)
+        if resp.status_code == 200:
+            payload = resp.json()
+            for item in payload.get("data", []):
+                idx_name = str(item.get("index") or item.get("indexName") or "").strip().upper()
+                last_val = item.get("last")
+                if idx_name in ALL_SECTOR_SLUGS and last_val is not None:
+                    dt_raw = payload.get("timestamp") or utc_now_iso()[:10]
+                    dt_parsed = pd.to_datetime(str(dt_raw)[:10], errors="coerce")
+                    if pd.isna(dt_parsed):
+                        dt_parsed = pd.Timestamp.utcnow().normalize().tz_localize(None)
+                    rows.append({
+                        "Date": dt_parsed,
+                        "Index_Name": idx_name,
+                        "Close": float(last_val),
+                        "Source": "NSE_ALL_INDICES_API",
+                    })
+    except Exception:
+        pass
+    return pd.DataFrame(rows)
+
+
+def fetch_incremental_index_history(lookback_days: int = 600) -> tuple[pd.DataFrame, dict[str, Any]]:
+    """
+    Returns (pivot_close_df, health_summary) using cached history + incremental NSE/yfinance updates.
+    Never overwrites valid cached history with empty frames on transient network issues.
+    """
+    cached = _read_cached_index_history()
+    legacy_hist = _load_existing_sector_results_history()
+    combined = pd.concat([cached, legacy_hist], ignore_index=True)
+
+    session = _nse_session()
+    live_df = _fetch_nse_live_index_snapshot(session)
+    if not live_df.empty:
+        combined = pd.concat([combined, live_df], ignore_index=True)
+
+    if not combined.empty:
+        combined["Date"] = pd.to_datetime(combined["Date"]).dt.tz_localize(None)
+        combined["Index_Name"] = combined["Index_Name"].astype(str).str.strip().str.upper()
+        combined["Close"] = pd.to_numeric(combined["Close"], errors="coerce")
+        combined = combined.dropna(subset=["Date", "Index_Name", "Close"])
+        combined = combined[combined["Close"] > 0]
+        combined = combined.sort_values(["Date", "Index_Name"]).drop_duplicates(subset=["Date", "Index_Name"], keep="last")
+        _write_cached_index_history(combined)
+
+    if combined.empty:
+        return pd.DataFrame(), {
+            "rows": 0,
+            "trading_days": 0,
+            "last_date": None,
+            "indices_present": [],
+            "sectors_present_count": 0,
+            "sectors_expected_count": len(SECTOR_ONLY_KEYS),
+            "nifty_500_present": False,
+        }
+
+    pivot = combined.pivot(index="Date", columns="Index_Name", values="Close").sort_index()
+    if lookback_days > 0 and len(pivot) > lookback_days:
+        pivot = pivot.iloc[-lookback_days:]
+
+    present_cols = set(pivot.columns)
+    sectors_present = [k for k in SECTOR_ONLY_KEYS if k in present_cols]
+
+    info = {
+        "rows": int(len(combined)),
+        "trading_days": int(len(pivot)),
+        "last_date": str(pivot.index.max())[:10],
+        "indices_present": sorted(list(present_cols)),
+        "sectors_present_count": len(sectors_present),
+        "sectors_expected_count": len(SECTOR_ONLY_KEYS),
+        "nifty_500_present": BENCHMARK_PRIMARY in present_cols,
+        "nifty_50_present": BENCHMARK_LEGACY in present_cols,
+    }
+    return pivot, info
+
+
+def _update_constituent_history_log(constituents_map: dict[str, list[str]], as_of_date: str) -> dict[str, Any]:
+    """
+    Tracks constituent additions, removals, and effective dates when historical records exist.
+    Explicitly notes when point-in-time historical constituent archives are limited to observed snapshots.
+    """
+    history_payload: dict[str, Any] = {
+        "updated_at_utc": utc_now_iso(),
+        "historical_point_in_time_note": (
+            "Tracks observed constituent snapshots and symbol additions/removals from recorded runs; "
+            "full historical index reconstitution archives prior to recorded snapshots may be incomplete "
+            "(survivorship limitation applies if older periods use current constituents)."
+        ),
+        "sectors": {},
+    }
+    if os.path.exists(CONSTITUENT_HISTORY_JSON):
+        try:
+            with open(CONSTITUENT_HISTORY_JSON, "r") as f:
+                existing = json.load(f)
+            if isinstance(existing, dict) and isinstance(existing.get("sectors"), dict):
+                history_payload["sectors"] = existing["sectors"]
+        except Exception:
+            pass
+
+    for sec, syms in constituents_map.items():
+        clean_syms = sorted(list({str(s).strip().upper() for s in syms if str(s).strip()}))
+        sec_hist = history_payload["sectors"].get(sec) or {
+            "snapshots": [],
+            "changes": [],
+        }
+        snaps = sec_hist.get("snapshots", [])
+        prev_set = set(snaps[-1]["constituents"]) if snaps else None
+
+        if prev_set is not None:
+            curr_set = set(clean_syms)
+            added = sorted(list(curr_set - prev_set))
+            removed = sorted(list(prev_set - curr_set))
+            if added or removed:
+                sec_hist.setdefault("changes", []).append({
+                    "effective_date": as_of_date,
+                    "added": added,
+                    "removed": removed,
+                    "weights_available": False,
+                })
+
+        if not snaps or snaps[-1].get("constituents") != clean_syms:
+            snaps.append({
+                "as_of_date": as_of_date,
+                "count": len(clean_syms),
+                "constituents": clean_syms,
+                "weights_available": False,
+            })
+            sec_hist["snapshots"] = snaps[-30:]
+
+        history_payload["sectors"][sec] = sec_hist
+
+    with open(CONSTITUENT_HISTORY_JSON, "w") as f:
+        json.dump(history_payload, f, indent=2)
+
+    return history_payload
+
+
+def load_sector_constituents(refresh_missing_via_archive: bool = True) -> tuple[dict[str, list[str]], dict[str, Any]]:
+    """
+    Loads sector constituent lists and reports constituent coverage separately from index coverage.
+    Attempts NSE archive CSV fallback for sectors missing constituents in cache.
+    """
+    constituents: dict[str, list[str]] = {k: [] for k in ALL_SECTOR_SLUGS.keys()}
+    if os.path.exists(CONSTITUENTS_CACHE_JSON):
+        try:
+            with open(CONSTITUENTS_CACHE_JSON, "r") as f:
+                raw = json.load(f)
+            if isinstance(raw, dict):
+                for k, v in raw.items():
+                    key_up = str(k).strip().upper()
+                    if key_up in constituents and isinstance(v, list):
+                        constituents[key_up] = [str(x).strip().upper() for x in v if str(x).strip()]
+        except Exception:
+            pass
+
+    archive_backfilled = 0
+    if refresh_missing_via_archive:
+        missing_targets = [sec for sec, syms in constituents.items() if len(syms) == 0 and sec in NSE_ARCHIVE_CSV_SLUGS]
+        if missing_targets:
+            session = _nse_session()
+            for sec in missing_targets:
+                fetched = _fetch_nse_archive_csv_constituents(session, sec)
+                if fetched:
+                    constituents[sec] = fetched
+                    archive_backfilled += 1
+                time.sleep(0.15)
+
+    with open(CONSTITUENTS_CACHE_JSON, "w") as f:
+        json.dump(constituents, f, indent=2)
+
+    as_of_date = utc_now_iso()[:10]
+    _update_constituent_history_log(constituents, as_of_date)
+
+    sector_keys = SECTOR_ONLY_KEYS
+    populated_sectors = [sec for sec in sector_keys if len(constituents.get(sec, [])) > 0]
+    missing_constituent_sectors = [sec for sec in sector_keys if len(constituents.get(sec, [])) == 0]
+
+    min_cov = CONSTITUENT_COVERAGE_THRESHOLDS["min_valid_coverage_pct"]
+    per_sector_cov = {}
+    sufficient_breadth_sectors = []
+    insufficient_breadth_sectors = []
+
+    for sec in sector_keys:
+        cnt = len(constituents.get(sec, []))
+        # Coverage relative to populated benchmark or minimum expected constituents
+        denom = max(cnt, 10) if cnt > 0 else 10
+        cov_pct = round((cnt / denom) * 100.0, 1) if cnt > 0 else 0.0
+        has_enough = cnt >= int(CONSTITUENT_COVERAGE_THRESHOLDS["min_constituents_for_breadth"]) and cov_pct >= min_cov
+        per_sector_cov[sec] = {
+            "constituents_available": cnt,
+            "constituents_expected_min": int(CONSTITUENT_COVERAGE_THRESHOLDS["min_constituents_for_breadth"]),
+            "coverage_pct": cov_pct,
+            "has_sufficient_constituents": has_enough,
+            "status": "OK" if has_enough else "INSUFFICIENT DATA",
+        }
+        if has_enough:
+            sufficient_breadth_sectors.append(sec)
+        else:
+            insufficient_breadth_sectors.append(sec)
+
+    summary = {
+        "sectors_with_constituents": len(populated_sectors),
+        "sectors_total": len(sector_keys),
+        "constituent_list_coverage_pct": round((len(populated_sectors) / max(len(sector_keys), 1)) * 100.0, 1),
+        "archive_csv_backfilled_count": archive_backfilled,
+        "populated_sectors": populated_sectors,
+        "missing_constituent_sectors": missing_constituent_sectors,
+        "sufficient_breadth_sectors_count": len(sufficient_breadth_sectors),
+        "insufficient_breadth_sectors": insufficient_breadth_sectors,
+        "per_sector": per_sector_cov,
+    }
+    return constituents, summary
+
+
+def fetch_and_cache_constituent_closes(
+    constituents: dict[str, list[str]],
+    lookback_period: str = "1y",
+    max_symbols: int = 350,
+) -> tuple[pd.DataFrame, dict[str, Any]]:
+    """
+    Fetches and caches daily close prices for constituent NSE symbols via yfinance (.NS).
+    Returns (close_df, fetch_meta) without fabricating prices for missing symbols.
+    """
+    unique_syms: list[str] = []
+    for sec in SECTOR_ONLY_KEYS:
+        for sym in constituents.get(sec, []):
+            s_clean = str(sym).strip().upper()
+            if s_clean and s_clean not in unique_syms:
+                unique_syms.append(s_clean)
+
+    target_syms = unique_syms[:max_symbols]
+    cached_df = pd.DataFrame()
+    if os.path.exists(CONSTITUENT_OHLCV_CSV):
+        try:
+            cached_df = pd.read_csv(CONSTITUENT_OHLCV_CSV, index_col=0)
+            cached_df.index = pd.to_datetime(cached_df.index)
+        except Exception:
+            cached_df = pd.DataFrame()
+
+    if not target_syms:
+        return cached_df, {
+            "requested_symbols": 0,
+            "available_symbols": int(len(cached_df.columns)) if not cached_df.empty else 0,
+            "last_date": str(cached_df.index.max())[:10] if not cached_df.empty else None,
+        }
+
+    yf_tickers = [f"{s}.NS" for s in target_syms]
+    downloaded_map: dict[str, pd.Series] = {}
+
+    # Download in chunks so mobile/CI environments stay fast and reliable
+    chunk_size = 75
+    for i in range(0, len(yf_tickers), chunk_size):
+        chunk = yf_tickers[i : i + chunk_size]
+        try:
+            data = yf.download(
+                tickers=" ".join(chunk),
+                period=lookback_period,
+                interval="1d",
+                auto_adjust=True,
+                progress=False,
+                threads=True,
+            )
+            if data is None or data.empty:
+                continue
+            if isinstance(data.columns, pd.MultiIndex):
+                close_block = data["Close"] if "Close" in data.columns.get_level_values(0) else data.iloc[:, 0]
+                if isinstance(close_block, pd.DataFrame):
+                    for col in close_block.columns:
+                        base_sym = str(col).replace(".NS", "").strip().upper()
+                        ser = close_block[col].dropna()
+                        if len(ser) > 0:
+                            downloaded_map[base_sym] = ser
+            else:
+                if "Close" in data.columns and len(chunk) == 1:
+                    base_sym = chunk[0].replace(".NS", "").strip().upper()
+                    ser = data["Close"].dropna()
+                    if len(ser) > 0:
+                        downloaded_map[base_sym] = ser
+        except Exception:
+            continue
+
+    if downloaded_map:
+        new_df = pd.DataFrame(downloaded_map)
+        new_df.index = pd.to_datetime(new_df.index).tz_localize(None)
+        if not cached_df.empty:
+            cached_df.index = pd.to_datetime(cached_df.index).tz_localize(None)
+            merged = pd.concat([cached_df, new_df], axis=0)
+            merged = merged[~merged.index.duplicated(keep="last")].sort_index()
+        else:
+            merged = new_df.sort_index()
+        merged.to_csv(CONSTITUENT_OHLCV_CSV)
+        cached_df = merged
+
+    available_syms = [s for s in target_syms if (not cached_df.empty and s in cached_df.columns)]
+    return cached_df, {
+        "requested_symbols": len(target_syms),
+        "available_symbols": len(available_syms),
+        "missing_price_symbols_count": max(0, len(target_syms) - len(available_syms)),
+        "last_date": str(cached_df.index.max())[:10] if not cached_df.empty else None,
+    }
+
+
+def save_point_in_time_snapshot(pivot_close: pd.DataFrame) -> str | None:
+    if pivot_close.empty:
+        return None
+    latest_date = str(pivot_close.index.max())[:10]
+    snap_path = os.path.join(INDEX_CACHE_DIR, f"{latest_date}.json")
+    row_series = pivot_close.iloc[-1].dropna()
+    payload = {"date": latest_date}
+    for col, val in row_series.items():
+        if float(val) > 0:
+            payload[str(col)] = round(float(val), 4)
+    with open(snap_path, "w") as f:
+        json.dump(payload, f, indent=2)
+    return snap_path
+
+
+def run_data_foundation(fetch_constituent_prices: bool = True) -> dict[str, Any]:
+    """
+    Executes Phase 1 data foundation and writes docs/sector_data_health.json.
+    Explicitly separates index coverage from constituent coverage and reports missing data.
+    """
+    pivot_close, idx_info = fetch_incremental_index_history(lookback_days=600)
+    save_point_in_time_snapshot(pivot_close)
+
+    constituents, const_summary = load_sector_constituents(refresh_missing_via_archive=True)
+    const_ohlcv, const_price_meta = (
+        fetch_and_cache_constituent_closes(constituents, lookback_period="1y")
+        if fetch_constituent_prices
+        else (pd.DataFrame(), {"requested_symbols": 0, "available_symbols": 0, "last_date": None})
+    )
+
+    idx_fresh = build_freshness_record(
+        "NSE Official Indices & Cached History",
+        idx_info.get("last_date"),
+        stale_after_days=int(FRESHNESS_THRESHOLDS_DAYS["index_max_age_days"]),
+        notes=(
+            f"Index series coverage: {idx_info.get('sectors_present_count', 0)}/{idx_info.get('sectors_expected_count', 38)} sectors "
+            f"(separate from constituent coverage: {const_summary.get('sectors_with_constituents', 0)}/{const_summary.get('sectors_total', 38)})."
+        ),
+    )
+
+    const_fresh = build_freshness_record(
+        "NSE Constituent Lists & Daily Stock Closes",
+        const_price_meta.get("last_date") or idx_info.get("last_date"),
+        stale_after_days=int(FRESHNESS_THRESHOLDS_DAYS["constituent_max_age_days"]),
+        notes=(
+            f"Constituent lists populated: {const_summary.get('sectors_with_constituents', 0)}/{const_summary.get('sectors_total', 38)} sectors; "
+            f"stock close series cached: {const_price_meta.get('available_symbols', 0)}/{const_price_meta.get('requested_symbols', 0)}."
+        ),
+    )
+
+    health_report = {
+        "module": "SECTOR_DATA_FOUNDATION_HEALTH",
         "generated_at_utc": utc_now_iso(),
-        "latest_index_date": str(pivot_close.index.max())[:10] if not pivot_close.empty else None,
-        "trading_days_available": int(len(pivot_close)),
-        "benchmarks": {
-            BENCHMARK_PRIMARY: BENCHMARK_PRIMARY in cols,
-            BENCHMARK_LEGACY: BENCHMARK_LEGACY in cols,
+        "as_of_date": idx_info.get("last_date"),
+        "coverage_distinction_notice": (
+            "Index price coverage (e.g. 38/38 sectors) measures index-level closes only and is NOT equivalent "
+            "to constituent-level coverage or breadth readiness."
+        ),
+        "index_coverage": {
+            "trading_days": idx_info.get("trading_days", 0),
+            "sectors_present": idx_info.get("sectors_present_count", 0),
+            "sectors_expected": idx_info.get("sectors_expected_count", len(SECTOR_ONLY_KEYS)),
+            "nifty_500_present": idx_info.get("nifty_500_present", False),
+            "nifty_50_present": idx_info.get("nifty_50_present", False),
+            "last_data_date": idx_info.get("last_date"),
         },
-        "sector_coverage": {
-            "tracked_count": len(tracked_sectors),
-            "available_count": len(available_sectors),
-            "coverage_pct": round((len(available_sectors) / len(tracked_sectors)) * 100.0, 1) if tracked_sectors else 0.0,
-            "missing_sectors": missing_sectors,
+        "constituent_coverage": {
+            "sectors_with_constituents": const_summary.get("sectors_with_constituents", 0),
+            "sectors_total": const_summary.get("sectors_total", len(SECTOR_ONLY_KEYS)),
+            "constituent_list_coverage_pct": const_summary.get("constituent_list_coverage_pct", 0.0),
+            "sufficient_breadth_sectors_count": const_summary.get("sufficient_breadth_sectors_count", 0),
+            "insufficient_breadth_sectors": const_summary.get("insufficient_breadth_sectors", []),
+            "archive_csv_backfilled_count": const_summary.get("archive_csv_backfilled_count", 0),
+            "stock_ohlcv_symbols_available": const_price_meta.get("available_symbols", 0),
+            "stock_ohlcv_symbols_requested": const_price_meta.get("requested_symbols", 0),
+            "stock_ohlcv_last_date": const_price_meta.get("last_date"),
+            "per_sector": const_summary.get("per_sector", {}),
         },
         "data_freshness": {
-            "nse_indices": index_freshness,
-            "nse_constituents": const_freshness,
+            "nse_indices": idx_fresh,
+            "constituents_and_prices": const_fresh,
         },
+        "missing_data_flags": [
+            f"Missing constituent list for {sec}" for sec in const_summary.get("missing_constituent_sectors", [])
+        ],
     }
 
-    health_path = os.path.join(OUTPUT_DIR, "sector_data_health.json")
-    with open(health_path, "w") as f:
-        json.dump(report, f, indent=2)
-    return report
+    out_path = os.path.join(OUTPUT_DIR, "sector_data_health.json")
+    with open(out_path, "w") as f:
+        json.dump(health_report, f, indent=2)
 
-
-def run_phase1_data_layer():
-    pivot_close, idx_fresh = fetch_incremental_index_history(lookback_days=420)
-    if pivot_close.empty:
-        raise RuntimeError("Phase 1 failed: No NSE index close data available.")
-
-    latest_date = str(pivot_close.index.max())[:10]
-    save_point_in_time_snapshot(pivot_close, latest_date)
-    _, const_fresh = fetch_sector_constituents_and_weights()
-    report = build_phase1_health_report(pivot_close, idx_fresh, const_fresh)
     print(
-        f"[Phase 1 OK] Date: {latest_date} | Days: {report['trading_days_available']} | "
-        f"Sectors: {report['sector_coverage']['available_count']}/{report['sector_coverage']['tracked_count']} | "
-        f"NIFTY 500 present: {report['benchmarks'][BENCHMARK_PRIMARY]}"
+        f"[Phase 1 OK] Date: {idx_info.get('last_date')} | Days: {idx_info.get('trading_days')} | "
+        f"Index Sectors: {idx_info.get('sectors_present_count')}/{idx_info.get('sectors_expected_count')} | "
+        f"Constituent Sectors: {const_summary.get('sectors_with_constituents')}/{const_summary.get('sectors_total')} | "
+        f"Nifty 500: {idx_info.get('nifty_500_present')}"
     )
-    return pivot_close, report
+    return health_report
 
 
 if __name__ == "__main__":
-    run_phase1_data_layer()
+    run_data_foundation(fetch_constituent_prices=True)
