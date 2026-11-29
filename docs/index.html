@@ -267,15 +267,36 @@
 
       <div class="card">
         <h2>2. Dual Sector Graph: Wagner &amp; Pedicelli (RORO) + NSE Sector RRG</h2>
-        <div id="roro-banner" style="margin: 4px 0 10px; font-weight: 700; color: #4ade80; font-size: 0.88rem;"></div>
+        <div id="roro-banner" style="margin: 4px 0 6px; font-weight: 700; color: #4ade80; font-size: 0.88rem;"></div>
+        <div class="kpi-grid" id="roro-meta-grid"></div>
         <img class="chart" id="rrg-img" src="roro_rrg_chart.png" alt="Dual RORO and RRG Sector Chart" />
 
-        <details>
-          <summary>View Wagner &amp; Pedicelli (RORO) Macro Factor Breakdown</summary>
+        <details open>
+          <summary>View RORO Factor Breakdown (10D / 21D / 42D Z-Scores &amp; Contribution)</summary>
           <div class="table-wrap" style="margin-top:8px;">
             <table>
-              <thead><tr><th>Official NSE Cross-Asset Factor</th><th>21D Chg %</th><th>RORO Z-Score</th><th>Regime Vote</th></tr></thead>
+              <thead>
+                <tr>
+                  <th>Official NSE Cross-Asset Factor</th>
+                  <th>21D Chg %</th>
+                  <th>Z-10D</th>
+                  <th>Z-21D</th>
+                  <th>Z-42D</th>
+                  <th>Share %</th>
+                  <th>Regime Vote</th>
+                </tr>
+              </thead>
               <tbody id="roro-body"></tbody>
+            </table>
+          </div>
+        </details>
+
+        <details>
+          <summary>View Recent RORO Regime History</summary>
+          <div class="table-wrap" style="margin-top:8px;max-height:220px;">
+            <table>
+              <thead><tr><th>Date</th><th>Composite Z</th><th>Regime</th></tr></thead>
+              <tbody id="roro-history-body"></tbody>
             </table>
           </div>
         </details>
@@ -668,7 +689,7 @@
         return;
       }
 
-      metaEl.innerText = `Last Sync: ${macroData.updated_at_utc || "N/A"} | RBI: ${macroData.india_macro?.rbi_stance || ""} | Budget/PLI: ${macroData.budget_and_pli?.budget_capex || ""}`;
+      metaEl.innerText = `Last Sync: ${macroData.updated_at_utc || "N/A"} | Source: ${macroData.news_provider || "PIB + Google News"} | RBI: ${macroData.india_macro?.rbi_stance || ""}`;
 
       const lm = macroData.live_market_macro || {};
       const fm = macroData.fred_macro || {};
@@ -701,7 +722,7 @@
             title: h.title
           }));
 
-      alertsEl.innerHTML = alerts.slice(0, 8).map(a => `
+      alertsEl.innerHTML = alerts.slice(0, 10).map(a => `
         <tr>
           <td style="color:#94a3b8;">${(a.published || "").slice(0, 16)}</td>
           <td><span class="badge b-align">${a.stance}</span></td>
@@ -737,6 +758,55 @@
             <td><span class="badge ${dec.cls}">${dec.label}</span> <span style="color:#94a3b8;font-size:0.73rem;">${dec.note}</span></td>
           </tr>`;
       }).join("");
+    }
+
+    function renderRoroDetails(rf) {
+      const blended = rf.blended_score_10_21_42 ?? rf.composite_score ?? 0;
+      const traj = rf.trajectory || "Steady / Range-Bound →";
+      const trajDelta = rf.trajectory_delta ?? 0;
+      const agree = rf.agreement_pct ?? 0;
+      const conflict = Boolean(rf.conflict_detected);
+
+      document.getElementById("roro-meta-grid").innerHTML = `
+        <div class="kpi-box">
+          <div class="kpi-label">Blended Z (10D/21D/42D)</div>
+          <div class="kpi-val ${blended >= 0 ? 'pos' : 'neg'}">${blended > 0 ? '+' : ''}${blended}</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Regime Trajectory (10D vs 42D)</div>
+          <div class="kpi-val" style="font-size:0.92rem;">${traj} (${trajDelta > 0 ? '+' : ''}${trajDelta})</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Factor Agreement</div>
+          <div class="kpi-val">${agree}% <span style="font-size:0.74rem;color:#94a3b8;">(${rf.risk_on_count || 0} On / ${rf.risk_off_count || 0} Off)</span></div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Signal Conflict Check</div>
+          <div class="kpi-val" style="font-size:0.84rem;"><span class="badge ${conflict ? 'b-warn' : 'b-buy'}">${conflict ? 'CONFLICT ALERT' : 'ALIGNED'}</span></div>
+          <div style="font-size:0.71rem;color:#94a3b8;margin-top:3px;">${rf.conflict_note || ""}</div>
+        </div>
+      `;
+
+      document.getElementById("roro-body").innerHTML = (rf.factors || []).map(f => `
+        <tr>
+          <td>${f.factor}</td>
+          <td class="${(f.chg_21d_pct || 0) >= 0 ? 'pos' : 'neg'}">${(f.chg_21d_pct || 0) > 0 ? '+' : ''}${f.chg_21d_pct ?? 0}%</td>
+          <td class="${(f.z_10d || 0) >= 0 ? 'pos' : 'neg'}">${(f.z_10d || 0) > 0 ? '+' : ''}${f.z_10d ?? 0}</td>
+          <td class="${(f.z_score || 0) >= 0 ? 'pos' : 'neg'}">${(f.z_score || 0) > 0 ? '+' : ''}${f.z_score ?? 0}</td>
+          <td class="${(f.z_42d || 0) >= 0 ? 'pos' : 'neg'}">${(f.z_42d || 0) > 0 ? '+' : ''}${f.z_42d ?? 0}</td>
+          <td>${f.contribution_pct ?? 0}%</td>
+          <td><strong>${f.vote}</strong></td>
+        </tr>`).join("");
+
+      const histRows = (rf.history || []).slice(-15).reverse();
+      document.getElementById("roro-history-body").innerHTML = histRows.length
+        ? histRows.map(h => `
+            <tr>
+              <td>${h.date}</td>
+              <td class="${h.score >= 0 ? 'pos' : 'neg'}">${h.score > 0 ? '+' : ''}${h.score}</td>
+              <td><span class="badge ${h.regime === 'RISK-ON' ? 'b-buy' : (h.regime === 'RISK-OFF' ? 'b-warn' : 'b-avoid')}">${h.regime}</span></td>
+            </tr>`).join("")
+        : `<tr><td colspan="3" style="color:#94a3b8;">No historical RORO points yet.</td></tr>`;
     }
 
     function buildGcTopSectorPills() {
@@ -778,15 +848,9 @@
 
       const rf = secData.roro_finding || { regime: "Neutral", composite_score: 0, factors: [] };
       document.getElementById("roro-banner").innerText =
-        `Wagner & Pedicelli Regime: ${rf.regime} | Composite Z-Score: ${rf.composite_score > 0 ? "+" : ""}${rf.composite_score}`;
+        `Wagner & Pedicelli Regime: ${rf.regime} | 21D Z-Score: ${rf.composite_score > 0 ? "+" : ""}${rf.composite_score}`;
 
-      document.getElementById("roro-body").innerHTML = (rf.factors || []).map(f => `
-        <tr>
-          <td>${f.factor}</td>
-          <td class="${f.chg_21d_pct >= 0 ? 'pos' : 'neg'}">${f.chg_21d_pct}%</td>
-          <td class="${f.z_score >= 0 ? 'pos' : 'neg'}">${f.z_score > 0 ? '+' : ''}${f.z_score}</td>
-          <td><strong>${f.vote}</strong></td>
-        </tr>`).join("");
+      renderRoroDetails(rf);
 
       allRrgData = secData.rrg_finding || [];
       allRrgData.forEach(r => {
