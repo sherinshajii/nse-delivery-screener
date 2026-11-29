@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29 08:17 UTC",
+  "updated_at_utc": "2026-11-29 08:32 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -66,6 +66,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nc0VpNTJmRXBxTmJpaFNoZnpaQ3c2MzBYdmtzaVZPUU1vUEhyME92QmRUb2ptODRtSjBDZUgyUmw2NnFVY0hKT3ppQmluYl8wVG10UkMwQ3VySE5iUlFPNFEzejQtUQ?oc=5"
     },
     {
+      "published": "2026-11-29 06:44",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXVxVE5LbTkwOXUzeGlCd1NBMzBDN043ai1sWTJsbTV5eXNhcUJ0bVl1WG9NMkVqMW9PeFFLUVdGOFA4NVpGeWZpQjAxbHZVOUpZWFdOU2ZQUDdVbmhOSV9PZDl5Y3FJYkpfTkJKT3lhSFFJYXVSWV92RXgyV3RaVEZKNzdLOWVtNDkyYVhRTENucDVKMnVIMmFEWHBFWFRYTUR2aVhfamRDa2RaS19WYjRHNlJvejBscnpDT1cwdWdoX0pGc1dzNmJKUlJWZWY1MHJMMVAzWdIB3AFBVV95cUxObDBwV1o5bFJELS16SldOdlIwMTZRblBEYmh2X1IyRFVsaUNiZUM4Q0drOHp3WkwtOWY5eldvS1l0dWExRmNmVVBvUm9OdnBqNk1GcTdZbEx4TDNieFNGLXlMXzBObHhJbGowZGNEdlAtNG11V21fdmE3V3hwbzA3VGpaYzVCUk9DR0xmOGJhWF9UYjJtdDhmQy1qSzV6ejZjdWJkRXhMbHpseTczTzZCUnhfRTJDN0kzZ1Z2ZnNvSTlzT3V2dnpTMUR6MFdvVTFZcnh5YngxdmE2Tnpw?oc=5"
+    },
+    {
       "published": "2026-11-29 05:25",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
@@ -116,6 +126,26 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNHUlFaVlNrOElnTDlRUGxXbXI1TWEzbHJqVVFXV2ZRMVltdzhYQjhFSEFjZEJyQkZ0dmdNbi12RG9YVEpYdmFZelllaDlnb0x5SG8tNTduRkRpTDNZTmRyOVdBU3lPaXd4Q2NnY0RQU2R1V19DNGU2WVBwT1R5Q0dXYkFCaWhMcjgzZzI4My05Zw?oc=5"
     },
     {
+      "published": "2026-11-28 11:43",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5"
+    },
+    {
+      "published": "2026-11-28 11:37",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Indian rupee strengthens fastest in Asia, gains 2.58%: How did China and Japan fall behind? - Bhaskar English",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmw5dkRCRXQzYy1TallFSnZlYXlONGR6QlFoN1ZVVGEycTdPVDZRNTJUX3piODZZRlZPMjNzUm1aQkpteUdqalIwNE5kOXA0RzJKSF8zLVZTeGlEQ3htcXlvbDZqLW54Q0JHNkdjeWRhbXdmOWFVQVVnNHdIZ1BNRXYyc2xlaVlCdFBoQ0d3WjF6SEF6c1JFSi1JTEJudlRVaFJGeVo2NHJMakdORzlrXzhmNkF2bXg2S0pFUTY3c9IBxAFBVV95cUxOQUFrdDhRZXU5cWpJbElqZWNLZjFzS3p6eExLeUpaMUNTYXE0aUhOSDdBYnNiLVNXRDZhUjloZUs0RWpDV3MtRHdZQS1pTUx6Wjc0cG9abEtsSHlrbzIydXltRHZ6blZxX1d2dkptVHR1OS02RU9XSXJzRE9DclNEUTR5TGdQdkMxbHlNUDZWcUFxMEZUdEV5MVd2a09CN3A3R09Va1lpeXVtX2J1ek5mQ1lzRV9CMjZVT29DT0xKM0xPejhR?oc=5"
+    },
+    {
       "published": "2026-11-28 11:31",
       "source": "Google News IN",
       "stance": "HEADWIND",
@@ -144,42 +174,16 @@
       ],
       "title": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckNHeldBLXk0dmhoT0MtRUZJdlM0b3JjUDFyOEt3YzVyTmtUWEZOZUZHdlhsUWQxaGgwcmNPWkRnNE1LNEZYRjNZcGVWaXBqa2tySklpZEV4QldBWjNUOFdyX0lmLXRZRWM4WXRiTWF6QVpnUEdvNUs5dXNFLVlOQTBFaXdpellsZlNsZm1qeXRJUjZFZDA1cGhMa1ZBOG1HVGZQV0w2Z3pQTmJVZnJfRjNiOWxadXZBWU0wSzdzUnJtVW10QWxLTmk0djE0dkQ0cHM0cTlxZlnSAd4BQVVfeXFMT1FKeTJ5QUE5eDdJVllOYzMtMzJrNWtDVDBUaVc4dzZHMjd5QkwwOGFBYXJfZ29hc3hOLWVfLVdfNndQRm1tMWt0NFp1bFIySWNzalFCTmtqaVc2ZDBZRG03SmdsczlmR1puT0tMSmZoQXF1bXJ1VVJlSXAwaUpudnNkMnBjd3VSM0dHVkZWWHh4Yk81NU0xMTNwSDdxa0NreXFkWXRVVVJ6T1lZUkxvYnM0V1Q5ZUY4UDY1aXM5ZlF6aGthYVNQei0xMHpYSWFDTFU2cXRsRWtZRDlxVUhB?oc=5"
-    },
-    {
-      "published": "2026-11-28 10:17",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHVNWVUySGtaUjRGQy10UnN6elJLbW1UU0xWbU1HRDBvdS05aVFEUEJoRHFSSUF3ZGxzNkMyelVCaGNITWFvWnp0dUt0Y0dXcGR1UjI0UjgxN01WTUJjNlY2dFhrSzlVNVJ6bDFUQnNHRWRZVEdwU2VDVC1TY042YmlmUHBGNkp5UjhrTGhpeV8zQQ?oc=5"
-    },
-    {
-      "published": "2026-11-28 09:46",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVXVXMGNQcXpzeVFwSW9PaW03RktzMXNUTFBxd25XVkh4a2thQWpkdkgtWnZxdTloTXVONnRzb0dNZnZEZzdkZG9vZEFRbkplSEd3b2pHc3VNUWRpNGo5UDQzSlQ0bXdtTVRF?oc=5"
-    },
-    {
-      "published": "2026-11-28 09:13",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTXZfcHo2bDZJRlF0TkcxOGUyRmVIZV9qTndEUVBwQlZMTEJ6NHBZRVd1d29qTWFQUEpTYkZKYkloZ000ZDMzWWY3QlAzZzMwRG9pU1FSbENscUYyYWpMc0ctYzF6Y25BY3hhRWgwNGgwZkhmU2lQZDAyR0x0ZllRcEZhUk03RjRhWWFSUk9fdWkyTDNKR3NzNTM2RWJ4cFZlemZyd3lKbWJwcXE1Zkh1QmJIcmE1V0wxWFZnbFpFdEVYcFJsV1ZuaU1Obmo5cHRLTm1OQ1ZyVXBXMklmOUJXeENlejh2ZnpoUkx0bG5qZ3V1b0M4YzQ5LXByT1lrdjV5S29hQTdxbVh4UG9ObU9kbXR6S1RvNnZqUkJxN0VB0gGjAkFVX3lxTE5Ya0ZKZ0I5ZG5XRV9MVWtnQm9CVTRSSzhvdUtnQXBrUzRFWkFrTnZyRlRKSndjRlVFZU5WQ3R3MXNRaDhOWENBMXdCMFNGeWRvYmpzclV3eWcyU0tSN2ZrN0NnQmgtalFZTWRDc3RSUkVoSkJEa2hCZmthenZTeFRvZllsNEw5bW0yeWp4enlXMHgzMDh5Y0k3ZmRBUHVFOTNwQmp3N0JvRzJ6aFNRMzJoWDkzOWFobl9EV2dzV29kVUN1TDNEc2xHOEhfWnBiWFFNZHBxTG9BV2R3ZmE2LWJLT2JwdHE1X3ZhYVZKNEJQUnlodDIzemZEUllLdzA5NGFhVm5kcTY1LXRUUzlfYnBmMzQ3NlJocDlqQ0xqWG5wNU0yOA?oc=5"
     }
   ],
   "live_headlines": [
     {
       "published": "2026-11-29 07:04",
       "title": "[Google News IN] RBI Eases Daily CRR Requirement to 90% as Liquidity Tightens - Elets BFSI"
+    },
+    {
+      "published": "2026-11-29 06:44",
+      "title": "[Google News IN] Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - The Hans India"
     },
     {
       "published": "2026-11-29 05:25",
@@ -202,6 +206,14 @@
       "title": "[Google News IN] India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance"
     },
     {
+      "published": "2026-11-28 11:43",
+      "title": "[Google News IN] Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo"
+    },
+    {
+      "published": "2026-11-28 11:37",
+      "title": "[Google News IN] Indian rupee strengthens fastest in Asia, gains 2.58%: How did China and Japan fall behind? - Bhaskar English"
+    },
+    {
       "published": "2026-11-28 11:31",
       "title": "[Google News IN] Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks - Livemint"
     },
@@ -212,18 +224,6 @@
     {
       "published": "2026-11-28 10:30",
       "title": "[Google News IN] India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com"
-    },
-    {
-      "published": "2026-11-28 10:17",
-      "title": "[Google News IN] RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance"
-    },
-    {
-      "published": "2026-11-28 09:46",
-      "title": "[Google News IN] RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI"
-    },
-    {
-      "published": "2026-11-28 09:13",
-      "title": "[Google News IN] Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
     }
   ]
 }
