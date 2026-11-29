@@ -1,0 +1,4402 @@
+{
+  "engine": "ENGINE_B_FUTURE_SECTOR_POTENTIAL",
+  "generated_at_utc": "2026-11-29T05:50:33Z",
+  "weights": {
+    "pli_policy": 0.2,
+    "union_budget": 0.2,
+    "global_macro": 0.2,
+    "indian_macro": 0.2,
+    "industry_fundamentals": 0.2
+  },
+  "horizons_supported": [
+    "1-3M",
+    "3-6M",
+    "6-12M"
+  ],
+  "freshness": {
+    "source": "Macro & Policy Feed (macro_policy.json + Policy/PLI Profiles)",
+    "last_data_date": "2026-11-29",
+    "recorded_at_utc": "2026-11-29T05:50:33Z",
+    "age_days": 0,
+    "freshness_status": "FRESH",
+    "is_usable": true,
+    "notes": "PIB Official RSS + Google News India RSS"
+  },
+  "top_opportunities": {
+    "top_5_1_3m": [
+      "NIFTY INDIA DEFENCE",
+      "NIFTY AUTO",
+      "NIFTY INFRASTRUCTURE",
+      "NIFTY PHARMA",
+      "NIFTY BANK"
+    ],
+    "top_5_3_6m": [
+      "NIFTY INDIA DEFENCE",
+      "NIFTY AUTO",
+      "NIFTY INFRASTRUCTURE",
+      "NIFTY PHARMA",
+      "NIFTY BANK"
+    ],
+    "top_5_6_12m": [
+      "NIFTY INDIA DEFENCE",
+      "NIFTY AUTO",
+      "NIFTY INFRASTRUCTURE",
+      "NIFTY PHARMA",
+      "NIFTY BANK"
+    ]
+  },
+  "independent_methodologies": {
+    "wagner": {
+      "methodology": "Independent Wagner-style macro/regime alignment screen (adapted to NSE sector policy & macro sensitivity)",
+      "required_inputs": [
+        "RORO/macro stance",
+        "Sector policy/macro sensitivity profile",
+        "Engine B pillar scores"
+      ],
+      "assumptions_and_adaptations": "Adapted for NSE sectors using documented macro/policy sensitivity weights; does not claim verbatim replication of proprietary/institutional implementations.",
+      "confidence_level": "MEDIUM",
+      "promising_sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY AUTO",
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY PHARMA",
+        "NIFTY BANK"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "sector": "NIFTY INDIA DEFENCE",
+          "score": 74.8
+        },
+        {
+          "rank": 2,
+          "sector": "NIFTY AUTO",
+          "score": 70.2
+        },
+        {
+          "rank": 3,
+          "sector": "NIFTY INFRASTRUCTURE",
+          "score": 69.2
+        },
+        {
+          "rank": 4,
+          "sector": "NIFTY PHARMA",
+          "score": 67.7
+        },
+        {
+          "rank": 5,
+          "sector": "NIFTY BANK",
+          "score": 63.9
+        },
+        {
+          "rank": 6,
+          "sector": "NIFTY IT",
+          "score": 57.2
+        },
+        {
+          "rank": 7,
+          "sector": "NIFTY FINANCIAL SERVICES",
+          "score": 50.2
+        },
+        {
+          "rank": 8,
+          "sector": "NIFTY FMCG",
+          "score": 50.2
+        },
+        {
+          "rank": 9,
+          "sector": "NIFTY MEDIA",
+          "score": 50.2
+        },
+        {
+          "rank": 10,
+          "sector": "NIFTY METAL",
+          "score": 50.2
+        },
+        {
+          "rank": 11,
+          "sector": "NIFTY REALTY",
+          "score": 50.2
+        },
+        {
+          "rank": 12,
+          "sector": "NIFTY HEALTHCARE INDEX",
+          "score": 50.2
+        },
+        {
+          "rank": 13,
+          "sector": "NIFTY CONSUMER DURABLES",
+          "score": 50.2
+        },
+        {
+          "rank": 14,
+          "sector": "NIFTY OIL & GAS",
+          "score": 50.2
+        },
+        {
+          "rank": 15,
+          "sector": "NIFTY PSU BANK",
+          "score": 50.2
+        },
+        {
+          "rank": 16,
+          "sector": "NIFTY PRIVATE BANK",
+          "score": 50.2
+        },
+        {
+          "rank": 17,
+          "sector": "NIFTY ENERGY",
+          "score": 50.2
+        },
+        {
+          "rank": 18,
+          "sector": "NIFTY COMMODITIES",
+          "score": 50.2
+        },
+        {
+          "rank": 19,
+          "sector": "NIFTY CPSE",
+          "score": 50.2
+        },
+        {
+          "rank": 20,
+          "sector": "NIFTY PSE",
+          "score": 50.2
+        },
+        {
+          "rank": 21,
+          "sector": "NIFTY CAPITAL GOODS",
+          "score": 50.2
+        },
+        {
+          "rank": 22,
+          "sector": "NIFTY CEMENT",
+          "score": 50.2
+        },
+        {
+          "rank": 23,
+          "sector": "NIFTY CHEMICALS",
+          "score": 50.2
+        },
+        {
+          "rank": 24,
+          "sector": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+          "score": 50.2
+        },
+        {
+          "rank": 25,
+          "sector": "NIFTY CONSTRUCTION",
+          "score": 50.2
+        },
+        {
+          "rank": 26,
+          "sector": "NIFTY CONSUMER SERVICES",
+          "score": 50.2
+        },
+        {
+          "rank": 27,
+          "sector": "NIFTY HOSPITALS",
+          "score": 50.2
+        },
+        {
+          "rank": 28,
+          "sector": "NIFTY HOUSING FINANCE",
+          "score": 50.2
+        },
+        {
+          "rank": 29,
+          "sector": "NIFTY INDIA DIGITAL",
+          "score": 50.2
+        },
+        {
+          "rank": 30,
+          "sector": "NIFTY INDIA MANUFACTURING",
+          "score": 50.2
+        },
+        {
+          "rank": 31,
+          "sector": "NIFTY INDIA TOURISM",
+          "score": 50.2
+        },
+        {
+          "rank": 32,
+          "sector": "NIFTY INSURANCE",
+          "score": 50.2
+        },
+        {
+          "rank": 33,
+          "sector": "NIFTY NBFC",
+          "score": 50.2
+        },
+        {
+          "rank": 34,
+          "sector": "NIFTY POWER",
+          "score": 50.2
+        },
+        {
+          "rank": 35,
+          "sector": "NIFTY RETAIL",
+          "score": 50.2
+        },
+        {
+          "rank": 36,
+          "sector": "NIFTY SERVICES SECTOR",
+          "score": 50.2
+        },
+        {
+          "rank": 37,
+          "sector": "NIFTY TELECOMMUNICATIONS",
+          "score": 50.2
+        },
+        {
+          "rank": 38,
+          "sector": "NIFTY TRANSPORTATION & LOGISTICS",
+          "score": 50.2
+        }
+      ]
+    },
+    "pedicelli": {
+      "methodology": "Independent Pedicelli-style rotation & cycle-phase screen (adapted to sector cycle stage & macro context)",
+      "required_inputs": [
+        "Industry cycle stage",
+        "Horizon catalyst alignment",
+        "Macro/policy environment"
+      ],
+      "assumptions_and_adaptations": "Adapted as a standalone cycle/rotation perspective; kept completely independent of JdK RRG calculations.",
+      "confidence_level": "MEDIUM",
+      "promising_sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY AUTO",
+        "NIFTY PHARMA",
+        "NIFTY BANK"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "sector": "NIFTY INDIA DEFENCE",
+          "score": 73.9
+        },
+        {
+          "rank": 2,
+          "sector": "NIFTY INFRASTRUCTURE",
+          "score": 70.3
+        },
+        {
+          "rank": 3,
+          "sector": "NIFTY AUTO",
+          "score": 69.1
+        },
+        {
+          "rank": 4,
+          "sector": "NIFTY PHARMA",
+          "score": 67.9
+        },
+        {
+          "rank": 5,
+          "sector": "NIFTY BANK",
+          "score": 66.1
+        },
+        {
+          "rank": 6,
+          "sector": "NIFTY IT",
+          "score": 60.0
+        },
+        {
+          "rank": 7,
+          "sector": "NIFTY FINANCIAL SERVICES",
+          "score": 50.9
+        },
+        {
+          "rank": 8,
+          "sector": "NIFTY FMCG",
+          "score": 50.9
+        },
+        {
+          "rank": 9,
+          "sector": "NIFTY MEDIA",
+          "score": 50.9
+        },
+        {
+          "rank": 10,
+          "sector": "NIFTY METAL",
+          "score": 50.9
+        },
+        {
+          "rank": 11,
+          "sector": "NIFTY REALTY",
+          "score": 50.9
+        },
+        {
+          "rank": 12,
+          "sector": "NIFTY HEALTHCARE INDEX",
+          "score": 50.9
+        },
+        {
+          "rank": 13,
+          "sector": "NIFTY CONSUMER DURABLES",
+          "score": 50.9
+        },
+        {
+          "rank": 14,
+          "sector": "NIFTY OIL & GAS",
+          "score": 50.9
+        },
+        {
+          "rank": 15,
+          "sector": "NIFTY PSU BANK",
+          "score": 50.9
+        },
+        {
+          "rank": 16,
+          "sector": "NIFTY PRIVATE BANK",
+          "score": 50.9
+        },
+        {
+          "rank": 17,
+          "sector": "NIFTY ENERGY",
+          "score": 50.9
+        },
+        {
+          "rank": 18,
+          "sector": "NIFTY COMMODITIES",
+          "score": 50.9
+        },
+        {
+          "rank": 19,
+          "sector": "NIFTY CPSE",
+          "score": 50.9
+        },
+        {
+          "rank": 20,
+          "sector": "NIFTY PSE",
+          "score": 50.9
+        },
+        {
+          "rank": 21,
+          "sector": "NIFTY CAPITAL GOODS",
+          "score": 50.9
+        },
+        {
+          "rank": 22,
+          "sector": "NIFTY CEMENT",
+          "score": 50.9
+        },
+        {
+          "rank": 23,
+          "sector": "NIFTY CHEMICALS",
+          "score": 50.9
+        },
+        {
+          "rank": 24,
+          "sector": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+          "score": 50.9
+        },
+        {
+          "rank": 25,
+          "sector": "NIFTY CONSTRUCTION",
+          "score": 50.9
+        },
+        {
+          "rank": 26,
+          "sector": "NIFTY CONSUMER SERVICES",
+          "score": 50.9
+        },
+        {
+          "rank": 27,
+          "sector": "NIFTY HOSPITALS",
+          "score": 50.9
+        },
+        {
+          "rank": 28,
+          "sector": "NIFTY HOUSING FINANCE",
+          "score": 50.9
+        },
+        {
+          "rank": 29,
+          "sector": "NIFTY INDIA DIGITAL",
+          "score": 50.9
+        },
+        {
+          "rank": 30,
+          "sector": "NIFTY INDIA MANUFACTURING",
+          "score": 50.9
+        },
+        {
+          "rank": 31,
+          "sector": "NIFTY INDIA TOURISM",
+          "score": 50.9
+        },
+        {
+          "rank": 32,
+          "sector": "NIFTY INSURANCE",
+          "score": 50.9
+        },
+        {
+          "rank": 33,
+          "sector": "NIFTY NBFC",
+          "score": 50.9
+        },
+        {
+          "rank": 34,
+          "sector": "NIFTY POWER",
+          "score": 50.9
+        },
+        {
+          "rank": 35,
+          "sector": "NIFTY RETAIL",
+          "score": 50.9
+        },
+        {
+          "rank": 36,
+          "sector": "NIFTY SERVICES SECTOR",
+          "score": 50.9
+        },
+        {
+          "rank": 37,
+          "sector": "NIFTY TELECOMMUNICATIONS",
+          "score": 50.9
+        },
+        {
+          "rank": 38,
+          "sector": "NIFTY TRANSPORTATION & LOGISTICS",
+          "score": 50.9
+        }
+      ]
+    }
+  },
+  "sectors": [
+    {
+      "sector": "NIFTY INDIA DEFENCE",
+      "future_potential_score": 73.7,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 78.0,
+        "union_budget": 76.0,
+        "global_macro": 67.0,
+        "indian_macro": 72.5,
+        "industry_fundamentals": 75.0
+      },
+      "pli_analysis": {
+        "active": true,
+        "financial_implementation": "Indigenization & Order-Backed",
+        "beneficiaries_receiving": true,
+        "capacity_rising": true,
+        "market_share_gaining": true,
+        "exposure_type": "Direct Defence & Aerospace Manufacturers",
+        "priced_in_note": "High-visibility order books carry valuation sensitivity; execution speed is key",
+        "score": 78.0,
+        "confidence": "MEDIUM",
+        "note": "Domestic procurement lists and indigenization push favor indigenous platforms and subsystems."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Sustained Capital Outlay Priority",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Monitor capital vs revenue defence budget split and actual quarterly delivery/billing",
+        "timeline": "Medium-to-Long Term (3-12M+)",
+        "score": 76.0,
+        "confidence": "MEDIUM",
+        "note": "Multi-year defence modernization and capital acquisition drive multi-quarter order pipelines."
+      },
+      "global_macro_analysis": {
+        "score": 67.0,
+        "confidence": "LOW",
+        "note": "Geopolitical tensions and global supply chains influence defence exports and imported avionics/subsystems."
+      },
+      "indian_macro_analysis": {
+        "score": 72.5,
+        "confidence": "MEDIUM",
+        "note": "Sovereign fiscal priority anchors spending relative to private rate-sensitive sectors."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Early-to-Accelerating Expansion",
+        "growth_type": "Structural Indigenization + Order Cycle",
+        "score": 75.0,
+        "confidence": "MEDIUM",
+        "note": "Long order backlogs support visibility, though execution delays and working-capital cycles require tracking."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 74.8
+        },
+        "pedicelli": {
+          "score": 73.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Order wins, tenders & quarterly execution updates"
+          ],
+          "negative_catalysts": [
+            "Execution/supply-chain bottlenecks",
+            "Valuation compression after sharp rallies",
+            "Policy/tender timing"
+          ],
+          "market_confirmation_status": "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Sub-assembly deliveries & export enquiries"
+          ],
+          "negative_catalysts": [
+            "Execution/supply-chain bottlenecks",
+            "Valuation compression after sharp rallies",
+            "Policy/tender timing"
+          ],
+          "market_confirmation_status": "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Multi-year order book conversion into revenue"
+          ],
+          "negative_catalysts": [
+            "Execution/supply-chain bottlenecks",
+            "Valuation compression after sharp rallies",
+            "Policy/tender timing"
+          ],
+          "market_confirmation_status": "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY AUTO",
+      "future_potential_score": 68.5,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 74.0,
+        "union_budget": 68.0,
+        "global_macro": 62.0,
+        "indian_macro": 68.5,
+        "industry_fundamentals": 70.0
+      },
+      "pli_analysis": {
+        "active": true,
+        "financial_implementation": "Partial / Tranche-Based",
+        "beneficiaries_receiving": true,
+        "capacity_rising": true,
+        "market_share_gaining": true,
+        "exposure_type": "Direct OEM & Auto-Component Exposure",
+        "priced_in_note": "Select EV/auto leaders discount near-term volume growth; verify margins",
+        "score": 74.0,
+        "confidence": "MEDIUM",
+        "note": "PLI-Auto & ACC battery push support domestic localization; EV adoption & competition vary by sub-segment."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Higher Capex & Clean Mobility Focus",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Track official Budget BE vs RE/Actual execution and state/central EV/charging rollouts",
+        "timeline": "Medium-to-Long Term (6-12M+)",
+        "score": 68.0,
+        "confidence": "MEDIUM",
+        "note": "Public capex and EV/logistics support aid commercial & utility vehicle demand over multi-quarter cycles."
+      },
+      "global_macro_analysis": {
+        "score": 62.0,
+        "confidence": "MEDIUM",
+        "note": "Crude oil, global auto supply chains, and export tariff shifts affect margins and export-facing OEMs."
+      },
+      "indian_macro_analysis": {
+        "score": 68.5,
+        "confidence": "MEDIUM",
+        "note": "Interest-rate cycle, retail financing availability, and rural/urban demand shape 2W and PV volumes."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Accelerating Growth",
+        "growth_type": "Cyclical + Structural EV/Premiumization",
+        "score": 70.0,
+        "confidence": "MEDIUM",
+        "note": "Strong domestic demand and premium mix offset cyclical volume swings; watch competitive intensity."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 70.2
+        },
+        "pedicelli": {
+          "score": 69.1
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Festive/seasonal retail demand & dealer restocking",
+            "Crude/commodity price stability"
+          ],
+          "negative_catalysts": [
+            "Rate hikes raising auto finance costs",
+            "Price competition & EV margin compression",
+            "Raw material spikes"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "RBI rate/liquidity pass-through to auto loans",
+            "New model & EV/hybrid launches"
+          ],
+          "negative_catalysts": [
+            "Rate hikes raising auto finance costs",
+            "Price competition & EV margin compression",
+            "Raw material spikes"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "PLI-Auto disbursements & localization ramp",
+            "Sustained domestic replacement cycle"
+          ],
+          "negative_catalysts": [
+            "Rate hikes raising auto finance costs",
+            "Price competition & EV margin compression",
+            "Raw material spikes"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY INFRASTRUCTURE",
+      "future_potential_score": 68.3,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Confirmed by Current Market Leadership",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 65.0,
+        "union_budget": 75.0,
+        "global_macro": 60.0,
+        "indian_macro": 71.5,
+        "industry_fundamentals": 70.0
+      },
+      "pli_analysis": {
+        "active": true,
+        "financial_implementation": "Indirect via Steel/Cement/Capital Goods",
+        "beneficiaries_receiving": false,
+        "capacity_rising": true,
+        "market_share_gaining": false,
+        "exposure_type": "Indirect Beneficiary via Public Capex",
+        "priced_in_note": "Execution pace and awarding vs billing drive near-term re-rating",
+        "score": 65.0,
+        "confidence": "MEDIUM",
+        "note": "Indirectly tied to industrial/manufacturing PLI through roads, rail, logistics, and power corridors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Core Public Capex Pillar",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare central capex monthly run-rate against full-year Budget Estimate",
+        "timeline": "Medium-to-Long Term (3-12M)",
+        "score": 75.0,
+        "confidence": "MEDIUM",
+        "note": "Roads, railways, urban transit, and power transmission remain central to government capital spending."
+      },
+      "global_macro_analysis": {
+        "score": 60.0,
+        "confidence": "MEDIUM",
+        "note": "Global commodity prices and foreign capital flows affect project costs and financing conditions."
+      },
+      "indian_macro_analysis": {
+        "score": 71.5,
+        "confidence": "MEDIUM",
+        "note": "Domestic capex execution and credit availability underpin contractor and infra asset pipelines."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Accelerating Growth",
+        "growth_type": "Policy/Capex-Driven",
+        "score": 70.0,
+        "confidence": "MEDIUM",
+        "note": "Order inflows and balance-sheet deleveraging improved over recent years; watch awarding pace."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 69.2
+        },
+        "pedicelli": {
+          "score": 70.3
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Monthly government capex & project awarding data"
+          ],
+          "negative_catalysts": [
+            "Slower project awarding or land/clearance delays",
+            "Margin pressure from bidding competition"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Monsoon exit and peak construction execution quarter"
+          ],
+          "negative_catalysts": [
+            "Slower project awarding or land/clearance delays",
+            "Margin pressure from bidding competition"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "Toll/tariff cash flows and order book conversion"
+          ],
+          "negative_catalysts": [
+            "Slower project awarding or land/clearance delays",
+            "Margin pressure from bidding competition"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY PHARMA",
+      "future_potential_score": 67.3,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Confirmed by Current Market Leadership",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 72.0,
+        "union_budget": 62.0,
+        "global_macro": 66.0,
+        "indian_macro": 67.5,
+        "industry_fundamentals": 69.0
+      },
+      "pli_analysis": {
+        "active": true,
+        "financial_implementation": "Active PLI for Bulk Drugs / KSMs / Medical Devices",
+        "beneficiaries_receiving": true,
+        "capacity_rising": true,
+        "market_share_gaining": true,
+        "exposure_type": "Direct API/Formulation/CDMO & Domestic Healthcare",
+        "priced_in_note": "US generic pricing, USFDA inspection outcomes, and CDMO traction differentiate winners",
+        "score": 72.0,
+        "confidence": "MEDIUM",
+        "note": "PLI supports domestic API/key starting material self-reliance alongside specialty/CDMO expansion."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Steady Healthcare & R&D Support",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Track central healthcare/Ayushman/R&D allocations and execution",
+        "timeline": "Medium-to-Long Term (3-12M)",
+        "score": 62.0,
+        "confidence": "LOW",
+        "note": "Domestic healthcare schemes support volume stability rather than explosive growth."
+      },
+      "global_macro_analysis": {
+        "score": 66.0,
+        "confidence": "MEDIUM",
+        "note": "Lower sensitivity to global interest rates and industrial slowdowns; sensitive to US pricing & regulation."
+      },
+      "indian_macro_analysis": {
+        "score": 67.5,
+        "confidence": "MEDIUM",
+        "note": "Defensive domestic chronic/acute demand and healthcare penetration provide steady floor."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Accelerating Growth (Select Segments)",
+        "growth_type": "Structural Healthcare + Specialty/CDMO",
+        "score": 69.0,
+        "confidence": "MEDIUM",
+        "note": "Company-specific pipeline, regulatory compliance, and margin mix drive dispersion."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 67.7
+        },
+        "pedicelli": {
+          "score": 67.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "USFDA facility clearances & quarterly domestic/US margin prints"
+          ],
+          "negative_catalysts": [
+            "USFDA observations/warning letters",
+            "US generic price erosion",
+            "Currency volatility"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "New product launches & CDMO/specialty ramp"
+          ],
+          "negative_catalysts": [
+            "USFDA observations/warning letters",
+            "US generic price erosion",
+            "Currency volatility"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Constructive / Potential Outperformer",
+          "supporting_catalysts": [
+            "PLI capacity monetization & chronic portfolio compounding"
+          ],
+          "negative_catalysts": [
+            "USFDA observations/warning letters",
+            "US generic price erosion",
+            "Currency volatility"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY BANK",
+      "future_potential_score": 62.7,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Confirmed by Current Market Leadership",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 55.0,
+        "union_budget": 64.0,
+        "global_macro": 60.0,
+        "indian_macro": 70.5,
+        "industry_fundamentals": 64.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not a Direct PLI Manufacturing Scheme",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "Indirect Credit Financer to PLI & Capex Sectors",
+        "priced_in_note": "NIM trajectory, credit-deposit growth gap, and asset quality drive sentiment",
+        "score": 55.0,
+        "confidence": "LOW",
+        "note": "Banks finance PLI/capex borrowers rather than receiving direct manufacturing PLI grants."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Indirect via Sovereign Borrowing & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Fiscal deficit and government borrowing calendar influence bond yields and treasury books",
+        "timeline": "Immediate-to-Medium Term (1-6M)",
+        "score": 64.0,
+        "confidence": "MEDIUM",
+        "note": "Government capex and fiscal discipline shape corporate credit demand and yield curves."
+      },
+      "global_macro_analysis": {
+        "score": 60.0,
+        "confidence": "MEDIUM",
+        "note": "Foreign institutional flows (FII), global yields, and rupee stability influence bank flows."
+      },
+      "indian_macro_analysis": {
+        "score": 70.5,
+        "confidence": "HIGH",
+        "note": "RBI repo/liquidity stance, credit growth vs deposit growth, and NPA/credit-cost cycle are central."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Mature / Cyclical Credit Normalization",
+        "growth_type": "Macro/Credit-Cycle Driven",
+        "score": 64.0,
+        "confidence": "MEDIUM",
+        "note": "Asset quality remains a key pillar; watch NIM compression as rate cycles turn."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 63.9
+        },
+        "pedicelli": {
+          "score": 66.1
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "RBI MPC policy/liquidity actions & deposit mobilization trends"
+          ],
+          "negative_catalysts": [
+            "NIM pressure in easing/tightening transitions",
+            "Deposit competition",
+            "FII outflow pressure"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Credit growth & NIM stabilization"
+          ],
+          "negative_catalysts": [
+            "NIM pressure in easing/tightening transitions",
+            "Deposit competition",
+            "FII outflow pressure"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Corporate/retail credit expansion & credit-cost stability"
+          ],
+          "negative_catalysts": [
+            "NIM pressure in easing/tightening transitions",
+            "Deposit competition",
+            "FII outflow pressure"
+          ],
+          "market_confirmation_status": "Confirmed by Current Market Leadership",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY IT",
+      "future_potential_score": 56.5,
+      "confidence_level": "MEDIUM",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 52.0,
+        "union_budget": 54.0,
+        "global_macro": 56.0,
+        "indian_macro": 62.5,
+        "industry_fundamentals": 58.0
+      },
+      "pli_analysis": {
+        "active": true,
+        "financial_implementation": "Electronics/IT Hardware PLI (Selective)",
+        "beneficiaries_receiving": false,
+        "capacity_rising": true,
+        "market_share_gaining": false,
+        "exposure_type": "Primarily Export Services (Indirect Hardware Link)",
+        "priced_in_note": "US enterprise IT budget recovery and deal conversion are key catalysts",
+        "score": 52.0,
+        "confidence": "LOW",
+        "note": "Software exporters are driven more by global tech spending than domestic PLI schemes."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Selective Digital & AI Initiatives",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Domestic public digital spend is secondary to US/EU client budgets for large IT exporters",
+        "timeline": "Long Term (6-12M+)",
+        "score": 54.0,
+        "confidence": "LOW",
+        "note": "Domestic digital modernization helps select mid/large players, but global clients dominate revenues."
+      },
+      "global_macro_analysis": {
+        "score": 56.0,
+        "confidence": "HIGH",
+        "note": "US Fed rate path, US growth/PMI, and enterprise discretionary tech budgets directly drive demand."
+      },
+      "indian_macro_analysis": {
+        "score": 62.5,
+        "confidence": "MEDIUM",
+        "note": "INR depreciation vs USD can cushion margins, partially offset by wage and talent dynamics."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Recovery / Stabilization",
+        "growth_type": "Structural Cloud/AI + Global Cycle",
+        "score": 58.0,
+        "confidence": "MEDIUM",
+        "note": "Watch deal wins, TCV/ACV conversion, and AI pilot-to-production scaling."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 57.2
+        },
+        "pedicelli": {
+          "score": 60.0
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "US macro/Fed rate signals & client budget commentary"
+          ],
+          "negative_catalysts": [
+            "Prolonged US client budget caution",
+            "Pricing pressure or AI-led scope compression",
+            "USD/INR swings"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Large deal ramp-ups and utilization/margin trends"
+          ],
+          "negative_catalysts": [
+            "Prolonged US client budget caution",
+            "Pricing pressure or AI-led scope compression",
+            "USD/INR swings"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Enterprise AI & modernization spending cycle"
+          ],
+          "negative_catalysts": [
+            "Prolonged US client budget caution",
+            "Pricing pressure or AI-led scope compression",
+            "USD/INR swings"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY FINANCIAL SERVICES",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY FMCG",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY MEDIA",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY METAL",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY REALTY",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY HEALTHCARE INDEX",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER DURABLES",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY OIL & GAS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY PSU BANK",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY PRIVATE BANK",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY ENERGY",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY COMMODITIES",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CPSE",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY PSE",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CAPITAL GOODS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CEMENT",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CHEMICALS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CONSTRUCTION",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER SERVICES",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY HOSPITALS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY HOUSING FINANCE",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY INDIA DIGITAL",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY INDIA MANUFACTURING",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY INDIA TOURISM",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY INSURANCE",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY NBFC",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY POWER",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY RETAIL",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY SERVICES SECTOR",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY TELECOMMUNICATIONS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    },
+    {
+      "sector": "NIFTY TRANSPORTATION & LOGISTICS",
+      "future_potential_score": 50.5,
+      "confidence_level": "LOW",
+      "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+      "live_macro_adjustments": [
+        "Brent 1M -21.23% (crude relief)"
+      ],
+      "pillar_scores": {
+        "pli_policy": 50.0,
+        "union_budget": 50.0,
+        "global_macro": 50.0,
+        "indian_macro": 52.5,
+        "industry_fundamentals": 50.0
+      },
+      "pli_analysis": {
+        "active": false,
+        "financial_implementation": "Not Directly Mapped / Verify Scheme Status",
+        "beneficiaries_receiving": false,
+        "capacity_rising": false,
+        "market_share_gaining": false,
+        "exposure_type": "General / Indirect Exposure",
+        "priced_in_note": "Verify company-level revenue exposure before assuming policy benefit",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors."
+      },
+      "union_budget_analysis": {
+        "allocation_trend": "Track Latest Union Budget & Capex",
+        "yoy_growth_pct": null,
+        "be_vs_actual_note": "Compare Budget Estimate vs Revised/Actual spending and implementation timeline",
+        "timeline": "Medium Term (3-6M)",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "General budget sensitivity; check ministry-specific allocations and execution pace."
+      },
+      "global_macro_analysis": {
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand."
+      },
+      "indian_macro_analysis": {
+        "score": 52.5,
+        "confidence": "LOW",
+        "note": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand."
+      },
+      "industry_fundamentals_analysis": {
+        "stage": "Evaluation Required",
+        "growth_type": "Cyclical vs Structural Check Needed",
+        "score": 50.0,
+        "confidence": "LOW",
+        "note": "Assess capacity utilization, pricing power, order books, and margin durability."
+      },
+      "standalone_models": {
+        "wagner": {
+          "score": 50.2
+        },
+        "pedicelli": {
+          "score": 50.9
+        }
+      },
+      "horizons": {
+        "1-3M": {
+          "horizon": "1-3M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Monitor earnings, price momentum, and macro/policy releases"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "3-6M": {
+          "horizon": "3-6M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Track multi-quarter trend confirmation and sector breadth"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        },
+        "6-12M": {
+          "horizon": "6-12M",
+          "expected_direction": "Selective / Range-Bound",
+          "supporting_catalysts": [
+            "Evaluate structural demand and earnings durability"
+          ],
+          "negative_catalysts": [
+            "Macro/rate headwinds",
+            "Earnings disappointment or valuation risk"
+          ],
+          "market_confirmation_status": "Weak Market & Moderate/Weak Forward Score",
+          "disclaimer": "Research outlook only; not a buy/sell recommendation or guaranteed forecast."
+        }
+      }
+    }
+  ]
+}

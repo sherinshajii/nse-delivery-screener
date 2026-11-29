@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-11-29T05:50:30Z",
+  "latest_index_date": "2026-11-27",
+  "trading_days_available": 282,
+  "benchmarks": {
+    "NIFTY 500": true,
+    "NIFTY 50": true
+  },
+  "sector_coverage": {
+    "tracked_count": 38,
+    "available_count": 38,
+    "coverage_pct": 100.0,
+    "missing_sectors": []
+  },
+  "data_freshness": {
+    "nse_indices": {
+      "source": "NSE India Index Bhavcopy",
+      "last_data_date": "2026-11-27",
+      "recorded_at_utc": "2026-11-29T05:50:25Z",
+      "age_days": 2,
+      "freshness_status": "FRESH",
+      "is_usable": true,
+      "notes": "282 trading-day files | 169 indices"
+    },
+    "nse_constituents": {
+      "source": "NSE India Index Constituent CSVs",
+      "last_data_date": "2026-11-29",
+      "recorded_at_utc": "2026-11-29T05:50:30Z",
+      "age_days": 0,
+      "freshness_status": "FRESH",
+      "is_usable": true,
+      "notes": "18/38 sector lists populated"
+    }
+  }
+}

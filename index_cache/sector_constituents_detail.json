@@ -1,0 +1,1498 @@
+{
+  "fetched_at_utc": "2026-11-29T05:50:30Z",
+  "fetched_date": "2026-11-29",
+  "sectors": {
+    "NIFTY AUTO": {
+      "constituent_count": 15,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ASHOKLEY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BHARATFORG",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BOSCHLTD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "EICHERMOT",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HYUNDAI",
+          "weight_pct": null
+        },
+        {
+          "symbol": "M&M",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MARUTI",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MOTHERSON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SONACOMS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TMPV",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TIINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UNOMINDA",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY BANK": {
+      "constituent_count": 14,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "AUBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AXISBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BANKBARODA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CANBK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HDFCBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ICICIBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IDFCFIRSTB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PNB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SBIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UNIONBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "YESBANK",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY FINANCIAL SERVICES": {
+      "constituent_count": 20,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "AXISBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BSE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CHOLAFIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HDFCBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HDFCLIFE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ICICIBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ICICIGI",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JIOFIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LICHSGFIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MFSL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PFC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RECLTD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SBICARD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SBILIFE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SBIN",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY FMCG": {
+      "constituent_count": 15,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "BRITANNIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COLPAL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DABUR",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GODREJCP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ITC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MARICO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NESTLEIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PATANJALI",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RADICO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATACONSUM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UBL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UNITDSPR",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VBL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY IT": {
+      "constituent_count": 10,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "COFORGE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HCLTECH",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INFY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LTM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MPHASIS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OFSS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PERSISTENT",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TCS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TECHM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "WIPRO",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY MEDIA": {
+      "constituent_count": 10,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "DBCORP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MPSLTD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NAZARA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NETWORK18",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PVRINOX",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PFOCUS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SAREGAMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SUNTV",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TIPSMUSIC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ZEEL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY METAL": {
+      "constituent_count": 15,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "APLAPOLLO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIENT",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDALCO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDCOPPER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDZINC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JSL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JINDALSTEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LLOYDSME",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NMDC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NATIONALUM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SAIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATASTEEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VAML",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VEDL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY PHARMA": {
+      "constituent_count": 20,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ABBOTINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AJANTPHARM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ALKEM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AUROPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BIOCON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CIPLA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DIVISLAB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DRREDDY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GLAND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GLENMARK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IPCALAB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LUPIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MANKIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PPLPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SAILIFE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TORNTPHARM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "WOCKPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY REALTY": {
+      "constituent_count": 10,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ABREL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ANANTRAJ",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BRIGADE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DLF",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GODREJPROP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LODHA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OBEROIRLTY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PHOENIXLTD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PRESTIGE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SOBHA",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY HEALTHCARE INDEX": {
+      "constituent_count": 20,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ABBOTINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ALKEM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AUROPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BIOCON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CIPLA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DIVISLAB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DRREDDY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "FORTIS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GLAND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GLENMARK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IPCALAB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "KIMS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LAURUSLABS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LUPIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MANKIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TORNTPHARM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY CONSUMER DURABLES": {
+      "constituent_count": 14,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "AMBER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BATAINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BLUESTARCO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CROMPTON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DIXON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HAVELLS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "KAJARIACER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "KALYANKJIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LGEINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PGEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "THANGAMAYL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TITAN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VOLTAS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "WHIRLPOOL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY OIL & GAS": {
+      "constituent_count": 15,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ATGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AEGISLOG",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AEGISVOPAK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BPCL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CASTROLIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CHENNPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GAIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PETRONET",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY PSU BANK": {
+      "constituent_count": 12,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "BANKBARODA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BANKINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MAHABANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CANBK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CENTRALBK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INDIANB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PSB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PNB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SBIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UCOBANK",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UNIONBANK",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY PRIVATE BANK": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INFRASTRUCTURE": {
+      "constituent_count": 30,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ADANIGREEN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIPORTS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ASHOKLEY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BHARATFORG",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BPCL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CGPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CUMMINSIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "DLF",
+          "weight_pct": null
+        },
+        {
+          "symbol": "FORTIS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GAIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GVT&D",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GRASIM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INDHOTEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INDUSTOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INDIGO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "LT",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "POWERGRID",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MOTHERSON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SUZLON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATAPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY ENERGY": {
+      "constituent_count": 40,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "ABB",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIENSOL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ATGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AEGISLOG",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BHEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BPCL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CESC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CGPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CASTROLIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COALINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GAIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GVT&D",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "POWERINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "INOXWIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JSWENERGY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JPPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "MGL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NHPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NLCINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPCGREEN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NAVA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PETRONET",
+          "weight_pct": null
+        },
+        {
+          "symbol": "POWERGRID",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ENRIN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SIEMENS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SUZLON",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TDPOWERSYS",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATAPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "THERMAX",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TORNTPOWER",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY COMMODITIES": {
+      "constituent_count": 30,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "APLAPOLLO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIENSOL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ADANIPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "AMBUJACEM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BPCL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COALINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GRASIM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDALCO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JSWENERGY",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "JINDALSTEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NHPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NMDC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PIDILITIND",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SRF",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SHREECEM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATAPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TATASTEEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "TORNTPOWER",
+          "weight_pct": null
+        },
+        {
+          "symbol": "UPL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VAML",
+          "weight_pct": null
+        },
+        {
+          "symbol": "VEDL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY CPSE": {
+      "constituent_count": 11,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "BEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COALINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NBCC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NHPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NLCINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "POWERGRID",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SJVN",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY PSE": {
+      "constituent_count": 20,
+      "has_explicit_weights": false,
+      "constituents": [
+        {
+          "symbol": "BEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BHEL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "BPCL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "COALINDIA",
+          "weight_pct": null
+        },
+        {
+          "symbol": "CONCOR",
+          "weight_pct": null
+        },
+        {
+          "symbol": "GAIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HAL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "HINDPETRO",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IOC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "IRFC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NHPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NMDC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NTPC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "NATIONALUM",
+          "weight_pct": null
+        },
+        {
+          "symbol": "ONGC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "OIL",
+          "weight_pct": null
+        },
+        {
+          "symbol": "PFC",
+          "weight_pct": null
+        },
+        {
+          "symbol": "POWERGRID",
+          "weight_pct": null
+        },
+        {
+          "symbol": "RECLTD",
+          "weight_pct": null
+        },
+        {
+          "symbol": "SAIL",
+          "weight_pct": null
+        }
+      ]
+    },
+    "NIFTY CAPITAL GOODS": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY CEMENT": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY CHEMICALS": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY COMMERCIAL & TRANSPORT SERVICES": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY CONSTRUCTION": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY CONSUMER SERVICES": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY HOSPITALS": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY HOUSING FINANCE": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INDIA DEFENCE": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INDIA DIGITAL": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INDIA MANUFACTURING": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INDIA TOURISM": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY INSURANCE": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY NBFC": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY POWER": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY RETAIL": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY SERVICES SECTOR": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY TELECOMMUNICATIONS": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    },
+    "NIFTY TRANSPORTATION & LOGISTICS": {
+      "constituent_count": 0,
+      "has_explicit_weights": false,
+      "constituents": []
+    }
+  }
+}

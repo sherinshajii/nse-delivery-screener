@@ -1,0 +1,1162 @@
+{
+  "module": "COMBINED_SECTOR_INTELLIGENCE_AND_CLASSIFICATION",
+  "generated_at_utc": "2026-11-29T05:50:33Z",
+  "as_of_date": "2026-11-27",
+  "engine_a_generated_at": "2026-11-29T05:50:33Z",
+  "engine_b_generated_at": "2026-11-29T05:50:33Z",
+  "combined_weights": {
+    "current_leadership": 0.5,
+    "future_potential": 0.5
+  },
+  "classification_groups": {
+    "STRONG LEADERS": [
+      "NIFTY BANK",
+      "NIFTY INFRASTRUCTURE",
+      "NIFTY IT"
+    ],
+    "EMERGING LEADERS": [
+      "NIFTY AUTO",
+      "NIFTY INSURANCE",
+      "NIFTY CEMENT"
+    ],
+    "FUTURE OPPORTUNITIES": [],
+    "MACRO-STRONG / MARKET-WEAK": [
+      "NIFTY INDIA DEFENCE"
+    ],
+    "WEAKENING LEADERS": [
+      "NIFTY PHARMA",
+      "NIFTY HEALTHCARE INDEX",
+      "NIFTY OIL & GAS",
+      "NIFTY SERVICES SECTOR",
+      "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+      "NIFTY CONSUMER SERVICES",
+      "NIFTY MEDIA"
+    ],
+    "LAGGING SECTORS": [
+      "NIFTY REALTY",
+      "NIFTY PSU BANK",
+      "NIFTY FINANCIAL SERVICES",
+      "NIFTY PRIVATE BANK",
+      "NIFTY FMCG",
+      "NIFTY HOSPITALS",
+      "NIFTY INDIA TOURISM",
+      "NIFTY CONSUMER DURABLES",
+      "NIFTY TRANSPORTATION & LOGISTICS",
+      "NIFTY COMMODITIES",
+      "NIFTY ENERGY",
+      "NIFTY PSE",
+      "NIFTY RETAIL",
+      "NIFTY INDIA MANUFACTURING",
+      "NIFTY CPSE",
+      "NIFTY NBFC",
+      "NIFTY INDIA DIGITAL",
+      "NIFTY CONSTRUCTION",
+      "NIFTY HOUSING FINANCE",
+      "NIFTY METAL",
+      "NIFTY POWER",
+      "NIFTY CHEMICALS",
+      "NIFTY CAPITAL GOODS",
+      "NIFTY TELECOMMUNICATIONS"
+    ]
+  },
+  "sectors": [
+    {
+      "sector": "NIFTY BANK",
+      "combined_score": 72.4,
+      "engine_a_leadership_score": 82.1,
+      "engine_b_future_score": 62.7,
+      "final_classification": "STRONG LEADERS",
+      "engine_pairing": "Current Leader + Strong Future Potential",
+      "classification_reasons": [
+        "Strong Engine A leadership score (82.1) with Leading RRG positioning and constructive Engine B support (62.7).",
+        "Constituent breadth is broad-based rather than isolated to one or two heavyweights."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 16.8%, 3M: 9.61%, 6M: 14.43%, 12M: 7.03% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Mature / Cyclical Credit Normalization (Macro/Credit-Cycle Driven). Asset quality remains a key pillar; watch NIM compression as rate cycles turn.",
+        "policy_support": "PLI (Indirect Credit Financer to PLI & Capex Sectors): Banks finance PLI/capex borrowers rather than receiving direct manufacturing PLI grants. | Budget: Indirect via Sovereign Borrowing & Capex.",
+        "global_influences": "Foreign institutional flows (FII), global yields, and rupee stability influence bank flows.",
+        "indian_macro_influences": "RBI repo/liquidity stance, credit growth vs deposit growth, and NPA/credit-cost cycle are central.",
+        "key_risks": [
+          "NIM pressure in easing/tightening transitions",
+          "Deposit competition",
+          "FII outflow pressure"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Confirmed by Current Market Leadership"
+      }
+    },
+    {
+      "sector": "NIFTY PHARMA",
+      "combined_score": 70.3,
+      "engine_a_leadership_score": 73.3,
+      "engine_b_future_score": 67.3,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Strong Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Outperforming & Rising / RRG: Weakening) despite Engine A score of 73.3."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 10.3%, 3M: 9.07%, 6M: 17.5%, 12M: 27.56% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Weakening.",
+        "growth_drivers": "Cycle: Accelerating Growth (Select Segments) (Structural Healthcare + Specialty/CDMO). Company-specific pipeline, regulatory compliance, and margin mix drive dispersion.",
+        "policy_support": "PLI (Direct API/Formulation/CDMO & Domestic Healthcare): PLI supports domestic API/key starting material self-reliance alongside specialty/CDMO expansion. | Budget: Steady Healthcare & R&D Support.",
+        "global_influences": "Lower sensitivity to global interest rates and industrial slowdowns; sensitive to US pricing & regulation.",
+        "indian_macro_influences": "Defensive domestic chronic/acute demand and healthcare penetration provide steady floor.",
+        "key_risks": [
+          "USFDA observations/warning letters",
+          "US generic price erosion",
+          "Currency volatility"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Confirmed by Current Market Leadership"
+      }
+    },
+    {
+      "sector": "NIFTY INFRASTRUCTURE",
+      "combined_score": 68.9,
+      "engine_a_leadership_score": 69.5,
+      "engine_b_future_score": 68.3,
+      "final_classification": "STRONG LEADERS",
+      "engine_pairing": "Current Leader + Strong Future Potential",
+      "classification_reasons": [
+        "Strong Engine A leadership score (69.5) with Leading RRG positioning and constructive Engine B support (68.3).",
+        "Constituent breadth is broad-based rather than isolated to one or two heavyweights."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 9.24%, 3M: 1.4%, 6M: 1.22%, 12M: -0.91% (Sustained Multi-Period Leader); RS status: Underperforming & Weakening; RRG: Leading.",
+        "growth_drivers": "Cycle: Accelerating Growth (Policy/Capex-Driven). Order inflows and balance-sheet deleveraging improved over recent years; watch awarding pace.",
+        "policy_support": "PLI (Indirect Beneficiary via Public Capex): Indirectly tied to industrial/manufacturing PLI through roads, rail, logistics, and power corridors. | Budget: Core Public Capex Pillar.",
+        "global_influences": "Global commodity prices and foreign capital flows affect project costs and financing conditions.",
+        "indian_macro_influences": "Domestic capex execution and credit availability underpin contractor and infra asset pipelines.",
+        "key_risks": [
+          "Slower project awarding or land/clearance delays",
+          "Margin pressure from bidding competition"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Confirmed by Current Market Leadership"
+      }
+    },
+    {
+      "sector": "NIFTY REALTY",
+      "combined_score": 67.6,
+      "engine_a_leadership_score": 84.7,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 84.7, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (84.7) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 19.12%, 3M: 4.48%, 6M: 22.63%, 12M: 3.41% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY PSU BANK",
+      "combined_score": 66.8,
+      "engine_a_leadership_score": 83.1,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 83.1, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (83.1) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 16.8%, 3M: 10.32%, 6M: 15.75%, 12M: 11.96% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY AUTO",
+      "combined_score": 66.2,
+      "engine_a_leadership_score": 64.0,
+      "engine_b_future_score": 68.5,
+      "final_classification": "EMERGING LEADERS",
+      "engine_pairing": "Current Leader + Strong Future Potential",
+      "classification_reasons": [
+        "Improving relative strength/rotation (Outperforming & Rising / RRG: Weakening) with Engine A at 64.0 and Engine B at 68.5."
+      ],
+      "disagreements_and_flags": [
+        "Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 11.28%, 3M: -3.48%, 6M: 6.49%, 12M: 3.04% (1M Spike / Weak Longer Trend); RS status: Outperforming & Rising; RRG: Weakening.",
+        "growth_drivers": "Cycle: Accelerating Growth (Cyclical + Structural EV/Premiumization). Strong domestic demand and premium mix offset cyclical volume swings; watch competitive intensity.",
+        "policy_support": "PLI (Direct OEM & Auto-Component Exposure): PLI-Auto & ACC battery push support domestic localization; EV adoption & competition vary by sub-segment. | Budget: Higher Capex & Clean Mobility Focus.",
+        "global_influences": "Crude oil, global auto supply chains, and export tariff shifts affect margins and export-facing OEMs.",
+        "indian_macro_influences": "Interest-rate cycle, retail financing availability, and rural/urban demand shape 2W and PV volumes.",
+        "key_risks": [
+          "Rate hikes raising auto finance costs",
+          "Price competition & EV margin compression",
+          "Raw material spikes"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY FINANCIAL SERVICES",
+      "combined_score": 65.2,
+      "engine_a_leadership_score": 79.8,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 79.8, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (79.8) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 16.6%, 3M: 7.96%, 6M: 9.27%, 12M: 2.87% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY IT",
+      "combined_score": 64.4,
+      "engine_a_leadership_score": 72.3,
+      "engine_b_future_score": 56.5,
+      "final_classification": "STRONG LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Strong Engine A leadership score (72.3) with Leading RRG positioning and constructive Engine B support (56.5).",
+        "Constituent breadth is broad-based rather than isolated to one or two heavyweights."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 1.77%, 3M: 6.45%, 6M: 13.04%, 12M: -8.94% (Sustained Multi-Period Leader); RS status: Outperforming / Decelerating; RRG: Leading.",
+        "growth_drivers": "Cycle: Recovery / Stabilization (Structural Cloud/AI + Global Cycle). Watch deal wins, TCV/ACV conversion, and AI pilot-to-production scaling.",
+        "policy_support": "PLI (Primarily Export Services (Indirect Hardware Link)): Software exporters are driven more by global tech spending than domestic PLI schemes. | Budget: Selective Digital & AI Initiatives.",
+        "global_influences": "US Fed rate path, US growth/PMI, and enterprise discretionary tech budgets directly drive demand.",
+        "indian_macro_influences": "INR depreciation vs USD can cushion margins, partially offset by wage and talent dynamics.",
+        "key_risks": [
+          "Prolonged US client budget caution",
+          "Pricing pressure or AI-led scope compression",
+          "USD/INR swings"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY PRIVATE BANK",
+      "combined_score": 63.9,
+      "engine_a_leadership_score": 77.2,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 77.2, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (77.2) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 16.16%, 3M: 12.7%, 6M: 15.59%, 12M: 8.89% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY FMCG",
+      "combined_score": 62.4,
+      "engine_a_leadership_score": 74.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 74.3, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (74.3) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched.",
+        "Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 14.13%, 3M: 3.16%, 6M: -2.02%, 12M: -11.11% (1M Spike / Weak Longer Trend); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY HEALTHCARE INDEX",
+      "combined_score": 62.4,
+      "engine_a_leadership_score": 74.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Outperforming & Rising / RRG: Weakening) despite Engine A score of 74.3."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (74.3) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 11.6%, 3M: 7.03%, 6M: 13.41%, 12M: 19.82% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Weakening.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY INDIA DEFENCE",
+      "combined_score": 60.9,
+      "engine_a_leadership_score": 48.1,
+      "engine_b_future_score": 73.7,
+      "final_classification": "MACRO-STRONG / MARKET-WEAK",
+      "engine_pairing": "Strong Macro Potential + Weak Market Confirmation",
+      "classification_reasons": [
+        "Constructive Engine B score (73.7) driven by policy/macro/cycle factors, but Engine A (48.1) has not confirmed leadership yet."
+      ],
+      "disagreements_and_flags": [
+        "Macro/Policy vs Market Lag: Engine B is constructive (73.7) but Engine A lags (48.1); forward catalysts are not yet confirmed by price/breadth."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 4.89%, 3M: -5.25%, 6M: 0.07%, 12M: 12.12% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Early-to-Accelerating Expansion (Structural Indigenization + Order Cycle). Long order backlogs support visibility, though execution delays and working-capital cycles require tracking.",
+        "policy_support": "PLI (Direct Defence & Aerospace Manufacturers): Domestic procurement lists and indigenization push favor indigenous platforms and subsystems. | Budget: Sustained Capital Outlay Priority.",
+        "global_influences": "Geopolitical tensions and global supply chains influence defence exports and imported avionics/subsystems.",
+        "indian_macro_influences": "Sovereign fiscal priority anchors spending relative to private rate-sensitive sectors.",
+        "key_risks": [
+          "Execution/supply-chain bottlenecks",
+          "Valuation compression after sharp rallies",
+          "Policy/tender timing"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Not Yet Confirmed by Market (Macro/Policy Ahead of Price)"
+      }
+    },
+    {
+      "sector": "NIFTY OIL & GAS",
+      "combined_score": 59.0,
+      "engine_a_leadership_score": 67.4,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Underperforming & Weakening / RRG: Leading) despite Engine A score of 67.4."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (67.4) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched.",
+        "Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 8.53%, 3M: 1.96%, 6M: -0.7%, 12M: -6.16% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY SERVICES SECTOR",
+      "combined_score": 58.1,
+      "engine_a_leadership_score": 65.8,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Outperforming / Decelerating / RRG: Leading) despite Engine A score of 65.8."
+      ],
+      "disagreements_and_flags": [
+        "Market vs Forward Divergence: Engine A is strong (65.8) while Engine B is moderate/cautious (50.5); verify whether price action is ahead of fundamentals or valuation-stretched."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 9.38%, 3M: 6.68%, 6M: 9.48%, 12M: -1.54% (Sustained Multi-Period Leader); RS status: Outperforming / Decelerating; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY HOSPITALS",
+      "combined_score": 57.7,
+      "engine_a_leadership_score": 64.9,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 64.9, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 16.49%, 3M: -0.45%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Outperforming & Rising; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY INDIA TOURISM",
+      "combined_score": 57.3,
+      "engine_a_leadership_score": 64.1,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 64.1, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 10.47%, 3M: 3.93%, 6M: 14.76%, 12M: -5.59% (Sustained Multi-Period Leader); RS status: Outperforming & Rising; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+      "combined_score": 57.0,
+      "engine_a_leadership_score": 63.5,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Underperforming & Weakening / RRG: Insufficient Smoothed Bars) despite Engine A score of 63.5."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 8.95%, 3M: 2.85%, 6M: None%, 12M: None% (Sustained Multi-Period Leader); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER SERVICES",
+      "combined_score": 56.4,
+      "engine_a_leadership_score": 62.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Underperforming & Weakening / RRG: Insufficient Smoothed Bars) despite Engine A score of 62.3."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 7.34%, 3M: 0.6%, 6M: None%, 12M: None% (Sustained Multi-Period Leader); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY MEDIA",
+      "combined_score": 56.3,
+      "engine_a_leadership_score": 62.1,
+      "engine_b_future_score": 50.5,
+      "final_classification": "WEAKENING LEADERS",
+      "engine_pairing": "Current Leader + Weakening/Mixed Future Potential",
+      "classification_reasons": [
+        "Prior leadership showing momentum/RS deceleration (Underperforming & Weakening / RRG: Leading) despite Engine A score of 62.1."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 3.68%, 3M: 4.01%, 6M: 21.77%, 12M: 12.97% (Sustained Multi-Period Leader); RS status: Underperforming & Weakening; RRG: Leading.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER DURABLES",
+      "combined_score": 54.3,
+      "engine_a_leadership_score": 58.1,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 58.1, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [
+        "Short-Term vs Multi-Period Check: Recent 1M strength appears stronger than longer-horizon persistence."
+      ],
+      "research_explanation": {
+        "why_performing": "1M: 11.66%, 3M: -6.32%, 6M: 8.37%, 12M: -0.47% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY INSURANCE",
+      "combined_score": 52.4,
+      "engine_a_leadership_score": 54.2,
+      "engine_b_future_score": 50.5,
+      "final_classification": "EMERGING LEADERS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Improving relative strength/rotation (Underperforming / Improving RS / RRG: Insufficient Smoothed Bars) with Engine A at 54.2 and Engine B at 50.5."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 10.7%, 3M: -0.09%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming / Improving RS; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CEMENT",
+      "combined_score": 51.0,
+      "engine_a_leadership_score": 51.4,
+      "engine_b_future_score": 50.5,
+      "final_classification": "EMERGING LEADERS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Improving relative strength/rotation (Underperforming & Weakening / RRG: Improving) with Engine A at 51.4 and Engine B at 50.5."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 8.83%, 3M: -1.66%, 6M: -3.7%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Improving.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY TRANSPORTATION & LOGISTICS",
+      "combined_score": 50.7,
+      "engine_a_leadership_score": 50.9,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 50.9, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 10.81%, 3M: -1.82%, 6M: 9.51%, 12M: 1.38% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY COMMODITIES",
+      "combined_score": 50.2,
+      "engine_a_leadership_score": 49.9,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 49.9, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 4.97%, 3M: -4.47%, 6M: -9.33%, 12M: 1.51% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY ENERGY",
+      "combined_score": 50.0,
+      "engine_a_leadership_score": 49.5,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 49.5, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 4.74%, 3M: -3.59%, 6M: -9.51%, 12M: 1.96% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY PSE",
+      "combined_score": 49.9,
+      "engine_a_leadership_score": 49.2,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 49.2, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 5.03%, 3M: -3.0%, 6M: -8.88%, 12M: -4.92% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY RETAIL",
+      "combined_score": 49.4,
+      "engine_a_leadership_score": 48.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 48.3, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 7.36%, 3M: -1.62%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY INDIA MANUFACTURING",
+      "combined_score": 48.5,
+      "engine_a_leadership_score": 46.4,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 46.4, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 7.54%, 3M: -3.49%, 6M: 0.29%, 12M: 4.43% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CPSE",
+      "combined_score": 47.1,
+      "engine_a_leadership_score": 43.8,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 43.8, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 5.02%, 3M: -3.1%, 6M: -12.42%, 12M: -3.38% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY NBFC",
+      "combined_score": 45.9,
+      "engine_a_leadership_score": 41.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 41.3, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 12.86%, 3M: -10.64%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY INDIA DIGITAL",
+      "combined_score": 45.8,
+      "engine_a_leadership_score": 41.1,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 41.1, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 2.31%, 3M: -0.63%, 6M: 11.39%, 12M: -5.59% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CONSTRUCTION",
+      "combined_score": 45.7,
+      "engine_a_leadership_score": 40.9,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 40.9, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 7.52%, 3M: -7.62%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY HOUSING FINANCE",
+      "combined_score": 45.6,
+      "engine_a_leadership_score": 40.7,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 40.7, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 5.18%, 3M: -6.26%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY METAL",
+      "combined_score": 45.4,
+      "engine_a_leadership_score": 40.3,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 40.3, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 0.6%, 3M: -11.17%, 6M: -11.97%, 12M: 14.39% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY POWER",
+      "combined_score": 44.5,
+      "engine_a_leadership_score": 38.6,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 38.6, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 4.03%, 3M: -6.32%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CHEMICALS",
+      "combined_score": 43.6,
+      "engine_a_leadership_score": 36.8,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 36.8, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 7.57%, 3M: -3.94%, 6M: -2.99%, 12M: -0.75% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Lagging.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY CAPITAL GOODS",
+      "combined_score": 42.6,
+      "engine_a_leadership_score": 34.8,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 34.8, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: 1.08%, 3M: -10.5%, 6M: None%, 12M: None% (1M Spike / Weak Longer Trend); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    },
+    {
+      "sector": "NIFTY TELECOMMUNICATIONS",
+      "combined_score": 33.5,
+      "engine_a_leadership_score": 16.4,
+      "engine_b_future_score": 50.5,
+      "final_classification": "LAGGING SECTORS",
+      "engine_pairing": "Weak/Neutral Market + Cautious/Mixed Conditions",
+      "classification_reasons": [
+        "Sub-threshold combined leadership and forward potential (Engine A: 16.4, Engine B: 50.5)."
+      ],
+      "disagreements_and_flags": [],
+      "research_explanation": {
+        "why_performing": "1M: -7.32%, 3M: -6.98%, 6M: None%, 12M: None% (Broadly Weak / Lagging); RS status: Underperforming & Weakening; RRG: Insufficient Smoothed Bars.",
+        "growth_drivers": "Cycle: Evaluation Required (Cyclical vs Structural Check Needed). Assess capacity utilization, pricing power, order books, and margin durability.",
+        "policy_support": "PLI (General / Indirect Exposure): No direct PLI scheme mapped yet; review official DPIIT/ministry releases for specific sub-sectors. | Budget: Track Latest Union Budget & Capex.",
+        "global_influences": "Evaluated via global rates, USD/DXY, crude/commodities, and external demand.",
+        "indian_macro_influences": "Evaluated via RBI policy, inflation, growth/IIP, liquidity, and domestic demand.",
+        "key_risks": [
+          "Macro/rate headwinds",
+          "Earnings disappointment or valuation risk"
+        ],
+        "invalidation_triggers": [
+          "Sustained breakdown below benchmark relative strength & 50-day trend",
+          "Adverse shift in interest rates, input costs, or policy execution pace"
+        ],
+        "market_confirmation": "Weak Market & Moderate/Weak Forward Score"
+      }
+    }
+  ]
+}

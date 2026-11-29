@@ -1,0 +1,2898 @@
+{
+  "engine": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
+  "generated_at_utc": "2026-11-29T05:50:33Z",
+  "as_of_date": "2026-11-27",
+  "benchmark_primary": "NIFTY 500",
+  "weights": {
+    "multi_period_return": 0.25,
+    "relative_strength_n500": 0.2,
+    "rrg_positioning": 0.2,
+    "sector_breadth": 0.2,
+    "momentum_volume_confirm": 0.15
+  },
+  "freshness": {
+    "nse_indices": {
+      "source": "NSE India Index Bhavcopy",
+      "last_data_date": "2026-11-27",
+      "recorded_at_utc": "2026-11-29T05:50:33Z",
+      "age_days": 2,
+      "freshness_status": "FRESH",
+      "is_usable": true,
+      "notes": "282 trading-day files | 169 indices"
+    },
+    "nse_constituents": {
+      "source": "NSE India Index Constituent CSVs",
+      "last_data_date": "2026-11-29",
+      "recorded_at_utc": "2026-11-29T05:50:33Z",
+      "age_days": 0,
+      "freshness_status": "FRESH",
+      "is_usable": true,
+      "notes": "Cached (0d old)"
+    }
+  },
+  "rrg_config": {
+    "methodology": "Julius de Kempenaer (JdK) double-WMA smoothed RS-Ratio and RS-Momentum (research/rotation tool, not a trade directive)",
+    "smoothing_window_weeks": 10,
+    "available_windows": [
+      6,
+      8,
+      10,
+      14
+    ],
+    "tail_weeks": 5,
+    "benchmark_used": "NIFTY 500",
+    "weekly_bars_available": 60,
+    "effective_window_weeks": 10
+  },
+  "roro": {
+    "regime": "Risk-On",
+    "composite_z": 1.09,
+    "confidence_pct": 75.0,
+    "indicators": [
+      {
+        "indicator": "India VIX (Inverted)",
+        "status": "AVAILABLE",
+        "z_21d": 0.85,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "Nifty 500 21D Trend",
+        "status": "AVAILABLE",
+        "z_21d": 1.87,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "Nifty 50 21D Trend",
+        "status": "AVAILABLE",
+        "z_21d": 1.72,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "US Dollar Index (DXY)",
+        "status": "AVAILABLE (1M Proxy)",
+        "z_21d": -0.45,
+        "vote": "Risk-Off"
+      },
+      {
+        "indicator": "US 10Y Treasury Yield",
+        "status": "AVAILABLE (1M Proxy)",
+        "z_21d": 0.54,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "Brent Crude",
+        "status": "AVAILABLE (1M Proxy)",
+        "z_21d": 2.5,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "USD/INR",
+        "status": "AVAILABLE (1M Proxy)",
+        "z_21d": 0.57,
+        "vote": "Risk-On"
+      },
+      {
+        "indicator": "Gold",
+        "status": "NOT_CONFIGURED",
+        "z_21d": null,
+        "vote": "Unavailable"
+      },
+      {
+        "indicator": "Global Equity / PMI",
+        "status": "NOT_CONFIGURED",
+        "z_21d": null,
+        "vote": "Unavailable"
+      },
+      {
+        "indicator": "FII / DII Flows",
+        "status": "NOT_CONFIGURED",
+        "z_21d": null,
+        "vote": "Unavailable"
+      }
+    ],
+    "historical_note": "Evaluated from historical rolling Z-scores; macro-sector relationships shift across rate and liquidity cycles."
+  },
+  "period_leaders": {
+    "top_3_1m": [
+      "NIFTY REALTY",
+      "NIFTY PSU BANK",
+      "NIFTY BANK"
+    ],
+    "top_5_3m": [
+      "NIFTY PRIVATE BANK",
+      "NIFTY PSU BANK",
+      "NIFTY BANK",
+      "NIFTY PHARMA",
+      "NIFTY FINANCIAL SERVICES"
+    ],
+    "top_5_6m": [
+      "NIFTY REALTY",
+      "NIFTY MEDIA",
+      "NIFTY PHARMA",
+      "NIFTY PSU BANK",
+      "NIFTY PRIVATE BANK"
+    ],
+    "top_5_12m": [
+      "NIFTY PHARMA",
+      "NIFTY HEALTHCARE INDEX",
+      "NIFTY METAL",
+      "NIFTY MEDIA",
+      "NIFTY INDIA DEFENCE"
+    ],
+    "top_5_leadership_score": [
+      "NIFTY REALTY",
+      "NIFTY PSU BANK",
+      "NIFTY BANK",
+      "NIFTY FINANCIAL SERVICES",
+      "NIFTY PRIVATE BANK"
+    ]
+  },
+  "sectors": [
+    {
+      "sector": "NIFTY REALTY",
+      "data_status": "AVAILABLE",
+      "leadership_score": 84.7,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 19.12,
+        "ret_3m_pct": 4.48,
+        "ret_6m_pct": 22.63,
+        "ret_12m_pct": 3.41,
+        "ranks": {
+          "1m": 1,
+          "3m": 9,
+          "6m": 1,
+          "12m": 10
+        },
+        "top_badges": [
+          "Top 3 (1M)",
+          "Top 5 (6M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 4.0041,
+        "rs_mom_1m_pct": 8.1,
+        "rs_roc_2w_pct": -2.03,
+        "rs_vs_50d_pct": 5.91,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 85.0
+      },
+      "rrg": {
+        "rs_ratio": 101.52,
+        "rs_momentum": 100.27,
+        "quadrant": "Leading",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          98.83,
+          99.38,
+          100.08,
+          100.7,
+          101.52
+        ],
+        "tail_m": [
+          98.93,
+          99.18,
+          99.51,
+          99.87,
+          100.27
+        ],
+        "rrg_score": 85.0
+      },
+      "breadth": {
+        "constituents_total": 10,
+        "constituents_with_data": 10,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 90.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 2,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 96.7
+      },
+      "sub_scores": {
+        "multi_period_return": 68.6,
+        "relative_strength_n500": 85.0,
+        "rrg_positioning": 85.0,
+        "sector_breadth": 96.7,
+        "momentum_volume_confirm": 95.0
+      }
+    },
+    {
+      "sector": "NIFTY PSU BANK",
+      "data_status": "AVAILABLE",
+      "leadership_score": 83.1,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 16.8,
+        "ret_3m_pct": 10.32,
+        "ret_6m_pct": 15.75,
+        "ret_12m_pct": 11.96,
+        "ranks": {
+          "1m": 3,
+          "3m": 2,
+          "6m": 4,
+          "12m": 6
+        },
+        "top_badges": [
+          "Top 3 (1M)",
+          "Top 5 (3M)",
+          "Top 5 (6M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 39.6328,
+        "rs_mom_1m_pct": 6.0,
+        "rs_roc_2w_pct": -7.26,
+        "rs_vs_50d_pct": 5.52,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 67.3
+      },
+      "rrg": {
+        "rs_ratio": 102.86,
+        "rs_momentum": 100.77,
+        "quadrant": "Leading",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          100.72,
+          100.53,
+          101.29,
+          102.59,
+          102.86
+        ],
+        "tail_m": [
+          100.2,
+          100.2,
+          100.3,
+          100.56,
+          100.77
+        ],
+        "rrg_score": 85.0
+      },
+      "breadth": {
+        "constituents_total": 12,
+        "constituents_with_data": 12,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 100.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 2,
+        "declining_count": 2,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 100.0
+      },
+      "sub_scores": {
+        "multi_period_return": 70.6,
+        "relative_strength_n500": 67.3,
+        "rrg_positioning": 85.0,
+        "sector_breadth": 100.0,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY BANK",
+      "data_status": "AVAILABLE",
+      "leadership_score": 82.1,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 16.8,
+        "ret_3m_pct": 9.61,
+        "ret_6m_pct": 14.43,
+        "ret_12m_pct": 7.03,
+        "ranks": {
+          "1m": 2,
+          "3m": 3,
+          "6m": 7,
+          "12m": 8
+        },
+        "top_badges": [
+          "Top 3 (1M)",
+          "Top 5 (3M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 263.2259,
+        "rs_mom_1m_pct": 6.0,
+        "rs_roc_2w_pct": -4.05,
+        "rs_vs_50d_pct": 4.34,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 70.7
+      },
+      "rrg": {
+        "rs_ratio": 102.02,
+        "rs_momentum": 100.56,
+        "quadrant": "Leading",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          100.81,
+          100.79,
+          101.04,
+          101.83,
+          102.02
+        ],
+        "tail_m": [
+          100.35,
+          100.36,
+          100.39,
+          100.49,
+          100.56
+        ],
+        "rrg_score": 85.0
+      },
+      "breadth": {
+        "constituents_total": 14,
+        "constituents_with_data": 14,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 92.9,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 3,
+        "declining_count": 3,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 97.6
+      },
+      "sub_scores": {
+        "multi_period_return": 68.0,
+        "relative_strength_n500": 70.7,
+        "rrg_positioning": 85.0,
+        "sector_breadth": 97.6,
+        "momentum_volume_confirm": 96.5
+      }
+    },
+    {
+      "sector": "NIFTY FINANCIAL SERVICES",
+      "data_status": "AVAILABLE",
+      "leadership_score": 79.8,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 16.6,
+        "ret_3m_pct": 7.96,
+        "ret_6m_pct": 9.27,
+        "ret_12m_pct": 2.87,
+        "ranks": {
+          "1m": 4,
+          "3m": 5,
+          "6m": 13,
+          "12m": 12
+        },
+        "top_badges": [
+          "Top 5 (3M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 118.3212,
+        "rs_mom_1m_pct": 5.81,
+        "rs_roc_2w_pct": -5.22,
+        "rs_vs_50d_pct": 3.68,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 66.2
+      },
+      "rrg": {
+        "rs_ratio": 101.89,
+        "rs_momentum": 100.75,
+        "quadrant": "Leading",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          100.51,
+          100.9,
+          101.27,
+          101.8,
+          101.89
+        ],
+        "tail_m": [
+          100.37,
+          100.48,
+          100.58,
+          100.69,
+          100.75
+        ],
+        "rrg_score": 85.0
+      },
+      "breadth": {
+        "constituents_total": 20,
+        "constituents_with_data": 20,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 90.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 6,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 96.7
+      },
+      "sub_scores": {
+        "multi_period_return": 63.8,
+        "relative_strength_n500": 66.2,
+        "rrg_positioning": 85.0,
+        "sector_breadth": 96.7,
+        "momentum_volume_confirm": 95.0
+      }
+    },
+    {
+      "sector": "NIFTY PRIVATE BANK",
+      "data_status": "AVAILABLE",
+      "leadership_score": 77.2,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 16.16,
+        "ret_3m_pct": 12.7,
+        "ret_6m_pct": 15.59,
+        "ret_12m_pct": 8.89,
+        "ranks": {
+          "1m": 6,
+          "3m": 1,
+          "6m": 5,
+          "12m": 7
+        },
+        "top_badges": [
+          "Top 5 (3M)",
+          "Top 5 (6M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 129.1563,
+        "rs_mom_1m_pct": 5.42,
+        "rs_roc_2w_pct": -2.92,
+        "rs_vs_50d_pct": 4.38,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 71.4
+      },
+      "rrg": {
+        "rs_ratio": 102.34,
+        "rs_momentum": 100.67,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          101.74,
+          101.82,
+          101.82,
+          102.35,
+          102.34
+        ],
+        "tail_m": [
+          100.78,
+          100.79,
+          100.74,
+          100.73,
+          100.67
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 70.0,
+        "relative_strength_n500": 71.4,
+        "rrg_positioning": 75.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY FMCG",
+      "data_status": "AVAILABLE",
+      "leadership_score": 74.3,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 14.13,
+        "ret_3m_pct": 3.16,
+        "ret_6m_pct": -2.02,
+        "ret_12m_pct": -11.11,
+        "ranks": {
+          "1m": 7,
+          "3m": 12,
+          "6m": 20,
+          "12m": 26
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 205.4855,
+        "rs_mom_1m_pct": 3.58,
+        "rs_roc_2w_pct": 2.18,
+        "rs_vs_50d_pct": 2.1,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 70.4
+      },
+      "rrg": {
+        "rs_ratio": 100.25,
+        "rs_momentum": 100.6,
+        "quadrant": "Leading",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          99.63,
+          99.73,
+          99.62,
+          99.83,
+          100.25
+        ],
+        "tail_m": [
+          100.52,
+          100.59,
+          100.59,
+          100.58,
+          100.6
+        ],
+        "rrg_score": 85.0
+      },
+      "breadth": {
+        "constituents_total": 15,
+        "constituents_with_data": 15,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 93.3,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 2,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 97.8
+      },
+      "sub_scores": {
+        "multi_period_return": 51.6,
+        "relative_strength_n500": 70.4,
+        "rrg_positioning": 85.0,
+        "sector_breadth": 97.8,
+        "momentum_volume_confirm": 71.7
+      }
+    },
+    {
+      "sector": "NIFTY HEALTHCARE INDEX",
+      "data_status": "AVAILABLE",
+      "leadership_score": 74.3,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 11.6,
+        "ret_3m_pct": 7.03,
+        "ret_6m_pct": 13.41,
+        "ret_12m_pct": 19.82,
+        "ranks": {
+          "1m": 10,
+          "3m": 6,
+          "6m": 8,
+          "12m": 2
+        },
+        "top_badges": [
+          "Top 5 (12M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 74.1715,
+        "rs_mom_1m_pct": 1.28,
+        "rs_roc_2w_pct": 3.25,
+        "rs_vs_50d_pct": 1.76,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 64.7
+      },
+      "rrg": {
+        "rs_ratio": 100.48,
+        "rs_momentum": 99.8,
+        "quadrant": "Weakening",
+        "direction": "Rotating / Mixed",
+        "tail_r": [
+          100.99,
+          100.67,
+          100.48,
+          100.29,
+          100.48
+        ],
+        "tail_m": [
+          99.99,
+          99.95,
+          99.89,
+          99.82,
+          99.8
+        ],
+        "rrg_score": 45.0
+      },
+      "breadth": {
+        "constituents_total": 20,
+        "constituents_with_data": 20,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 100.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 4,
+        "declining_count": 7,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 100.0
+      },
+      "sub_scores": {
+        "multi_period_return": 69.4,
+        "relative_strength_n500": 64.7,
+        "rrg_positioning": 45.0,
+        "sector_breadth": 100.0,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY PHARMA",
+      "data_status": "AVAILABLE",
+      "leadership_score": 73.3,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 10.3,
+        "ret_3m_pct": 9.07,
+        "ret_6m_pct": 17.5,
+        "ret_12m_pct": 27.56,
+        "ranks": {
+          "1m": 15,
+          "3m": 4,
+          "6m": 3,
+          "12m": 1
+        },
+        "top_badges": [
+          "Top 5 (3M)",
+          "Top 5 (6M)",
+          "Top 5 (12M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 120.9784,
+        "rs_mom_1m_pct": 0.1,
+        "rs_roc_2w_pct": 2.48,
+        "rs_vs_50d_pct": 1.46,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 58.9
+      },
+      "rrg": {
+        "rs_ratio": 100.79,
+        "rs_momentum": 99.7,
+        "quadrant": "Weakening",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          101.94,
+          101.57,
+          101.36,
+          100.83,
+          100.79
+        ],
+        "tail_m": [
+          100.09,
+          100.03,
+          99.94,
+          99.8,
+          99.7
+        ],
+        "rrg_score": 40.0
+      },
+      "breadth": {
+        "constituents_total": 20,
+        "constituents_with_data": 20,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 100.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 4,
+        "declining_count": 8,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 100.0
+      },
+      "sub_scores": {
+        "multi_period_return": 74.2,
+        "relative_strength_n500": 58.9,
+        "rrg_positioning": 40.0,
+        "sector_breadth": 100.0,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY IT",
+      "data_status": "AVAILABLE",
+      "leadership_score": 72.3,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 1.77,
+        "ret_3m_pct": 6.45,
+        "ret_6m_pct": 13.04,
+        "ret_12m_pct": -8.94,
+        "ranks": {
+          "1m": 35,
+          "3m": 8,
+          "6m": 9,
+          "12m": 25
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 136.7807,
+        "rs_mom_1m_pct": -7.64,
+        "rs_roc_2w_pct": 14.72,
+        "rs_vs_50d_pct": 1.24,
+        "rs_trend_status": "Outperforming / Decelerating",
+        "rs_score": 59.6
+      },
+      "rrg": {
+        "rs_ratio": 101.16,
+        "rs_momentum": 100.31,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          104.35,
+          104.07,
+          103.03,
+          101.62,
+          101.16
+        ],
+        "tail_m": [
+          100.4,
+          100.67,
+          100.72,
+          100.53,
+          100.31
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 10,
+        "constituents_with_data": 10,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 90.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 1,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 96.7
+      },
+      "sub_scores": {
+        "multi_period_return": 54.6,
+        "relative_strength_n500": 59.6,
+        "rrg_positioning": 75.0,
+        "sector_breadth": 96.7,
+        "momentum_volume_confirm": 82.5
+      }
+    },
+    {
+      "sector": "NIFTY INFRASTRUCTURE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 69.5,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 9.24,
+        "ret_3m_pct": 1.4,
+        "ret_6m_pct": 1.22,
+        "ret_12m_pct": -0.91,
+        "ranks": {
+          "1m": 17,
+          "3m": 15,
+          "6m": 16,
+          "12m": 18
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 39.8044,
+        "rs_mom_1m_pct": -0.86,
+        "rs_roc_2w_pct": -0.51,
+        "rs_vs_50d_pct": -0.01,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 46.4
+      },
+      "rrg": {
+        "rs_ratio": 100.43,
+        "rs_momentum": 100.4,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          100.07,
+          100.35,
+          100.4,
+          100.52,
+          100.43
+        ],
+        "tail_m": [
+          100.23,
+          100.32,
+          100.38,
+          100.41,
+          100.4
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 30,
+        "constituents_with_data": 30,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 90.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 5,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 96.7
+      },
+      "sub_scores": {
+        "multi_period_return": 54.1,
+        "relative_strength_n500": 46.4,
+        "rrg_positioning": 75.0,
+        "sector_breadth": 96.7,
+        "momentum_volume_confirm": 82.5
+      }
+    },
+    {
+      "sector": "NIFTY OIL & GAS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 67.4,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 8.53,
+        "ret_3m_pct": 1.96,
+        "ret_6m_pct": -0.7,
+        "ret_12m_pct": -6.16,
+        "ranks": {
+          "1m": 20,
+          "3m": 14,
+          "6m": 19,
+          "12m": 24
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 47.7443,
+        "rs_mom_1m_pct": -1.51,
+        "rs_roc_2w_pct": 0.84,
+        "rs_vs_50d_pct": -0.42,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 46.1
+      },
+      "rrg": {
+        "rs_ratio": 100.01,
+        "rs_momentum": 100.09,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          99.89,
+          100.04,
+          99.98,
+          100.03,
+          100.01
+        ],
+        "tail_m": [
+          100.24,
+          100.21,
+          100.16,
+          100.12,
+          100.09
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 15,
+        "constituents_with_data": 15,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 93.3,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 1,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 97.8
+      },
+      "sub_scores": {
+        "multi_period_return": 51.4,
+        "relative_strength_n500": 46.1,
+        "rrg_positioning": 75.0,
+        "sector_breadth": 97.8,
+        "momentum_volume_confirm": 71.7
+      }
+    },
+    {
+      "sector": "NIFTY SERVICES SECTOR",
+      "data_status": "AVAILABLE",
+      "leadership_score": 65.8,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 9.38,
+        "ret_3m_pct": 6.68,
+        "ret_6m_pct": 9.48,
+        "ret_12m_pct": -1.54,
+        "ranks": {
+          "1m": 16,
+          "3m": 7,
+          "6m": 12,
+          "12m": 19
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 138.0887,
+        "rs_mom_1m_pct": -0.74,
+        "rs_roc_2w_pct": 2.72,
+        "rs_vs_50d_pct": 1.89,
+        "rs_trend_status": "Outperforming / Decelerating",
+        "rs_score": 58.0
+      },
+      "rrg": {
+        "rs_ratio": 101.37,
+        "rs_momentum": 100.63,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          101.95,
+          102.09,
+          101.84,
+          101.57,
+          101.37
+        ],
+        "tail_m": [
+          100.54,
+          100.73,
+          100.78,
+          100.74,
+          100.63
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 59.0,
+        "relative_strength_n500": 58.0,
+        "rrg_positioning": 75.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY HOSPITALS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 64.9,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 16.49,
+        "ret_3m_pct": -0.45,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 5,
+          "3m": 18,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 18.655,
+        "rs_mom_1m_pct": 5.72,
+        "rs_roc_2w_pct": 4.12,
+        "rs_vs_50d_pct": 1.72,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 79.7
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 62.0,
+        "relative_strength_n500": 79.7,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY INDIA TOURISM",
+      "data_status": "AVAILABLE",
+      "leadership_score": 64.1,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 10.47,
+        "ret_3m_pct": 3.93,
+        "ret_6m_pct": 14.76,
+        "ret_12m_pct": -5.59,
+        "ranks": {
+          "1m": 14,
+          "3m": 11,
+          "6m": 6,
+          "12m": 23
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 35.0281,
+        "rs_mom_1m_pct": 0.26,
+        "rs_roc_2w_pct": -0.99,
+        "rs_vs_50d_pct": 1.1,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 51.6
+      },
+      "rrg": {
+        "rs_ratio": 101.02,
+        "rs_momentum": 100.35,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          100.51,
+          100.95,
+          101.08,
+          101.16,
+          101.02
+        ],
+        "tail_m": [
+          100.02,
+          100.17,
+          100.28,
+          100.35,
+          100.35
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 58.8,
+        "relative_strength_n500": 51.6,
+        "rrg_positioning": 75.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY AUTO",
+      "data_status": "AVAILABLE",
+      "leadership_score": 64.0,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 11.28,
+        "ret_3m_pct": -3.48,
+        "ret_6m_pct": 6.49,
+        "ret_12m_pct": 3.04,
+        "ranks": {
+          "1m": 11,
+          "3m": 25,
+          "6m": 15,
+          "12m": 11
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 117.7481,
+        "rs_mom_1m_pct": 0.99,
+        "rs_roc_2w_pct": -3.08,
+        "rs_vs_50d_pct": 0.44,
+        "rs_trend_status": "Outperforming & Rising",
+        "rs_score": 47.9
+      },
+      "rrg": {
+        "rs_ratio": 100.06,
+        "rs_momentum": 99.89,
+        "quadrant": "Weakening",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          98.3,
+          98.86,
+          99.26,
+          99.83,
+          100.06
+        ],
+        "tail_m": [
+          98.82,
+          98.99,
+          99.25,
+          99.58,
+          99.89
+        ],
+        "rrg_score": 50.0
+      },
+      "breadth": {
+        "constituents_total": 15,
+        "constituents_with_data": 15,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 80.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 3,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 93.3
+      },
+      "sub_scores": {
+        "multi_period_return": 56.5,
+        "relative_strength_n500": 47.9,
+        "rrg_positioning": 50.0,
+        "sector_breadth": 93.3,
+        "momentum_volume_confirm": 77.5
+      }
+    },
+    {
+      "sector": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
+      "data_status": "AVAILABLE",
+      "leadership_score": 63.5,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 8.95,
+        "ret_3m_pct": 2.85,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 18,
+          "3m": 13,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 57.9144,
+        "rs_mom_1m_pct": -1.12,
+        "rs_roc_2w_pct": -0.13,
+        "rs_vs_50d_pct": -1.77,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 41.9
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 58.9,
+        "relative_strength_n500": 41.9,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER SERVICES",
+      "data_status": "AVAILABLE",
+      "leadership_score": 62.3,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 7.34,
+        "ret_3m_pct": 0.6,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 25,
+          "3m": 16,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 15.6757,
+        "rs_mom_1m_pct": -2.59,
+        "rs_roc_2w_pct": 1.77,
+        "rs_vs_50d_pct": -1.61,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 41.8
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 56.0,
+        "relative_strength_n500": 41.8,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 100.0
+      }
+    },
+    {
+      "sector": "NIFTY MEDIA",
+      "data_status": "AVAILABLE",
+      "leadership_score": 62.1,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 3.68,
+        "ret_3m_pct": 4.01,
+        "ret_6m_pct": 21.77,
+        "ret_12m_pct": 12.97,
+        "ranks": {
+          "1m": 33,
+          "3m": 10,
+          "6m": 2,
+          "12m": 4
+        },
+        "top_badges": [
+          "Top 5 (6M)",
+          "Top 5 (12M)"
+        ],
+        "consistency_label": "Sustained Multi-Period Leader",
+        "consistency_score": 100.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 6.992,
+        "rs_mom_1m_pct": -5.9,
+        "rs_roc_2w_pct": -5.75,
+        "rs_vs_50d_pct": -2.8,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 13.8
+      },
+      "rrg": {
+        "rs_ratio": 101.16,
+        "rs_momentum": 100.15,
+        "quadrant": "Leading",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          103.09,
+          102.52,
+          102.57,
+          102.2,
+          101.16
+        ],
+        "tail_m": [
+          100.48,
+          100.49,
+          100.48,
+          100.39,
+          100.15
+        ],
+        "rrg_score": 75.0
+      },
+      "breadth": {
+        "constituents_total": 10,
+        "constituents_with_data": 10,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 50.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 3,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 83.3
+      },
+      "sub_scores": {
+        "multi_period_return": 65.9,
+        "relative_strength_n500": 13.8,
+        "rrg_positioning": 75.0,
+        "sector_breadth": 83.3,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY CONSUMER DURABLES",
+      "data_status": "AVAILABLE",
+      "leadership_score": 58.1,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 11.66,
+        "ret_3m_pct": -6.32,
+        "ret_6m_pct": 8.37,
+        "ret_12m_pct": -0.47,
+        "ranks": {
+          "1m": 9,
+          "3m": 32,
+          "6m": 14,
+          "12m": 16
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 159.7045,
+        "rs_mom_1m_pct": 1.33,
+        "rs_roc_2w_pct": -4.05,
+        "rs_vs_50d_pct": -2.11,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 40.6
+      },
+      "rrg": {
+        "rs_ratio": 98.55,
+        "rs_momentum": 99.24,
+        "quadrant": "Lagging",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          97.68,
+          97.9,
+          98.21,
+          98.35,
+          98.55
+        ],
+        "tail_m": [
+          98.59,
+          98.62,
+          98.77,
+          98.99,
+          99.24
+        ],
+        "rrg_score": 30.0
+      },
+      "breadth": {
+        "constituents_total": 14,
+        "constituents_with_data": 14,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 92.9,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 2,
+        "declining_count": 1,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 97.6
+      },
+      "sub_scores": {
+        "multi_period_return": 55.0,
+        "relative_strength_n500": 40.6,
+        "rrg_positioning": 30.0,
+        "sector_breadth": 97.6,
+        "momentum_volume_confirm": 71.5
+      }
+    },
+    {
+      "sector": "NIFTY INSURANCE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 54.2,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 10.7,
+        "ret_3m_pct": -0.09,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 13,
+          "3m": 17,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 7.8296,
+        "rs_mom_1m_pct": 0.46,
+        "rs_roc_2w_pct": 1.37,
+        "rs_vs_50d_pct": -0.66,
+        "rs_trend_status": "Underperforming / Improving RS",
+        "rs_score": 52.5
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 58.0,
+        "relative_strength_n500": 52.5,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY CEMENT",
+      "data_status": "AVAILABLE",
+      "leadership_score": 51.4,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 8.83,
+        "ret_3m_pct": -1.66,
+        "ret_6m_pct": -3.7,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 19,
+          "3m": 21,
+          "6m": 22,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 33.3
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 61.0146,
+        "rs_mom_1m_pct": -1.23,
+        "rs_roc_2w_pct": 0.85,
+        "rs_vs_50d_pct": -0.83,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 45.9
+      },
+      "rrg": {
+        "rs_ratio": 99.4,
+        "rs_momentum": 100.25,
+        "quadrant": "Improving",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          98.77,
+          99.16,
+          99.0,
+          99.32,
+          99.4
+        ],
+        "tail_m": [
+          99.83,
+          99.98,
+          100.07,
+          100.18,
+          100.25
+        ],
+        "rrg_score": 70.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 51.7,
+        "relative_strength_n500": 45.9,
+        "rrg_positioning": 70.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 33.3
+      }
+    },
+    {
+      "sector": "NIFTY TRANSPORTATION & LOGISTICS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 50.9,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 10.81,
+        "ret_3m_pct": -1.82,
+        "ret_6m_pct": 9.51,
+        "ret_12m_pct": 1.38,
+        "ranks": {
+          "1m": 12,
+          "3m": 22,
+          "6m": 11,
+          "12m": 15
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 109.6978,
+        "rs_mom_1m_pct": 0.57,
+        "rs_roc_2w_pct": -2.96,
+        "rs_vs_50d_pct": -0.21,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 45.3
+      },
+      "rrg": {
+        "rs_ratio": 99.95,
+        "rs_momentum": 99.74,
+        "quadrant": "Lagging",
+        "direction": "Clockwise / NE Drift",
+        "tail_r": [
+          99.04,
+          99.39,
+          99.59,
+          99.89,
+          99.95
+        ],
+        "tail_m": [
+          99.11,
+          99.2,
+          99.35,
+          99.55,
+          99.74
+        ],
+        "rrg_score": 30.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 57.5,
+        "relative_strength_n500": 45.3,
+        "rrg_positioning": 30.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY COMMODITIES",
+      "data_status": "AVAILABLE",
+      "leadership_score": 49.9,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 4.97,
+        "ret_3m_pct": -4.47,
+        "ret_6m_pct": -9.33,
+        "ret_12m_pct": 1.51,
+        "ranks": {
+          "1m": 29,
+          "3m": 29,
+          "6m": 24,
+          "12m": 14
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 39.3539,
+        "rs_mom_1m_pct": -4.73,
+        "rs_roc_2w_pct": -0.68,
+        "rs_vs_50d_pct": -4.28,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 23.7
+      },
+      "rrg": {
+        "rs_ratio": 98.53,
+        "rs_momentum": 99.8,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          99.18,
+          99.31,
+          99.12,
+          98.9,
+          98.53
+        ],
+        "tail_m": [
+          100.19,
+          100.11,
+          100.02,
+          99.92,
+          99.8
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 30,
+        "constituents_with_data": 30,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 86.7,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 3,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 95.6
+      },
+      "sub_scores": {
+        "multi_period_return": 47.3,
+        "relative_strength_n500": 23.7,
+        "rrg_positioning": 20.0,
+        "sector_breadth": 95.6,
+        "momentum_volume_confirm": 68.3
+      }
+    },
+    {
+      "sector": "NIFTY ENERGY",
+      "data_status": "AVAILABLE",
+      "leadership_score": 49.5,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 4.74,
+        "ret_3m_pct": -3.59,
+        "ret_6m_pct": -9.51,
+        "ret_12m_pct": 1.96,
+        "ranks": {
+          "1m": 31,
+          "3m": 27,
+          "6m": 25,
+          "12m": 13
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 154.2213,
+        "rs_mom_1m_pct": -4.94,
+        "rs_roc_2w_pct": 1.96,
+        "rs_vs_50d_pct": -4.56,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 27.7
+      },
+      "rrg": {
+        "rs_ratio": 97.98,
+        "rs_momentum": 99.65,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          99.36,
+          98.91,
+          98.63,
+          98.24,
+          97.98
+        ],
+        "tail_m": [
+          100.51,
+          100.31,
+          100.09,
+          99.86,
+          99.65
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 40,
+        "constituents_with_data": 40,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 77.5,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 2,
+        "declining_count": 2,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 92.5
+      },
+      "sub_scores": {
+        "multi_period_return": 47.6,
+        "relative_strength_n500": 27.7,
+        "rrg_positioning": 20.0,
+        "sector_breadth": 92.5,
+        "momentum_volume_confirm": 63.8
+      }
+    },
+    {
+      "sector": "NIFTY PSE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 49.2,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 5.03,
+        "ret_3m_pct": -3.0,
+        "ret_6m_pct": -8.88,
+        "ret_12m_pct": -4.92,
+        "ranks": {
+          "1m": 27,
+          "3m": 23,
+          "6m": 23,
+          "12m": 21
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 25.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 39.6819,
+        "rs_mom_1m_pct": -4.68,
+        "rs_roc_2w_pct": 3.25,
+        "rs_vs_50d_pct": -3.88,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 32.8
+      },
+      "rrg": {
+        "rs_ratio": 98.19,
+        "rs_momentum": 99.71,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          99.66,
+          99.33,
+          98.86,
+          98.4,
+          98.19
+        ],
+        "tail_m": [
+          100.47,
+          100.33,
+          100.13,
+          99.9,
+          99.71
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 20,
+        "constituents_with_data": 20,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 85.0,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 0,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 95.0
+      },
+      "sub_scores": {
+        "multi_period_return": 45.6,
+        "relative_strength_n500": 32.8,
+        "rrg_positioning": 20.0,
+        "sector_breadth": 95.0,
+        "momentum_volume_confirm": 55.0
+      }
+    },
+    {
+      "sector": "NIFTY RETAIL",
+      "data_status": "AVAILABLE",
+      "leadership_score": 48.3,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 7.36,
+        "ret_3m_pct": -1.62,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 24,
+          "3m": 20,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 13.1967,
+        "rs_mom_1m_pct": -2.56,
+        "rs_roc_2w_pct": 1.78,
+        "rs_vs_50d_pct": -2.49,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 39.6
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 54.3,
+        "relative_strength_n500": 39.6,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY INDIA DEFENCE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 48.1,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 4.89,
+        "ret_3m_pct": -5.25,
+        "ret_6m_pct": 0.07,
+        "ret_12m_pct": 12.12,
+        "ranks": {
+          "1m": 30,
+          "3m": 30,
+          "6m": 18,
+          "12m": 5
+        },
+        "top_badges": [
+          "Top 5 (12M)"
+        ],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 38.6282,
+        "rs_mom_1m_pct": -4.81,
+        "rs_roc_2w_pct": 8.31,
+        "rs_vs_50d_pct": -3.69,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 43.0
+      },
+      "rrg": {
+        "rs_ratio": 96.99,
+        "rs_momentum": 98.72,
+        "quadrant": "Lagging",
+        "direction": "Rotating / Mixed",
+        "tail_r": [
+          98.96,
+          98.0,
+          97.46,
+          96.78,
+          96.99
+        ],
+        "tail_m": [
+          99.56,
+          99.29,
+          99.04,
+          98.8,
+          98.72
+        ],
+        "rrg_score": 25.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 54.4,
+        "relative_strength_n500": 43.0,
+        "rrg_positioning": 25.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY INDIA MANUFACTURING",
+      "data_status": "AVAILABLE",
+      "leadership_score": 46.4,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 7.54,
+        "ret_3m_pct": -3.49,
+        "ret_6m_pct": 0.29,
+        "ret_12m_pct": 4.43,
+        "ranks": {
+          "1m": 22,
+          "3m": 26,
+          "6m": 17,
+          "12m": 9
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 75.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 66.8108,
+        "rs_mom_1m_pct": -2.4,
+        "rs_roc_2w_pct": 0.49,
+        "rs_vs_50d_pct": -2.37,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 37.8
+      },
+      "rrg": {
+        "rs_ratio": 98.74,
+        "rs_momentum": 99.49,
+        "quadrant": "Lagging",
+        "direction": "Rotating / Mixed",
+        "tail_r": [
+          99.03,
+          98.9,
+          98.89,
+          98.77,
+          98.74
+        ],
+        "tail_m": [
+          99.59,
+          99.51,
+          99.48,
+          99.47,
+          99.49
+        ],
+        "rrg_score": 25.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 53.3,
+        "relative_strength_n500": 37.8,
+        "rrg_positioning": 25.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 75.0
+      }
+    },
+    {
+      "sector": "NIFTY CPSE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 43.8,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 5.02,
+        "ret_3m_pct": -3.1,
+        "ret_6m_pct": -12.42,
+        "ret_12m_pct": -3.38,
+        "ranks": {
+          "1m": 28,
+          "3m": 24,
+          "6m": 27,
+          "12m": 20
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 25.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 26.1425,
+        "rs_mom_1m_pct": -4.69,
+        "rs_roc_2w_pct": 3.99,
+        "rs_vs_50d_pct": -4.11,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 33.6
+      },
+      "rrg": {
+        "rs_ratio": 97.95,
+        "rs_momentum": 99.72,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          99.8,
+          99.31,
+          98.71,
+          98.15,
+          97.95
+        ],
+        "tail_m": [
+          100.79,
+          100.58,
+          100.3,
+          99.98,
+          99.72
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 11,
+        "constituents_with_data": 11,
+        "pct_above_20ema": null,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_pos_1m": 72.7,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 0,
+        "declining_count": 0,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 72.7
+      },
+      "sub_scores": {
+        "multi_period_return": 44.8,
+        "relative_strength_n500": 33.6,
+        "rrg_positioning": 20.0,
+        "sector_breadth": 72.7,
+        "momentum_volume_confirm": 48.9
+      }
+    },
+    {
+      "sector": "NIFTY NBFC",
+      "data_status": "AVAILABLE",
+      "leadership_score": 41.3,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 12.86,
+        "ret_3m_pct": -10.64,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 8,
+          "3m": 37,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 226.6552,
+        "rs_mom_1m_pct": 2.43,
+        "rs_roc_2w_pct": -11.87,
+        "rs_vs_50d_pct": -4.73,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 21.7
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 51.7,
+        "relative_strength_n500": 21.7,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY INDIA DIGITAL",
+      "data_status": "AVAILABLE",
+      "leadership_score": 41.1,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 2.31,
+        "ret_3m_pct": -0.63,
+        "ret_6m_pct": 11.39,
+        "ret_12m_pct": -5.59,
+        "ranks": {
+          "1m": 34,
+          "3m": 19,
+          "6m": 10,
+          "12m": 22
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 36.7409,
+        "rs_mom_1m_pct": -7.15,
+        "rs_roc_2w_pct": 8.87,
+        "rs_vs_50d_pct": -2.23,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 40.7
+      },
+      "rrg": {
+        "rs_ratio": 99.35,
+        "rs_momentum": 99.34,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          101.76,
+          101.27,
+          100.67,
+          99.72,
+          99.35
+        ],
+        "tail_m": [
+          99.63,
+          99.63,
+          99.59,
+          99.45,
+          99.34
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 52.8,
+        "relative_strength_n500": 40.7,
+        "rrg_positioning": 20.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY CONSTRUCTION",
+      "data_status": "AVAILABLE",
+      "leadership_score": 40.9,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 7.52,
+        "ret_3m_pct": -7.62,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 23,
+          "3m": 35,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 46.8958,
+        "rs_mom_1m_pct": -2.42,
+        "rs_roc_2w_pct": -3.19,
+        "rs_vs_50d_pct": -5.44,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 22.8
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 49.9,
+        "relative_strength_n500": 22.8,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY HOUSING FINANCE",
+      "data_status": "AVAILABLE",
+      "leadership_score": 40.7,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 5.18,
+        "ret_3m_pct": -6.26,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 26,
+          "3m": 31,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 2.9154,
+        "rs_mom_1m_pct": -4.55,
+        "rs_roc_2w_pct": 0.93,
+        "rs_vs_50d_pct": -6.07,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 23.1
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 49.2,
+        "relative_strength_n500": 23.1,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY METAL",
+      "data_status": "AVAILABLE",
+      "leadership_score": 40.3,
+      "data_coverage_pct": 100.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 0.6,
+        "ret_3m_pct": -11.17,
+        "ret_6m_pct": -11.97,
+        "ret_12m_pct": 14.39,
+        "ranks": {
+          "1m": 37,
+          "3m": 38,
+          "6m": 26,
+          "12m": 3
+        },
+        "top_badges": [
+          "Top 5 (12M)"
+        ],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 49.5963,
+        "rs_mom_1m_pct": -8.7,
+        "rs_roc_2w_pct": -2.16,
+        "rs_vs_50d_pct": -9.04,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 0.0
+      },
+      "rrg": {
+        "rs_ratio": 96.52,
+        "rs_momentum": 98.62,
+        "quadrant": "Lagging",
+        "direction": "SW / Deteriorating Drift",
+        "tail_r": [
+          98.55,
+          98.27,
+          97.98,
+          97.27,
+          96.52
+        ],
+        "tail_m": [
+          99.72,
+          99.36,
+          99.09,
+          98.84,
+          98.62
+        ],
+        "rrg_score": 20.0
+      },
+      "breadth": {
+        "constituents_total": 15,
+        "constituents_with_data": 15,
+        "pct_above_20ema": null,
+        "pct_above_50ema": 100.0,
+        "pct_above_200ema": 100.0,
+        "pct_pos_1m": 53.3,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": 1,
+        "declining_count": 0,
+        "breadth_status": "Broad-Based",
+        "breadth_score": 84.4
+      },
+      "sub_scores": {
+        "multi_period_return": 46.9,
+        "relative_strength_n500": 0.0,
+        "rrg_positioning": 20.0,
+        "sector_breadth": 84.4,
+        "momentum_volume_confirm": 51.6
+      }
+    },
+    {
+      "sector": "NIFTY POWER",
+      "data_status": "AVAILABLE",
+      "leadership_score": 38.6,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 4.03,
+        "ret_3m_pct": -6.32,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 32,
+          "3m": 33,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 34.0416,
+        "rs_mom_1m_pct": -5.59,
+        "rs_roc_2w_pct": -0.37,
+        "rs_vs_50d_pct": -5.88,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 17.8
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 48.3,
+        "relative_strength_n500": 17.8,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY CHEMICALS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 36.8,
+      "data_coverage_pct": 80.0,
+      "confidence_level": "HIGH",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 7.57,
+        "ret_3m_pct": -3.94,
+        "ret_6m_pct": -2.99,
+        "ret_12m_pct": -0.75,
+        "ranks": {
+          "1m": 21,
+          "3m": 28,
+          "6m": 21,
+          "12m": 17
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 25.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 120.4924,
+        "rs_mom_1m_pct": -2.38,
+        "rs_roc_2w_pct": 3.0,
+        "rs_vs_50d_pct": -3.11,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 41.1
+      },
+      "rrg": {
+        "rs_ratio": 97.53,
+        "rs_momentum": 99.14,
+        "quadrant": "Lagging",
+        "direction": "Rotating / Mixed",
+        "tail_r": [
+          98.51,
+          97.77,
+          97.51,
+          97.33,
+          97.53
+        ],
+        "tail_m": [
+          99.62,
+          99.42,
+          99.26,
+          99.15,
+          99.14
+        ],
+        "rrg_score": 25.0
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 50.0,
+        "relative_strength_n500": 41.1,
+        "rrg_positioning": 25.0,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 25.0
+      }
+    },
+    {
+      "sector": "NIFTY CAPITAL GOODS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 34.8,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": 1.08,
+        "ret_3m_pct": -10.5,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 36,
+          "3m": 36,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "1M Spike / Weak Longer Trend",
+        "consistency_score": 50.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 65.3329,
+        "rs_mom_1m_pct": -8.27,
+        "rs_roc_2w_pct": 4.14,
+        "rs_vs_50d_pct": -8.02,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 13.4
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 42.9,
+        "relative_strength_n500": 13.4,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 50.0
+      }
+    },
+    {
+      "sector": "NIFTY TELECOMMUNICATIONS",
+      "data_status": "AVAILABLE",
+      "leadership_score": 16.4,
+      "data_coverage_pct": 60.0,
+      "confidence_level": "MEDIUM",
+      "performance": {
+        "status": "AVAILABLE",
+        "ret_1m_pct": -7.32,
+        "ret_3m_pct": -6.98,
+        "ret_6m_pct": null,
+        "ret_12m_pct": null,
+        "ranks": {
+          "1m": 38,
+          "3m": 34,
+          "6m": null,
+          "12m": null
+        },
+        "top_badges": [],
+        "consistency_label": "Broadly Weak / Lagging",
+        "consistency_score": 0.0
+      },
+      "relative_strength": {
+        "benchmark": "NIFTY 500",
+        "rs_ratio_raw": 14.8484,
+        "rs_mom_1m_pct": -15.89,
+        "rs_roc_2w_pct": 5.9,
+        "rs_vs_50d_pct": -10.29,
+        "rs_trend_status": "Underperforming & Weakening",
+        "rs_score": 0.0
+      },
+      "rrg": {
+        "rs_ratio": null,
+        "rs_momentum": null,
+        "quadrant": "Insufficient Smoothed Bars",
+        "direction": "Unknown",
+        "tail_r": [],
+        "tail_m": [],
+        "rrg_score": null
+      },
+      "breadth": {
+        "constituents_total": 0,
+        "constituents_with_data": 0,
+        "pct_above_50ema": null,
+        "pct_above_200ema": null,
+        "pct_above_20ema": null,
+        "pct_pos_1m": null,
+        "pct_pos_3m": null,
+        "new_52w_high_count": null,
+        "new_ath_count": null,
+        "advancing_count": null,
+        "declining_count": null,
+        "breadth_status": "Awaiting Constituent Technical Cache",
+        "breadth_score": null
+      },
+      "sub_scores": {
+        "multi_period_return": 39.3,
+        "relative_strength_n500": 0.0,
+        "rrg_positioning": null,
+        "sector_breadth": null,
+        "momentum_volume_confirm": 0.0
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29 05:08 UTC",
+  "updated_at_utc": "2026-11-29 05:49 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -56,6 +56,56 @@
   },
   "sector_alerts": [
     {
+      "published": "2026-11-29 05:25",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5"
+    },
+    {
+      "published": "2026-11-29 05:24",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "FPIs make record \u20b91.54 trillion investment in Indian equities in Nov - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEY1WDdSU21ia2cyTkpZVE1JSnVxS3p0aHY1Yl9VYlR1OHdpckdqOWI2V0F6NmhVSGlqUVRrZHdWWUh2Sm5lOWtlQm4wdXUwZkV4LS1sUk5zWGtmQ1ZIak1wYXBJNGVMODVlWnhZR25FaWh0LUtRM2xVWUh2WHN3eXRZUTFEMHZSTDQ0UE1OUGxLMkZsN3pUdGRIQWN4blU2b3IwcDFXZlpOb3FPd3ZnZ09GM1JLTGhIWVhubGFpN1AzSFpoak1DNnpYZnE1Y2fSAdQBQVVfeXFMTnBvbmFsTXhYUXBGaHdDcVI0STN6Z1RqR20xYnF5RzNUcEgwMmx3bG1IMDV0Q1ZqNjVZNmdQcEVVMEdwRWswcEtpSm1Rcl9LRGR5Nzg2UHViOTY1QVZHbzVaTW5FZUxyZy1hYVBvalNVYmNBeGlXdk5oSlBQYUQycXFRMGZwTUJjTmMzUzFLMHZWZnY2aTRpTUN4Wk55VnRLeHo4TGllb1o1V3dvZWZyZ2t0ZEJvTGg1NVlqam80OFhBY3ZTS05RZnJTcDFQUV8zblhnZjY?oc=5"
+    },
+    {
+      "published": "2026-11-29 04:38",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "India's Finance Ministry flags more inflation risk days before RBI rate call - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmlpRzc2MHZwMW5HSDVPNURXZGJFekp4TmV6WmM0Mi1vNVBNWm9vazY2T3hvSXBjS3hlVnJxV2FXWkV4dnpxcmo0dEcyT2dheHE5Q2xRQzIyb0N5UjQ2eGdSZzZKdWFKOThyckJOTGh3c3lIOV9Lck9DNWlhMnRfZVZUb3ZULVFmMXhqbWM2aHRnSU04OWtQLW1Qbm42UjBsdzhIRGJn?oc=5"
+    },
+    {
+      "published": "2026-11-29 03:18",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Growth outlook stays upbeat, but inflation risks mount: Finance Ministry - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVgwOEpYa0Q4cG9xS1doeXlhSjdGVnVSd29fWW1sNFkwNGV4YzJPejlPQm1pVVp2QlVncVRRNFFuUnNuNXhObnI3UW1wa1I3VTlhNlBCUV9HS2g0NFVrUGhoTHNWY1gwbGFRS1VGdkpUSG9OOEpQUFZUUE5MM2NEOEcwNzFMUVU5ekRrQXVXTGszeGtIUkRlT0JKTUZIZ3hIZnVKNDZUVFU1WkpLTkVLenliMXJEdDczU293MGQ4d21XUdIBzwFBVV95cUxNMnZqcUc0WDhlRjl5TjZmYlRtVVExZ2hseGFiUFZWUmFhRWt2S1ZuMlk5QWNqandoSkI3aU1TWXcyS2xvdUdQVXhUV1plQUlqZ3lYenBwcWhjdFlTTE8xZE84bk5JaWI0QWxkQ3hIOTMta3NiWlpmU1U5anpJS3dKSGV6cDVnNjYzWjJiZEcwS3FCRmdQM212a2tWTnd5YnBlM1d0eEVOR2dJaFNIcDBCcWlxVjNQQXE4MmtBT1RvdEwtNnM3Q09KM3p2TUNpdVU?oc=5"
+    },
+    {
+      "published": "2026-11-28 13:00",
+      "source": "Google News IN",
+      "stance": "TAILWIND",
+      "sectors": [
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "title": "India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNHUlFaVlNrOElnTDlRUGxXbXI1TWEzbHJqVVFXV2ZRMVltdzhYQjhFSEFjZEJyQkZ0dmdNbi12RG9YVEpYdmFZelllaDlnb0x5SG8tNTduRkRpTDNZTmRyOVdBU3lPaXd4Q2NnY0RQU2R1V19DNGU2WVBwT1R5Q0dXYkFCaWhMcjgzZzI4My05Zw?oc=5"
+    },
+    {
       "published": "2026-11-28 11:43",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
@@ -86,6 +136,16 @@
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQX0V5ODhCSGpMRmxtM2xZbEZkaS1XbVN2XzdYT3A1UTFQaTh1RlVoV04zMUZUOFp3UWtCYVhhU094RW1uMDNWaDd0Vld3UkF2bzN6VmlQWnhwdTNhRnFFcS1TYnlXMVA5VkE2amxod2ViRWFlSWpRamZmMkF4VVlGbXJaSTk4SUhOMUxGNTJfc2s3Y0xvZGt2V2Y4UTRqUFZwVFB4R0VnSTJ3N1BwQ1diWmY4QjdpQlJCMVVoWENPMnZUQVZQbWZQaWZlWTVrSVA3dU9sYi1FdjlFd3djM25UMU9pRnZzcjJJM2k5S3VQVmF0b3B1UWlDdkN4LV82ekXSAYQCQVVfeXFMTjBqbTJrQmF6T3RFWjRvTmN3dkFTWWh4ZGVqMDNMTllqMVZaOF9QRHpTa0pweWdmSDRtRmZiWTVERExQTERLaVBDeXBaUkwxWU5pMXEtSnlQQlllOVVYNnBWcmtVeXhlZUV4ZE1sd2hvS1RVRjRlUVcybXFlay14ZHV2Y3kzMXJzTmtkYnNnaW9DLXRwMk9yRGpuOVZ6U0ppUm0xZ2FOQ1RuQURxNUZtNVdZem1BVk9TNmRZVjk2bDFXdlMySFVsNVdtbHFJUnUzVUtKX0VfSkFoa0pQbXlEc1lJNTVOeThXWnJYNTRnR2ZFWFV0TDBWcEIwbEx0ME9lNmFzSmE?oc=5"
     },
     {
+      "published": "2026-11-28 11:04",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Have a gold loan? Why your repayment burden could increase amid RBI\u2019s crackdown - The Week",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWpBTTdsN2Z4Q3p6ekZqY3BpX0FoNERlU3Vfa2NKb2dTSHVSZkVwYnE1YmZ6cmd6V3YzT1pMbi1wSEloQUtwRUhMdk5KYmNTNmFhMUd2TGdXUjNfNkdicjcxVXZGVnUtcHdTSlk1Y0NvV3Zqd2tMVmFza3d2d2oyMVZETXlJYnY2YVBVVjlGRDFBVHllM0YzRmRvXzc5RlhwUDAxaEoxVl9RanRaR1ZmSEpuZGZpSXR3Z2NyLTNEdTl6eGMyMHM5Vkxn0gHPAUFVX3lxTE02bWFHbEtGN3FSQ1RJckNNdEFSY3ZJbDFJY2ZqSFF1U0EzZlNlVUN0TVhBeW96ZFZnTU1UZzJLY1NWRXd1RW9LcURMdTZibkhXVGNreGJ2NlQyUGRrdU81TDBaaWdndnFsb1B1Vy00TUc3T0NwWU1UWVVpTzVDd2FORnIwMlBHTFhUVDJodzRCamVYcmxkSFpKSXBGeGxES0VFUXY5R0NaTnYtS0xzaE50QjExbHViQ0NaNHY0cjBVRzg3VXptMWI4R201U3lBQQ?oc=5"
+    },
+    {
       "published": "2026-11-28 10:54",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
@@ -114,70 +174,29 @@
       ],
       "title": "RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHVNWVUySGtaUjRGQy10UnN6elJLbW1UU0xWbU1HRDBvdS05aVFEUEJoRHFSSUF3ZGxzNkMyelVCaGNITWFvWnp0dUt0Y0dXcGR1UjI0UjgxN01WTUJjNlY2dFhrSzlVNVJ6bDFUQnNHRWRZVEdwU2VDVC1TY042YmlmUHBGNkp5UjhrTGhpeV8zQQ?oc=5"
-    },
-    {
-      "published": "2026-11-28 09:46",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVXVXMGNQcXpzeVFwSW9PaW03RktzMXNUTFBxd25XVkh4a2thQWpkdkgtWnZxdTloTXVONnRzb0dNZnZEZzdkZG9vZEFRbkplSEd3b2pHc3VNUWRpNGo5UDQzSlQ0bXdtTVRF?oc=5"
-    },
-    {
-      "published": "2026-11-28 09:13",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTXZfcHo2bDZJRlF0TkcxOGUyRmVIZV9qTndEUVBwQlZMTEJ6NHBZRVd1d29qTWFQUEpTYkZKYkloZ000ZDMzWWY3QlAzZzMwRG9pU1FSbENscUYyYWpMc0ctYzF6Y25BY3hhRWgwNGgwZkhmU2lQZDAyR0x0ZllRcEZhUk03RjRhWWFSUk9fdWkyTDNKR3NzNTM2RWJ4cFZlemZyd3lKbWJwcXE1Zkh1QmJIcmE1V0wxWFZnbFpFdEVYcFJsV1ZuaU1Obmo5cHRLTm1OQ1ZyVXBXMklmOUJXeENlejh2ZnpoUkx0bG5qZ3V1b0M4YzQ5LXByT1lrdjV5S29hQTdxbVh4UG9ObU9kbXR6S1RvNnZqUkJxN0VB0gGjAkFVX3lxTE5Ya0ZKZ0I5ZG5XRV9MVWtnQm9CVTRSSzhvdUtnQXBrUzRFWkFrTnZyRlRKSndjRlVFZU5WQ3R3MXNRaDhOWENBMXdCMFNGeWRvYmpzclV3eWcyU0tSN2ZrN0NnQmgtalFZTWRDc3RSUkVoSkJEa2hCZmthenZTeFRvZllsNEw5bW0yeWp4enlXMHgzMDh5Y0k3ZmRBUHVFOTNwQmp3N0JvRzJ6aFNRMzJoWDkzOWFobl9EV2dzV29kVUN1TDNEc2xHOEhfWnBiWFFNZHBxTG9BV2R3ZmE2LWJLT2JwdHE1X3ZhYVZKNEJQUnlodDIzemZEUllLdzA5NGFhVm5kcTY1LXRUUzlfYnBmMzQ3NlJocDlqQ0xqWG5wNU0yOA?oc=5"
-    },
-    {
-      "published": "2026-11-28 08:57",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Foreign investors to gain wider access to Indian commodity markets from June 2027 - Hiru News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjlkVU9QXzNZaG95cjVDQTdXa1RHWGVrTjdBYWpCc0psS3RVLWh6TWZHRWh3c3ZoVXBydk9QLVo1dW0yNTc4N2FXZGw4aWppajVXMmtVNlRuWTdmY3pJT2pldTJGRGVvWW1rMVh5UmhHUk92LVpJcHBrYV91MV9HeXlfcGpFMy1WcWVCVV91dGpzYm8yMlRIMmJYT01VZzFUcVZaZ3dfNFJnaS1hVlFyWDBEeHNGOEk?oc=5"
-    },
-    {
-      "published": "2026-11-28 08:09",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT0Z6UnNXeUpMV2ppNjFYSDRtemNDbUtHMFFSLWdkU2kxTEotRksxTHg1N1FkOEh5TTNxSVo5aFZTTWlKcG16SS01aG93b2hZZXhaUllSYURsVWdCdGdxa3plMk04WWczOF90d3NKNGZpS3Q5XzNGLV9XLXNXU0hlc0FXWUg1WHQyZU1uaS1IN1VUV3hvWnZScXk0RXVCRXZRak11bE5obVB5UWd3VmV4R2t1TWNjN25lcmFhakZndHVJX3Utdzk3WVFYQlctNnhrejRXYdIB2gFBVV95cUxQZnFjV2ZBM3p1UERxUnFndm1oc3dVUVNneXVqU015LU5YbGpiLTI2UmRqb3FTRk5KMlc4RGpObWx2VEhpNTR5VGFOT3FiV0lROFNCZVFmNHNpNC0zRUFEYjFmNFlRTkZuczIyeV9DR1JTNkxBblNZSURiWDJxQzJQSGltWDlET2Q3WTV6Wk81TUFqZ050QkMtZGU0Z0h4dDdRa0FBVlU0YkIxYW45VzdRclZmdmlWVXlfWTBuWHBMc0tmMUl5MlpUOTRLX2dhdEtVYUlBT0RHOXJhUQ?oc=5"
-    },
-    {
-      "published": "2026-11-28 07:20",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Reserve Bank of India Reduces Daily Cash Reserve Ratio Maintenance - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR21lcDh3cWl5cWZ0YmRrV0dKcmEzSndlUUtjNERXM2lyMUFzTlZuRkRuTmJrTEFkT2JEOXk5WGhzWm45enc2cVA1MjBNSUpRRm9PU0ptN0ZySWVlMmdKUGF1WGQyTlFZZUhOUUxDSWV2amJGLUJhUkZSRVYxOWd4U2lOaDI4S2YwUXpUQ2NTTDk3SGx0eU5td0lZUU5VRHRZd3dlbXJkRHIwUEx5?oc=5"
-    },
-    {
-      "published": "2026-11-28 06:53",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY BANK"
-      ],
-      "title": "RBI White Label ATM Directions Keep \u20b9100 Crore Net Worth Bar - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56YlVDU3dXMTVCbDJsOUdBM1FsMjdoekpackNxMlZUc2pfV3NJTlc5RmhhOXJONjFmdkNTX1NTVmdfVmxKRkxUcjV6dl9Pd05Ga0FjaC1rQVUxV3FSclROSi05b2tCRi1zWGhHaA?oc=5"
     }
   ],
   "live_headlines": [
+    {
+      "published": "2026-11-29 05:25",
+      "title": "[Google News IN] Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox"
+    },
+    {
+      "published": "2026-11-29 05:24",
+      "title": "[Google News IN] FPIs make record \u20b91.54 trillion investment in Indian equities in Nov - Business Standard"
+    },
+    {
+      "published": "2026-11-29 04:38",
+      "title": "[Google News IN] India's Finance Ministry flags more inflation risk days before RBI rate call - Startup Fortune"
+    },
+    {
+      "published": "2026-11-29 03:18",
+      "title": "[Google News IN] Growth outlook stays upbeat, but inflation risks mount: Finance Ministry - The New Indian Express"
+    },
+    {
+      "published": "2026-11-28 13:00",
+      "title": "[Google News IN] India Says Consumption and Capex Momentum Should Keep Growth Resilient, Despite Inflation Risks - Briefs Finance"
+    },
     {
       "published": "2026-11-28 11:43",
       "title": "[Google News IN] Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo"
@@ -191,6 +210,10 @@
       "title": "[Google News IN] Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks - Livemint"
     },
     {
+      "published": "2026-11-28 11:04",
+      "title": "[Google News IN] Have a gold loan? Why your repayment burden could increase amid RBI\u2019s crackdown - The Week"
+    },
+    {
       "published": "2026-11-28 10:54",
       "title": "[Google News IN] Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
     },
@@ -201,30 +224,6 @@
     {
       "published": "2026-11-28 10:17",
       "title": "[Google News IN] RBI Tightens Scrutiny of India's Gold-Loan Boom - Briefs Finance"
-    },
-    {
-      "published": "2026-11-28 09:46",
-      "title": "[Google News IN] RBI ATM Cash Withdrawal Rules Keep \u20b923 Cap and Free Limits - Elets BFSI"
-    },
-    {
-      "published": "2026-11-28 09:13",
-      "title": "[Google News IN] Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
-    },
-    {
-      "published": "2026-11-28 08:57",
-      "title": "[Google News IN] Foreign investors to gain wider access to Indian commodity markets from June 2027 - Hiru News"
-    },
-    {
-      "published": "2026-11-28 08:09",
-      "title": "[Google News IN] RBI steps up gold loan scrutiny as bullion rout signals borrower stress - Business Standard"
-    },
-    {
-      "published": "2026-11-28 07:20",
-      "title": "[Google News IN] Reserve Bank of India Reduces Daily Cash Reserve Ratio Maintenance - India News Network"
-    },
-    {
-      "published": "2026-11-28 06:53",
-      "title": "[Google News IN] RBI White Label ATM Directions Keep \u20b9100 Crore Net Worth Bar - Elets BFSI"
     }
   ]
 }
