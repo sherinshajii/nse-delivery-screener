@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T09:05:03Z",
+  "updated_at_utc": "2026-11-30T14:40:58Z",
   "historical_point_in_time_note": "Tracks observed constituent snapshots and symbol additions/removals from recorded runs; full historical index reconstitution archives prior to recorded snapshots may be incomplete (survivorship limitation applies if older periods use current constituents).",
   "sectors": {
     "NIFTY 500": {

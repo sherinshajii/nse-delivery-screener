@@ -3,8 +3,8 @@
   "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "scope": "MARKET_WIDE_CONTEXT_ONLY",
   "sector_level_flows_available": false,
-  "as_of_date": "2026-11-27",
-  "fii_net_cr": 1634.33,
-  "dii_net_cr": -556.42,
+  "as_of_date": "2026-11-30",
+  "fii_net_cr": 6305.37,
+  "dii_net_cr": -2305.55,
   "status": "LATEST_OFFICIAL_EOD"
 }
