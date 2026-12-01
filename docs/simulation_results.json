@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-11-30",
+  "scan_date": "2026-12-01",
   "initial_capital": 100000.0,
-  "final_value": 102016.72,
-  "total_return_pct": 2.02,
+  "final_value": 102924.65,
+  "total_return_pct": 2.92,
   "max_drawdown_pct": -0.25,
-  "win_rate_pct": 33.33,
-  "total_trades": 3,
+  "win_rate_pct": 50.0,
+  "total_trades": 4,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-21",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-22",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-11-30",
       "equity": 102016.72,
       "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 102924.65,
+      "drawdown_pct": 0.0
     }
   ],
   "trades": [
+    {
+      "symbol": "PIIND",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-30",
+      "exit_date": "2026-12-01",
+      "entry_price": 1629.0,
+      "exit_price": 1670.0,
+      "pnl_pct": 2.0,
+      "pnl_rs": 200.28,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "PANSARI",
       "screener": "High Delivery (>4x)",
