@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-01",
+  "scan_date": "2026-12-02",
   "initial_capital": 100000.0,
-  "final_value": 102924.65,
-  "total_return_pct": 2.92,
-  "max_drawdown_pct": -0.25,
-  "win_rate_pct": 50.0,
-  "total_trades": 4,
+  "final_value": 101776.51,
+  "total_return_pct": 1.78,
+  "max_drawdown_pct": -1.12,
+  "win_rate_pct": 33.33,
+  "total_trades": 6,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-22",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-23",
       "equity": 100000.0,
@@ -457,9 +452,36 @@
       "date": "2026-12-01",
       "equity": 102924.65,
       "drawdown_pct": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 101776.51,
+      "drawdown_pct": -1.12
     }
   ],
   "trades": [
+    {
+      "symbol": "WAAREERTL",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-02",
+      "entry_price": 825.7,
+      "exit_price": 757.6,
+      "pnl_pct": -8.71,
+      "pnl_rs": -870.57,
+      "exit_reason": "Stop-Loss (-7.0%)"
+    },
+    {
+      "symbol": "EPL",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-02",
+      "entry_price": 234.81,
+      "exit_price": 231.86,
+      "pnl_pct": -1.75,
+      "pnl_rs": -174.94,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "PIIND",
       "screener": "High Delivery (>4x)",

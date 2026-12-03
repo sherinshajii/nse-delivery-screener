@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-01 22:01 UTC",
+  "updated_at_utc": "2026-12-03 03:16 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 5.05,
-      "chg_1m_pct": 2.54
+      "last": 5.08,
+      "chg_1m_pct": 3.72
     },
     "dxy": {
-      "last": 104.75,
-      "chg_1m_pct": 2.81
+      "last": 104.95,
+      "chg_1m_pct": 3.14
     },
     "usdinr": {
-      "last": 92.49,
-      "chg_1m_pct": -2.54
+      "last": 92.97,
+      "chg_1m_pct": -1.88
     },
     "brent": {
-      "last": 92.04,
-      "chg_1m_pct": -21.76
+      "last": 92.36,
+      "chg_1m_pct": -11.84
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 4.93,
-      "date": "2026-11-30"
+      "last": 5.06,
+      "date": "2026-12-01"
     },
     "fed_funds": {
       "last": 3.88,
@@ -56,175 +56,175 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-01 19:58",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Why the US dollar is losing ground against the Indian rupee - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFZfa25JczZpTFFZaXQ3X3NiSE1sMFZWOF9rSDkyX3JnOFFmbGhzYnFiTU1VNmEzSUttV2pEcjlSTG42YmxpVDVMczZEYzBFQ3RHbDdzdnNyclJ1T2JpNEowc1YzR3ZiOFhkVTFQVHI5YXNodTJWRU1ZaEJ0U1dWMmhGQlpBeFBMREFaSC1tek5Tc05CTllkVU1fZVloMEJHcTRwUW1ZdlN1ejY0UVdXeA?oc=5"
-    },
-    {
-      "published": "2026-12-01 19:57",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Indian rupee falls 55 paise against US dollar - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52ZWxIdGFhWUxzOEVodlhyLTNhbjlpVlZsUkVqTV96QzZZcTVXWndjdGdDVVk0ZTU1N0hiYnJ4bnpma01saHlOQ01fS0ttelp2ZmVaeHNXVzk1cF9nU2lIWU1qWUpEQ3dMb0hfSmdRd3kwQ19SZzdSXzk3QQ?oc=5"
-    },
-    {
-      "published": "2026-12-01 15:59",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5"
-    },
-    {
-      "published": "2026-12-01 15:48",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Dec 01: Sensex Sheds 538 Pts, Nifty Slips Below 25,900 as Profit Booking, Crude Oil Concerns Weigh - The Indian Awaaz",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTVVWmh3RnRXakl2UmZFMEVZT1dWTFZBVExRVnM3ZzlmQy1sSEhqUkN2S2ZCRGlLaTc3SDBYWnZXc3dMRURwM3FjSk15VnRneHBWMUM4aDNsOU9ZOEZDZ1FZWGp1eWQ5NFh5V0l3d2FNWEstU2ptbmgxN3NRZ1ZCM2FwcHhIdmlzMDZfS2EtNWNUTnVWOFNzekFSc3lWX214QkxuWXg2NEZZWVg3eUlsS2xuX3lRdlp0SV9GU1lmVQ?oc=5"
-    },
-    {
-      "published": "2026-12-01 14:34",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "The Indian rupee goes on a roller coaster - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGhCSHYxNHloSXFVZGhnenRBcHpWTkZXczRlRm51QTMxbmFxNFpFeXBzdDhKdnB3Mlk2STFzV3NLeW5KMUhCRDFpQnkwQWtybW9LVGxkbThFZ0x0Yk1kUHk5Vi0wRkVsakQ0YS1vWncyTC1oSzJyZHlOQjlzdmZ0UjdIZUx2M2RtcjAyUkpGQkNjZUl3TE5TNzJ5Y0NzckJDNGNBQVhsTnhxalBkTjBUTk5sNzl3YzlOV3BuZVVNeFVZLW9vaXJB?oc=5"
-    },
-    {
-      "published": "2026-12-01 14:02",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst? - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUU1PX3BjRGIyZ2t4MVhpUHI0MzYyS2FsejB4NzBZeThUdTBEVXhmRFdNN1lUaE1fNEZtOXpWaEFacm15T3BYbE1SUDRkX1FZLXlTSVkwZEFZVFFXbWpqTjNuYjNzblNTRTRtSXBkYlVwRnJHSEFydzd6YmNjQWlVTmFURWRRejVRR2J3WkI4dXJhLWt4UUp5WERfb25ycUpjMXdKSTRuR2dxY0k2RFE3Q1cxb2VZZmtEdE9YSXpjcEhKb3kySzN6Z2VnMHpIVGY4XzA1bU5nb3NEc1Zhb0R0dmctb3JVRDZtVnNJbTUtX1l2UVVEWlFKc1o1S1ljTy1yVHM4LUdVb2l0Zw?oc=5"
-    },
-    {
-      "published": "2026-12-01 13:40",
+      "published": "2026-12-03 02:53",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI scales back dollar window for state oil refiners as rupee recovers - PRESS Insider",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVRGcGhWLUdVVmtQQmduazhSVFN1SUFMWXdDRU5ETDNOalhlUWNHak11ajktSFVDaUJfRTc2VWM3b0RGQmV1U2JwWGRvMEtoVXp6NEdqdnk0SjR0S0FGendUamNQaDFhODhfbnY2aVA5WXRJWU1NcXFjNjVaXzRSTlhCZXJGNDNKR0Yyc2M5RGF2Mk1kYjdJaFAtc0JoS3ZEeWxpVGhMRE0?oc=5"
+      "title": "RBI proposes to double willful defaulter threshold to \u20b950 lakh - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUFfWDZTNV84YzQwbFZUUmlmQUNPTnJBUTJRS3l2bkw3MzVtcm9mczlHRGhKMlFCUFB4RzRRNUpYb08wWk1nN215M3VLLWJtNmVGZGZ1MTBBX2lLbFlTY05QcldwUUp0UWdrVnh4eWRpNll5b2JYVE1RaHJGZ2V0LUEtVVBqcjM4enBtaVhJYjZpWTFfdmUtcVBuVzQ5a3VRbnNfejdKbHBvUjYyWmNSYUNyNVrSAcIBQVVfeXFMT05SMkdPU1Ffa1A3S3JwczZJRFpKeEJ4U3pIUDVlRWJoMjd5aUFBYzBRbGJIMDhzdUR4b0VVd1JfaEtVdGRRcV9qWHJUbEp4RXRkanlGU0ZXTjFvdmtjd21qUmU1SHVwVGZLcTJzSVlFR0E3bkE0REdhcnB6akxjV2llR3FJSzN5YlJLczVfYUN5SmFrTndKQllDRDduRWpxOFZfbnpMeTMwMVVkMEJ5WmJ1MmdtbHB3ME05RFFJSjhzcEE?oc=5"
     },
     {
-      "published": "2026-12-01 12:04",
+      "published": "2026-12-03 02:38",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "India Share Sales Pick Up Despite RBI Rate Hike Fears - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmRNb0Z5UjhyeTFobk96X2otcDR0NXZDRUhvSWZQWjh2SXVmeU55dEFNWEZyWldwaGpPMW1MN01taU41UzEtSC1sdS1GYlBGM1dRN1h4b2M2c2tfMEpzbDEzdk5fNTZVbVZaNWQwcmRiSEEtMkpDdE55VFljYXUydjJndkZBNVNDM3hHOEx4RWlZQXVBX29OM1d5VlB2a0ZNbWdlTnZDNXpKR3M?oc=5"
+    },
+    {
+      "published": "2026-12-03 02:32",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "India stocks, rupee, swaps, call at close - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19tTXozN0hyMDY1cVAxRW9hMjlieHZmbWhSMFVkVXRRUzZhN1p1Tk5BcUc5QWJ0ZXd2YjdhaldjblFLVEVWcTNLUlhpM2R2blZMUGRVcXpxWmNqMDVISV92cC1NZVNRQnI2LS1oaTktRkQ3WThwVmMxSS1zYl9Mc0ZuWnctWkdKYW9EMWNGN2ZQYlZLRkE?oc=5"
+      "title": "INDIA RUPEE-Hawkish Fed outlook, pickup in merchant dollar demand to weigh on rupee - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXhySlhKUzJIOEdDdnJlSzR1Q3Rxdmh1UHBwVHQxSDZ3bnV4elNyd0FqV2l5aFVzN2theFdZTjVub0U2d1pxdXZBY0p3X2NyeW4wT0dWeHdZWlZSU3ZiUGx5bXNvdGtFUFdoQVQzX0lmN3JRNHJNeVlnZHhoaU9VNkh2ai1EV0o2RlpwbU01VUJXZjYtSjlPTkxtRzFzcU9sakFmMm9lb3FVdmJOT3ZScmpQbllaS2VPaWJwTDNfZ2w2ZFNwS1lQYkhtdmNON2Ry?oc=5"
     },
     {
-      "published": "2026-12-01 11:23",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee settles unchanged at 92.40 against U.S. dollar - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFpXNmZ6YUNYNFdUSDhGMm5MTWNsOWk1cG1EVkVZM0czVHJKcnotY2VzTDZ1RkR3UTFQQkJlNmZlaEZDcDJ6Ty1SM2RTMl9mYWJsMkxUbUtCajRJQUNjOGlHUDFBa002d0lGWi1fZkJUMl9GRHRkbmItMVh2a3hBR1dYWnlGcHM4bG82dFdhckVXLW1yU1hRQUw4dk40T0FEaGpsdWEyYjRManQ0bmRhNFIzSlVqclZh0gG4AUFVX3lxTE9kWlc2ZnphQ1g0V1RIOEYybkxNY2w5aTVwbURWRVkzRzNUckpyei1jZXNMNnVGRHdRMVBCQmU2ZmVoRkNwMnpPLVIzZFMyX2ZhYmwyTFRtS0JqNElBQ2M4aUdQMUFrTTZ3SUZaLV9mQlQyX0ZEdGRuYi0xWHZreEFHV1haeUZwczhsbzZ0V2FyRVctbXJTWFFBTDh2TjRPQURoamx1YTJiNExqdDRuZGE0UjNKVWpyVmE?oc=5"
-    },
-    {
-      "published": "2026-12-01 10:45",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee Settles Unchanged at 92.40 Against US Dollar - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODQ2ZWhUcTkzM2h0M2phZDdqQndQNHE1WUVFd0NYZC1RQ1VBai1hcEJCRFlYZV9LckF6MVVOUnhrdGpmLUQtOEdaN1pRZkM5emp5Ml9QYnI2ZVpiU2RqVUNUYnktZlZ1LUtxZXJfOHRMZXFPVlVrelZneGRLeGxaOWFSa3pfQkVqaFJJaU81QnJJcUpsZ0g2aTZDMlBWeFRSRHlBQdIBqgFBVV95cUxNQWkzTDdTSlc3SFhkUjNWbmlSc1E5WDhJQ3NJSk9la2dsNDRJUTZiVzUyMGxjcUdzZ1U2cUQ0VVZRV0x4UkF4UzVPcXF2OE9Qc0xhVjNLbWxtLVo1bHlFWGtZcUFyZkl2U282N0Vka3NVX2VNaHFQOV8zeVk2amwyajlwNWJCNGw1X3dXNEpTWnY1ZHROenpqUXU5VHNLVlh3UERKRkVDaFVfZw?oc=5"
-    },
-    {
-      "published": "2026-12-01 10:44",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "India Scales Back Emergency Dollar Window for State Oil Refiners - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDA5aFQxV3habDN5ZVl4VVlNY040ekM1T1Q1V2t0N3RSRDdwSmxCS2RwNWdQSHJYb05rUjZpMEMxbE5QTjhMY2VDMG5ZNUE3RUxaTllNeXZUaTN0dk1KWjhPUG4yR09oRHdWUjBYQTRvR1loVk5fekhWcGhiY2wtY1NZdHhMUDkzSEhlZk1mQUpYaUEtYVNzcWt5bjlrSFdsZ2V0UmREajFXYVNQNW9zSFdpWDZjdw?oc=5"
-    },
-    {
-      "published": "2026-12-01 10:43",
+      "published": "2026-12-03 02:25",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUlQ4Wm9hYldlR19kM0lybENiQU5fZFRtNWdKSUJjcGlhWGlCNnJmUzd3RVQ0V2pKU1hfQy00c2FKdGJ5Y0YwMS00c2FsdGlZellhSVFkdWVneF9vSlozYm94VUZTT3BySldxN2N1NTNmdHQ0NU1zNGlZT3UyeGJvMERhYy0xVHROM2pxZjFRNG43d1VaV3ZCekV4b2RVRjlGemdBRTJpNTBNRjdMdThvYlVuZk5WcGhPQkVTaHpDcEhScXVfNUZGcnJrVDB0bknSAc8BQVVfeXFMTVJUOFpvYWJXZUdfZDNJcmxDYkFOX2RUbTVnSklCY3BpYVhpQjZyZlM3d0VUNFdqSlNYX0MtNHNhSnRieWNGMDEtNHNhbHRpWXpZYUlRZHVlZ3hfb0paM2JveFVGU09wckpXcTdjdTUzZnR0NDVNczRpWU91MnhibzBEYWMtMVR0TjNqcWYxUTRuN3dVWld2QnpFeG9kVUY5RnpnQUUyaTUwTUY3THU4b2JVbmZOVnBoT0JFU2h6Q3BIUnF1XzVGRnJya1QwdG5J?oc=5"
+      "title": "Indian shares may open higher after 2-day losses; RBI policy awaited - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU5qOHk2SkFPSEYtcGdET1RkNmlIVXVMLVI5Z29NRU9iT0NiVC05ejBGU2NydzRhVkxENDQ1VFdJVk1lY0pGd19VZmRqUjNDamVxckpsbTA0MDJzNHo2YWM0a19NS2xxc2lzMjVqbC0xVTlyeFdfakh5aVV3eVJla1VWY1hoRXdGS3k4aFl5UnRBa1p5MjRsWGUyNG5semFjNVM1aHczdmVpV2ozczMxeW85QV9VUQ?oc=5"
+    },
+    {
+      "published": "2026-12-03 01:00",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "India\u2019s RBI Set For a Second Consecutive Interest-Rate Hike - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3psNlVCcjNsckNVSWtXdTZvcHJHOVg5dVU5S1REV2tGSDFSTXNqcGZlWmYtU3JfSldsYS1DTGFfTlZjMzQ1QWxyX1NzckRGWENBZmFjQkFRV1plWkhyNGZUby1mWU5pa2FMUXUtMjdWblpBemlOZFRNMDJWa09qSW9Bb2tSLTIxLS1kNXRoMTJ1NmhYQU95eXJacVo3OUpleHJBTFN4QTB2dTFzd3Y4?oc=5"
+    },
+    {
+      "published": "2026-12-02 21:31",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Riding the growth momentum - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnY5cU84dWo2TnM4XzVlaVlFOExDTWlpSC1IOFQ2VHQxaUh6RV9IcE10TXNfNFE5Uk1fTVlPUzJzd005a01DTldBVHpkb2U5WG15LWZtd2Z6WFJlY1hBLVFXZl9aT0wzUGdzQjNpZmxVN1NsdGpyX3RnY2I4T0pIdHFwZXJxbGRC?oc=5"
+    },
+    {
+      "published": "2026-12-02 21:12",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI proposes doubling cut-off for wilful defaults - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlZQTEyQnItbkszTWRXbTdkaXBMaEp6TFl3VC0zTkdadzVteGFsS0xyaHZKX2RMT3E0RElMU1dKdmdhNnF4UjdMZWVQazRNY0dvRTF3X2ZJQWFnbm90TUw1UkpfcjFMQzZEU3FBbS02UWlFWHRMV0xBQS14QTJiZGhZT1JhakhUUktQeTNHOGdIQkJkWi10ai12NV9OQk05N2x4MFhRMWpWbVQxcndyZkx2cTJLNGtmekx4SmZiUlQtOEZ5Q3V4YjJVZXF6QV9O0gHWAUFVX3lxTE9uS0c3RGxldGZfaWhBaHZEbW5oTWZFSFlncktERkF4Y0J1M21mQTd6dVFpQUd2S014N2hQMjZOVm1MdVVLbi1SQmlzUzdmd2t5U25IZG1QeFIwaVg0UnQyVmlGOE1OY3kxNDh3Sk1PcFBVcW5NQl8tdUNjck9NUHRYSXQ5Zk1IVmVnN2RZejRubHRoNXhQMFozb0ViMG9zU3pFNjZ4Sy1yMFBKWXJoUHY1a0VpSEluSkdVQUZia2RVTVBSNXdHTGxaVDg1cENKbXUza0t0N0E?oc=5"
+    },
+    {
+      "published": "2026-12-02 19:12",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY CAPITAL GOODS"
+      ],
+      "title": "Silver Rate Forecast in India: Industrial Demand, Green Energy, and the Rupee - Impakter",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUp5NmdzNEdzTHJVU3FybUhnREY5NWdXa19UdVZ2YTBKcnk2SnlwdThMZlJJd09BVlFPT1VRa3hFYzFLQmk1Q1VGNXB2VWZ1ZHQ0XzAyd1pGTjJNdGg2bGd5bkI2TWdNUlBiUWx6Z3lwWGFCUXFpUEJQYTBfczBwWTZqZ2dRejQ3ZlVSTDlVdTRld09iaTBuYnFONU8?oc=5"
+    },
+    {
+      "published": "2026-12-02 18:36",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Oil surge spoils market rally - IndiaIPO",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VaG9tNURSelhDa3k3VWI0RWtoN20tNG9hX1dMdE5ud2ZEVXcxVVlkWGRVVkxLRVFLNk1ySGlEdVhnMGpVY1NUemV2N1pubTdVaGdTWmhIRE5ud0hkMzJWM193dm5BOURYYUNIXzRSejZDb28?oc=5"
+    },
+    {
+      "published": "2026-12-02 16:36",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI proposes raising wilful defaulter threshold to \u20b950 lakh from \u20b925 lakh - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmF0aE9iV0N4NWlySXFPeVc5Xzc4TXRqQ1ZNNldiWmN2aEQ2VzFMd0VaNGh6WDRBemRKck83Qjhma3hNM1Z1RjhDT2R1blpwLW91N1hQdXFUU0tNQkozWG5vdDFKb3Q0a0lsR1ZFd3VXS0JQWGhBRVNqTER3ZlE2VHlnN3BhYzYwaVpnOGZ6dHNzcFVNd05mN0xreHloUld0Wm1UQmRkYzlfcWNUT3lyaHVzSEx4dS1peDJQaUJuelJfcUwxMXNUazdkZ0pvTV9KakhRLdIB2gFBVV95cUxPWnlUdnVXWDRPdjRYcUMtNV81Mm1uUWE0MFNWX01ObEl6SzNKaURxdWNVQ3RBQkFqQ3ZLN3Z2UEswVkFPLXNlbmVBT2E0RGYwUVJCOWhOdklhNkVMSEMwcFdkN2ZnWU90cVFNRE96bnQyX2JmQ2pYdDBuZ0hCM3RkZm15aXF0YlZrTVhCdldGc3hKM3puRlZfY2Y5em5BRzEyRFNOOGRsVGVVbjZ2clJzSUNyTC1ydHpPd2ZCa2RMZW1odTd3Y0VGYkYzdU1rOS1jalZUMEd4cDhtUQ?oc=5"
+    },
+    {
+      "published": "2026-12-02 16:26",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Indian Stocks Shed $80 Billion in Two Days as RBI Rate Fears, Oil Prices Spook Investors - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42bk1xelNaVzhwM0gtUkZfQ1REYW5EZURyYTdBQXY3V1dwQTV2SUNpWkVhVFJwUzdaejZPQU92YjFuZ2NuLUtBSzZ2ZHBON2hzUXlpeDBuakNXLWd0VDFWZG5YZThwc1JCQmJEd2NfVExNbHBISmc?oc=5"
+    },
+    {
+      "published": "2026-12-02 16:25",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY BANK"
+      ],
+      "title": "Private banks account for highest share of RBI Ombudsman complaints; NBFC grievances surge 44% - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmZuZUprel9CejVUZTZvVkdTcTJONTNCeG40N1BnZUZMNHU4R3RORG9PSG0weXpISzRVMXFKNDFmLUQxQV9hMmoyQ1JsTW1UOUZpRVZZNkxmajhQNnRtaGs2Zjh5RHdvVk9md0JaWTlvVVBNcjJmTnpUY3JTZTlHR0dadDJ5UlRBbmh2MmFQd3hhb1V2QTFkeUxOMTA2X2lZY0tMaGljWXFqVjNkLWhSVmt4MHNHd2Y4a08ybVBMS0lqVVoyZ2JhM21zMFh0VjVRUzR5M1RFQjMwcC1jaE1tNUtzYUdvLTRV0gHuAUFVX3lxTFBhLXZGUlBJclU4bFFTWGFMSFVuS0VYd2pLMU5YNFVkOE9WYnNKVmhCdWdSQXVzUXA3TWRscHFmZUREdktPSmtQXzRtNFFVQUw1RkVGaUUybHY0dGNSOEc0dG1iQ0lrSlU0T3hYSkV2VEtIWTNHb2lMXzVEQmRVYVdsNWFJd3FUWHpWOUZXOF9uMVl6TFM2Smdhc1VTR2ZPTVdhcUFjNlY0Q1VxQy1NVzFJdmt3U1FDbGl5XzFac0tXcjhYTEtHSnpPTVFlUC15d1MwZEtkSkF5U2xSeXZqU0JfalpOd3BjMGJ3MWduaGc?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-01 19:58",
-      "title": "[Google News IN] Why the US dollar is losing ground against the Indian rupee - The American Bazaar"
+      "published": "2026-12-03 02:53",
+      "title": "[Google News IN] RBI proposes to double willful defaulter threshold to \u20b950 lakh - Fortune India"
     },
     {
-      "published": "2026-12-01 19:57",
-      "title": "[Google News IN] Indian rupee falls 55 paise against US dollar - News On AIR"
+      "published": "2026-12-03 02:38",
+      "title": "[Google News IN] India Share Sales Pick Up Despite RBI Rate Hike Fears - Bloomberg.com"
     },
     {
-      "published": "2026-12-01 15:59",
-      "title": "[Google News IN] Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News"
+      "published": "2026-12-03 02:32",
+      "title": "[Google News IN] INDIA RUPEE-Hawkish Fed outlook, pickup in merchant dollar demand to weigh on rupee - marketscreener.com"
     },
     {
-      "published": "2026-12-01 15:48",
-      "title": "[Google News IN] Dec 01: Sensex Sheds 538 Pts, Nifty Slips Below 25,900 as Profit Booking, Crude Oil Concerns Weigh - The Indian Awaaz"
+      "published": "2026-12-03 02:25",
+      "title": "[Google News IN] Indian shares may open higher after 2-day losses; RBI policy awaited - Reuters"
     },
     {
-      "published": "2026-12-01 14:34",
-      "title": "[Google News IN] The Indian rupee goes on a roller coaster - marketscreener.com"
+      "published": "2026-12-03 01:00",
+      "title": "[Google News IN] India\u2019s RBI Set For a Second Consecutive Interest-Rate Hike - Bloomberg.com"
     },
     {
-      "published": "2026-12-01 14:02",
-      "title": "[Google News IN] GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst? - The Times of India"
+      "published": "2026-12-02 21:31",
+      "title": "[Google News IN] Riding the growth momentum - Deccan Herald"
     },
     {
-      "published": "2026-12-01 13:40",
-      "title": "[Google News IN] RBI scales back dollar window for state oil refiners as rupee recovers - PRESS Insider"
+      "published": "2026-12-02 21:12",
+      "title": "[Google News IN] RBI proposes doubling cut-off for wilful defaults - The Times of India"
     },
     {
-      "published": "2026-12-01 12:04",
-      "title": "[Google News IN] India stocks, rupee, swaps, call at close - marketscreener.com"
+      "published": "2026-12-02 19:12",
+      "title": "[Google News IN] Silver Rate Forecast in India: Industrial Demand, Green Energy, and the Rupee - Impakter"
     },
     {
-      "published": "2026-12-01 11:23",
-      "title": "[Google News IN] Rupee settles unchanged at 92.40 against U.S. dollar - The Hindu"
+      "published": "2026-12-02 18:36",
+      "title": "[Google News IN] Oil surge spoils market rally - IndiaIPO"
     },
     {
-      "published": "2026-12-01 10:45",
-      "title": "[Google News IN] Rupee Settles Unchanged at 92.40 Against US Dollar - Rediff Money"
+      "published": "2026-12-02 16:36",
+      "title": "[Google News IN] RBI proposes raising wilful defaulter threshold to \u20b950 lakh from \u20b925 lakh - Business Standard"
     },
     {
-      "published": "2026-12-01 10:44",
-      "title": "[Google News IN] India Scales Back Emergency Dollar Window for State Oil Refiners - Bloomberg.com"
+      "published": "2026-12-02 16:26",
+      "title": "[Google News IN] Indian Stocks Shed $80 Billion in Two Days as RBI Rate Fears, Oil Prices Spook Investors - BigGo Finance"
     },
     {
-      "published": "2026-12-01 10:43",
-      "title": "[Google News IN] Rupee slips after RBI asks oil firms to partly tap market for dollars - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-02 16:25",
+      "title": "[Google News IN] Private banks account for highest share of RBI Ombudsman complaints; NBFC grievances surge 44% - bfsi.economictimes.indiatimes.com"
     }
   ]
 }
