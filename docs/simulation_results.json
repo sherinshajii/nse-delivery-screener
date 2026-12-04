@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-02",
+  "scan_date": "2026-12-03",
   "initial_capital": 100000.0,
-  "final_value": 101776.51,
-  "total_return_pct": 1.78,
-  "max_drawdown_pct": -1.12,
-  "win_rate_pct": 33.33,
-  "total_trades": 6,
+  "final_value": 100135.34,
+  "total_return_pct": 0.14,
+  "max_drawdown_pct": -2.71,
+  "win_rate_pct": 28.57,
+  "total_trades": 7,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-23",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-24",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-02",
       "equity": 101776.51,
       "drawdown_pct": -1.12
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 100135.34,
+      "drawdown_pct": -2.71
     }
   ],
   "trades": [
+    {
+      "symbol": "SATIN",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-03",
+      "entry_price": 242.87,
+      "exit_price": 237.7,
+      "pnl_pct": -2.62,
+      "pnl_rs": -250.55,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "WAAREERTL",
       "screener": "High Delivery (>4x)",

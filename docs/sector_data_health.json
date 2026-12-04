@@ -1,6 +1,6 @@
 {
   "module": "SECTOR_DATA_FOUNDATION_HEALTH",
-  "generated_at_utc": "2026-12-03T03:16:51Z",
+  "generated_at_utc": "2026-12-04T04:54:07Z",
   "as_of_date": "2026-12-02",
   "coverage_distinction_notice": "Index price coverage (e.g. 38/38 sectors) measures index-level closes only and is NOT equivalent to constituent-level coverage or breadth readiness.",
   "index_coverage": {
@@ -41,7 +41,7 @@
     "archive_csv_backfilled_count": 0,
     "stock_ohlcv_symbols_available": 209,
     "stock_ohlcv_symbols_requested": 209,
-    "stock_ohlcv_last_date": "2026-12-02",
+    "stock_ohlcv_last_date": "2026-12-04",
     "per_sector": {
       "NIFTY BANK": {
         "constituents_available": 14,
@@ -315,15 +315,15 @@
     "nse_indices": {
       "source": "NSE Official Indices & Cached History",
       "last_data_date": "2026-12-02",
-      "age_days": 1,
+      "age_days": 2,
       "stale_after_days": 5,
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "notes": "Index series coverage: 38/38 sectors (separate from constituent coverage: 18/38)."
     },
     "constituents_and_prices": {
       "source": "NSE Constituent Lists & Daily Stock Closes",
-      "last_data_date": "2026-12-02",
-      "age_days": 1,
+      "last_data_date": "2026-12-04",
+      "age_days": 0,
       "stale_after_days": 5,
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "notes": "Constituent lists populated: 18/38 sectors; stock close series cached: 209/209."
