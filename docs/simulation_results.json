@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-03",
+  "scan_date": "2026-12-04",
   "initial_capital": 100000.0,
-  "final_value": 100135.34,
-  "total_return_pct": 0.14,
+  "final_value": 101105.66,
+  "total_return_pct": 1.11,
   "max_drawdown_pct": -2.71,
-  "win_rate_pct": 28.57,
-  "total_trades": 7,
+  "win_rate_pct": 25.0,
+  "total_trades": 8,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-24",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-27",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-03",
       "equity": 100135.34,
       "drawdown_pct": -2.71
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 101105.66,
+      "drawdown_pct": -1.77
     }
   ],
   "trades": [
+    {
+      "symbol": "GALAPREC",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-04",
+      "entry_price": 1154.6,
+      "exit_price": 1095.0,
+      "pnl_pct": -5.64,
+      "pnl_rs": -539.45,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "SATIN",
       "screener": "Golden Cross",
