@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-04",
+  "scan_date": "2026-12-07",
   "initial_capital": 100000.0,
-  "final_value": 101105.66,
-  "total_return_pct": 1.11,
-  "max_drawdown_pct": -2.71,
-  "win_rate_pct": 25.0,
-  "total_trades": 8,
+  "final_value": 100017.24,
+  "total_return_pct": 0.02,
+  "max_drawdown_pct": -2.69,
+  "win_rate_pct": 22.22,
+  "total_trades": 9,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-27",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-28",
       "equity": 100000.0,
@@ -435,28 +430,33 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 102016.72,
+      "equity": 101256.01,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-01",
-      "equity": 102924.65,
+      "equity": 102027.57,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-02",
-      "equity": 101776.51,
-      "drawdown_pct": -1.12
+      "equity": 100766.43,
+      "drawdown_pct": -1.24
     },
     {
       "date": "2026-12-03",
-      "equity": 100135.34,
-      "drawdown_pct": -2.71
+      "equity": 99281.63,
+      "drawdown_pct": -2.69
     },
     {
       "date": "2026-12-04",
-      "equity": 101105.66,
-      "drawdown_pct": -1.77
+      "equity": 100144.9,
+      "drawdown_pct": -1.85
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 100017.24,
+      "drawdown_pct": -1.97
     }
   ],
   "trades": [
@@ -468,7 +468,7 @@
       "entry_price": 1154.6,
       "exit_price": 1095.0,
       "pnl_pct": -5.64,
-      "pnl_rs": -539.45,
+      "pnl_rs": -531.89,
       "exit_reason": "Below 50 EMA"
     },
     {
@@ -479,7 +479,7 @@
       "entry_price": 242.87,
       "exit_price": 237.7,
       "pnl_pct": -2.62,
-      "pnl_rs": -250.55,
+      "pnl_rs": -247.04,
       "exit_reason": "Below 50 EMA"
     },
     {
@@ -491,6 +491,17 @@
       "exit_price": 757.6,
       "pnl_pct": -8.71,
       "pnl_rs": -870.57,
+      "exit_reason": "Stop-Loss (-7.0%)"
+    },
+    {
+      "symbol": "JAGRAN",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-02",
+      "entry_price": 68.26,
+      "exit_price": 62.91,
+      "pnl_pct": -8.3,
+      "pnl_rs": -829.79,
       "exit_reason": "Stop-Loss (-7.0%)"
     },
     {
