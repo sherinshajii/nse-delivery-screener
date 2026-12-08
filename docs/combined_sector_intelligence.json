@@ -1,7 +1,7 @@
 {
   "module": "COMBINED_SECTOR_INTELLIGENCE",
-  "generated_at_utc": "2026-12-07T14:24:42Z",
-  "as_of_date": "2026-12-07",
+  "generated_at_utc": "2026-12-08T15:02:14Z",
+  "as_of_date": "2026-12-08",
   "benchmark": "NIFTY 500",
   "roro_regime": "Neutral",
   "classifications_summary": {
@@ -9,15 +9,16 @@
       "NIFTY MIDSMALL HEALTHCARE",
       "NIFTY HEALTHCARE INDEX",
       "NIFTY PHARMA",
+      "NIFTY CAPITAL MARKETS",
+      "NIFTY INDIA INTERNET",
       "NIFTY PRIVATE BANK",
       "NIFTY BANK",
       "NIFTY REALTY",
-      "NIFTY INDIA INTERNET",
+      "NIFTY AUTO",
       "NIFTY INDIA DEFENCE",
       "NIFTY FMCG"
     ],
     "EMERGING LEADERS": [
-      "NIFTY AUTO",
       "NIFTY CONSUMER DURABLES",
       "NIFTY TRANSPORTATION & LOGISTICS",
       "NIFTY INDIA MANUFACTURING",
@@ -34,23 +35,22 @@
       "NIFTY CPSE"
     ],
     "WEAKENING LEADERS": [
-      "NIFTY CAPITAL MARKETS",
-      "NIFTY PSU BANK",
       "NIFTY IT",
+      "NIFTY PSU BANK",
       "NIFTY FINANCIAL SERVICES",
-      "NIFTY INDIA NEW AGE CONSUMPTION",
       "NIFTY SERVICES SECTOR",
       "NIFTY INDIA CONSUMPTION",
-      "NIFTY INDIA TOURISM"
+      "NIFTY INDIA TOURISM",
+      "NIFTY MEDIA"
     ],
     "RECOVERY CANDIDATES": [
-      "NIFTY FINANCIAL SERVICES EX-BANK",
-      "NIFTY MIDSMALL FINANCIAL SERVICES",
       "NIFTY CHEMICALS",
+      "NIFTY MIDSMALL FINANCIAL SERVICES",
+      "NIFTY FINANCIAL SERVICES EX-BANK",
       "NIFTY MNC"
     ],
     "LAGGING SECTORS": [
-      "NIFTY MEDIA",
+      "NIFTY INDIA NEW AGE CONSUMPTION",
       "NIFTY OIL & GAS",
       "NIFTY MIDSMALL IT & TELECOM",
       "NIFTY HOUSING",
@@ -67,15 +67,17 @@
       "NIFTY PRIVATE BANK",
       "NIFTY BANK",
       "NIFTY REALTY",
-      "NIFTY PSU BANK",
       "NIFTY IT",
+      "NIFTY AUTO",
+      "NIFTY PSU BANK",
       "NIFTY INDIA DEFENCE",
       "NIFTY FMCG"
     ],
     "strong_current_weak_future": [
       "NIFTY CAPITAL MARKETS",
       "NIFTY INDIA INTERNET",
-      "NIFTY FINANCIAL SERVICES"
+      "NIFTY FINANCIAL SERVICES",
+      "NIFTY INDIA NEW AGE CONSUMPTION"
     ],
     "weak_current_strong_future": [
       "NIFTY INDIA DIGITAL",
@@ -85,7 +87,6 @@
       "NIFTY CPSE"
     ],
     "improving_current_improving_future": [
-      "NIFTY AUTO",
       "NIFTY CONSUMER DURABLES",
       "NIFTY TRANSPORTATION & LOGISTICS",
       "NIFTY INDIA MANUFACTURING",
@@ -94,7 +95,7 @@
       "NIFTY PSE"
     ],
     "weak_current_weak_future": [
-      "NIFTY MEDIA",
+      "NIFTY INDIA NEW AGE CONSUMPTION",
       "NIFTY OIL & GAS",
       "NIFTY MIDSMALL IT & TELECOM",
       "NIFTY HOUSING",
@@ -104,7 +105,7 @@
   },
   "data_freshness": {
     "source": "Combined Sector Intelligence",
-    "last_data_date": "2026-12-07",
+    "last_data_date": "2026-12-08",
     "age_days": 0,
     "stale_after_days": 5,
     "freshness_status": "LATEST_OFFICIAL_EOD",
@@ -117,13 +118,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 74.0,
-      "leadership_rank": 5,
+      "leadership_score": 73.2,
+      "leadership_rank": 6,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 95.7,
       "future_potential_rank": 1,
       "future_coverage_pct": 20.0,
-      "combined_score": 84.8,
+      "combined_score": 84.5,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -131,8 +132,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 78.8,
-          "relative_strength": 70.1,
+          "multi_period_performance": 77.8,
+          "relative_strength": 68.6,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -203,30 +204,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 6,
-        "wagner_adapted_score": 70.5,
-        "wagner_reason": "Empirical beta=1.30, upside/downside capture spread=+0.37, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 5,
+        "wagner_adapted_score": 70.7,
+        "wagner_reason": "Empirical beta=1.58, upside/downside capture spread=+0.32, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 7,
-        "pedicelli_adapted_score": 67.2,
-        "pedicelli_reason": "Relative Sortino=+1.35, MaxDD=-17.6%, VolRatio(21d/126d)=0.48."
+        "pedicelli_adapted_score": 64.7,
+        "pedicelli_reason": "Relative Sortino=+1.03, MaxDD=-17.7%, VolRatio(21d/126d)=0.39."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 4.72,
-        "1M": 11.24,
-        "3M": 10.92,
-        "6M": 21.1,
-        "12M": 31.25
+        "1W": 3.18,
+        "1M": 10.02,
+        "3M": 11.12,
+        "6M": 20.59,
+        "12M": 30.84
       },
       "excess_vs_benchmark_pct": {
-        "1M": 3.62,
-        "3M": 7.08,
-        "6M": 13.38,
-        "12M": 30.05
+        "1M": 3.35,
+        "3M": 6.53,
+        "6M": 12.48,
+        "12M": 29.36
       },
-      "rs_acceleration_21d_pct": 4.33,
+      "rs_acceleration_21d_pct": 2.43,
       "combined_rank": 1
     },
     {
@@ -235,13 +236,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 70.0,
-      "leadership_score": 75.6,
+      "leadership_score": 75.8,
       "leadership_rank": 4,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 83.8,
       "future_potential_rank": 2,
       "future_coverage_pct": 40.0,
-      "combined_score": 79.7,
+      "combined_score": 79.8,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -249,11 +250,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 78.6,
-          "relative_strength": 69.8,
+          "multi_period_performance": 77.7,
+          "relative_strength": 68.4,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 82.5
+          "sector_breadth": 86.2
         },
         "engine_b_components": {
           "pli_policy": 95.7,
@@ -323,30 +324,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 8,
-        "wagner_adapted_score": 69.8,
-        "wagner_reason": "Empirical beta=1.27, upside/downside capture spread=+0.34, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 7,
+        "wagner_adapted_score": 70.3,
+        "wagner_reason": "Empirical beta=1.58, upside/downside capture spread=+0.29, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 8,
-        "pedicelli_adapted_score": 66.6,
-        "pedicelli_reason": "Relative Sortino=+1.27, MaxDD=-16.7%, VolRatio(21d/126d)=0.53."
+        "pedicelli_adapted_score": 63.7,
+        "pedicelli_reason": "Relative Sortino=+0.90, MaxDD=-16.7%, VolRatio(21d/126d)=0.43."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": 4.03,
-        "1M": 11.45,
-        "3M": 10.86,
-        "6M": 20.6,
-        "12M": 23.62
+        "1W": 1.9,
+        "1M": 10.58,
+        "3M": 11.06,
+        "6M": 19.85,
+        "12M": 22.86
       },
       "excess_vs_benchmark_pct": {
-        "1M": 3.83,
-        "3M": 7.02,
-        "6M": 12.88,
-        "12M": 22.42
+        "1M": 3.91,
+        "3M": 6.47,
+        "6M": 11.74,
+        "12M": 21.38
       },
-      "rs_acceleration_21d_pct": 3.59,
+      "rs_acceleration_21d_pct": 2.52,
       "combined_rank": 2
     },
     {
@@ -355,13 +356,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "HIGH",
       "data_coverage_pct": 80.0,
-      "leadership_score": 77.7,
-      "leadership_rank": 2,
+      "leadership_score": 78.1,
+      "leadership_rank": 1,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 77.9,
       "future_potential_rank": 3,
       "future_coverage_pct": 60.0,
-      "combined_score": 77.8,
+      "combined_score": 78.0,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -369,11 +370,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 83.1,
-          "relative_strength": 75.8,
+          "multi_period_performance": 82.7,
+          "relative_strength": 74.7,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 80.0
+          "sector_breadth": 83.8
         },
         "engine_b_components": {
           "pli_policy": 95.7,
@@ -392,7 +393,7 @@
           "horizon_score": 66.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization.",
+            "Firm USD/DXY (+2.47% 1M) supports export realization.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
           "risks": [
@@ -404,7 +405,7 @@
           "horizon_score": 72.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization.",
+            "Firm USD/DXY (+2.47% 1M) supports export realization.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
           "risks": [
@@ -416,7 +417,7 @@
           "horizon_score": 83.8,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization.",
+            "Firm USD/DXY (+2.47% 1M) supports export realization.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
           "risks": [
@@ -443,44 +444,44 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 1,
-        "wagner_adapted_score": 75.4,
-        "wagner_reason": "Empirical beta=1.59, upside/downside capture spread=+0.45, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_score": 76.1,
+        "wagner_reason": "Empirical beta=1.96, upside/downside capture spread=+0.40, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 6,
-        "pedicelli_adapted_score": 67.5,
-        "pedicelli_reason": "Relative Sortino=+1.30, MaxDD=-16.5%, VolRatio(21d/126d)=0.51."
+        "pedicelli_adapted_score": 65.9,
+        "pedicelli_reason": "Relative Sortino=+1.05, MaxDD=-16.5%, VolRatio(21d/126d)=0.42."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": 4.71,
-        "1M": 11.46,
-        "3M": 13.23,
-        "6M": 25.47,
-        "12M": 32.69
+        "1W": 1.99,
+        "1M": 10.87,
+        "3M": 13.16,
+        "6M": 24.98,
+        "12M": 31.77
       },
       "excess_vs_benchmark_pct": {
-        "1M": 3.84,
-        "3M": 9.39,
-        "6M": 17.75,
-        "12M": 31.49
+        "1M": 4.2,
+        "3M": 8.57,
+        "6M": 16.87,
+        "12M": 30.29
       },
-      "rs_acceleration_21d_pct": 3.17,
+      "rs_acceleration_21d_pct": 2.95,
       "combined_rank": 3
     },
     {
       "sector": "NIFTY CAPITAL MARKETS",
-      "classification": "WEAKENING LEADERS",
-      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
+      "classification": "STRONG LEADERS",
+      "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 70.9,
+      "leadership_score": 72.3,
       "leadership_rank": 7,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 70.9,
+      "combined_score": 72.3,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -488,8 +489,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 74.3,
-          "relative_strength": 64.5,
+          "multi_period_performance": 76.5,
+          "relative_strength": 67.0,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -550,45 +551,45 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 11,
-        "wagner_adapted_score": 67.5,
-        "wagner_reason": "Empirical beta=1.46, upside/downside capture spread=+0.09, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 8,
+        "wagner_adapted_score": 69.6,
+        "wagner_reason": "Empirical beta=1.84, upside/downside capture spread=+0.11, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 20,
-        "pedicelli_adapted_score": 58.0,
-        "pedicelli_reason": "Relative Sortino=+1.19, MaxDD=-18.6%, VolRatio(21d/126d)=0.89."
+        "pedicelli_adapted_score": 56.1,
+        "pedicelli_reason": "Relative Sortino=+0.74, MaxDD=-18.6%, VolRatio(21d/126d)=0.65."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 0.96,
-        "1M": 11.06,
-        "3M": 12.28,
-        "6M": 13.18,
-        "12M": 25.7
+        "1W": -0.12,
+        "1M": 11.82,
+        "3M": 13.15,
+        "6M": 14.85,
+        "12M": 26.65
       },
       "excess_vs_benchmark_pct": {
-        "1M": 3.44,
-        "3M": 8.44,
-        "6M": 5.46,
-        "12M": 24.5
+        "1M": 5.15,
+        "3M": 8.56,
+        "6M": 6.74,
+        "12M": 25.17
       },
-      "rs_acceleration_21d_pct": -1.72,
+      "rs_acceleration_21d_pct": 3.09,
       "combined_rank": 4
     },
     {
-      "sector": "NIFTY PRIVATE BANK",
+      "sector": "NIFTY INDIA INTERNET",
       "classification": "STRONG LEADERS",
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
-      "data_coverage_pct": 50.0,
-      "leadership_score": 77.8,
-      "leadership_rank": 1,
+      "data_coverage_pct": 40.0,
+      "leadership_score": 69.2,
+      "leadership_rank": 8,
       "leadership_coverage_pct": 80.0,
-      "future_potential_score": 60.0,
-      "future_potential_rank": 19,
-      "future_coverage_pct": 20.0,
-      "combined_score": 68.9,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "future_coverage_pct": 0.0,
+      "combined_score": 69.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -596,8 +597,116 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 84.2,
-          "relative_strength": 76.7,
+          "multi_period_performance": 72.1,
+          "relative_strength": 61.4,
+          "rrg_positioning": 85.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": null
+        },
+        "engine_b_components": {
+          "pli_policy": null,
+          "union_budget": null,
+          "global_macro": null,
+          "indian_macro": null,
+          "industry_fundamentals": null
+        },
+        "missing_pillars_engine_b": [
+          "pli_policy",
+          "union_budget",
+          "global_macro",
+          "indian_macro",
+          "industry_fundamentals"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": null,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": null,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": null,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [],
+        "indirect": [],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 9,
+        "wagner_adapted_score": 68.5,
+        "wagner_reason": "Empirical beta=1.41, upside/downside capture spread=+0.29, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 1,
+        "pedicelli_adapted_score": 78.9,
+        "pedicelli_reason": "Relative Sortino=+2.27, MaxDD=-14.6%, VolRatio(21d/126d)=0.69."
+      },
+      "breadth_status": "INSUFFICIENT DATA",
+      "rrg_quadrant": "Leading",
+      "rrg_direction": "Rotating Toward Leadership (Northwest)",
+      "returns_pct": {
+        "1W": 0.21,
+        "1M": 8.64,
+        "3M": 1.19,
+        "6M": 23.26,
+        "12M": 2.0
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": 1.97,
+        "3M": -3.4,
+        "6M": 15.15,
+        "12M": 0.52
+      },
+      "rs_acceleration_21d_pct": 4.93,
+      "combined_rank": 5
+    },
+    {
+      "sector": "NIFTY PRIVATE BANK",
+      "classification": "STRONG LEADERS",
+      "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 50.0,
+      "leadership_score": 77.3,
+      "leadership_rank": 2,
+      "leadership_coverage_pct": 80.0,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 19,
+      "future_coverage_pct": 20.0,
+      "combined_score": 68.7,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 83.6,
+          "relative_strength": 75.9,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -660,31 +769,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 4,
-        "wagner_adapted_score": 73.1,
-        "wagner_reason": "Empirical beta=1.65, upside/downside capture spread=+0.29, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 2,
+        "wagner_adapted_score": 74.9,
+        "wagner_reason": "Empirical beta=2.11, upside/downside capture spread=+0.25, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 12,
-        "pedicelli_adapted_score": 63.8,
-        "pedicelli_reason": "Relative Sortino=+1.45, MaxDD=-16.9%, VolRatio(21d/126d)=0.85."
+        "pedicelli_adapted_score": 60.9,
+        "pedicelli_reason": "Relative Sortino=+0.90, MaxDD=-16.9%, VolRatio(21d/126d)=0.61."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 2.84,
-        "1M": 15.45,
-        "3M": 14.58,
-        "6M": 21.23,
-        "12M": 10.48
+        "1W": -0.11,
+        "1M": 14.83,
+        "3M": 14.94,
+        "6M": 20.65,
+        "12M": 10.22
       },
       "excess_vs_benchmark_pct": {
-        "1M": 7.83,
-        "3M": 10.74,
-        "6M": 13.51,
-        "12M": 9.28
+        "1M": 8.16,
+        "3M": 10.35,
+        "6M": 12.54,
+        "12M": 8.74
       },
-      "rs_acceleration_21d_pct": 7.12,
-      "combined_rank": 5
+      "rs_acceleration_21d_pct": 7.86,
+      "combined_rank": 6
     },
     {
       "sector": "NIFTY BANK",
@@ -692,13 +801,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 60.0,
-      "leadership_score": 77.4,
+      "leadership_score": 76.9,
       "leadership_rank": 3,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 60.0,
       "future_potential_rank": 15,
       "future_coverage_pct": 20.0,
-      "combined_score": 68.7,
+      "combined_score": 68.5,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -706,8 +815,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 80.7,
-          "relative_strength": 72.3,
+          "multi_period_performance": 79.8,
+          "relative_strength": 71.1,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
           "sector_breadth": 85.7
@@ -770,31 +879,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 7,
-        "wagner_adapted_score": 70.3,
-        "wagner_reason": "Empirical beta=1.52, upside/downside capture spread=+0.22, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 11,
-        "pedicelli_adapted_score": 64.7,
-        "pedicelli_reason": "Relative Sortino=+1.54, MaxDD=-16.0%, VolRatio(21d/126d)=0.93."
+        "wagner_adapted_rank": 6,
+        "wagner_adapted_score": 70.6,
+        "wagner_reason": "Empirical beta=1.82, upside/downside capture spread=+0.17, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 10,
+        "pedicelli_adapted_score": 61.2,
+        "pedicelli_reason": "Relative Sortino=+0.98, MaxDD=-16.0%, VolRatio(21d/126d)=0.72."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 1.94,
-        "1M": 15.71,
-        "3M": 11.94,
-        "6M": 18.34,
-        "12M": 7.58
+        "1W": -0.97,
+        "1M": 14.74,
+        "3M": 12.22,
+        "6M": 17.72,
+        "12M": 7.37
       },
       "excess_vs_benchmark_pct": {
-        "1M": 8.09,
-        "3M": 8.1,
-        "6M": 10.62,
-        "12M": 6.38
+        "1M": 8.07,
+        "3M": 7.63,
+        "6M": 9.61,
+        "12M": 5.89
       },
-      "rs_acceleration_21d_pct": 8.52,
-      "combined_rank": 6
+      "rs_acceleration_21d_pct": 8.95,
+      "combined_rank": 7
     },
     {
       "sector": "NIFTY REALTY",
@@ -802,13 +911,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 60.0,
-      "leadership_score": 71.4,
-      "leadership_rank": 6,
+      "leadership_score": 73.4,
+      "leadership_rank": 5,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 60.0,
       "future_potential_rank": 17,
       "future_coverage_pct": 20.0,
-      "combined_score": 65.7,
+      "combined_score": 66.7,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -816,11 +925,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 75.6,
-          "relative_strength": 66.1,
+          "multi_period_performance": 77.4,
+          "relative_strength": 68.1,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 70.0
+          "sector_breadth": 75.0
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -880,44 +989,44 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 13,
-        "wagner_adapted_score": 66.9,
-        "wagner_reason": "Empirical beta=1.11, upside/downside capture spread=+0.23, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 5,
-        "pedicelli_adapted_score": 70.0,
-        "pedicelli_reason": "Relative Sortino=+2.29, MaxDD=-16.4%, VolRatio(21d/126d)=1.14."
+        "wagner_adapted_rank": 14,
+        "wagner_adapted_score": 66.1,
+        "wagner_reason": "Empirical beta=1.28, upside/downside capture spread=+0.23, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 4,
+        "pedicelli_adapted_score": 74.7,
+        "pedicelli_reason": "Relative Sortino=+2.64, MaxDD=-17.8%, VolRatio(21d/126d)=1.01."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": -2.46,
-        "1M": 11.17,
-        "3M": 4.95,
-        "6M": 22.34,
-        "12M": 3.37
+        "1W": -3.16,
+        "1M": 10.23,
+        "3M": 6.81,
+        "6M": 24.07,
+        "12M": 5.62
       },
       "excess_vs_benchmark_pct": {
-        "1M": 3.55,
-        "3M": 1.11,
-        "6M": 14.62,
-        "12M": 2.17
+        "1M": 3.56,
+        "3M": 2.22,
+        "6M": 15.96,
+        "12M": 4.14
       },
-      "rs_acceleration_21d_pct": 5.5,
-      "combined_rank": 7
+      "rs_acceleration_21d_pct": 3.89,
+      "combined_rank": 8
     },
     {
-      "sector": "NIFTY PSU BANK",
+      "sector": "NIFTY IT",
       "classification": "WEAKENING LEADERS",
       "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
       "confidence_level": "MEDIUM",
-      "data_coverage_pct": 60.0,
-      "leadership_score": 69.5,
-      "leadership_rank": 8,
+      "data_coverage_pct": 70.0,
+      "leadership_score": 66.6,
+      "leadership_rank": 10,
       "leadership_coverage_pct": 100.0,
-      "future_potential_score": 60.0,
-      "future_potential_rank": 18,
-      "future_coverage_pct": 20.0,
+      "future_potential_score": 63.0,
+      "future_potential_rank": 13,
+      "future_coverage_pct": 40.0,
       "combined_score": 64.8,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
@@ -926,8 +1035,238 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 83.2,
-          "relative_strength": 75.5,
+          "multi_period_performance": 76.0,
+          "relative_strength": 66.3,
+          "rrg_positioning": 45.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": 85.0
+        },
+        "engine_b_components": {
+          "pli_policy": null,
+          "union_budget": null,
+          "global_macro": 66.0,
+          "indian_macro": null,
+          "industry_fundamentals": 60.0
+        },
+        "missing_pillars_engine_b": [
+          "pli_policy",
+          "union_budget",
+          "indian_macro"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": 66.0,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "Firm USD/DXY (+2.47% 1M) supports export realization."
+          ],
+          "risks": [
+            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": 60.0,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "Firm USD/DXY (+2.47% 1M) supports export realization."
+          ],
+          "risks": [
+            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": 60.0,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "Firm USD/DXY (+2.47% 1M) supports export realization."
+          ],
+          "risks": [
+            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [],
+        "indirect": [],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 3,
+        "wagner_adapted_score": 74.8,
+        "wagner_reason": "Empirical beta=2.06, upside/downside capture spread=+0.28, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 14,
+        "pedicelli_adapted_score": 59.3,
+        "pedicelli_reason": "Relative Sortino=+1.05, MaxDD=-20.2%, VolRatio(21d/126d)=0.56."
+      },
+      "breadth_status": "OK",
+      "rrg_quadrant": "Weakening",
+      "rrg_direction": "Advancing / Strengthening (Northeast)",
+      "returns_pct": {
+        "1W": 3.62,
+        "1M": 8.09,
+        "3M": 11.42,
+        "6M": 19.46,
+        "12M": -7.35
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": 1.42,
+        "3M": 6.83,
+        "6M": 11.35,
+        "12M": -8.83
+      },
+      "rs_acceleration_21d_pct": -7.98,
+      "combined_rank": 9
+    },
+    {
+      "sector": "NIFTY AUTO",
+      "classification": "STRONG LEADERS",
+      "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 70.0,
+      "leadership_score": 61.8,
+      "leadership_rank": 13,
+      "leadership_coverage_pct": 100.0,
+      "future_potential_score": 67.0,
+      "future_potential_rank": 8,
+      "future_coverage_pct": 40.0,
+      "combined_score": 64.4,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 61.5,
+          "relative_strength": 48.2,
+          "rrg_positioning": 85.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": 61.7
+        },
+        "engine_b_components": {
+          "pli_policy": 74.0,
+          "union_budget": null,
+          "global_macro": null,
+          "indian_macro": null,
+          "industry_fundamentals": 60.0
+        },
+        "missing_pillars_engine_b": [
+          "union_budget",
+          "global_macro",
+          "indian_macro"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": 67.0,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
+          ],
+          "risks": [
+            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": 60.0,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
+          ],
+          "risks": [
+            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": 67.0,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
+          ],
+          "risks": [
+            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [
+          "BAJAJ-AUTO",
+          "EXIDEIND",
+          "M&M",
+          "SONACOMS",
+          "TATAMOTORS",
+          "TVSMOTOR",
+          "UNOMINDA"
+        ],
+        "indirect": [
+          "ARE&M",
+          "BHARATFORG",
+          "MOTHERSON"
+        ],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 21,
+        "wagner_adapted_score": 59.5,
+        "wagner_reason": "Empirical beta=0.88, upside/downside capture spread=+0.03, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 25,
+        "pedicelli_adapted_score": 43.6,
+        "pedicelli_reason": "Relative Sortino=+0.28, MaxDD=-17.3%, VolRatio(21d/126d)=1.23."
+      },
+      "breadth_status": "OK",
+      "rrg_quadrant": "Leading",
+      "rrg_direction": "Moderating / Topping (Southeast)",
+      "returns_pct": {
+        "1W": -1.17,
+        "1M": 7.17,
+        "3M": 1.51,
+        "6M": 8.56,
+        "12M": 2.27
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": 0.5,
+        "3M": -3.08,
+        "6M": 0.45,
+        "12M": 0.79
+      },
+      "rs_acceleration_21d_pct": -0.14,
+      "combined_rank": 10
+    },
+    {
+      "sector": "NIFTY PSU BANK",
+      "classification": "WEAKENING LEADERS",
+      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 60.0,
+      "leadership_score": 68.5,
+      "leadership_rank": 9,
+      "leadership_coverage_pct": 100.0,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 18,
+      "future_coverage_pct": 20.0,
+      "combined_score": 64.2,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 81.4,
+          "relative_strength": 73.1,
           "rrg_positioning": 45.0,
           "roro_alignment": 50.0,
           "sector_breadth": 79.2
@@ -990,153 +1329,45 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 3,
-        "wagner_adapted_score": 73.5,
-        "wagner_reason": "Empirical beta=1.79, upside/downside capture spread=+0.22, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 16,
-        "pedicelli_adapted_score": 59.0,
-        "pedicelli_reason": "Relative Sortino=+1.04, MaxDD=-18.2%, VolRatio(21d/126d)=0.74."
+        "wagner_adapted_rank": 4,
+        "wagner_adapted_score": 72.7,
+        "wagner_reason": "Empirical beta=2.05, upside/downside capture spread=+0.16, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 18,
+        "pedicelli_adapted_score": 58.2,
+        "pedicelli_reason": "Relative Sortino=+0.85, MaxDD=-18.2%, VolRatio(21d/126d)=0.64."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Weakening",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 2.2,
-        "1M": 17.71,
-        "3M": 14.05,
-        "6M": 18.02,
-        "12M": 14.1
+        "1W": -0.82,
+        "1M": 16.44,
+        "3M": 13.58,
+        "6M": 17.05,
+        "12M": 13.54
       },
       "excess_vs_benchmark_pct": {
-        "1M": 10.09,
-        "3M": 10.21,
-        "6M": 10.3,
-        "12M": 12.9
+        "1M": 9.77,
+        "3M": 8.99,
+        "6M": 8.94,
+        "12M": 12.06
       },
-      "rs_acceleration_21d_pct": 8.61,
-      "combined_rank": 8
+      "rs_acceleration_21d_pct": 9.21,
+      "combined_rank": 11
     },
     {
-      "sector": "NIFTY INDIA INTERNET",
-      "classification": "STRONG LEADERS",
-      "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 40.0,
-      "leadership_score": 64.8,
-      "leadership_rank": 9,
-      "leadership_coverage_pct": 80.0,
-      "future_potential_score": null,
-      "future_potential_rank": null,
-      "future_coverage_pct": 0.0,
-      "combined_score": 64.8,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 71.1,
-          "relative_strength": 60.4,
-          "rrg_positioning": 70.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": null
-        },
-        "engine_b_components": {
-          "pli_policy": null,
-          "union_budget": null,
-          "global_macro": null,
-          "indian_macro": null,
-          "industry_fundamentals": null
-        },
-        "missing_pillars_engine_b": [
-          "pli_policy",
-          "union_budget",
-          "global_macro",
-          "indian_macro",
-          "industry_fundamentals"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": null,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": null,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": null,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [],
-        "indirect": [],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 5,
-        "wagner_adapted_score": 71.3,
-        "wagner_reason": "Empirical beta=1.47, upside/downside capture spread=+0.30, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 1,
-        "pedicelli_adapted_score": 77.8,
-        "pedicelli_reason": "Relative Sortino=+2.20, MaxDD=-14.6%, VolRatio(21d/126d)=0.70."
-      },
-      "breadth_status": "INSUFFICIENT DATA",
-      "rrg_quadrant": "Improving",
-      "rrg_direction": "Rotating Toward Leadership (Northwest)",
-      "returns_pct": {
-        "1W": 2.33,
-        "1M": 8.59,
-        "3M": 0.47,
-        "6M": 22.64,
-        "12M": 1.64
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": 0.97,
-        "3M": -3.37,
-        "6M": 14.92,
-        "12M": 0.44
-      },
-      "rs_acceleration_21d_pct": 1.96,
-      "combined_rank": 9
-    },
-    {
-      "sector": "NIFTY IT",
-      "classification": "WEAKENING LEADERS",
-      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 70.0,
-      "leadership_score": 64.3,
-      "leadership_rank": 10,
+      "sector": "NIFTY CONSUMER DURABLES",
+      "classification": "EMERGING LEADERS",
+      "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
+      "confidence_level": "HIGH",
+      "data_coverage_pct": 80.0,
+      "leadership_score": 59.8,
+      "leadership_rank": 16,
       "leadership_coverage_pct": 100.0,
-      "future_potential_score": 63.0,
-      "future_potential_rank": 13,
-      "future_coverage_pct": 40.0,
-      "combined_score": 63.6,
+      "future_potential_score": 68.5,
+      "future_potential_rank": 7,
+      "future_coverage_pct": 60.0,
+      "combined_score": 64.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1144,35 +1375,34 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 71.8,
-          "relative_strength": 61.3,
-          "rrg_positioning": 45.0,
+          "multi_period_performance": 60.8,
+          "relative_strength": 47.4,
+          "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 85.0
+          "sector_breadth": 53.6
         },
         "engine_b_components": {
-          "pli_policy": null,
+          "pli_policy": 96.6,
           "union_budget": null,
-          "global_macro": 66.0,
+          "global_macro": 49.0,
           "indian_macro": null,
           "industry_fundamentals": 60.0
         },
         "missing_pillars_engine_b": [
-          "pli_policy",
           "union_budget",
           "indian_macro"
         ]
       },
       "horizon_outlooks": {
         "1-3M": {
-          "horizon_score": 66.0,
+          "horizon_score": 49.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization."
+            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Stronger USD (+2.47% 1M) increases imported component costs.",
+            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
         },
@@ -1180,58 +1410,68 @@
           "horizon_score": 60.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization."
+            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Stronger USD (+2.47% 1M) increases imported component costs.",
+            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
         },
         "6-12M": {
-          "horizon_score": 60.0,
+          "horizon_score": 78.3,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+3.09% 1M) supports export realization."
+            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Stronger USD (+2.47% 1M) increases imported component costs.",
+            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
         }
       },
       "listed_beneficiaries": {
-        "direct": [],
-        "indirect": [],
+        "direct": [
+          "AMBER",
+          "AVALON",
+          "DIXON",
+          "KAYNES",
+          "SYRMA"
+        ],
+        "indirect": [
+          "DCXINDIA",
+          "ELIN",
+          "PGEL"
+        ],
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 2,
-        "wagner_adapted_score": 75.3,
-        "wagner_reason": "Empirical beta=1.87, upside/downside capture spread=+0.27, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 15,
-        "pedicelli_adapted_score": 59.5,
-        "pedicelli_reason": "Relative Sortino=+1.08, MaxDD=-19.7%, VolRatio(21d/126d)=0.62."
+        "wagner_adapted_rank": 23,
+        "wagner_adapted_score": 56.9,
+        "wagner_reason": "Empirical beta=0.52, upside/downside capture spread=+0.10, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 22,
+        "pedicelli_adapted_score": 46.6,
+        "pedicelli_reason": "Relative Sortino=+0.48, MaxDD=-17.1%, VolRatio(21d/126d)=1.21."
       },
       "breadth_status": "OK",
-      "rrg_quadrant": "Weakening",
+      "rrg_quadrant": "Leading",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 5.15,
-        "1M": 5.81,
-        "3M": 9.36,
-        "6M": 17.55,
-        "12M": -8.02
+        "1W": 2.56,
+        "1M": 7.24,
+        "3M": -1.45,
+        "6M": 10.43,
+        "12M": 3.39
       },
       "excess_vs_benchmark_pct": {
-        "1M": -1.81,
-        "3M": 5.52,
-        "6M": 9.83,
-        "12M": -9.22
+        "1M": 0.57,
+        "3M": -6.04,
+        "6M": 2.32,
+        "12M": 1.91
       },
-      "rs_acceleration_21d_pct": -13.29,
-      "combined_rank": 10
+      "rs_acceleration_21d_pct": 3.92,
+      "combined_rank": 12
     },
     {
       "sector": "NIFTY INDIA DEFENCE",
@@ -1239,13 +1479,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 60.0,
-      "leadership_score": 60.8,
-      "leadership_rank": 13,
+      "leadership_score": 61.3,
+      "leadership_rank": 14,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 66.5,
       "future_potential_rank": 10,
       "future_coverage_pct": 40.0,
-      "combined_score": 63.6,
+      "combined_score": 63.9,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1253,8 +1493,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 60.1,
-          "relative_strength": 46.6,
+          "multi_period_performance": 60.8,
+          "relative_strength": 47.4,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -1324,30 +1564,30 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 22,
-        "wagner_adapted_score": 60.6,
-        "wagner_reason": "Empirical beta=0.88, upside/downside capture spread=+0.03, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_score": 59.0,
+        "wagner_reason": "Empirical beta=0.82, upside/downside capture spread=+0.04, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 21,
-        "pedicelli_adapted_score": 46.6,
-        "pedicelli_reason": "Relative Sortino=-0.06, MaxDD=-14.4%, VolRatio(21d/126d)=0.99."
+        "pedicelli_adapted_score": 48.7,
+        "pedicelli_reason": "Relative Sortino=+0.05, MaxDD=-14.4%, VolRatio(21d/126d)=0.94."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Leading",
-      "rrg_direction": "Rotating Toward Leadership (Northwest)",
+      "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 4.56,
-        "1M": 8.14,
-        "3M": 0.26,
-        "6M": 6.68,
-        "12M": 20.94
+        "1W": 3.34,
+        "1M": 6.73,
+        "3M": 1.69,
+        "6M": 7.84,
+        "12M": 22.15
       },
       "excess_vs_benchmark_pct": {
-        "1M": 0.52,
-        "3M": -3.58,
-        "6M": -1.04,
-        "12M": 19.74
+        "1M": 0.06,
+        "3M": -2.9,
+        "6M": -0.27,
+        "12M": 20.67
       },
-      "rs_acceleration_21d_pct": 5.53,
-      "combined_rank": 11
+      "rs_acceleration_21d_pct": 3.7,
+      "combined_rank": 13
     },
     {
       "sector": "NIFTY INDIA DIGITAL",
@@ -1355,13 +1595,13 @@
       "classification_rationale": "Supported by structural policy/budget/macro/fundamental drivers.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 49.6,
-      "leadership_rank": 28,
+      "leadership_score": 50.9,
+      "leadership_rank": 25,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 76.3,
       "future_potential_rank": 4,
       "future_coverage_pct": 20.0,
-      "combined_score": 63.0,
+      "combined_score": 63.6,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1369,8 +1609,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 65.4,
-          "relative_strength": 53.3,
+          "multi_period_performance": 67.4,
+          "relative_strength": 55.6,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -1450,152 +1690,31 @@
         ]
       },
       "independent_methods": {
-        "wagner_adapted_rank": 10,
-        "wagner_adapted_score": 68.5,
-        "wagner_reason": "Empirical beta=1.41, upside/downside capture spread=+0.18, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 4,
-        "pedicelli_adapted_score": 71.6,
-        "pedicelli_reason": "Relative Sortino=+1.38, MaxDD=-12.0%, VolRatio(21d/126d)=0.67."
+        "wagner_adapted_rank": 11,
+        "wagner_adapted_score": 66.6,
+        "wagner_reason": "Empirical beta=1.40, upside/downside capture spread=+0.19, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 5,
+        "pedicelli_adapted_score": 72.1,
+        "pedicelli_reason": "Relative Sortino=+1.42, MaxDD=-12.2%, VolRatio(21d/126d)=0.64."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Lagging",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 3.43,
-        "1M": 4.8,
-        "3M": 2.64,
-        "6M": 15.73,
-        "12M": -3.51
+        "1W": 1.49,
+        "1M": 5.52,
+        "3M": 3.72,
+        "6M": 16.83,
+        "12M": -3.08
       },
       "excess_vs_benchmark_pct": {
-        "1M": -2.82,
-        "3M": -1.2,
-        "6M": 8.01,
-        "12M": -4.71
+        "1M": -1.15,
+        "3M": -0.87,
+        "6M": 8.72,
+        "12M": -4.56
       },
-      "rs_acceleration_21d_pct": -7.72,
-      "combined_rank": 12
-    },
-    {
-      "sector": "NIFTY AUTO",
-      "classification": "EMERGING LEADERS",
-      "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 70.0,
-      "leadership_score": 58.1,
-      "leadership_rank": 19,
-      "leadership_coverage_pct": 100.0,
-      "future_potential_score": 67.0,
-      "future_potential_rank": 8,
-      "future_coverage_pct": 40.0,
-      "combined_score": 62.5,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 59.0,
-          "relative_strength": 45.3,
-          "rrg_positioning": 70.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": 65.0
-        },
-        "engine_b_components": {
-          "pli_policy": 74.0,
-          "union_budget": null,
-          "global_macro": null,
-          "indian_macro": null,
-          "industry_fundamentals": 60.0
-        },
-        "missing_pillars_engine_b": [
-          "union_budget",
-          "global_macro",
-          "indian_macro"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": 67.0,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
-          ],
-          "risks": [
-            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": 60.0,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
-          ],
-          "risks": [
-            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": 67.0,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
-          ],
-          "risks": [
-            "Sub-industry nuance: Lower financing rates and rural recovery aid 2W/tractors; aluminium/steel costs and EV transition govern component margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [
-          "BAJAJ-AUTO",
-          "EXIDEIND",
-          "M&M",
-          "SONACOMS",
-          "TATAMOTORS",
-          "TVSMOTOR",
-          "UNOMINDA"
-        ],
-        "indirect": [
-          "ARE&M",
-          "BHARATFORG",
-          "MOTHERSON"
-        ],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 21,
-        "wagner_adapted_score": 62.3,
-        "wagner_reason": "Empirical beta=1.17, upside/downside capture spread=-0.01, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 25,
-        "pedicelli_adapted_score": 39.5,
-        "pedicelli_reason": "Relative Sortino=+0.01, MaxDD=-17.3%, VolRatio(21d/126d)=1.29."
-      },
-      "breadth_status": "OK",
-      "rrg_quadrant": "Improving",
-      "rrg_direction": "Pulling Back / Weakening (Southwest)",
-      "returns_pct": {
-        "1W": -0.29,
-        "1M": 7.32,
-        "3M": -1.3,
-        "6M": 7.55,
-        "12M": 1.87
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": -0.3,
-        "3M": -5.14,
-        "6M": -0.17,
-        "12M": 0.67
-      },
-      "rs_acceleration_21d_pct": -0.46,
-      "combined_rank": 13
+      "rs_acceleration_21d_pct": -4.2,
+      "combined_rank": 14
     },
     {
       "sector": "NIFTY FINANCIAL SERVICES",
@@ -1603,13 +1722,13 @@
       "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 62.2,
+      "leadership_score": 61.9,
       "leadership_rank": 12,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 62.2,
+      "combined_score": 61.9,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1617,8 +1736,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 76.3,
-          "relative_strength": 66.9,
+          "multi_period_performance": 75.9,
+          "relative_strength": 66.2,
           "rrg_positioning": 45.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -1679,31 +1798,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 12,
-        "wagner_adapted_score": 67.0,
-        "wagner_reason": "Empirical beta=1.37, upside/downside capture spread=+0.13, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 10,
-        "pedicelli_adapted_score": 65.0,
-        "pedicelli_reason": "Relative Sortino=+1.72, MaxDD=-15.6%, VolRatio(21d/126d)=1.08."
+        "wagner_adapted_rank": 10,
+        "wagner_adapted_score": 66.9,
+        "wagner_reason": "Empirical beta=1.59, upside/downside capture spread=+0.10, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 16,
+        "pedicelli_adapted_score": 59.2,
+        "pedicelli_reason": "Relative Sortino=+0.95, MaxDD=-15.6%, VolRatio(21d/126d)=0.85."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Weakening",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 1.65,
-        "1M": 13.6,
-        "3M": 10.77,
-        "6M": 15.08,
-        "12M": 3.07
+        "1W": -0.92,
+        "1M": 12.49,
+        "3M": 11.48,
+        "6M": 14.84,
+        "12M": 3.17
       },
       "excess_vs_benchmark_pct": {
-        "1M": 5.98,
-        "3M": 6.93,
-        "6M": 7.36,
-        "12M": 1.87
+        "1M": 5.82,
+        "3M": 6.89,
+        "6M": 6.73,
+        "12M": 1.69
       },
-      "rs_acceleration_21d_pct": 5.33,
-      "combined_rank": 14
+      "rs_acceleration_21d_pct": 5.34,
+      "combined_rank": 15
     },
     {
       "sector": "NIFTY FMCG",
@@ -1711,13 +1830,13 @@
       "classification_rationale": "Positive current performance and relative strength vs. benchmark.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 70.0,
-      "leadership_score": 64.3,
+      "leadership_score": 63.3,
       "leadership_rank": 11,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 60.0,
       "future_potential_rank": 16,
       "future_coverage_pct": 40.0,
-      "combined_score": 62.1,
+      "combined_score": 61.6,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1725,11 +1844,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 62.4,
-          "relative_strength": 49.5,
+          "multi_period_performance": 61.8,
+          "relative_strength": 48.6,
           "rrg_positioning": 85.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 71.7
+          "sector_breadth": 68.3
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -1788,148 +1907,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 30,
-        "wagner_adapted_score": 56.7,
-        "wagner_reason": "Empirical beta=0.72, upside/downside capture spread=-0.08, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 30,
-        "pedicelli_adapted_score": 31.3,
-        "pedicelli_reason": "Relative Sortino=-1.09, MaxDD=-15.0%, VolRatio(21d/126d)=1.13."
+        "wagner_adapted_rank": 28,
+        "wagner_adapted_score": 55.6,
+        "wagner_reason": "Empirical beta=0.71, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 36,
+        "pedicelli_adapted_score": 28.9,
+        "pedicelli_reason": "Relative Sortino=-1.34, MaxDD=-15.0%, VolRatio(21d/126d)=1.09."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Leading",
       "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": 0.83,
-        "1M": 8.87,
-        "3M": 6.81,
-        "6M": 2.92,
-        "12M": -10.54
+        "1W": 0.09,
+        "1M": 7.37,
+        "3M": 7.43,
+        "6M": 2.84,
+        "12M": -10.65
       },
       "excess_vs_benchmark_pct": {
-        "1M": 1.25,
-        "3M": 2.97,
-        "6M": -4.8,
-        "12M": -11.74
+        "1M": 0.7,
+        "3M": 2.84,
+        "6M": -5.27,
+        "12M": -12.13
       },
-      "rs_acceleration_21d_pct": 0.14,
-      "combined_rank": 15
-    },
-    {
-      "sector": "NIFTY CONSUMER DURABLES",
-      "classification": "EMERGING LEADERS",
-      "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
-      "confidence_level": "HIGH",
-      "data_coverage_pct": 80.0,
-      "leadership_score": 55.0,
-      "leadership_rank": 22,
-      "leadership_coverage_pct": 100.0,
-      "future_potential_score": 68.5,
-      "future_potential_rank": 7,
-      "future_coverage_pct": 60.0,
-      "combined_score": 61.8,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 57.6,
-          "relative_strength": 43.5,
-          "rrg_positioning": 70.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": 53.6
-        },
-        "engine_b_components": {
-          "pli_policy": 96.6,
-          "union_budget": null,
-          "global_macro": 49.0,
-          "indian_macro": null,
-          "industry_fundamentals": 60.0
-        },
-        "missing_pillars_engine_b": [
-          "union_budget",
-          "indian_macro"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": 49.0,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
-          ],
-          "risks": [
-            "Stronger USD (+3.09% 1M) increases imported component costs.",
-            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": 60.0,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
-          ],
-          "risks": [
-            "Stronger USD (+3.09% 1M) increases imported component costs.",
-            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": 78.3,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
-          ],
-          "risks": [
-            "Stronger USD (+3.09% 1M) increases imported component costs.",
-            "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [
-          "AMBER",
-          "AVALON",
-          "DIXON",
-          "KAYNES",
-          "SYRMA"
-        ],
-        "indirect": [
-          "DCXINDIA",
-          "ELIN",
-          "PGEL"
-        ],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 24,
-        "wagner_adapted_score": 59.0,
-        "wagner_reason": "Empirical beta=0.72, upside/downside capture spread=+0.04, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 24,
-        "pedicelli_adapted_score": 41.8,
-        "pedicelli_reason": "Relative Sortino=+0.16, MaxDD=-17.1%, VolRatio(21d/126d)=1.26."
-      },
-      "breadth_status": "OK",
-      "rrg_quadrant": "Improving",
-      "rrg_direction": "Moderating / Topping (Southeast)",
-      "returns_pct": {
-        "1W": 0.2,
-        "1M": 7.07,
-        "3M": -3.87,
-        "6M": 8.19,
-        "12M": 1.25
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": -0.55,
-        "3M": -7.71,
-        "6M": 0.47,
-        "12M": 0.05
-      },
-      "rs_acceleration_21d_pct": 2.8,
+      "rs_acceleration_21d_pct": 0.52,
       "combined_rank": 16
     },
     {
@@ -1938,13 +1939,13 @@
       "classification_rationale": "Constructive policy/macro/fundamental support but current market price action lags.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 46.8,
-      "leadership_rank": 30,
+      "leadership_score": 47.7,
+      "leadership_rank": 28,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 74.0,
       "future_potential_rank": 5,
       "future_coverage_pct": 20.0,
-      "combined_score": 60.4,
+      "combined_score": 60.9,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -1952,8 +1953,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 61.4,
-          "relative_strength": 48.3,
+          "multi_period_performance": 62.8,
+          "relative_strength": 49.8,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -2026,29 +2027,29 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 19,
-        "wagner_adapted_score": 63.9,
-        "wagner_reason": "Empirical beta=1.23, upside/downside capture spread=+0.04, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 19,
-        "pedicelli_adapted_score": 58.4,
-        "pedicelli_reason": "Relative Sortino=+0.85, MaxDD=-12.9%, VolRatio(21d/126d)=1.06."
+        "wagner_adapted_score": 61.7,
+        "wagner_reason": "Empirical beta=1.08, upside/downside capture spread=+0.05, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 15,
+        "pedicelli_adapted_score": 59.3,
+        "pedicelli_reason": "Relative Sortino=+0.94, MaxDD=-12.9%, VolRatio(21d/126d)=1.06."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Lagging",
-      "rrg_direction": "Pulling Back / Weakening (Southwest)",
+      "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": 0.16,
-        "1M": 6.02,
-        "3M": 0.97,
-        "6M": 10.14,
-        "12M": 1.79
+        "1W": -0.89,
+        "1M": 5.56,
+        "3M": 2.77,
+        "6M": 10.8,
+        "12M": 2.33
       },
       "excess_vs_benchmark_pct": {
-        "1M": -1.6,
-        "3M": -2.87,
-        "6M": 2.42,
-        "12M": 0.59
+        "1M": -1.11,
+        "3M": -1.82,
+        "6M": 2.69,
+        "12M": 0.85
       },
-      "rs_acceleration_21d_pct": -1.97,
+      "rs_acceleration_21d_pct": -1.38,
       "combined_rank": 17
     },
     {
@@ -2057,13 +2058,13 @@
       "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 58.8,
+      "leadership_score": 59.7,
       "leadership_rank": 17,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 61.0,
       "future_potential_rank": 14,
       "future_coverage_pct": 20.0,
-      "combined_score": 59.9,
+      "combined_score": 60.4,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2071,8 +2072,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 62.5,
-          "relative_strength": 49.6,
+          "multi_period_performance": 63.9,
+          "relative_strength": 51.2,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -2139,45 +2140,45 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 16,
-        "wagner_adapted_score": 64.1,
-        "wagner_reason": "Empirical beta=1.23, upside/downside capture spread=+0.06, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 18,
-        "pedicelli_adapted_score": 58.7,
-        "pedicelli_reason": "Relative Sortino=+1.03, MaxDD=-13.7%, VolRatio(21d/126d)=1.10."
+        "wagner_adapted_rank": 18,
+        "wagner_adapted_score": 61.8,
+        "wagner_reason": "Empirical beta=1.06, upside/downside capture spread=+0.07, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 17,
+        "pedicelli_adapted_score": 58.4,
+        "pedicelli_reason": "Relative Sortino=+1.00, MaxDD=-13.7%, VolRatio(21d/126d)=1.10."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Improving",
-      "rrg_direction": "Pulling Back / Weakening (Southwest)",
+      "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": 0.32,
-        "1M": 7.1,
-        "3M": 0.84,
-        "6M": 10.81,
-        "12M": 1.23
+        "1W": -0.93,
+        "1M": 6.66,
+        "3M": 2.83,
+        "6M": 11.32,
+        "12M": 1.53
       },
       "excess_vs_benchmark_pct": {
-        "1M": -0.52,
-        "3M": -3.0,
-        "6M": 3.09,
-        "12M": 0.03
+        "1M": -0.01,
+        "3M": -1.76,
+        "6M": 3.21,
+        "12M": 0.05
       },
-      "rs_acceleration_21d_pct": -0.31,
+      "rs_acceleration_21d_pct": 0.32,
       "combined_rank": 18
     },
     {
-      "sector": "NIFTY INDIA MANUFACTURING",
-      "classification": "EMERGING LEADERS",
-      "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
+      "sector": "NIFTY INDIA NEW AGE CONSUMPTION",
+      "classification": "LAGGING SECTORS",
+      "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
       "confidence_level": "MEDIUM",
-      "data_coverage_pct": 80.0,
-      "leadership_score": 53.3,
-      "leadership_rank": 23,
+      "data_coverage_pct": 40.0,
+      "leadership_score": 60.4,
+      "leadership_rank": 15,
       "leadership_coverage_pct": 80.0,
-      "future_potential_score": 66.3,
-      "future_potential_rank": 11,
-      "future_coverage_pct": 80.0,
-      "combined_score": 59.8,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "future_coverage_pct": 0.0,
+      "combined_score": 60.4,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2185,8 +2186,116 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 54.7,
-          "relative_strength": 39.9,
+          "multi_period_performance": 64.8,
+          "relative_strength": 52.4,
+          "rrg_positioning": 70.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": null
+        },
+        "engine_b_components": {
+          "pli_policy": null,
+          "union_budget": null,
+          "global_macro": null,
+          "indian_macro": null,
+          "industry_fundamentals": null
+        },
+        "missing_pillars_engine_b": [
+          "pli_policy",
+          "union_budget",
+          "global_macro",
+          "indian_macro",
+          "industry_fundamentals"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": null,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": null,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": null,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [],
+        "indirect": [],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 17,
+        "wagner_adapted_score": 61.9,
+        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=+0.09, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 2,
+        "pedicelli_adapted_score": 77.6,
+        "pedicelli_reason": "Relative Sortino=+2.35, MaxDD=-13.4%, VolRatio(21d/126d)=0.93."
+      },
+      "breadth_status": "INSUFFICIENT DATA",
+      "rrg_quadrant": "Improving",
+      "rrg_direction": "Pulling Back / Weakening (Southwest)",
+      "returns_pct": {
+        "1W": -0.77,
+        "1M": 6.49,
+        "3M": 2.67,
+        "6M": 13.09,
+        "12M": 1.94
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": -0.18,
+        "3M": -1.92,
+        "6M": 4.98,
+        "12M": 0.46
+      },
+      "rs_acceleration_21d_pct": -0.49,
+      "combined_rank": 19
+    },
+    {
+      "sector": "NIFTY INDIA MANUFACTURING",
+      "classification": "EMERGING LEADERS",
+      "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 80.0,
+      "leadership_score": 53.8,
+      "leadership_rank": 24,
+      "leadership_coverage_pct": 80.0,
+      "future_potential_score": 66.3,
+      "future_potential_rank": 11,
+      "future_coverage_pct": 80.0,
+      "combined_score": 60.0,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 55.4,
+          "relative_strength": 40.6,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -2289,138 +2398,30 @@
         ]
       },
       "independent_methods": {
-        "wagner_adapted_rank": 26,
-        "wagner_adapted_score": 57.9,
-        "wagner_reason": "Empirical beta=0.84, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 35,
-        "pedicelli_adapted_score": 26.5,
-        "pedicelli_reason": "Relative Sortino=-1.76, MaxDD=-12.9%, VolRatio(21d/126d)=1.09."
+        "wagner_adapted_rank": 30,
+        "wagner_adapted_score": 55.5,
+        "wagner_reason": "Empirical beta=0.66, upside/downside capture spread=-0.06, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 30,
+        "pedicelli_adapted_score": 39.1,
+        "pedicelli_reason": "Relative Sortino=-0.79, MaxDD=-12.9%, VolRatio(21d/126d)=1.02."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Improving",
       "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": 1.33,
-        "1M": 5.55,
-        "3M": -1.15,
-        "6M": 2.68,
-        "12M": 6.1
+        "1W": 0.07,
+        "1M": 4.43,
+        "3M": 0.13,
+        "6M": 3.56,
+        "12M": 6.44
       },
       "excess_vs_benchmark_pct": {
-        "1M": -2.07,
-        "3M": -4.99,
-        "6M": -5.04,
-        "12M": 4.9
+        "1M": -2.24,
+        "3M": -4.46,
+        "6M": -4.55,
+        "12M": 4.96
       },
-      "rs_acceleration_21d_pct": -0.04,
-      "combined_rank": 19
-    },
-    {
-      "sector": "NIFTY INDIA NEW AGE CONSUMPTION",
-      "classification": "WEAKENING LEADERS",
-      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 40.0,
-      "leadership_score": 59.6,
-      "leadership_rank": 14,
-      "leadership_coverage_pct": 80.0,
-      "future_potential_score": null,
-      "future_potential_rank": null,
-      "future_coverage_pct": 0.0,
-      "combined_score": 59.6,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 63.6,
-          "relative_strength": 51.0,
-          "rrg_positioning": 70.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": null
-        },
-        "engine_b_components": {
-          "pli_policy": null,
-          "union_budget": null,
-          "global_macro": null,
-          "indian_macro": null,
-          "industry_fundamentals": null
-        },
-        "missing_pillars_engine_b": [
-          "pli_policy",
-          "union_budget",
-          "global_macro",
-          "indian_macro",
-          "industry_fundamentals"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": null,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": null,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": null,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [],
-        "indirect": [],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 17,
-        "wagner_adapted_score": 64.1,
-        "wagner_reason": "Empirical beta=1.10, upside/downside capture spread=+0.08, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 3,
-        "pedicelli_adapted_score": 76.3,
-        "pedicelli_reason": "Relative Sortino=+2.26, MaxDD=-13.4%, VolRatio(21d/126d)=0.94."
-      },
-      "breadth_status": "INSUFFICIENT DATA",
-      "rrg_quadrant": "Improving",
-      "rrg_direction": "Pulling Back / Weakening (Southwest)",
-      "returns_pct": {
-        "1W": -0.23,
-        "1M": 7.04,
-        "3M": 1.27,
-        "6M": 12.03,
-        "12M": 1.23
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": -0.58,
-        "3M": -2.57,
-        "6M": 4.31,
-        "12M": 0.03
-      },
-      "rs_acceleration_21d_pct": -1.03,
+      "rs_acceleration_21d_pct": -0.99,
       "combined_rank": 20
     },
     {
@@ -2429,13 +2430,13 @@
       "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 59.0,
-      "leadership_rank": 15,
+      "leadership_score": 59.2,
+      "leadership_rank": 18,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 59.0,
+      "combined_score": 59.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2443,8 +2444,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 71.7,
-          "relative_strength": 61.2,
+          "multi_period_performance": 72.1,
+          "relative_strength": 61.4,
           "rrg_positioning": 45.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -2505,30 +2506,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 14,
-        "wagner_adapted_score": 66.1,
-        "wagner_reason": "Empirical beta=1.28, upside/downside capture spread=+0.14, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 9,
-        "pedicelli_adapted_score": 65.8,
-        "pedicelli_reason": "Relative Sortino=+1.48, MaxDD=-15.5%, VolRatio(21d/126d)=0.85."
+        "wagner_adapted_rank": 13,
+        "wagner_adapted_score": 66.2,
+        "wagner_reason": "Empirical beta=1.49, upside/downside capture spread=+0.12, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 11,
+        "pedicelli_adapted_score": 61.0,
+        "pedicelli_reason": "Relative Sortino=+0.87, MaxDD=-15.5%, VolRatio(21d/126d)=0.68."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Weakening",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 2.45,
-        "1M": 7.93,
-        "3M": 10.16,
-        "6M": 14.52,
-        "12M": -0.64
+        "1W": -0.22,
+        "1M": 7.69,
+        "3M": 10.81,
+        "6M": 14.59,
+        "12M": -0.53
       },
       "excess_vs_benchmark_pct": {
-        "1M": 0.31,
-        "3M": 6.32,
-        "6M": 6.8,
-        "12M": -1.84
+        "1M": 1.02,
+        "3M": 6.22,
+        "6M": 6.48,
+        "12M": -2.01
       },
-      "rs_acceleration_21d_pct": -4.92,
+      "rs_acceleration_21d_pct": -3.31,
       "combined_rank": 21
     },
     {
@@ -2537,13 +2538,13 @@
       "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 58.8,
-      "leadership_rank": 16,
+      "leadership_score": 59.2,
+      "leadership_rank": 19,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 58.8,
+      "combined_score": 59.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2551,11 +2552,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 64.5,
-          "relative_strength": 52.1,
+          "multi_period_performance": 65.0,
+          "relative_strength": 52.6,
           "rrg_positioning": 45.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 78.3
+          "sector_breadth": 79.2
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -2614,29 +2615,29 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 20,
-        "wagner_adapted_score": 63.0,
-        "wagner_reason": "Empirical beta=1.06, upside/downside capture spread=+0.05, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 17,
-        "pedicelli_adapted_score": 58.8,
-        "pedicelli_reason": "Relative Sortino=+0.80, MaxDD=-12.8%, VolRatio(21d/126d)=0.99."
+        "wagner_adapted_score": 61.1,
+        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=+0.05, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 19,
+        "pedicelli_adapted_score": 57.9,
+        "pedicelli_reason": "Relative Sortino=+0.74, MaxDD=-13.2%, VolRatio(21d/126d)=0.97."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Weakening",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 0.23,
-        "1M": 7.34,
-        "3M": 4.39,
-        "6M": 9.96,
-        "12M": -1.21
+        "1W": -0.81,
+        "1M": 6.66,
+        "3M": 5.54,
+        "6M": 10.35,
+        "12M": -0.97
       },
       "excess_vs_benchmark_pct": {
-        "1M": -0.28,
-        "3M": 0.55,
+        "1M": -0.01,
+        "3M": 0.95,
         "6M": 2.24,
-        "12M": -2.41
+        "12M": -2.45
       },
-      "rs_acceleration_21d_pct": -2.64,
+      "rs_acceleration_21d_pct": -2.13,
       "combined_rank": 22
     },
     {
@@ -2645,13 +2646,13 @@
       "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
       "confidence_level": "HIGH",
       "data_coverage_pct": 80.0,
-      "leadership_score": 45.0,
-      "leadership_rank": 32,
+      "leadership_score": 44.6,
+      "leadership_rank": 33,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 72.4,
       "future_potential_rank": 6,
       "future_coverage_pct": 60.0,
-      "combined_score": 58.7,
+      "combined_score": 58.5,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2659,11 +2660,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 44.9,
-          "relative_strength": 27.6,
+          "multi_period_performance": 43.4,
+          "relative_strength": 25.6,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 39.4
+          "sector_breadth": 41.9
         },
         "engine_b_components": {
           "pli_policy": 70.5,
@@ -2733,45 +2734,45 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 37,
-        "wagner_adapted_score": 46.9,
-        "wagner_reason": "Empirical beta=0.19, upside/downside capture spread=-0.29, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 36,
+        "wagner_adapted_score": 45.5,
+        "wagner_reason": "Empirical beta=-0.01, upside/downside capture spread=-0.24, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 33,
-        "pedicelli_adapted_score": 29.1,
-        "pedicelli_reason": "Relative Sortino=-1.70, MaxDD=-15.3%, VolRatio(21d/126d)=0.77."
+        "pedicelli_adapted_score": 35.6,
+        "pedicelli_reason": "Relative Sortino=-1.37, MaxDD=-15.3%, VolRatio(21d/126d)=0.60."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Improving",
-      "rrg_direction": "Advancing / Strengthening (Northeast)",
+      "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": 0.52,
-        "1M": 2.31,
-        "3M": -1.79,
-        "6M": -8.2,
-        "12M": 3.84
+        "1W": -0.93,
+        "1M": 0.24,
+        "3M": -2.26,
+        "6M": -7.88,
+        "12M": 4.56
       },
       "excess_vs_benchmark_pct": {
-        "1M": -5.31,
-        "3M": -5.63,
-        "6M": -15.92,
-        "12M": 2.64
+        "1M": -6.43,
+        "3M": -6.85,
+        "6M": -15.99,
+        "12M": 3.08
       },
-      "rs_acceleration_21d_pct": -1.73,
+      "rs_acceleration_21d_pct": -3.8,
       "combined_rank": 23
     },
     {
-      "sector": "NIFTY INDIA TOURISM",
-      "classification": "WEAKENING LEADERS",
-      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
+      "sector": "NIFTY CHEMICALS",
+      "classification": "RECOVERY CANDIDATES",
+      "classification_rationale": "Previously lagging longer-term sector showing early short-term RS/momentum improvement.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 58.3,
-      "leadership_rank": 18,
+      "leadership_score": 58.5,
+      "leadership_rank": 20,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 58.3,
+      "combined_score": 58.5,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -2779,8 +2780,116 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 70.7,
-          "relative_strength": 59.9,
+          "multi_period_performance": 56.8,
+          "relative_strength": 42.3,
+          "rrg_positioning": 85.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": null
+        },
+        "engine_b_components": {
+          "pli_policy": null,
+          "union_budget": null,
+          "global_macro": null,
+          "indian_macro": null,
+          "industry_fundamentals": null
+        },
+        "missing_pillars_engine_b": [
+          "pli_policy",
+          "union_budget",
+          "global_macro",
+          "indian_macro",
+          "industry_fundamentals"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": null,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": null,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": null,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
+          ],
+          "risks": [
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [],
+        "indirect": [],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 31,
+        "wagner_adapted_score": 53.4,
+        "wagner_reason": "Empirical beta=0.41, upside/downside capture spread=-0.04, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 26,
+        "pedicelli_adapted_score": 43.4,
+        "pedicelli_reason": "Relative Sortino=-0.55, MaxDD=-14.9%, VolRatio(21d/126d)=0.77."
+      },
+      "breadth_status": "INSUFFICIENT DATA",
+      "rrg_quadrant": "Leading",
+      "rrg_direction": "Advancing / Strengthening (Northeast)",
+      "returns_pct": {
+        "1W": 3.09,
+        "1M": 7.62,
+        "3M": -0.33,
+        "6M": 2.84,
+        "12M": 4.0
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": 0.95,
+        "3M": -4.92,
+        "6M": -5.27,
+        "12M": 2.52
+      },
+      "rs_acceleration_21d_pct": 4.92,
+      "combined_rank": 24
+    },
+    {
+      "sector": "NIFTY INDIA TOURISM",
+      "classification": "WEAKENING LEADERS",
+      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 40.0,
+      "leadership_score": 57.8,
+      "leadership_rank": 21,
+      "leadership_coverage_pct": 80.0,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "future_coverage_pct": 0.0,
+      "combined_score": 57.8,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 70.1,
+          "relative_strength": 59.0,
           "rrg_positioning": 45.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -2842,39 +2951,39 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 15,
-        "wagner_adapted_score": 65.4,
-        "wagner_reason": "Empirical beta=1.20, upside/downside capture spread=+0.15, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 2,
-        "pedicelli_adapted_score": 76.6,
-        "pedicelli_reason": "Relative Sortino=+2.33, MaxDD=-13.0%, VolRatio(21d/126d)=1.01."
+        "wagner_adapted_score": 64.4,
+        "wagner_reason": "Empirical beta=1.26, upside/downside capture spread=+0.14, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 3,
+        "pedicelli_adapted_score": 77.4,
+        "pedicelli_reason": "Relative Sortino=+2.25, MaxDD=-13.1%, VolRatio(21d/126d)=0.89."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Weakening",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 0.79,
-        "1M": 7.98,
-        "3M": 8.2,
-        "6M": 14.92,
-        "12M": -6.11
+        "1W": -1.03,
+        "1M": 5.96,
+        "3M": 8.61,
+        "6M": 15.55,
+        "12M": -6.18
       },
       "excess_vs_benchmark_pct": {
-        "1M": 0.36,
-        "3M": 4.36,
-        "6M": 7.2,
-        "12M": -7.31
+        "1M": -0.71,
+        "3M": 4.02,
+        "6M": 7.44,
+        "12M": -7.66
       },
-      "rs_acceleration_21d_pct": 0.08,
-      "combined_rank": 24
+      "rs_acceleration_21d_pct": -2.08,
+      "combined_rank": 25
     },
     {
-      "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
+      "sector": "NIFTY MIDSMALL FINANCIAL SERVICES",
       "classification": "RECOVERY CANDIDATES",
       "classification_rationale": "Previously lagging longer-term sector showing early short-term RS/momentum improvement.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
       "leadership_score": 57.5,
-      "leadership_rank": 20,
+      "leadership_rank": 22,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
@@ -2887,7 +2996,7 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 60.6,
+          "multi_period_performance": 60.8,
           "relative_strength": 47.3,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
@@ -2949,40 +3058,40 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 23,
-        "wagner_adapted_score": 59.9,
-        "wagner_reason": "Empirical beta=0.96, upside/downside capture spread=-0.06, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 23,
-        "pedicelli_adapted_score": 43.1,
-        "pedicelli_reason": "Relative Sortino=-0.14, MaxDD=-15.1%, VolRatio(21d/126d)=1.10."
+        "wagner_adapted_rank": 25,
+        "wagner_adapted_score": 56.4,
+        "wagner_reason": "Empirical beta=0.71, upside/downside capture spread=-0.04, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 24,
+        "pedicelli_adapted_score": 44.1,
+        "pedicelli_reason": "Relative Sortino=-0.30, MaxDD=-13.8%, VolRatio(21d/126d)=1.01."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Improving",
-      "rrg_direction": "Pulling Back / Weakening (Southwest)",
+      "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": -0.36,
-        "1M": 8.7,
-        "3M": 0.53,
-        "6M": 6.7,
-        "12M": -0.73
+        "1W": -1.92,
+        "1M": 9.59,
+        "3M": 0.74,
+        "6M": 5.81,
+        "12M": 8.57
       },
       "excess_vs_benchmark_pct": {
-        "1M": 1.08,
-        "3M": -3.31,
-        "6M": -1.02,
-        "12M": -1.93
+        "1M": 2.92,
+        "3M": -3.85,
+        "6M": -2.3,
+        "12M": 7.09
       },
-      "rs_acceleration_21d_pct": 2.36,
-      "combined_rank": 25
+      "rs_acceleration_21d_pct": 7.65,
+      "combined_rank": 26
     },
     {
-      "sector": "NIFTY MIDSMALL FINANCIAL SERVICES",
+      "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
       "classification": "RECOVERY CANDIDATES",
       "classification_rationale": "Previously lagging longer-term sector showing early short-term RS/momentum improvement.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
       "leadership_score": 57.1,
-      "leadership_rank": 21,
+      "leadership_rank": 23,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
@@ -2995,7 +3104,7 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 60.1,
+          "multi_period_performance": 60.2,
           "relative_strength": 46.6,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
@@ -3057,31 +3166,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 25,
-        "wagner_adapted_score": 58.3,
-        "wagner_reason": "Empirical beta=0.84, upside/downside capture spread=-0.07, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 22,
-        "pedicelli_adapted_score": 43.7,
-        "pedicelli_reason": "Relative Sortino=-0.33, MaxDD=-13.8%, VolRatio(21d/126d)=1.02."
+        "wagner_adapted_rank": 24,
+        "wagner_adapted_score": 56.8,
+        "wagner_reason": "Empirical beta=0.76, upside/downside capture spread=-0.04, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 23,
+        "pedicelli_adapted_score": 45.0,
+        "pedicelli_reason": "Relative Sortino=-0.02, MaxDD=-15.1%, VolRatio(21d/126d)=1.07."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Improving",
-      "rrg_direction": "Rotating Toward Leadership (Northwest)",
+      "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": -0.4,
-        "1M": 10.23,
-        "3M": -0.08,
-        "6M": 4.96,
-        "12M": 7.96
+        "1W": -1.95,
+        "1M": 7.43,
+        "3M": 1.11,
+        "6M": 6.73,
+        "12M": -0.06
       },
       "excess_vs_benchmark_pct": {
-        "1M": 2.61,
-        "3M": -3.92,
-        "6M": -2.76,
-        "12M": 6.76
+        "1M": 0.76,
+        "3M": -3.48,
+        "6M": -1.38,
+        "12M": -1.54
       },
-      "rs_acceleration_21d_pct": 6.75,
-      "combined_rank": 26
+      "rs_acceleration_21d_pct": 2.5,
+      "combined_rank": 27
     },
     {
       "sector": "NIFTY INFRASTRUCTURE",
@@ -3089,13 +3198,13 @@
       "classification_rationale": "Constructive policy/macro/fundamental support but current market price action lags.",
       "confidence_level": "HIGH",
       "data_coverage_pct": 90.0,
-      "leadership_score": 46.4,
+      "leadership_score": 46.0,
       "leadership_rank": 31,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 66.5,
       "future_potential_rank": 9,
       "future_coverage_pct": 80.0,
-      "combined_score": 56.5,
+      "combined_score": 56.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3103,11 +3212,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 55.7,
-          "relative_strength": 41.1,
+          "multi_period_performance": 54.8,
+          "relative_strength": 39.8,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 60.8
+          "sector_breadth": 61.7
         },
         "engine_b_components": {
           "pli_policy": 70.5,
@@ -3182,31 +3291,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 27,
-        "wagner_adapted_score": 57.2,
-        "wagner_reason": "Empirical beta=0.78, upside/downside capture spread=-0.10, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 29,
-        "pedicelli_adapted_score": 36.3,
-        "pedicelli_reason": "Relative Sortino=-1.27, MaxDD=-11.0%, VolRatio(21d/126d)=0.97."
+        "wagner_adapted_rank": 29,
+        "wagner_adapted_score": 55.6,
+        "wagner_reason": "Empirical beta=0.72, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 34,
+        "pedicelli_adapted_score": 35.5,
+        "pedicelli_reason": "Relative Sortino=-1.38, MaxDD=-11.0%, VolRatio(21d/126d)=0.95."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Lagging",
-      "rrg_direction": "Moderating / Topping (Southeast)",
+      "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": -0.6,
-        "1M": 2.71,
-        "3M": 2.89,
-        "6M": 2.9,
-        "12M": -2.13
+        "1W": -2.33,
+        "1M": 1.5,
+        "3M": 2.66,
+        "6M": 3.0,
+        "12M": -2.04
       },
       "excess_vs_benchmark_pct": {
-        "1M": -4.91,
-        "3M": -0.95,
-        "6M": -4.82,
-        "12M": -3.33
+        "1M": -5.17,
+        "3M": -1.93,
+        "6M": -5.11,
+        "12M": -3.52
       },
-      "rs_acceleration_21d_pct": -8.61,
-      "combined_rank": 27
+      "rs_acceleration_21d_pct": -8.27,
+      "combined_rank": 28
     },
     {
       "sector": "NIFTY INDIA INFRASTRUCTURE & LOGISTICS",
@@ -3214,13 +3323,13 @@
       "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 50.3,
+      "leadership_score": 49.4,
       "leadership_rank": 27,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": 58.7,
       "future_potential_rank": 21,
       "future_coverage_pct": 20.0,
-      "combined_score": 54.5,
+      "combined_score": 54.0,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3228,8 +3337,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 50.5,
-          "relative_strength": 34.6,
+          "multi_period_performance": 49.3,
+          "relative_strength": 32.9,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -3305,31 +3414,31 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 33,
-        "wagner_adapted_score": 52.1,
-        "wagner_reason": "Empirical beta=0.46, upside/downside capture spread=-0.18, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
+        "wagner_adapted_rank": 32,
+        "wagner_adapted_score": 50.0,
+        "wagner_reason": "Empirical beta=0.27, upside/downside capture spread=-0.15, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
         "pedicelli_adapted_rank": 27,
-        "pedicelli_adapted_score": 37.9,
-        "pedicelli_reason": "Relative Sortino=-1.11, MaxDD=-13.8%, VolRatio(21d/126d)=0.78."
+        "pedicelli_adapted_score": 42.7,
+        "pedicelli_reason": "Relative Sortino=-0.91, MaxDD=-13.8%, VolRatio(21d/126d)=0.61."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Improving",
       "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": 0.29,
-        "1M": 3.29,
-        "3M": -0.99,
-        "6M": -1.57,
-        "12M": 2.49
+        "1W": -1.47,
+        "1M": 1.17,
+        "3M": -0.78,
+        "6M": -1.51,
+        "12M": 2.88
       },
       "excess_vs_benchmark_pct": {
-        "1M": -4.33,
-        "3M": -4.83,
-        "6M": -9.29,
-        "12M": 1.29
+        "1M": -5.5,
+        "3M": -5.37,
+        "6M": -9.62,
+        "12M": 1.4
       },
-      "rs_acceleration_21d_pct": -1.8,
-      "combined_rank": 28
+      "rs_acceleration_21d_pct": -3.58,
+      "combined_rank": 29
     },
     {
       "sector": "NIFTY PSE",
@@ -3337,13 +3446,13 @@
       "classification_rationale": "Improving relative strength/acceleration or early breadth expansion ahead of full leadership.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 60.0,
-      "leadership_score": 48.9,
-      "leadership_rank": 29,
+      "leadership_score": 47.1,
+      "leadership_rank": 30,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 59.5,
       "future_potential_rank": 20,
       "future_coverage_pct": 20.0,
-      "combined_score": 54.2,
+      "combined_score": 53.3,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3351,11 +3460,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 48.9,
-          "relative_strength": 32.7,
+          "multi_period_performance": 47.1,
+          "relative_strength": 30.2,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 47.5
+          "sector_breadth": 43.8
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -3437,246 +3546,30 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 34,
-        "wagner_adapted_score": 50.1,
-        "wagner_reason": "Empirical beta=0.37, upside/downside capture spread=-0.23, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 38,
-        "pedicelli_adapted_score": 24.9,
-        "pedicelli_reason": "Relative Sortino=-1.80, MaxDD=-13.3%, VolRatio(21d/126d)=1.14."
+        "wagner_adapted_score": 48.6,
+        "wagner_reason": "Empirical beta=0.22, upside/downside capture spread=-0.20, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 37,
+        "pedicelli_adapted_score": 28.4,
+        "pedicelli_reason": "Relative Sortino=-1.70, MaxDD=-13.3%, VolRatio(21d/126d)=0.98."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Improving",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 1.33,
-        "1M": 3.55,
-        "3M": -0.3,
-        "6M": -4.86,
-        "12M": -1.81
+        "1W": -1.08,
+        "1M": 1.27,
+        "3M": -0.93,
+        "6M": -4.71,
+        "12M": -1.42
       },
       "excess_vs_benchmark_pct": {
-        "1M": -4.07,
-        "3M": -4.14,
-        "6M": -12.58,
-        "12M": -3.01
+        "1M": -5.4,
+        "3M": -5.52,
+        "6M": -12.82,
+        "12M": -2.9
       },
-      "rs_acceleration_21d_pct": -1.79,
-      "combined_rank": 29
-    },
-    {
-      "sector": "NIFTY CHEMICALS",
-      "classification": "RECOVERY CANDIDATES",
-      "classification_rationale": "Previously lagging longer-term sector showing early short-term RS/momentum improvement.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 40.0,
-      "leadership_score": 53.0,
-      "leadership_rank": 24,
-      "leadership_coverage_pct": 80.0,
-      "future_potential_score": null,
-      "future_potential_rank": null,
-      "future_coverage_pct": 0.0,
-      "combined_score": 53.0,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 54.2,
-          "relative_strength": 39.3,
-          "rrg_positioning": 70.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": null
-        },
-        "engine_b_components": {
-          "pli_policy": null,
-          "union_budget": null,
-          "global_macro": null,
-          "indian_macro": null,
-          "industry_fundamentals": null
-        },
-        "missing_pillars_engine_b": [
-          "pli_policy",
-          "union_budget",
-          "global_macro",
-          "indian_macro",
-          "industry_fundamentals"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": null,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": null,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": null,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [],
-        "indirect": [],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 31,
-        "wagner_adapted_score": 55.0,
-        "wagner_reason": "Empirical beta=0.57, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 28,
-        "pedicelli_adapted_score": 37.5,
-        "pedicelli_reason": "Relative Sortino=-1.03, MaxDD=-14.9%, VolRatio(21d/126d)=0.77."
-      },
-      "breadth_status": "INSUFFICIENT DATA",
-      "rrg_quadrant": "Improving",
-      "rrg_direction": "Advancing / Strengthening (Northeast)",
-      "returns_pct": {
-        "1W": 1.92,
-        "1M": 7.33,
-        "3M": -2.19,
-        "6M": 1.23,
-        "12M": 2.23
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": -0.29,
-        "3M": -6.03,
-        "6M": -6.49,
-        "12M": 1.03
-      },
-      "rs_acceleration_21d_pct": 4.55,
+      "rs_acceleration_21d_pct": -3.66,
       "combined_rank": 30
-    },
-    {
-      "sector": "NIFTY MEDIA",
-      "classification": "LAGGING SECTORS",
-      "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
-      "confidence_level": "MEDIUM",
-      "data_coverage_pct": 50.0,
-      "leadership_score": 51.4,
-      "leadership_rank": 25,
-      "leadership_coverage_pct": 100.0,
-      "future_potential_score": null,
-      "future_potential_rank": null,
-      "future_coverage_pct": 0.0,
-      "combined_score": 51.4,
-      "scoring_breakdown": {
-        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
-        "weights_configured": {
-          "current_leadership": 0.5,
-          "future_potential": 0.5
-        },
-        "engine_a_components": {
-          "multi_period_performance": 69.4,
-          "relative_strength": 58.2,
-          "rrg_positioning": 25.0,
-          "roro_alignment": 50.0,
-          "sector_breadth": 47.5
-        },
-        "engine_b_components": {
-          "pli_policy": null,
-          "union_budget": null,
-          "global_macro": null,
-          "indian_macro": null,
-          "industry_fundamentals": null
-        },
-        "missing_pillars_engine_b": [
-          "pli_policy",
-          "union_budget",
-          "global_macro",
-          "indian_macro",
-          "industry_fundamentals"
-        ]
-      },
-      "horizon_outlooks": {
-        "1-3M": {
-          "horizon_score": null,
-          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
-        },
-        "3-6M": {
-          "horizon_score": null,
-          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
-        },
-        "6-12M": {
-          "horizon_score": null,
-          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
-          "catalysts": [
-            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
-          ],
-          "risks": [
-            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
-          ],
-          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
-        }
-      },
-      "listed_beneficiaries": {
-        "direct": [],
-        "indirect": [],
-        "unverified": []
-      },
-      "independent_methods": {
-        "wagner_adapted_rank": 9,
-        "wagner_adapted_score": 68.7,
-        "wagner_reason": "Empirical beta=1.27, upside/downside capture spread=+0.29, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 13,
-        "pedicelli_adapted_score": 60.5,
-        "pedicelli_reason": "Relative Sortino=+0.63, MaxDD=-11.6%, VolRatio(21d/126d)=0.84."
-      },
-      "breadth_status": "OK",
-      "rrg_quadrant": "Lagging",
-      "rrg_direction": "Rotating Toward Leadership (Northwest)",
-      "returns_pct": {
-        "1W": 1.09,
-        "1M": 4.05,
-        "3M": 8.41,
-        "6M": 16.59,
-        "12M": 15.93
-      },
-      "excess_vs_benchmark_pct": {
-        "1M": -3.57,
-        "3M": 4.57,
-        "6M": 8.87,
-        "12M": 14.73
-      },
-      "rs_acceleration_21d_pct": -5.43,
-      "combined_rank": 31
     },
     {
       "sector": "NIFTY MNC",
@@ -3684,13 +3577,13 @@
       "classification_rationale": "Previously lagging longer-term sector showing early short-term RS/momentum improvement.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
-      "leadership_score": 50.8,
+      "leadership_score": 49.8,
       "leadership_rank": 26,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 50.8,
+      "combined_score": 49.8,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3698,11 +3591,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 51.6,
-          "relative_strength": 36.0,
+          "multi_period_performance": 50.8,
+          "relative_strength": 34.9,
           "rrg_positioning": 70.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 49.5
+          "sector_breadth": 47.0
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -3760,30 +3653,139 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 32,
-        "wagner_adapted_score": 52.5,
-        "wagner_reason": "Empirical beta=0.45, upside/downside capture spread=-0.14, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 32,
-        "pedicelli_adapted_score": 30.9,
-        "pedicelli_reason": "Relative Sortino=-1.08, MaxDD=-18.0%, VolRatio(21d/126d)=0.93."
+        "wagner_adapted_rank": 33,
+        "wagner_adapted_score": 49.2,
+        "wagner_reason": "Empirical beta=0.09, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 29,
+        "pedicelli_adapted_score": 40.6,
+        "pedicelli_reason": "Relative Sortino=-0.62, MaxDD=-18.0%, VolRatio(21d/126d)=0.64."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Improving",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 1.68,
-        "1M": 6.55,
-        "3M": -3.36,
-        "6M": -0.86,
-        "12M": 3.57
+        "1W": 0.25,
+        "1M": 4.56,
+        "3M": -2.51,
+        "6M": -0.84,
+        "12M": 3.44
       },
       "excess_vs_benchmark_pct": {
-        "1M": -1.07,
-        "3M": -7.2,
-        "6M": -8.58,
-        "12M": 2.37
+        "1M": -2.11,
+        "3M": -7.1,
+        "6M": -8.95,
+        "12M": 1.96
       },
-      "rs_acceleration_21d_pct": 3.51,
+      "rs_acceleration_21d_pct": 1.38,
+      "combined_rank": 31
+    },
+    {
+      "sector": "NIFTY OIL & GAS",
+      "classification": "LAGGING SECTORS",
+      "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
+      "confidence_level": "MEDIUM",
+      "data_coverage_pct": 60.0,
+      "leadership_score": 41.8,
+      "leadership_rank": 35,
+      "leadership_coverage_pct": 80.0,
+      "future_potential_score": 57.5,
+      "future_potential_rank": 22,
+      "future_coverage_pct": 40.0,
+      "combined_score": 49.6,
+      "scoring_breakdown": {
+        "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
+        "weights_configured": {
+          "current_leadership": 0.5,
+          "future_potential": 0.5
+        },
+        "engine_a_components": {
+          "multi_period_performance": 54.4,
+          "relative_strength": 39.4,
+          "rrg_positioning": 25.0,
+          "roro_alignment": 50.0,
+          "sector_breadth": null
+        },
+        "engine_b_components": {
+          "pli_policy": null,
+          "union_budget": null,
+          "global_macro": 55.0,
+          "indian_macro": null,
+          "industry_fundamentals": 60.0
+        },
+        "missing_pillars_engine_b": [
+          "pli_policy",
+          "union_budget",
+          "indian_macro"
+        ]
+      },
+      "horizon_outlooks": {
+        "1-3M": {
+          "horizon_score": 55.0,
+          "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
+          "catalysts": [
+            "Brent crude 1M move (-8.38%) creates divergent upstream gains vs. OMC marketing margin pressure."
+          ],
+          "risks": [
+            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
+        },
+        "3-6M": {
+          "horizon_score": 60.0,
+          "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
+          "catalysts": [
+            "Brent crude 1M move (-8.38%) creates divergent upstream gains vs. OMC marketing margin pressure."
+          ],
+          "risks": [
+            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
+        },
+        "6-12M": {
+          "horizon_score": 60.0,
+          "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
+          "catalysts": [
+            "Brent crude 1M move (-8.38%) creates divergent upstream gains vs. OMC marketing margin pressure."
+          ],
+          "risks": [
+            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
+            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+          ],
+          "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
+        }
+      },
+      "listed_beneficiaries": {
+        "direct": [],
+        "indirect": [],
+        "unverified": []
+      },
+      "independent_methods": {
+        "wagner_adapted_rank": 26,
+        "wagner_adapted_score": 55.9,
+        "wagner_reason": "Empirical beta=0.76, upside/downside capture spread=-0.09, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 28,
+        "pedicelli_adapted_score": 40.9,
+        "pedicelli_reason": "Relative Sortino=-1.29, MaxDD=-9.7%, VolRatio(21d/126d)=0.76."
+      },
+      "breadth_status": "INSUFFICIENT DATA",
+      "rrg_quadrant": "Lagging",
+      "rrg_direction": "Moderating / Topping (Southeast)",
+      "returns_pct": {
+        "1W": -0.77,
+        "1M": 1.99,
+        "3M": 1.99,
+        "6M": 2.66,
+        "12M": -5.26
+      },
+      "excess_vs_benchmark_pct": {
+        "1M": -4.68,
+        "3M": -2.6,
+        "6M": -5.45,
+        "12M": -6.74
+      },
+      "rs_acceleration_21d_pct": -7.01,
       "combined_rank": 32
     },
     {
@@ -3792,13 +3794,13 @@
       "classification_rationale": "Constructive policy/macro/fundamental support but current market price action lags.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 60.0,
-      "leadership_score": 35.0,
-      "leadership_rank": 36,
+      "leadership_score": 33.2,
+      "leadership_rank": 37,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 65.6,
       "future_potential_rank": 12,
       "future_coverage_pct": 20.0,
-      "combined_score": 50.3,
+      "combined_score": 49.4,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3806,8 +3808,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 45.0,
-          "relative_strength": 27.8,
+          "multi_period_performance": 41.9,
+          "relative_strength": 23.7,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
           "sector_breadth": 34.1
@@ -3881,44 +3883,44 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 38,
-        "wagner_adapted_score": 45.3,
-        "wagner_reason": "Empirical beta=0.06, upside/downside capture spread=-0.30, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 36,
-        "pedicelli_adapted_score": 26.2,
-        "pedicelli_reason": "Relative Sortino=-1.78, MaxDD=-15.0%, VolRatio(21d/126d)=0.92."
+        "wagner_adapted_score": 44.2,
+        "wagner_reason": "Empirical beta=-0.10, upside/downside capture spread=-0.26, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 38,
+        "pedicelli_adapted_score": 27.5,
+        "pedicelli_reason": "Relative Sortino=-1.83, MaxDD=-14.5%, VolRatio(21d/126d)=0.83."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Lagging",
-      "rrg_direction": "Advancing / Strengthening (Northeast)",
+      "rrg_direction": "Rotating Toward Leadership (Northwest)",
       "returns_pct": {
-        "1W": 1.14,
-        "1M": 2.49,
-        "3M": -0.85,
-        "6M": -9.07,
-        "12M": -1.05
+        "1W": -2.08,
+        "1M": -0.21,
+        "3M": -2.63,
+        "6M": -9.34,
+        "12M": -1.59
       },
       "excess_vs_benchmark_pct": {
-        "1M": -5.13,
-        "3M": -4.69,
-        "6M": -16.79,
-        "12M": -2.25
+        "1M": -6.88,
+        "3M": -7.22,
+        "6M": -17.45,
+        "12M": -3.07
       },
-      "rs_acceleration_21d_pct": -2.75,
+      "rs_acceleration_21d_pct": -4.37,
       "combined_rank": 33
     },
     {
-      "sector": "NIFTY OIL & GAS",
-      "classification": "LAGGING SECTORS",
-      "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
+      "sector": "NIFTY MEDIA",
+      "classification": "WEAKENING LEADERS",
+      "classification_rationale": "Prior strength showing momentum/RS deceleration or RRG weakening.",
       "confidence_level": "MEDIUM",
-      "data_coverage_pct": 60.0,
-      "leadership_score": 42.1,
-      "leadership_rank": 35,
-      "leadership_coverage_pct": 80.0,
-      "future_potential_score": 57.5,
-      "future_potential_rank": 22,
-      "future_coverage_pct": 40.0,
-      "combined_score": 49.8,
+      "data_coverage_pct": 50.0,
+      "leadership_score": 47.2,
+      "leadership_rank": 29,
+      "leadership_coverage_pct": 100.0,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "future_coverage_pct": 0.0,
+      "combined_score": 47.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -3926,59 +3928,58 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 54.7,
-          "relative_strength": 39.9,
+          "multi_period_performance": 62.9,
+          "relative_strength": 50.0,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
-          "sector_breadth": null
+          "sector_breadth": 45.0
         },
         "engine_b_components": {
           "pli_policy": null,
           "union_budget": null,
-          "global_macro": 55.0,
+          "global_macro": null,
           "indian_macro": null,
-          "industry_fundamentals": 60.0
+          "industry_fundamentals": null
         },
         "missing_pillars_engine_b": [
           "pli_policy",
           "union_budget",
-          "indian_macro"
+          "global_macro",
+          "indian_macro",
+          "industry_fundamentals"
         ]
       },
       "horizon_outlooks": {
         "1-3M": {
-          "horizon_score": 55.0,
+          "horizon_score": null,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Brent crude 1M move (-6.21%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
         },
         "3-6M": {
-          "horizon_score": 60.0,
+          "horizon_score": null,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Brent crude 1M move (-6.21%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
         },
         "6-12M": {
-          "horizon_score": 60.0,
+          "horizon_score": null,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Brent crude 1M move (-6.21%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
-            "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
+            "Low fundamental/policy evidence coverage (0.0%); score confidence capped."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
         }
@@ -3989,30 +3990,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 28,
-        "wagner_adapted_score": 57.0,
-        "wagner_reason": "Empirical beta=0.80, upside/downside capture spread=-0.11, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 26,
-        "pedicelli_adapted_score": 38.2,
-        "pedicelli_reason": "Relative Sortino=-1.47, MaxDD=-9.4%, VolRatio(21d/126d)=0.82."
+        "wagner_adapted_rank": 12,
+        "wagner_adapted_score": 66.3,
+        "wagner_reason": "Empirical beta=1.44, upside/downside capture spread=+0.14, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 9,
+        "pedicelli_adapted_score": 63.3,
+        "pedicelli_reason": "Relative Sortino=+0.58, MaxDD=-11.6%, VolRatio(21d/126d)=0.61."
       },
-      "breadth_status": "INSUFFICIENT DATA",
+      "breadth_status": "OK",
       "rrg_quadrant": "Lagging",
-      "rrg_direction": "Moderating / Topping (Southeast)",
+      "rrg_direction": "Pulling Back / Weakening (Southwest)",
       "returns_pct": {
-        "1W": -0.62,
-        "1M": 3.23,
-        "3M": 1.99,
-        "6M": 1.83,
-        "12M": -6.23
+        "1W": 0.74,
+        "1M": -1.85,
+        "3M": 9.45,
+        "6M": 11.75,
+        "12M": 14.36
       },
       "excess_vs_benchmark_pct": {
-        "1M": -4.39,
-        "3M": -1.85,
-        "6M": -5.89,
-        "12M": -7.43
+        "1M": -8.52,
+        "3M": 4.86,
+        "6M": 3.64,
+        "12M": 12.88
       },
-      "rs_acceleration_21d_pct": -6.08,
+      "rs_acceleration_21d_pct": -13.77,
       "combined_rank": 34
     },
     {
@@ -4021,13 +4022,13 @@
       "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 44.7,
-      "leadership_rank": 33,
+      "leadership_score": 45.2,
+      "leadership_rank": 32,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 44.7,
+      "combined_score": 45.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -4035,8 +4036,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 58.4,
-          "relative_strength": 44.5,
+          "multi_period_performance": 59.3,
+          "relative_strength": 45.4,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -4097,30 +4098,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 18,
-        "wagner_adapted_score": 63.9,
-        "wagner_reason": "Empirical beta=1.10, upside/downside capture spread=+0.07, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 14,
-        "pedicelli_adapted_score": 59.7,
-        "pedicelli_reason": "Relative Sortino=+0.41, MaxDD=-11.7%, VolRatio(21d/126d)=0.71."
+        "wagner_adapted_rank": 16,
+        "wagner_adapted_score": 62.1,
+        "wagner_reason": "Empirical beta=1.17, upside/downside capture spread=+0.07, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 13,
+        "pedicelli_adapted_score": 60.3,
+        "pedicelli_reason": "Relative Sortino=+0.41, MaxDD=-11.7%, VolRatio(21d/126d)=0.67."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Lagging",
       "rrg_direction": "Advancing / Strengthening (Northeast)",
       "returns_pct": {
-        "1W": 3.58,
-        "1M": 2.33,
-        "3M": 1.6,
-        "6M": 8.66,
-        "12M": 1.17
+        "1W": 2.2,
+        "1M": 2.22,
+        "3M": 2.39,
+        "6M": 9.29,
+        "12M": 1.6
       },
       "excess_vs_benchmark_pct": {
-        "1M": -5.29,
-        "3M": -2.24,
-        "6M": 0.94,
-        "12M": -0.03
+        "1M": -4.45,
+        "3M": -2.2,
+        "6M": 1.18,
+        "12M": 0.12
       },
-      "rs_acceleration_21d_pct": -8.62,
+      "rs_acceleration_21d_pct": -5.95,
       "combined_rank": 35
     },
     {
@@ -4129,13 +4130,13 @@
       "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 40.0,
-      "leadership_score": 44.0,
+      "leadership_score": 44.3,
       "leadership_rank": 34,
       "leadership_coverage_pct": 80.0,
       "future_potential_score": null,
       "future_potential_rank": null,
       "future_coverage_pct": 0.0,
-      "combined_score": 44.0,
+      "combined_score": 44.3,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -4143,8 +4144,8 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 57.4,
-          "relative_strength": 43.3,
+          "multi_period_performance": 57.9,
+          "relative_strength": 43.8,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
           "sector_breadth": null
@@ -4205,30 +4206,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 29,
-        "wagner_adapted_score": 57.0,
-        "wagner_reason": "Empirical beta=0.79, upside/downside capture spread=-0.12, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 31,
-        "pedicelli_adapted_score": 31.0,
-        "pedicelli_reason": "Relative Sortino=-1.29, MaxDD=-11.5%, VolRatio(21d/126d)=1.27."
+        "wagner_adapted_rank": 27,
+        "wagner_adapted_score": 55.9,
+        "wagner_reason": "Empirical beta=0.77, upside/downside capture spread=-0.10, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 35,
+        "pedicelli_adapted_score": 33.5,
+        "pedicelli_reason": "Relative Sortino=-1.13, MaxDD=-11.5%, VolRatio(21d/126d)=1.23."
       },
       "breadth_status": "INSUFFICIENT DATA",
       "rrg_quadrant": "Lagging",
       "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": 0.17,
-        "1M": 5.75,
-        "3M": 2.83,
-        "6M": 2.51,
-        "12M": 2.46
+        "1W": -1.21,
+        "1M": 5.16,
+        "3M": 3.58,
+        "6M": 3.18,
+        "12M": 3.18
       },
       "excess_vs_benchmark_pct": {
-        "1M": -1.87,
+        "1M": -1.51,
         "3M": -1.01,
-        "6M": -5.21,
-        "12M": 1.26
+        "6M": -4.93,
+        "12M": 1.7
       },
-      "rs_acceleration_21d_pct": -1.84,
+      "rs_acceleration_21d_pct": -1.41,
       "combined_rank": 36
     },
     {
@@ -4237,13 +4238,13 @@
       "classification_rationale": "Weak current leadership and limited near-term fundamental/policy tailwinds.",
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 70.0,
-      "leadership_score": 26.0,
+      "leadership_score": 26.5,
       "leadership_rank": 38,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": 52.0,
       "future_potential_rank": 23,
       "future_coverage_pct": 40.0,
-      "combined_score": 39.0,
+      "combined_score": 39.2,
       "scoring_breakdown": {
         "formula": "Weighted average of available Engine A (leadership) and Engine B (future potential) scores; missing components are excluded rather than treated as zero.",
         "weights_configured": {
@@ -4251,11 +4252,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 35.7,
-          "relative_strength": 16.1,
+          "multi_period_performance": 35.4,
+          "relative_strength": 15.6,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 15.1
+          "sector_breadth": 18.6
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -4278,7 +4279,7 @@
             "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Copper 1M move (-10.89%) directly impacts non-ferrous producer realizations.",
+            "Copper 1M move (-10.31%) directly impacts non-ferrous producer realizations.",
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
@@ -4290,7 +4291,7 @@
             "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Copper 1M move (-10.89%) directly impacts non-ferrous producer realizations.",
+            "Copper 1M move (-10.31%) directly impacts non-ferrous producer realizations.",
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
@@ -4302,7 +4303,7 @@
             "No verified official PLI/Budget catalyst mapped; relies on broad macro & index price action."
           ],
           "risks": [
-            "Copper 1M move (-10.89%) directly impacts non-ferrous producer realizations.",
+            "Copper 1M move (-10.31%) directly impacts non-ferrous producer realizations.",
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
             "Low fundamental/policy evidence coverage (40.0%); score confidence capped."
           ],
@@ -4315,30 +4316,30 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 36,
-        "wagner_adapted_score": 47.1,
-        "wagner_reason": "Empirical beta=0.40, upside/downside capture spread=-0.41, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 37,
-        "pedicelli_adapted_score": 25.2,
-        "pedicelli_reason": "Relative Sortino=-1.72, MaxDD=-15.2%, VolRatio(21d/126d)=1.02."
+        "wagner_adapted_rank": 37,
+        "wagner_adapted_score": 44.6,
+        "wagner_reason": "Empirical beta=-0.02, upside/downside capture spread=-0.29, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 31,
+        "pedicelli_adapted_score": 37.4,
+        "pedicelli_reason": "Relative Sortino=-1.05, MaxDD=-15.2%, VolRatio(21d/126d)=0.75."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Lagging",
       "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": 0.82,
-        "1M": -1.4,
-        "3M": -9.21,
-        "6M": -10.87,
-        "12M": 16.56
+        "1W": 0.07,
+        "1M": -3.9,
+        "3M": -8.8,
+        "6M": -9.25,
+        "12M": 16.58
       },
       "excess_vs_benchmark_pct": {
-        "1M": -9.02,
-        "3M": -13.05,
-        "6M": -18.59,
-        "12M": 15.36
+        "1M": -10.57,
+        "3M": -13.39,
+        "6M": -17.36,
+        "12M": 15.1
       },
-      "rs_acceleration_21d_pct": -2.99,
+      "rs_acceleration_21d_pct": -6.31,
       "combined_rank": 37
     },
     {
@@ -4348,7 +4349,7 @@
       "confidence_level": "MEDIUM",
       "data_coverage_pct": 50.0,
       "leadership_score": 33.8,
-      "leadership_rank": 37,
+      "leadership_rank": 36,
       "leadership_coverage_pct": 100.0,
       "future_potential_score": null,
       "future_potential_rank": null,
@@ -4361,11 +4362,11 @@
           "future_potential": 0.5
         },
         "engine_a_components": {
-          "multi_period_performance": 42.4,
-          "relative_strength": 24.6,
+          "multi_period_performance": 41.8,
+          "relative_strength": 23.7,
           "rrg_positioning": 25.0,
           "roro_alignment": 50.0,
-          "sector_breadth": 35.3
+          "sector_breadth": 36.9
         },
         "engine_b_components": {
           "pli_policy": null,
@@ -4424,29 +4425,29 @@
       },
       "independent_methods": {
         "wagner_adapted_rank": 35,
-        "wagner_adapted_score": 48.0,
-        "wagner_reason": "Empirical beta=0.35, upside/downside capture spread=-0.33, conditioned on benchmark 1M=+7.62%, USD/INR 1M=-1.85%.",
-        "pedicelli_adapted_rank": 34,
-        "pedicelli_adapted_score": 28.3,
-        "pedicelli_reason": "Relative Sortino=-1.82, MaxDD=-13.2%, VolRatio(21d/126d)=0.90."
+        "wagner_adapted_score": 46.1,
+        "wagner_reason": "Empirical beta=0.08, upside/downside capture spread=-0.26, conditioned on benchmark 1M=+6.67%, USD/INR 1M=-1.47%.",
+        "pedicelli_adapted_rank": 32,
+        "pedicelli_adapted_score": 37.0,
+        "pedicelli_reason": "Relative Sortino=-1.31, MaxDD=-13.2%, VolRatio(21d/126d)=0.73."
       },
       "breadth_status": "OK",
       "rrg_quadrant": "Lagging",
       "rrg_direction": "Moderating / Topping (Southeast)",
       "returns_pct": {
-        "1W": -0.56,
-        "1M": 0.04,
-        "3M": -3.42,
-        "6M": -7.96,
-        "12M": 1.66
+        "1W": -1.49,
+        "1M": -1.41,
+        "3M": -3.77,
+        "6M": -7.07,
+        "12M": 1.94
       },
       "excess_vs_benchmark_pct": {
-        "1M": -7.58,
-        "3M": -7.26,
-        "6M": -15.68,
+        "1M": -8.08,
+        "3M": -8.36,
+        "6M": -15.18,
         "12M": 0.46
       },
-      "rs_acceleration_21d_pct": -6.64,
+      "rs_acceleration_21d_pct": -7.65,
       "combined_rank": 38
     }
   ],
@@ -4511,6 +4512,16 @@
         "combined_score": 84.8,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 73.2,
+        "leadership_rank": 6,
+        "future_potential_score": 95.7,
+        "future_potential_rank": 1,
+        "combined_score": 84.5,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY HEALTHCARE INDEX": [
@@ -4571,6 +4582,16 @@
         "future_potential_score": 83.8,
         "future_potential_rank": 2,
         "combined_score": 79.7,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 75.8,
+        "leadership_rank": 4,
+        "future_potential_score": 83.8,
+        "future_potential_rank": 2,
+        "combined_score": 79.8,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
       }
@@ -4635,6 +4656,16 @@
         "combined_score": 77.8,
         "classification": "STRONG LEADERS",
         "confidence": "HIGH"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 78.1,
+        "leadership_rank": 1,
+        "future_potential_score": 77.9,
+        "future_potential_rank": 3,
+        "combined_score": 78.0,
+        "classification": "STRONG LEADERS",
+        "confidence": "HIGH"
       }
     ],
     "NIFTY CAPITAL MARKETS": [
@@ -4697,6 +4728,16 @@
         "combined_score": 70.9,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 72.3,
+        "leadership_rank": 7,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 72.3,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY BANK": [
@@ -4757,6 +4798,16 @@
         "future_potential_score": 60.0,
         "future_potential_rank": 15,
         "combined_score": 68.7,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 76.9,
+        "leadership_rank": 3,
+        "future_potential_score": 60.0,
+        "future_potential_rank": 15,
+        "combined_score": 68.5,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
       }
@@ -4821,6 +4872,16 @@
         "combined_score": 64.8,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 68.5,
+        "leadership_rank": 9,
+        "future_potential_score": 60.0,
+        "future_potential_rank": 18,
+        "combined_score": 64.2,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA TOURISM": [
@@ -4881,6 +4942,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 58.3,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 57.8,
+        "leadership_rank": 21,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 57.8,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
       }
@@ -4945,6 +5016,16 @@
         "combined_score": 65.7,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 73.4,
+        "leadership_rank": 5,
+        "future_potential_score": 60.0,
+        "future_potential_rank": 17,
+        "combined_score": 66.7,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA CONSUMPTION": [
@@ -5005,6 +5086,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 58.8,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 59.2,
+        "leadership_rank": 19,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 59.2,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
       }
@@ -5069,6 +5160,16 @@
         "combined_score": 60.4,
         "classification": "MACRO-STRONG / MARKET-WEAK",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 47.7,
+        "leadership_rank": 28,
+        "future_potential_score": 74.0,
+        "future_potential_rank": 5,
+        "combined_score": 60.9,
+        "classification": "MACRO-STRONG / MARKET-WEAK",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA NEW AGE CONSUMPTION": [
@@ -5130,6 +5231,16 @@
         "future_potential_rank": null,
         "combined_score": 59.6,
         "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 60.4,
+        "leadership_rank": 15,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 60.4,
+        "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
       }
     ],
@@ -5193,6 +5304,16 @@
         "combined_score": 62.5,
         "classification": "EMERGING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 61.8,
+        "leadership_rank": 13,
+        "future_potential_score": 67.0,
+        "future_potential_rank": 8,
+        "combined_score": 64.4,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INFRASTRUCTURE": [
@@ -5253,6 +5374,16 @@
         "future_potential_score": 66.5,
         "future_potential_rank": 9,
         "combined_score": 56.5,
+        "classification": "MACRO-STRONG / MARKET-WEAK",
+        "confidence": "HIGH"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 46.0,
+        "leadership_rank": 31,
+        "future_potential_score": 66.5,
+        "future_potential_rank": 9,
+        "combined_score": 56.2,
         "classification": "MACRO-STRONG / MARKET-WEAK",
         "confidence": "HIGH"
       }
@@ -5317,6 +5448,16 @@
         "combined_score": 61.8,
         "classification": "EMERGING LEADERS",
         "confidence": "HIGH"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 59.8,
+        "leadership_rank": 16,
+        "future_potential_score": 68.5,
+        "future_potential_rank": 7,
+        "combined_score": 64.2,
+        "classification": "EMERGING LEADERS",
+        "confidence": "HIGH"
       }
     ],
     "NIFTY PRIVATE BANK": [
@@ -5377,6 +5518,16 @@
         "future_potential_score": 60.0,
         "future_potential_rank": 19,
         "combined_score": 68.9,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 77.3,
+        "leadership_rank": 2,
+        "future_potential_score": 60.0,
+        "future_potential_rank": 19,
+        "combined_score": 68.7,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
       }
@@ -5441,6 +5592,16 @@
         "combined_score": 62.1,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 63.3,
+        "leadership_rank": 11,
+        "future_potential_score": 60.0,
+        "future_potential_rank": 16,
+        "combined_score": 61.6,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA DIGITAL": [
@@ -5501,6 +5662,16 @@
         "future_potential_score": 76.3,
         "future_potential_rank": 4,
         "combined_score": 63.0,
+        "classification": "FUTURE OPPORTUNITIES",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 50.9,
+        "leadership_rank": 25,
+        "future_potential_score": 76.3,
+        "future_potential_rank": 4,
+        "combined_score": 63.6,
         "classification": "FUTURE OPPORTUNITIES",
         "confidence": "MEDIUM"
       }
@@ -5565,6 +5736,16 @@
         "combined_score": 62.2,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 61.9,
+        "leadership_rank": 12,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 61.9,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY FINANCIAL SERVICES EX-BANK": [
@@ -5625,6 +5806,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 57.5,
+        "classification": "RECOVERY CANDIDATES",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 57.1,
+        "leadership_rank": 23,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 57.1,
         "classification": "RECOVERY CANDIDATES",
         "confidence": "MEDIUM"
       }
@@ -5689,6 +5880,16 @@
         "combined_score": 57.1,
         "classification": "RECOVERY CANDIDATES",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 57.5,
+        "leadership_rank": 22,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 57.5,
+        "classification": "RECOVERY CANDIDATES",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY TRANSPORTATION & LOGISTICS": [
@@ -5749,6 +5950,16 @@
         "future_potential_score": 61.0,
         "future_potential_rank": 14,
         "combined_score": 59.9,
+        "classification": "EMERGING LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 59.7,
+        "leadership_rank": 17,
+        "future_potential_score": 61.0,
+        "future_potential_rank": 14,
+        "combined_score": 60.4,
         "classification": "EMERGING LEADERS",
         "confidence": "MEDIUM"
       }
@@ -5813,6 +6024,16 @@
         "combined_score": 59.8,
         "classification": "EMERGING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 53.8,
+        "leadership_rank": 24,
+        "future_potential_score": 66.3,
+        "future_potential_rank": 11,
+        "combined_score": 60.0,
+        "classification": "EMERGING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY IT": [
@@ -5873,6 +6094,16 @@
         "future_potential_score": 63.0,
         "future_potential_rank": 13,
         "combined_score": 63.6,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 66.6,
+        "leadership_rank": 10,
+        "future_potential_score": 63.0,
+        "future_potential_rank": 13,
+        "combined_score": 64.8,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
       }
@@ -5937,6 +6168,16 @@
         "combined_score": 59.0,
         "classification": "WEAKENING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 59.2,
+        "leadership_rank": 18,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 59.2,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY OIL & GAS": [
@@ -5997,6 +6238,16 @@
         "future_potential_score": 57.5,
         "future_potential_rank": 22,
         "combined_score": 49.8,
+        "classification": "LAGGING SECTORS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 41.8,
+        "leadership_rank": 35,
+        "future_potential_score": 57.5,
+        "future_potential_rank": 22,
+        "combined_score": 49.6,
         "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
       }
@@ -6061,6 +6312,16 @@
         "combined_score": 44.0,
         "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 44.3,
+        "leadership_rank": 34,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 44.3,
+        "classification": "LAGGING SECTORS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY ENERGY": [
@@ -6121,6 +6382,16 @@
         "future_potential_score": 72.4,
         "future_potential_rank": 6,
         "combined_score": 58.7,
+        "classification": "EMERGING LEADERS",
+        "confidence": "HIGH"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 44.6,
+        "leadership_rank": 33,
+        "future_potential_score": 72.4,
+        "future_potential_rank": 6,
+        "combined_score": 58.5,
         "classification": "EMERGING LEADERS",
         "confidence": "HIGH"
       }
@@ -6185,6 +6456,16 @@
         "combined_score": 54.5,
         "classification": "EMERGING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 49.4,
+        "leadership_rank": 27,
+        "future_potential_score": 58.7,
+        "future_potential_rank": 21,
+        "combined_score": 54.0,
+        "classification": "EMERGING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY MEDIA": [
@@ -6247,6 +6528,16 @@
         "combined_score": 51.4,
         "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 47.2,
+        "leadership_rank": 29,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 47.2,
+        "classification": "WEAKENING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA DEFENCE": [
@@ -6307,6 +6598,16 @@
         "future_potential_score": 66.5,
         "future_potential_rank": 10,
         "combined_score": 63.6,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 61.3,
+        "leadership_rank": 14,
+        "future_potential_score": 66.5,
+        "future_potential_rank": 10,
+        "combined_score": 63.9,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
       }
@@ -6371,6 +6672,16 @@
         "combined_score": 53.0,
         "classification": "RECOVERY CANDIDATES",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 58.5,
+        "leadership_rank": 20,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 58.5,
+        "classification": "RECOVERY CANDIDATES",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY MNC": [
@@ -6431,6 +6742,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 50.8,
+        "classification": "RECOVERY CANDIDATES",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 49.8,
+        "leadership_rank": 26,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 49.8,
         "classification": "RECOVERY CANDIDATES",
         "confidence": "MEDIUM"
       }
@@ -6495,6 +6816,16 @@
         "combined_score": 50.3,
         "classification": "MACRO-STRONG / MARKET-WEAK",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 33.2,
+        "leadership_rank": 37,
+        "future_potential_score": 65.6,
+        "future_potential_rank": 12,
+        "combined_score": 49.4,
+        "classification": "MACRO-STRONG / MARKET-WEAK",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY INDIA INTERNET": [
@@ -6555,6 +6886,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 64.8,
+        "classification": "STRONG LEADERS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 69.2,
+        "leadership_rank": 8,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 69.2,
         "classification": "STRONG LEADERS",
         "confidence": "MEDIUM"
       }
@@ -6619,6 +6960,16 @@
         "combined_score": 54.2,
         "classification": "EMERGING LEADERS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 47.1,
+        "leadership_rank": 30,
+        "future_potential_score": 59.5,
+        "future_potential_rank": 20,
+        "combined_score": 53.3,
+        "classification": "EMERGING LEADERS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY COMMODITIES": [
@@ -6676,6 +7027,16 @@
         "date": "2026-12-07",
         "leadership_score": 33.8,
         "leadership_rank": 37,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 33.8,
+        "classification": "LAGGING SECTORS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 33.8,
+        "leadership_rank": 36,
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 33.8,
@@ -6743,6 +7104,16 @@
         "combined_score": 39.0,
         "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 26.5,
+        "leadership_rank": 38,
+        "future_potential_score": 52.0,
+        "future_potential_rank": 23,
+        "combined_score": 39.2,
+        "classification": "LAGGING SECTORS",
+        "confidence": "MEDIUM"
       }
     ],
     "NIFTY MIDSMALL IT & TELECOM": [
@@ -6803,6 +7174,16 @@
         "future_potential_score": null,
         "future_potential_rank": null,
         "combined_score": 44.7,
+        "classification": "LAGGING SECTORS",
+        "confidence": "MEDIUM"
+      },
+      {
+        "date": "2026-12-08",
+        "leadership_score": 45.2,
+        "leadership_rank": 32,
+        "future_potential_score": null,
+        "future_potential_rank": null,
+        "combined_score": 45.2,
         "classification": "LAGGING SECTORS",
         "confidence": "MEDIUM"
       }

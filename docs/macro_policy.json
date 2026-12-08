@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-07 14:21 UTC",
+  "updated_at_utc": "2026-12-08 14:58 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 5.02,
-      "chg_1m_pct": 3.74
+      "last": 4.99,
+      "chg_1m_pct": 2.76
     },
     "dxy": {
-      "last": 104.68,
-      "chg_1m_pct": 3.08
+      "last": 104.8,
+      "chg_1m_pct": 2.45
     },
     "usdinr": {
-      "last": 92.71,
-      "chg_1m_pct": -1.85
+      "last": 92.53,
+      "chg_1m_pct": -1.47
     },
     "brent": {
-      "last": 92.14,
-      "chg_1m_pct": -6.26
+      "last": 89.97,
+      "chg_1m_pct": -8.49
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 5.08,
-      "date": "2026-12-03"
+      "last": 5.01,
+      "date": "2026-12-04"
     },
     "fed_funds": {
       "last": 3.88,
@@ -56,176 +56,177 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-07 12:43",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Indian companies register USD 2.84 billion in ECBs, FCCBs in October: RBI - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGJJaVlVbjc0OExIZmdZVnJMbTlHMkRiaXRXN1FQU2ZqZUVKSlU5d1c3Uk1LaTRkVHlkWHJaNXZ5bzM2WWFIRk9YLXJxR0R0c054NUlTa19oZDZMckFoT3owaFh0a1ZOQkU2NVJsdzJLNDUxRzRQS1pwX0hUczVTVENQRGV3YkRzVnc0T1F2WWNCVGZlNjRxcXBxX0p2ZTg3bzhwUVA5UUhRQ3F3V1FDc3pURnZRV2xSNE8yRm4zQUFnQXg3YlhXbl96QlLSAdIBQVVfeXFMUHZUTDBHYUZPanFFYl96R2hZSU14cDZDRnN5RVdRRzRLa2E0Z3F0ZHRpeWkza0hYYnZiVVlYdGlubXVaaFZtb2pHVVFEa1JjRjl0dlVzMlZ5VHhvSEdBNkk0RW9hZUpkYXVwOS1uelp4aGh0NElHZ3dJTHFqU3BlTHI0OWpMRUNfYmlOQTA2b1N4STNDWHozVGVWY2M5T0J0OW54SGtwX09CYlNPV3d5TlVoeG9GMnpoczVNUUpacHpNNTJjWmxJQjdXd3g2VDV3MVJn?oc=5"
-    },
-    {
-      "published": "2026-12-07 11:42",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Indian Rupee rises as RBI retains policy tightening approach - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1ViUzY4ZXhJclloWDZsdmxybS1aY1k0RjRBR2FFMnlXRjZCNVZHWnAtRE1VUlE5MV9US2pNc2d1OHlRSVZOZS1ZRnNKeVFKRExPaGlQcDJEdzNpOVdpbzFPUTVEUWlfY2RvbXlkWlBIS3pPLWdtZ1l2Y3NlTjZfRndNOHJqV01wOTRZeTlQTDYzZWpkSEY1YmhkMEMtUWZrQjd6aUUxdERWeTlzNmtwMUNMZ3EyRDA?oc=5"
-    },
-    {
-      "published": "2026-12-07 11:30",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS0puV3hZUDFJbGxodTh1MWRhdncza1RvWjAxcWRSYTRNajRSS2g3S0NFMms1ajRmWE85cVJ2MUlCYU9IMy1Xb1BOLWhRZktCcENXWU9EUFZfVVpZZU5YM3ZBS25kZFNsT0ItaEdWeTVzSmVGXzNFdG1RWTBhM0lpVE84Y3pBeFBPekUxNjFWeWlXVDFzQUhMbzlaeGVQRmxzbHlDMWhQc2s0MjJDM2lFdWltVnBKbDFjQW5GVlppVVNPcVZvOUt5WVBR0gHKAUFVX3lxTFBLSm5XeFlQMUlsbGh1OHUxZGF2dzNrVG9aMDFxZFJhNE1qNFJLaDdLQ0UyazVqNGZYTzlxUnYxSUJhT0gzLVdvUE4taFFmS0JwQ1dZT0RQVl9VWlllTlgzdkFLbmRkU2xPQi1oR1Z5NXNKZUZfM0V0bVFZMGEzSWlUTzhjekF4UE96RTE2MVZ5aVdUMXNBSExvOVp4ZVBGbHNseUMxaFBzazQyMkMzaUV1aW1WcEpsMWNBbkZWWmlVU09xVm85S3lZUFE?oc=5"
-    },
-    {
-      "published": "2026-12-07 11:01",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI seen raising rates 25 bps in February after 50 bps hike, risk of another: Reuters poll - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUFhWXg3UWZtOVJWMkVPLWxLNXIzRVIwWWxnRTd4YTBHdjY5cHRVSG5ZZVFnWkRLOWtpVTNnNzQ2ZVI5Ui1YRHZUYjN4NEZMVFBsY2w1M1o0TEUxSExzMnRwcFMzNktNN1FPNldMRTBPWVA3QjZwN0lBdks3U3podDFWWFRTbkJHa21lQnVIQktXY1I3R1ZzNjF0N3JWS3BBRXY2cXhGeGo2YVFvaFd4Wmw5SFhwN2xMdEE?oc=5"
-    },
-    {
-      "published": "2026-12-07 10:45",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "2027: Indian Rupee poised to stabilise against US Dollar - DBS - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMndObjNnRk40ZU1Ld1J5ZkR1UW9LXzBmNzA3c241ejZFRzgwVmxBNXNkUkFhXzU3bXYydVVKOUE4U3dqbWlUa1pDNnBxODVLTGNHdXVSclZ5dHp4WmtzYTBCQkd0UkI2MXZkSFhDdmxyYUZUUVhBR2d4NEtrNUhOSjJNR1pPdVhMMzAzNWdQNDMzaXRWcmpOclZUcWl1c2lGc2otY2V3QzBubm1LWFNiOWt3cGhOYm9sR2VwOVFwcFBfcVlE?oc=5"
-    },
-    {
-      "published": "2026-12-07 10:04",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "INDIA RUPEE-Rupee rises on softer dollar, Indian stocks shrug off AI jitters - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzZvQks5V0dMaUZyUG1LYUtjeWdXZERNQ01CbFhWQmdSRUREZmp2ZWh0NTMycl9EV282dGtQZ1hISUU4Z0NRSUlvampGWFFieHVWZndFX3FKT1ZaUU5NYktBeWhTaUVUOG13Umxtc3RZbkVUSmY5RUZ1dEFKT3F3amZZYnhoaEFkanE1ZlVaV2dNTTRTSUpPbzJKRmZ0RnhqZkJRUkRPWkE3UUotZUhaRDdpZUpGNlp4OXQ5REY0czM1d0ZnWlEw?oc=5"
-    },
-    {
-      "published": "2026-12-07 10:03",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXRIVGlWdVYxNUxHUkV4REZjZW9aS2hTcEE2OUtYb3g4ckFHRFY0VmJ1NFdxb1V1N3RCU3NEaUdIYzA1ZVJ3RXBnc0hQSGtTOGR2dk1MZWpsZURzQk9CX2JfRzk1OWNlOUJtRkdIRm82OEszMk5ZUVdMYU9hOE51cDJGd3VZYUFEVk5lOGtKNHBvdjlod3FXYU9sVndYZkJUQkhiZTVRUHpuSnJ6Q3dqNXBfZ0NzSzFvVVFv?oc=5"
-    },
-    {
-      "published": "2026-12-07 10:03",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Indian Rupee: Set to stabilize against US Dollar in 2027 - DBS - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSG85QjdOMGR1THVFUnpkNHBIOVRxTVh6ZUtFSFViMlo1ajNnUEZHTTVyYlRxSFJZcF9MNXcyQmVVOV9IazB2aEppekxmMDBCTjU1dXRoa0ZoVFB4cTYzclNWVHRFSG9CSWVqMnl2WTBHcWFIbVc4U0s4dGxIRFdrNkE3RTRaVXhpOVN3THR5NHhVUXhYVkdtLXFhTWFWTXZxaHpSQXdJZVJaT2RoNDVKY3dZejhOWHRMLVowajR2ZVprTEMxVWc4?oc=5"
-    },
-    {
-      "published": "2026-12-07 09:44",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY REALTY",
-        "NIFTY BANK"
-      ],
-      "title": "RBI may raise repo rate to 6.25% in February after recent hike: Poll - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeTlJQmxDQkhBd3pTTHhwVERnLTNNWXlPdjA3OTFWdHRPbktkR0draFBfa3RUMkstVlhCSXZ6aEpmdTRvWEg2aW1KNXJuZGZsZ1pPRWhxZlI0dV9RYllfU1ppSEQ2d0lPNW9aYkdCVUd2N1RNX2tvcnkxNzl6WmhSSDAzdWRycFZhcjBRdS1XRWluRUZ6S2toNW5fYXhaeGQtay14TWtYcy1BWm1ZVi0wMHptR25oNU1XQ3Z4SmkxYWN0TVZDRlZNUFBDZi0tQdIB0wFBVV95cUxOc3h4ZUFScC1HYkdyeUxjbUVjQk5Vb1VZd2VCYUw4LVNvYjVleTlvc2xENVh2bXZDYk0yUXQwVGRvbE91WXYySWtGMUp1NVoyanJVYk1lcWdKZWxMNmdYcUNJQ05waVZ5SXR2QUNtVmZScFZzd2hibzYtcWpFUC12QUF5YTBLOWpnd2FQaV91ZUNSNUNCQ3ZMSmpEeUdvLWZDbW1EOXdTWlVPNGhOeHVmM2FFZE9NWUtnaUU5dW5weE9FRUdjMjlGQ3k4TktLbDgwQXdZ?oc=5"
-    },
-    {
-      "published": "2026-12-07 09:39",
+      "published": "2026-12-08 14:06",
       "source": "Google News IN",
       "stance": "TAILWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY INFRASTRUCTURE"
       ],
-      "title": "India Seen Raising Rates Again as Economists Split on Timing - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWdzNENRTEhtNE9VNHN5V0RaY0xWY1F0Sm5hcWo0MnRoQ3B6b3ExdnBLNkRRbWxUUmhYNmlWdTNrR2VSVGtscmFnYkdBUTlXRU16bjM5SUlSYW54MEhvam1IQTVqX0VsRDZ6cGM1M0JLRjdqVkEwZmk2N1NaNWdHc0dMckp0WmFOWE5jY2tKNkJ2Nl83b0ZkeVhlNHdsdmFqTXVTZXg1SHZvMFVpYUJ1Ng?oc=5"
+      "title": "Private capex to lead India\u2019s next growth phase as consumption moderates: UBS - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVBMc2hYblgxa1pPMDF2VUFYTm4za2I3TGd6RHIyVlJPQ2x1RzJfTUhqaHZ2UTExc3I1VlJmVkd5V3V5cld6aW52V0RpVnN3clU5dnJBZ25UZldXS1Z4aUpWbE1zUzNudnYzcUVONkFTSVE0Tnp5R29FVlZIc3FKU1BraGpXQ1ZVdXR0Q1VjMWphUld3QlZtb29kMXhJTFVBSndWUnlnN0FTLUtTdXdybks5OUtIdWdHZ182WUVWcGFHUGdtaEd5QlBvNUNPX3N3eXdNXzNnd9IB3gFBVV95cUxOb2VmYU5ZaUdmRjZsVk15bjJLLUQyVzZNd3oxOURLZlpIWHVaY1RQN0ZackFRRjBrN3MtbEhqVkgwb2NUeXRmVENaWFNKdXQ4ZTZRNUh3WWZIaVY2NlNGYmVOT01EVVdyLVpaZXJiems4THJRVlNfLWxzZjJYSzdHV19YdlFQb2p4MEZObVNDd2hpWEw4RTRUR09sVmY2V1ZoQ3J6eGc2QV9sNUg2NGFXd1pEMXJRQmxBUnRYS1BXX0loWUtaYkJLa1ltSTFDZ0tiM21rb2c5M3FyQkp1dGc?oc=5"
     },
     {
-      "published": "2026-12-07 08:48",
+      "published": "2026-12-08 13:48",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
-        "NIFTY REALTY",
         "NIFTY BANK"
       ],
-      "title": "Will RBI raise repo rates again in February? HSBC economist answers - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOVpvY0I5VDdOcjhtRFNmTk50RnN2ZFNXVXJkdGpfcG1NYmExNnNEX09jSEpLaXQ3VVpTRWJOeXB0dEtNcGVaNncxV1BuUVNjbzdCU1AxWUJHYWNTRWdwLXlUMU5FMXR3aUl1ZUdYRkxPQ1V3V0U0eFgydUFDR1ZPZ0sySVcya3N1c2dicS16NkhVd0pFbldlZnVfNlM3MlQ3S1FqQ01YdGJ1OXoyMlYyMFRYX292SWE2MWpTNEY5TXNkenR1d2tzclUzYUpaSkxQUy1LUTFxZkxuc2xvd0Myak44VC0wczTSAewBQVVfeXFMTUJOMzFqMm1QYVVGWGdpengwZFlZaWRTdnZUOXhEVmY0WlU1V20wYVc3WnMwZzlHM0xhSUFqS3ZKRjRkSVprM2ozMW9ZVzAySTZFZGh0NTZOSzkxQ0pteExXSHEzYnVrX0lMcTJXV1B2SVJFR2VkdXRISzctdUJIMWdwUDYzT2RuWFZOcEpUYkU3MnBjMzRNc1VfZ0dVNjVuVFZwNU0wT2Y3UzJhcVlla2FwYVJnVWgtWDR1dU5FYjg4WUM1TjBlRy1lMG96VEN1M3oyS3dEcUM3M1lWRWhtam9WSkdPMFgyWkZxVDE?oc=5"
+      "title": "RBI is bringing home India\u2019s gold reserves but not buying more: What explains the change in strategy? - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZGZVZmdlNVZrVG91cU5GRnEtVHJBekowLTIxWkdPWldWOEl4WXBfVDVFOXFOQnBwZUpDV0JhNUgwSlQwN2RiRlJQamR3c0g1UEhKamZGdVRPOFh6eGZTRU9TemNLRjZudUFhN0F2NlY1bzNrbEFvM1lzSURKRXM5OFhBdUh4b1pYaEtWdW93X3ZRODJOOWhCbjlQYmM2ZkYtcDR6a0c5MWlkel96TjBFR0x4aVpXU3E1SFFuQVI3MUM5a01BcnhWck5Pb1JZTy03QkM2UkVTS1dyZHlzR21UUjBabFhUcXYzSFRRWl9vZlJZcEdCd0x1SDBObTNsSU1fN0kyR0xZZzB0YzJxSTU1dTlR0gGXAkFVX3lxTE4xeUNVa0RmRmZydnRQdGkyemh5UE1CMk0ybFBUVEFKeVBVaXU1QWx6LVoySEgzSThmVDFSekxqcGNkVFY1ZG9SYXphX2xib3pjTzFRYWN5YU5rMkxDc3RydENWTzUzYkNoVER2OFpINjRTWFZWR1pDOTBrbVB3aHBoZHN3dFFBa1NOaXpvTnJMRlhXZ2pDZ1BUR3d6Q2R1SDZHak5Kb1lUY3EtWHRYVGx6MzN4c214RmUwZjdnV0JTRE42VllNUWZyeFJiVjdiMHVBOEJ4Xy1zeG92dXVyQUJGZGtUbzdGSmphdndIUmpFWmdsSDVHM2M4YmdFWlVhVGY3SVI4S0s0QU80V21PSlVTVExxdmNTVQ?oc=5"
     },
     {
-      "published": "2026-12-07 08:25",
+      "published": "2026-12-08 12:57",
+      "source": "Google News IN",
+      "stance": "TAILWIND",
+      "sectors": [
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "title": "India's private capex upturn likely to sustain in FY27; stronger corporate profits to support growth: Report - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPcUpuRjVUSGQ2WmRpWENVUUw1NVFNb1YzT2FPalh2X3F1NjFTYnpaWHEzTWYyRk80U0dSMmQ5TUpNZFNpQy1WXy1WNEY5di1FdE9GM2JwekFtUkxuYnQxajYwZDRqb0Q0NElrWU9NQVpTQi1LdVptQVNZOEc5Y0EydlJWMFpIWHFpWDF6OXN4NWQxUXJ3ekxEOFMzckNZa1RTTlMwMHhlc3BvTmVjZjRNWFBjcTk0Mk04UnNldVc5VWsxRVpuNmV0WU1NUmEzTWp4RFBjU1ZIV0xCWUxLV3MtaENfdk9IZVhLYTdMbDlfckZ1WHdKY25WMGw2ZnBpZ1prLVBRSnpJbVdYZlJDZjBlaU1JZ1lZTk9ISzJMMldSWEM1dnNpdEwtWHJsNGRNTXZ1Ujdn0gH_AUFVX3lxTE1VSko3eDUxTlhkY2puT3JpMi1tQXUxRkQ1RXQySGY5elNrUXlCWEp0NVhhY2NucERpX015bkE3QU5iZGg1S2tGYVV2bDAyNGtfOWVJMDktclVwX3RUcDZwM0F1cm5QVHlFcFFWREdjYlVGOTlDLWU3VE1IeFZQX1cwN01ERGtfd1BJX01tdXdaTXZyS2wwWWY0Tk9jNlZqZ3g2RWxxUUt1TTNVLUN2d3dPTDJMTGEzb29mY1FDeWRHc2I5aXQyeTBNbmc0RXFLaW5sSEdJUk1xMTJDMHZWSHBubHVKLXd6OWp3dENrLUFuRHRhaXVNTU1kM1kya1M3cw?oc=5"
+    },
+    {
+      "published": "2026-12-08 12:56",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY IT",
+        "NIFTY BANK"
+      ],
+      "title": "US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRWpwUTNfbUJWWHZYSXJRMHUwU2lsWUhtUE5GaUhTUDk3em5fSnQ0LV82SENpblh1WUpLcVhkeWNuSmppeVpGdVNibFVCVWoySll5aEtuaXhkcmRpVmdVeGFENkFERGhHQzNIcFk0UkVMMGZmaVFMV0U4YWVYakFXTjhyZzV0VmNOdFM3YmZxb2g4dm9xcGdjZkphMUVsOUt6QXYtQU1Fak5sMWpRMDhMQk1mOTFyR1U0MzZXc0tlYzlRWWRocDBjb1pfaFJQbkpySDVqR2I4VHpKQ2cxSlBYSnpNTTZuMG1POHNDeDVLTUtab3l2QjZ1a2g4dGpHR3BZQ0FmT1B30gGLAkFVX3lxTE1HNUd0SUh5Q3pmcG1ycC1TcGFCYU5PajEwSXFFY1cyYk1TSXl3UkNJbmstZXZKUjlEQzEzV0tESXMtRnltc0hyMzJhakFYTDNEcVcwMm5hRFo0Q195OGY4SkF5WkozS1dRNkZNbHJyR01yVHNpUnRESkg3ZE9PeFpWV3lqVTV3YTRSSTdEMUx0V0Q2M25kOXJUWUJWRE5vMDk2anJqQ3pyeDloSmdTbWhscHVrNlo5UzJDSXRwUkhCeDBRZXBjcThaMk03My1kX08xOTBRWmRmbWI2c0poSXJnRnk3TFpoRGFRbElPSkVKTXkyNHh2dkJ6c3c1Z09HNmRBWUZ2eWQ3al9NZw?oc=5"
+    },
+    {
+      "published": "2026-12-08 12:41",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY IT"
+      ],
+      "title": "US Fed December 2026 meeting: Date, time in India and what to expect - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdk9LNlBWclg4aDFIY2oxYWFka19EVDRhczJ3eTBZQlFLUGZvVnc3MVhRMmwwSEJCdjFzWGFiUXprRlI0Vkh5N1dVM1BET2ZUQ1BlVnEtNWc5SXBsYWtybklsMi1IeUdJeG1aYWFDclVEekM5MWEyQXVaQ3RCblUtUFlURzIzajZOMkYzQ3JIaTcwUkkxRUJZV296R09RVnQwY19zNEVvRGJQbkNMMHNaVNIBtgFBVV95cUxPOGM5ck1Uc3U2TmR6T0Y5THRNNm41Vkp2WUFhdUpoNHJURUVUS0htVmRFUnVhWUdrUlZQblFvRFk3RHF6NnJTSlZ1Z3RBclpyX1pIa0xDRFNUSzUwTnJ2eHYtRHRCdnV3bzBUaHVHSkNmaUo3Nks0MVczMkJwMWlYVlhaVnVoOG9xRldzbjZtNFlGblNDNjR1ZC1uUU5ManBhZTFXdlRKT2Y1TGVSelpwSVRrM3kzUQ?oc=5"
+    },
+    {
+      "published": "2026-12-08 11:35",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Indian Rupee extends gains amid lower oil prices - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkR1WXFPQUtxWGVBSVg3UVhzbnM3WUJiZGliellLNjJfMzktZWVaSzdpX2hXY3RSc2dheEs3UW5MRmNCSUx4WTVLeDQ2NEhlVUdtUHplTGFhNk9VT3E3dU5VRHpwQW5aQ011Z2NHSWRZSGcxWDk3a1praFpibjUybU1zWGJRd29UaGdJYl8yZ0FPZ0xiM1U1NV9JVDJlN3RNRGc?oc=5"
+    },
+    {
+      "published": "2026-12-08 10:53",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY IT"
+      ],
+      "title": "Sensex Drops 71 Pts on Profit-Taking, US Fed Decision Looms - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjhhaHVLZVo2Ni1fMGM4VjVQZHVCNE8yT2ZYYm5VV0dvcG9yUEw2VVJiWU1jVVFlUTR1VkNTRWIzZUtqYWNLT2pFQXBMYXI3ck1tRjZ4alk1cHdKcVQ5RG1tNzY1Tk11RnBHeHJPWHlkaEYydnJCd3ZUNVNaR0ZwQkNQeXE2SGUtN29jX2pmXzFkb2VTcVljWjEwekx6VVZCRVNtZERFeDJHU1FqNnBN0gG0AUFVX3lxTE1sQ29aWU5UbDliaE1yMTFsbzdkOFVmc0tJX1NUSzVyNnJXdlFhdHNqU1NFWDZ5MDZkVWZzeFlWQktYU0ZkVlFOUUlhb0NZd0d3dXRpMjF4Ujl5VVdtMC16VzZlNVI2VENscHM4anV0VERPU2VRY3R1bjFTWUc5X3RKNmtkeVlGY1c5c1RQekpLM1hSSlNPT3gxTHliSUhMMWJhT09nenE1SkU5TnM5cUpZSnFpZQ?oc=5"
+    },
+    {
+      "published": "2026-12-08 09:08",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY BANK"
+      ],
+      "title": "RBI cuts offshore currency defence after rupee's sharp November rally - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcnY0dFZnWkNvUVQ3Ykp4emVfNHdzTzRrbXVRc2xwMW5VZDNOSmxEa1oyQlVTOVRyczBzR0pLM3lYOUhKUTR6M01NTTV1YUVNOWkwaDRPZFFETE1keWVLSTBYNG13YndpQ3FxNnhUQkVvdUZ3Rm5qTzJWdlhZUkoyVTctaEtCbGo2S19YM2ZIT1FFWlRuMTRCZTJmMWpuM1k3bmRBWWczMFJTMUtCbzh1cFVZZDRjZDUzQWVfajRMRGFyQWd0Vms4UlZoN25hOWlwVHZNandSSdIB1wFBVV95cUxNcnY0dFZnWkNvUVQ3Ykp4emVfNHdzTzRrbXVRc2xwMW5VZDNOSmxEa1oyQlVTOVRyczBzR0pLM3lYOUhKUTR6M01NTTV1YUVNOWkwaDRPZFFETE1keWVLSTBYNG13YndpQ3FxNnhUQkVvdUZ3Rm5qTzJWdlhZUkoyVTctaEtCbGo2S19YM2ZIT1FFWlRuMTRCZTJmMWpuM1k3bmRBWWczMFJTMUtCbzh1cFVZZDRjZDUzQWVfajRMRGFyQWd0Vms4UlZoN25hOWlwVHZNandSSQ?oc=5"
+    },
+    {
+      "published": "2026-12-08 08:28",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY BANK"
+      ],
+      "title": "RBI Said to Reduce Offshore Currency Defense After Rupee Rally - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjd5QlVCSFoxd3NjdUFQNHNtM0dkdkJTY3dQMHJhbkpmTVRWNExQRVlGNzZtZl9IWm45UlVrRE43WU8tQ1NjWG40dlB3STNESEpIdGg3dVFRQXNNTFlNM3I2ejNZSUlkUWhTU3RjNzV2ZGRXRGJMaFpfbUlfUkpHTTE4RVZmLTd1Zkg0YWV2QUg1RGtDNFVUMmVFdGFvdkNraEdvaDloNFhsaTVUTXRFb1BNWQ?oc=5"
+    },
+    {
+      "published": "2026-12-08 07:54",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI's rate hikes could trigger slowdown despite strong GDP growth, Bernstein warns - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUG03WXFDdERuUG5tMVJwaFhpdjcyVDJ5c0NQNHpyeDRJS1drZ2c1bmxWNXJ1eXk1SnhCNUdTMGdfSnBrNGE2ZFVKN1NGdGl3c1pRQ2hPV0V3SWtodnNkbkJYWW1YYkd0Z0dqV3U5VWZ2OTc5YVNHVzBVbmhkZGNrbVRzX2hpNDJ0OGR4UzhzQ0wzSUZhN2FDdWZDay04X21DY3MzZktNbG5Qd3ZUQUJoWEF6SnQ1YXY3LV9jTTh3Y1ZxVzdpNmZNZ0RXRmtKZXdNdi1ZZFRCbnF6ckpVVUZNMUVTUnZXX3ZZUTFJS0RKQzlOWDhwS3FjS3d30gH_AUFVX3lxTE10TWpHU1pTRHJjZHdOcGp0d1JWR2s1U19EVzFJV3ZVUHFOMHcxVldQZ0Q3WXl5Q1oySGcyM1VZV1lQblZHLVBtbUdNdWxyczNxUjR5NzdmbWp4VEpoSjlVUW1rRzRDalJKdDJvSlVudmFQVlYzLWFZVWRIajZhYmpHT1NOVFRSOUFyVXA2RGdKdHFTLWZqNGtSOWJ6eVdsc3ZWQ1lZSGpVZWVyMkEwZ1M2U1BValFnOUhTQ0pxWnAybWdNUTMwWkxIN21PRmpMaWRRd3RFUU1VOVRrY3VFQzNfWW1sUmQ2SXBLemVLV2Z3RTJOMXdkQnotT09TVlFrbw?oc=5"
+      "title": "RBI Rate Hike Impact: ICICI Bank, PNB, BoB Among 9 Banks To Raise Lending Rates - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUpZY19HTkRHbFlCZTNDYXF5b2hxejBXLS13Y3RURllSXzdQcHZnNGIzYi01OWxIN1ZqWGtFLVJTdVlZNkZ0VURFT0FEc0kxQjB3QUVtZGk3SDlnclJpMGgxMUJnMzBEcWpjV1R0MEMtWnhKbmY3cEo0RnpQUmZaZnJXYkxtTV84S3R4ZmVReDhzb054a1FleGs0LVY0V09oR3Vlc0FvM3ppU0dQTFRhZHhpdGNNUHJHN29wTkxzSE95blBzd3Iyc9IBzgFBVV95cUxPblFtaUhSY3VNQ192aFJiczBvbGVhZEx6aWEtOEZuYXk1aUxsWXRUU0EtdGVmQ090enpSRWdKclk2UHdpN2tYd2o2VGI0eGhJVUZPSWhkQ1pXd2prUjQ0UjBpRE4tVWJlcDNyMG9yM1Z3SW96eU1kdndUMU9BVXhEallzMFRLUG54bjd0VFlqbW13akM1UDNFZnE4NkZwaGQ1ZnFOQmlZdGhjY1hfQjUxU1R2dDNlYmZTQnpXd1hJVW5FckhYVkR1TTRXQlEtdw?oc=5"
+    },
+    {
+      "published": "2026-12-08 07:31",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "India Bond Market: Lower US Yields and Crude Oil - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYm1kTWc2REJhVFpSZ1lRSkU4SkdIRWFMcTFVLUxMYTNCbTE1NkEzS29USVVWc3Z6R29FSXpyWW9JelNGbkl3c3FLdVVJMUZ6eThOa0pMX3RwcUpMSElKOVE4dkRBRXF3c21zTEJ6QWVuRXZNcUJpT2E1QTJfY1FFM0YwSkllT2pKYmhTX0xncDNoWXNaM2hDVHNFU2JFZUN2ZGRhY1k5MmJVVmdfSEt1ZUIxeXZYY1VyS0xERzFJSQ?oc=5"
+    },
+    {
+      "published": "2026-12-08 07:08",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY INFRASTRUCTURE"
+      ],
+      "title": "INDIA RUPEE-Portfolio inflows, exporter dollar sales lift rupee to one-week high - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0pacFphQ2xMSl85Mm1VNjd4alNQakFZZlJwNGJYNjJEX2NfWl9rdTloOThYNlEzdkYtd0FfMl9LTmZvN2Vqck1nYXR0WkhqUmx2TWJ0WDNhWFhrVS1Gd1FzTHQ0ZFd6Qi1pWlAyazFqaEtqOEtsd244ZEhYT3NNZFRjRHAwcHkxbUVPMWRfZm1nbVVpYUhFenU3cm9CQXJaX2RJRU1VOXFSSDZnR09zTXprQ05BblUyQ0pSUElheVlRSnEzVVFvNU5ac1g?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-07 12:43",
-      "title": "[Google News IN] Indian companies register USD 2.84 billion in ECBs, FCCBs in October: RBI - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-08 14:06",
+      "title": "[Google News IN] Private capex to lead India\u2019s next growth phase as consumption moderates: UBS - BusinessLine"
     },
     {
-      "published": "2026-12-07 11:42",
-      "title": "[Google News IN] Indian Rupee rises as RBI retains policy tightening approach - FXStreet"
+      "published": "2026-12-08 13:48",
+      "title": "[Google News IN] RBI is bringing home India\u2019s gold reserves but not buying more: What explains the change in strategy? - The Times of India"
     },
     {
-      "published": "2026-12-07 11:30",
-      "title": "[Google News IN] Rupee rises 31 paise to 92.72 against US dollar amid stocks rally - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-08 12:57",
+      "title": "[Google News IN] India's private capex upturn likely to sustain in FY27; stronger corporate profits to support growth: Report - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-07 11:01",
-      "title": "[Google News IN] RBI seen raising rates 25 bps in February after 50 bps hike, risk of another: Reuters poll - Reuters"
+      "published": "2026-12-08 12:56",
+      "title": "[Google News IN] US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates? - Livemint"
     },
     {
-      "published": "2026-12-07 10:45",
-      "title": "[Google News IN] 2027: Indian Rupee poised to stabilise against US Dollar - DBS - www.tmgm.com"
+      "published": "2026-12-08 12:41",
+      "title": "[Google News IN] US Fed December 2026 meeting: Date, time in India and what to expect - CNBC TV18"
     },
     {
-      "published": "2026-12-07 10:04",
-      "title": "[Google News IN] INDIA RUPEE-Rupee rises on softer dollar, Indian stocks shrug off AI jitters - marketscreener.com"
+      "published": "2026-12-08 11:35",
+      "title": "[Google News IN] Indian Rupee extends gains amid lower oil prices - FXStreet"
     },
     {
-      "published": "2026-12-07 10:03",
-      "title": "[Google News IN] Rupee rises on softer dollar, Indian stocks shrug off AI jitters - Reuters"
+      "published": "2026-12-08 10:53",
+      "title": "[Google News IN] Sensex Drops 71 Pts on Profit-Taking, US Fed Decision Looms - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-07 10:03",
-      "title": "[Google News IN] Indian Rupee: Set to stabilize against US Dollar in 2027 - DBS - www.tmgm.com"
+      "published": "2026-12-08 09:08",
+      "title": "[Google News IN] RBI cuts offshore currency defence after rupee's sharp November rally - Business Standard"
     },
     {
-      "published": "2026-12-07 09:44",
-      "title": "[Google News IN] RBI may raise repo rate to 6.25% in February after recent hike: Poll - Business Standard"
+      "published": "2026-12-08 08:28",
+      "title": "[Google News IN] RBI Said to Reduce Offshore Currency Defense After Rupee Rally - Bloomberg"
     },
     {
-      "published": "2026-12-07 09:39",
-      "title": "[Google News IN] India Seen Raising Rates Again as Economists Split on Timing - Bloomberg.com"
+      "published": "2026-12-08 07:54",
+      "title": "[Google News IN] RBI Rate Hike Impact: ICICI Bank, PNB, BoB Among 9 Banks To Raise Lending Rates - ETV Bharat"
     },
     {
-      "published": "2026-12-07 08:48",
-      "title": "[Google News IN] Will RBI raise repo rates again in February? HSBC economist answers - The Times of India"
+      "published": "2026-12-08 07:31",
+      "title": "[Google News IN] India Bond Market: Lower US Yields and Crude Oil - Kalkine India"
     },
     {
-      "published": "2026-12-07 08:25",
-      "title": "[Google News IN] RBI's rate hikes could trigger slowdown despite strong GDP growth, Bernstein warns - The Times of India"
+      "published": "2026-12-08 07:08",
+      "title": "[Google News IN] INDIA RUPEE-Portfolio inflows, exporter dollar sales lift rupee to one-week high - marketscreener.com"
     }
   ]
 }

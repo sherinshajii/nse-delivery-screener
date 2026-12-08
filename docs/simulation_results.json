@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-07",
+  "scan_date": "2026-12-08",
   "initial_capital": 100000.0,
-  "final_value": 100017.24,
-  "total_return_pct": 0.02,
-  "max_drawdown_pct": -2.69,
+  "final_value": 99858.43,
+  "total_return_pct": -0.14,
+  "max_drawdown_pct": -3.01,
   "win_rate_pct": 22.22,
   "total_trades": 9,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-28",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-29",
       "equity": 100000.0,
@@ -445,41 +440,46 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 99281.63,
-      "drawdown_pct": -2.69
+      "equity": 98955.93,
+      "drawdown_pct": -3.01
     },
     {
       "date": "2026-12-04",
-      "equity": 100144.9,
-      "drawdown_pct": -1.85
+      "equity": 100024.05,
+      "drawdown_pct": -1.96
     },
     {
       "date": "2026-12-07",
-      "equity": 100017.24,
-      "drawdown_pct": -1.97
+      "equity": 100232.21,
+      "drawdown_pct": -1.76
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 99858.43,
+      "drawdown_pct": -2.13
     }
   ],
   "trades": [
     {
-      "symbol": "GALAPREC",
-      "screener": "Golden Cross",
-      "entry_date": "2026-12-02",
-      "exit_date": "2026-12-04",
-      "entry_price": 1154.6,
-      "exit_price": 1095.0,
-      "pnl_pct": -5.64,
-      "pnl_rs": -531.89,
+      "symbol": "INDIQUBE",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-08",
+      "entry_price": 179.95,
+      "exit_price": 175.62,
+      "pnl_pct": -2.89,
+      "pnl_rs": -289.36,
       "exit_reason": "Below 50 EMA"
     },
     {
-      "symbol": "SATIN",
-      "screener": "Golden Cross",
+      "symbol": "AYMSYNTEX",
+      "screener": "High Delivery (>4x)",
       "entry_date": "2026-12-02",
       "exit_date": "2026-12-03",
-      "entry_price": 242.87,
-      "exit_price": 237.7,
-      "pnl_pct": -2.62,
-      "pnl_rs": -247.04,
+      "entry_price": 268.6,
+      "exit_price": 255.9,
+      "pnl_pct": -5.2,
+      "pnl_rs": -491.16,
       "exit_reason": "Below 50 EMA"
     },
     {

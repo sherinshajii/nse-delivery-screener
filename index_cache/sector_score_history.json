@@ -59,6 +59,16 @@
       "combined_score": 84.8,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 73.2,
+      "leadership_rank": 6,
+      "future_potential_score": 95.7,
+      "future_potential_rank": 1,
+      "combined_score": 84.5,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY HEALTHCARE INDEX": [
@@ -119,6 +129,16 @@
       "future_potential_score": 83.8,
       "future_potential_rank": 2,
       "combined_score": 79.7,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 75.8,
+      "leadership_rank": 4,
+      "future_potential_score": 83.8,
+      "future_potential_rank": 2,
+      "combined_score": 79.8,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -183,6 +203,16 @@
       "combined_score": 77.8,
       "classification": "STRONG LEADERS",
       "confidence": "HIGH"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 78.1,
+      "leadership_rank": 1,
+      "future_potential_score": 77.9,
+      "future_potential_rank": 3,
+      "combined_score": 78.0,
+      "classification": "STRONG LEADERS",
+      "confidence": "HIGH"
     }
   ],
   "NIFTY CAPITAL MARKETS": [
@@ -245,6 +275,16 @@
       "combined_score": 70.9,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 72.3,
+      "leadership_rank": 7,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 72.3,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY BANK": [
@@ -305,6 +345,16 @@
       "future_potential_score": 60.0,
       "future_potential_rank": 15,
       "combined_score": 68.7,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 76.9,
+      "leadership_rank": 3,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 15,
+      "combined_score": 68.5,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -369,6 +419,16 @@
       "combined_score": 64.8,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 68.5,
+      "leadership_rank": 9,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 18,
+      "combined_score": 64.2,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA TOURISM": [
@@ -429,6 +489,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 58.3,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 57.8,
+      "leadership_rank": 21,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 57.8,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -493,6 +563,16 @@
       "combined_score": 65.7,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 73.4,
+      "leadership_rank": 5,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 17,
+      "combined_score": 66.7,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA CONSUMPTION": [
@@ -553,6 +633,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 58.8,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 59.2,
+      "leadership_rank": 19,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 59.2,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -617,6 +707,16 @@
       "combined_score": 60.4,
       "classification": "MACRO-STRONG / MARKET-WEAK",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 47.7,
+      "leadership_rank": 28,
+      "future_potential_score": 74.0,
+      "future_potential_rank": 5,
+      "combined_score": 60.9,
+      "classification": "MACRO-STRONG / MARKET-WEAK",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA NEW AGE CONSUMPTION": [
@@ -678,6 +778,16 @@
       "future_potential_rank": null,
       "combined_score": 59.6,
       "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 60.4,
+      "leadership_rank": 15,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 60.4,
+      "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
   ],
@@ -741,6 +851,16 @@
       "combined_score": 62.5,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 61.8,
+      "leadership_rank": 13,
+      "future_potential_score": 67.0,
+      "future_potential_rank": 8,
+      "combined_score": 64.4,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INFRASTRUCTURE": [
@@ -801,6 +921,16 @@
       "future_potential_score": 66.5,
       "future_potential_rank": 9,
       "combined_score": 56.5,
+      "classification": "MACRO-STRONG / MARKET-WEAK",
+      "confidence": "HIGH"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 46.0,
+      "leadership_rank": 31,
+      "future_potential_score": 66.5,
+      "future_potential_rank": 9,
+      "combined_score": 56.2,
       "classification": "MACRO-STRONG / MARKET-WEAK",
       "confidence": "HIGH"
     }
@@ -865,6 +995,16 @@
       "combined_score": 61.8,
       "classification": "EMERGING LEADERS",
       "confidence": "HIGH"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 59.8,
+      "leadership_rank": 16,
+      "future_potential_score": 68.5,
+      "future_potential_rank": 7,
+      "combined_score": 64.2,
+      "classification": "EMERGING LEADERS",
+      "confidence": "HIGH"
     }
   ],
   "NIFTY PRIVATE BANK": [
@@ -925,6 +1065,16 @@
       "future_potential_score": 60.0,
       "future_potential_rank": 19,
       "combined_score": 68.9,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 77.3,
+      "leadership_rank": 2,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 19,
+      "combined_score": 68.7,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -989,6 +1139,16 @@
       "combined_score": 62.1,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 63.3,
+      "leadership_rank": 11,
+      "future_potential_score": 60.0,
+      "future_potential_rank": 16,
+      "combined_score": 61.6,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA DIGITAL": [
@@ -1049,6 +1209,16 @@
       "future_potential_score": 76.3,
       "future_potential_rank": 4,
       "combined_score": 63.0,
+      "classification": "FUTURE OPPORTUNITIES",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 50.9,
+      "leadership_rank": 25,
+      "future_potential_score": 76.3,
+      "future_potential_rank": 4,
+      "combined_score": 63.6,
       "classification": "FUTURE OPPORTUNITIES",
       "confidence": "MEDIUM"
     }
@@ -1113,6 +1283,16 @@
       "combined_score": 62.2,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 61.9,
+      "leadership_rank": 12,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 61.9,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY FINANCIAL SERVICES EX-BANK": [
@@ -1173,6 +1353,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 57.5,
+      "classification": "RECOVERY CANDIDATES",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 57.1,
+      "leadership_rank": 23,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 57.1,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
     }
@@ -1237,6 +1427,16 @@
       "combined_score": 57.1,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 57.5,
+      "leadership_rank": 22,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 57.5,
+      "classification": "RECOVERY CANDIDATES",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY TRANSPORTATION & LOGISTICS": [
@@ -1297,6 +1497,16 @@
       "future_potential_score": 61.0,
       "future_potential_rank": 14,
       "combined_score": 59.9,
+      "classification": "EMERGING LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 59.7,
+      "leadership_rank": 17,
+      "future_potential_score": 61.0,
+      "future_potential_rank": 14,
+      "combined_score": 60.4,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1361,6 +1571,16 @@
       "combined_score": 59.8,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 53.8,
+      "leadership_rank": 24,
+      "future_potential_score": 66.3,
+      "future_potential_rank": 11,
+      "combined_score": 60.0,
+      "classification": "EMERGING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY IT": [
@@ -1421,6 +1641,16 @@
       "future_potential_score": 63.0,
       "future_potential_rank": 13,
       "combined_score": 63.6,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 66.6,
+      "leadership_rank": 10,
+      "future_potential_score": 63.0,
+      "future_potential_rank": 13,
+      "combined_score": 64.8,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1485,6 +1715,16 @@
       "combined_score": 59.0,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 59.2,
+      "leadership_rank": 18,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 59.2,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY OIL & GAS": [
@@ -1545,6 +1785,16 @@
       "future_potential_score": 57.5,
       "future_potential_rank": 22,
       "combined_score": 49.8,
+      "classification": "LAGGING SECTORS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 41.8,
+      "leadership_rank": 35,
+      "future_potential_score": 57.5,
+      "future_potential_rank": 22,
+      "combined_score": 49.6,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -1609,6 +1859,16 @@
       "combined_score": 44.0,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 44.3,
+      "leadership_rank": 34,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 44.3,
+      "classification": "LAGGING SECTORS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY ENERGY": [
@@ -1669,6 +1929,16 @@
       "future_potential_score": 72.4,
       "future_potential_rank": 6,
       "combined_score": 58.7,
+      "classification": "EMERGING LEADERS",
+      "confidence": "HIGH"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 44.6,
+      "leadership_rank": 33,
+      "future_potential_score": 72.4,
+      "future_potential_rank": 6,
+      "combined_score": 58.5,
       "classification": "EMERGING LEADERS",
       "confidence": "HIGH"
     }
@@ -1733,6 +2003,16 @@
       "combined_score": 54.5,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 49.4,
+      "leadership_rank": 27,
+      "future_potential_score": 58.7,
+      "future_potential_rank": 21,
+      "combined_score": 54.0,
+      "classification": "EMERGING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY MEDIA": [
@@ -1795,6 +2075,16 @@
       "combined_score": 51.4,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 47.2,
+      "leadership_rank": 29,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 47.2,
+      "classification": "WEAKENING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA DEFENCE": [
@@ -1855,6 +2145,16 @@
       "future_potential_score": 66.5,
       "future_potential_rank": 10,
       "combined_score": 63.6,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 61.3,
+      "leadership_rank": 14,
+      "future_potential_score": 66.5,
+      "future_potential_rank": 10,
+      "combined_score": 63.9,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1919,6 +2219,16 @@
       "combined_score": 53.0,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 58.5,
+      "leadership_rank": 20,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 58.5,
+      "classification": "RECOVERY CANDIDATES",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY MNC": [
@@ -1979,6 +2289,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 50.8,
+      "classification": "RECOVERY CANDIDATES",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 49.8,
+      "leadership_rank": 26,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 49.8,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
     }
@@ -2043,6 +2363,16 @@
       "combined_score": 50.3,
       "classification": "MACRO-STRONG / MARKET-WEAK",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 33.2,
+      "leadership_rank": 37,
+      "future_potential_score": 65.6,
+      "future_potential_rank": 12,
+      "combined_score": 49.4,
+      "classification": "MACRO-STRONG / MARKET-WEAK",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY INDIA INTERNET": [
@@ -2103,6 +2433,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 64.8,
+      "classification": "STRONG LEADERS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 69.2,
+      "leadership_rank": 8,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 69.2,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -2167,6 +2507,16 @@
       "combined_score": 54.2,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 47.1,
+      "leadership_rank": 30,
+      "future_potential_score": 59.5,
+      "future_potential_rank": 20,
+      "combined_score": 53.3,
+      "classification": "EMERGING LEADERS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY COMMODITIES": [
@@ -2224,6 +2574,16 @@
       "date": "2026-12-07",
       "leadership_score": 33.8,
       "leadership_rank": 37,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 33.8,
+      "classification": "LAGGING SECTORS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 33.8,
+      "leadership_rank": 36,
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 33.8,
@@ -2291,6 +2651,16 @@
       "combined_score": 39.0,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 26.5,
+      "leadership_rank": 38,
+      "future_potential_score": 52.0,
+      "future_potential_rank": 23,
+      "combined_score": 39.2,
+      "classification": "LAGGING SECTORS",
+      "confidence": "MEDIUM"
     }
   ],
   "NIFTY MIDSMALL IT & TELECOM": [
@@ -2351,6 +2721,16 @@
       "future_potential_score": null,
       "future_potential_rank": null,
       "combined_score": 44.7,
+      "classification": "LAGGING SECTORS",
+      "confidence": "MEDIUM"
+    },
+    {
+      "date": "2026-12-08",
+      "leadership_score": 45.2,
+      "leadership_rank": 32,
+      "future_potential_score": null,
+      "future_potential_rank": null,
+      "combined_score": 45.2,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
