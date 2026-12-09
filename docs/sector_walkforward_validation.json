@@ -1,7 +1,7 @@
 {
   "module": "WALK_FORWARD_HISTORICAL_VALIDATION",
-  "generated_at_utc": "2026-12-08T15:02:17Z",
-  "as_of_date": "2026-12-08",
+  "generated_at_utc": "2026-12-09T17:31:23Z",
+  "as_of_date": "2026-12-09",
   "benchmark_used": "NIFTY 500",
   "step_trading_days": 21,
   "weight_schemes_tested": {
@@ -28,103 +28,103 @@
       "engine_a": {
         "samples_evaluated": 8,
         "forward_days": 21,
-        "top3_avg_return_pct": 0.62,
-        "top5_avg_return_pct": 0.98,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": -0.1,
+        "top3_avg_return_pct": 0.91,
+        "top5_avg_return_pct": 1.1,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": 0.04,
         "top3_outperform_hit_rate_pct": 37.5,
-        "top5_outperform_hit_rate_pct": 25.0,
-        "top5_max_drawdown_pct": -6.26,
+        "top5_outperform_hit_rate_pct": 37.5,
+        "top5_max_drawdown_pct": -5.81,
         "avg_top5_turnover_pct": 62.9,
         "ranking_stability_pct": 37.1,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -1.31,
-          "Weak / Negative Bench": 1.92
+          "Risk-On / Positive Bench": -1.14,
+          "Weak / Negative Bench": 1.99
         }
       },
       "rrg": {
         "samples_evaluated": 8,
         "forward_days": 21,
-        "top3_avg_return_pct": 0.03,
-        "top5_avg_return_pct": -0.32,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": -1.4,
-        "top3_outperform_hit_rate_pct": 37.5,
+        "top3_avg_return_pct": 0.16,
+        "top5_avg_return_pct": -0.29,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": -1.36,
+        "top3_outperform_hit_rate_pct": 50.0,
         "top5_outperform_hit_rate_pct": 12.5,
-        "top5_max_drawdown_pct": -10.06,
+        "top5_max_drawdown_pct": -9.52,
         "avg_top5_turnover_pct": 97.1,
         "ranking_stability_pct": 2.9,
         "regime_excess_returns_pct": {
           "Risk-On / Positive Bench": -1.41,
-          "Weak / Negative Bench": -1.38
+          "Weak / Negative Bench": -1.27
         }
       },
       "wagner_adapted": {
         "samples_evaluated": 8,
         "forward_days": 21,
-        "top3_avg_return_pct": 1.93,
-        "top5_avg_return_pct": 1.67,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": 0.59,
+        "top3_avg_return_pct": 2.02,
+        "top5_avg_return_pct": 1.99,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": 0.93,
         "top3_outperform_hit_rate_pct": 37.5,
         "top5_outperform_hit_rate_pct": 37.5,
-        "top5_max_drawdown_pct": -5.06,
+        "top5_max_drawdown_pct": -4.95,
         "avg_top5_turnover_pct": 42.9,
         "ranking_stability_pct": 57.1,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -1.13,
-          "Weak / Negative Bench": 3.45
+          "Risk-On / Positive Bench": -0.56,
+          "Weak / Negative Bench": 3.41
         }
       },
       "pedicelli_adapted": {
         "samples_evaluated": 8,
         "forward_days": 21,
         "top3_avg_return_pct": 0.22,
-        "top5_avg_return_pct": -0.46,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": -1.54,
+        "top5_avg_return_pct": -0.38,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": -1.45,
         "top3_outperform_hit_rate_pct": 37.5,
         "top5_outperform_hit_rate_pct": 25.0,
-        "top5_max_drawdown_pct": -11.85,
+        "top5_max_drawdown_pct": -11.72,
         "avg_top5_turnover_pct": 40.0,
         "ranking_stability_pct": 60.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -2.79,
-          "Weak / Negative Bench": 0.54
+          "Risk-On / Positive Bench": -2.62,
+          "Weak / Negative Bench": 0.51
         }
       },
       "benchmark_3m_momentum": {
         "samples_evaluated": 8,
         "forward_days": 21,
-        "top3_avg_return_pct": 0.93,
-        "top5_avg_return_pct": 1.04,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": -0.04,
+        "top3_avg_return_pct": 1.12,
+        "top5_avg_return_pct": 1.18,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": 0.12,
         "top3_outperform_hit_rate_pct": 37.5,
         "top5_outperform_hit_rate_pct": 37.5,
-        "top5_max_drawdown_pct": -7.31,
+        "top5_max_drawdown_pct": -6.59,
         "avg_top5_turnover_pct": 62.9,
         "ranking_stability_pct": 37.1,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -1.0,
-          "Weak / Negative Bench": 1.56
+          "Risk-On / Positive Bench": -0.85,
+          "Weak / Negative Bench": 1.73
         }
       },
       "benchmark_6m_momentum": {
         "samples_evaluated": 8,
         "forward_days": 21,
-        "top3_avg_return_pct": 0.28,
-        "top5_avg_return_pct": 0.56,
-        "benchmark_avg_return_pct": 1.08,
-        "top5_avg_excess_vs_benchmark_pct": -0.52,
-        "top3_outperform_hit_rate_pct": 25.0,
+        "top3_avg_return_pct": 0.38,
+        "top5_avg_return_pct": 0.64,
+        "benchmark_avg_return_pct": 1.07,
+        "top5_avg_excess_vs_benchmark_pct": -0.42,
+        "top3_outperform_hit_rate_pct": 37.5,
         "top5_outperform_hit_rate_pct": 37.5,
-        "top5_max_drawdown_pct": -5.49,
+        "top5_max_drawdown_pct": -5.06,
         "avg_top5_turnover_pct": 34.3,
         "ranking_stability_pct": 65.7,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -1.89,
-          "Weak / Negative Bench": 1.76
+          "Risk-On / Positive Bench": -1.78,
+          "Weak / Negative Bench": 1.84
         }
       },
       "engine_b_future_potential": {
@@ -140,103 +140,103 @@
       "engine_a": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": -1.17,
-        "top5_avg_return_pct": 0.54,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": -0.71,
+        "top3_avg_return_pct": -0.86,
+        "top5_avg_return_pct": 0.82,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": -0.46,
         "top3_outperform_hit_rate_pct": 33.3,
         "top5_outperform_hit_rate_pct": 33.3,
-        "top5_max_drawdown_pct": -7.23,
+        "top5_max_drawdown_pct": -5.65,
         "avg_top5_turnover_pct": 64.0,
         "ranking_stability_pct": 36.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -2.17,
-          "Weak / Negative Bench": 2.2
+          "Risk-On / Positive Bench": -1.97,
+          "Weak / Negative Bench": 2.55
         }
       },
       "rrg": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": 3.86,
-        "top5_avg_return_pct": 2.06,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": 0.81,
+        "top3_avg_return_pct": 4.11,
+        "top5_avg_return_pct": 2.28,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": 1.0,
         "top3_outperform_hit_rate_pct": 83.3,
         "top5_outperform_hit_rate_pct": 50.0,
-        "top5_max_drawdown_pct": -4.83,
+        "top5_max_drawdown_pct": -3.55,
         "avg_top5_turnover_pct": 96.0,
         "ranking_stability_pct": 4.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": 0.76,
-          "Weak / Negative Bench": 0.9
+          "Risk-On / Positive Bench": 0.87,
+          "Weak / Negative Bench": 1.26
         }
       },
       "wagner_adapted": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": 4.04,
-        "top5_avg_return_pct": 3.58,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": 2.32,
+        "top3_avg_return_pct": 4.39,
+        "top5_avg_return_pct": 3.86,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": 2.58,
         "top3_outperform_hit_rate_pct": 66.7,
         "top5_outperform_hit_rate_pct": 66.7,
-        "top5_max_drawdown_pct": -3.11,
+        "top5_max_drawdown_pct": -2.33,
         "avg_top5_turnover_pct": 28.0,
         "ranking_stability_pct": 72.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": 1.29,
-          "Weak / Negative Bench": 4.39
+          "Risk-On / Positive Bench": 1.53,
+          "Weak / Negative Bench": 4.67
         }
       },
       "pedicelli_adapted": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": -2.9,
-        "top5_avg_return_pct": -3.71,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": -4.96,
+        "top3_avg_return_pct": -2.83,
+        "top5_avg_return_pct": -3.67,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": -4.95,
         "top3_outperform_hit_rate_pct": 0.0,
         "top5_outperform_hit_rate_pct": 0.0,
-        "top5_max_drawdown_pct": -20.4,
+        "top5_max_drawdown_pct": -20.22,
         "avg_top5_turnover_pct": 20.0,
         "ranking_stability_pct": 80.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -6.44,
-          "Weak / Negative Bench": -2.01
+          "Risk-On / Positive Bench": -6.28,
+          "Weak / Negative Bench": -2.3
         }
       },
       "benchmark_3m_momentum": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": 1.02,
-        "top5_avg_return_pct": 1.38,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": 0.13,
+        "top3_avg_return_pct": 1.29,
+        "top5_avg_return_pct": 1.63,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": 0.35,
         "top3_outperform_hit_rate_pct": 66.7,
         "top5_outperform_hit_rate_pct": 66.7,
-        "top5_max_drawdown_pct": -3.94,
+        "top5_max_drawdown_pct": -3.0,
         "avg_top5_turnover_pct": 64.0,
         "ranking_stability_pct": 36.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -0.77,
-          "Weak / Negative Bench": 1.92
+          "Risk-On / Positive Bench": -0.62,
+          "Weak / Negative Bench": 2.28
         }
       },
       "benchmark_6m_momentum": {
         "samples_evaluated": 6,
         "forward_days": 63,
-        "top3_avg_return_pct": -1.09,
-        "top5_avg_return_pct": -0.54,
-        "benchmark_avg_return_pct": 1.26,
-        "top5_avg_excess_vs_benchmark_pct": -1.8,
-        "top3_outperform_hit_rate_pct": 33.3,
+        "top3_avg_return_pct": -0.81,
+        "top5_avg_return_pct": -0.35,
+        "benchmark_avg_return_pct": 1.28,
+        "top5_avg_excess_vs_benchmark_pct": -1.63,
+        "top3_outperform_hit_rate_pct": 50.0,
         "top5_outperform_hit_rate_pct": 33.3,
-        "top5_max_drawdown_pct": -6.28,
+        "top5_max_drawdown_pct": -6.02,
         "avg_top5_turnover_pct": 32.0,
         "ranking_stability_pct": 68.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -3.04,
-          "Weak / Negative Bench": 0.68
+          "Risk-On / Positive Bench": -2.79,
+          "Weak / Negative Bench": 0.7
         }
       },
       "engine_b_future_potential": {
@@ -252,103 +252,103 @@
       "engine_a": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": -1.43,
-        "top5_avg_return_pct": 1.21,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": -1.25,
+        "top3_avg_return_pct": -0.95,
+        "top5_avg_return_pct": 1.57,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": -0.94,
         "top3_outperform_hit_rate_pct": 0.0,
-        "top5_outperform_hit_rate_pct": 0.0,
-        "top5_max_drawdown_pct": -2.69,
+        "top5_outperform_hit_rate_pct": 33.3,
+        "top5_max_drawdown_pct": -2.81,
         "avg_top5_turnover_pct": 40.0,
         "ranking_stability_pct": 60.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -1.76,
-          "Weak / Negative Bench": -0.22
+          "Risk-On / Positive Bench": -1.13,
+          "Weak / Negative Bench": -0.58
         }
       },
       "rrg": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": 11.28,
-        "top5_avg_return_pct": 7.49,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": 5.03,
+        "top3_avg_return_pct": 11.98,
+        "top5_avg_return_pct": 7.75,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": 5.24,
         "top3_outperform_hit_rate_pct": 100.0,
-        "top5_outperform_hit_rate_pct": 66.7,
+        "top5_outperform_hit_rate_pct": 100.0,
         "top5_max_drawdown_pct": 0.0,
         "avg_top5_turnover_pct": 100.0,
         "ranking_stability_pct": 0.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": 2.86,
-          "Weak / Negative Bench": 9.37
+          "Risk-On / Positive Bench": 3.08,
+          "Weak / Negative Bench": 9.55
         }
       },
       "wagner_adapted": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": 6.11,
-        "top5_avg_return_pct": 3.67,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": 1.21,
+        "top3_avg_return_pct": 6.89,
+        "top5_avg_return_pct": 4.36,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": 1.85,
         "top3_outperform_hit_rate_pct": 66.7,
-        "top5_outperform_hit_rate_pct": 33.3,
+        "top5_outperform_hit_rate_pct": 66.7,
         "top5_max_drawdown_pct": 0.0,
         "avg_top5_turnover_pct": 60.0,
         "ranking_stability_pct": 40.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -4.1,
-          "Weak / Negative Bench": 11.83
+          "Risk-On / Positive Bench": -3.46,
+          "Weak / Negative Bench": 12.49
         }
       },
       "pedicelli_adapted": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": -4.76,
-        "top5_avg_return_pct": -6.66,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": -9.12,
+        "top3_avg_return_pct": -4.7,
+        "top5_avg_return_pct": -6.73,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": -9.24,
         "top3_outperform_hit_rate_pct": 0.0,
         "top5_outperform_hit_rate_pct": 0.0,
-        "top5_max_drawdown_pct": -16.59,
+        "top5_max_drawdown_pct": -16.79,
         "avg_top5_turnover_pct": 10.0,
         "ranking_stability_pct": 90.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -10.54,
-          "Weak / Negative Bench": -6.3
+          "Risk-On / Positive Bench": -10.33,
+          "Weak / Negative Bench": -7.08
         }
       },
       "benchmark_3m_momentum": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": 1.9,
-        "top5_avg_return_pct": 2.23,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": -0.22,
+        "top3_avg_return_pct": 2.34,
+        "top5_avg_return_pct": 2.52,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": 0.01,
         "top3_outperform_hit_rate_pct": 66.7,
         "top5_outperform_hit_rate_pct": 33.3,
-        "top5_max_drawdown_pct": -2.69,
+        "top5_max_drawdown_pct": -2.81,
         "avg_top5_turnover_pct": 50.0,
         "ranking_stability_pct": 50.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -0.23,
-          "Weak / Negative Bench": -0.22
+          "Risk-On / Positive Bench": 0.3,
+          "Weak / Negative Bench": -0.58
         }
       },
       "benchmark_6m_momentum": {
         "samples_evaluated": 3,
         "forward_days": 126,
-        "top3_avg_return_pct": -3.39,
-        "top5_avg_return_pct": -3.81,
-        "benchmark_avg_return_pct": 2.46,
-        "top5_avg_excess_vs_benchmark_pct": -6.27,
+        "top3_avg_return_pct": -3.02,
+        "top5_avg_return_pct": -3.5,
+        "benchmark_avg_return_pct": 2.51,
+        "top5_avg_excess_vs_benchmark_pct": -6.01,
         "top3_outperform_hit_rate_pct": 0.0,
         "top5_outperform_hit_rate_pct": 0.0,
-        "top5_max_drawdown_pct": -8.59,
+        "top5_max_drawdown_pct": -7.7,
         "avg_top5_turnover_pct": 40.0,
         "ranking_stability_pct": 60.0,
         "regime_excess_returns_pct": {
-          "Risk-On / Positive Bench": -8.3,
-          "Weak / Negative Bench": -2.21
+          "Risk-On / Positive Bench": -7.96,
+          "Weak / Negative Bench": -2.11
         }
       },
       "engine_b_future_potential": {

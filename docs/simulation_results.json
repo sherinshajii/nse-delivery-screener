@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-08",
+  "scan_date": "2026-12-09",
   "initial_capital": 100000.0,
-  "final_value": 99858.43,
-  "total_return_pct": -0.14,
-  "max_drawdown_pct": -3.01,
-  "win_rate_pct": 22.22,
-  "total_trades": 9,
+  "final_value": 99722.98,
+  "total_return_pct": -0.28,
+  "max_drawdown_pct": -2.67,
+  "win_rate_pct": 20.0,
+  "total_trades": 10,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-29",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-30",
       "equity": 100000.0,
@@ -425,41 +420,68 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 101256.01,
+      "equity": 101316.11,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-01",
-      "equity": 102027.57,
+      "equity": 102212.65,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-02",
-      "equity": 100766.43,
-      "drawdown_pct": -1.24
+      "equity": 101079.89,
+      "drawdown_pct": -1.11
     },
     {
       "date": "2026-12-03",
-      "equity": 98955.93,
-      "drawdown_pct": -3.01
+      "equity": 99482.94,
+      "drawdown_pct": -2.67
     },
     {
       "date": "2026-12-04",
-      "equity": 100024.05,
-      "drawdown_pct": -1.96
+      "equity": 101049.05,
+      "drawdown_pct": -1.14
     },
     {
       "date": "2026-12-07",
-      "equity": 100232.21,
-      "drawdown_pct": -1.76
+      "equity": 101186.44,
+      "drawdown_pct": -1.0
     },
     {
       "date": "2026-12-08",
-      "equity": 99858.43,
-      "drawdown_pct": -2.13
+      "equity": 100639.02,
+      "drawdown_pct": -1.54
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 99722.98,
+      "drawdown_pct": -2.44
     }
   ],
   "trades": [
+    {
+      "symbol": "GSEC10YEAR",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-09",
+      "entry_price": 30.27,
+      "exit_price": 30.13,
+      "pnl_pct": -0.96,
+      "pnl_rs": -91.06,
+      "exit_reason": "Below 50 EMA"
+    },
+    {
+      "symbol": "KROSS",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-09",
+      "entry_price": 275.65,
+      "exit_price": 260.4,
+      "pnl_pct": -6.0,
+      "pnl_rs": -540.12,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "INDIQUBE",
       "screener": "High Delivery (>4x)",
@@ -479,7 +501,7 @@
       "entry_price": 268.6,
       "exit_price": 255.9,
       "pnl_pct": -5.2,
-      "pnl_rs": -491.16,
+      "pnl_rs": -493.84,
       "exit_reason": "Below 50 EMA"
     },
     {
@@ -523,7 +545,7 @@
       "entry_price": 1629.0,
       "exit_price": 1670.0,
       "pnl_pct": 2.0,
-      "pnl_rs": 200.28,
+      "pnl_rs": 200.49,
       "exit_reason": "Below 50 EMA"
     },
     {
@@ -535,17 +557,6 @@
       "exit_price": 269.8,
       "pnl_pct": 2.15,
       "pnl_rs": 215.09,
-      "exit_reason": "Below 50 EMA"
-    },
-    {
-      "symbol": "NIVABUPA",
-      "screener": "High Delivery (>4x)",
-      "entry_date": "2026-11-27",
-      "exit_date": "2026-11-30",
-      "entry_price": 75.66,
-      "exit_price": 74.71,
-      "pnl_pct": -1.75,
-      "pnl_rs": -174.87,
       "exit_reason": "Below 50 EMA"
     },
     {
