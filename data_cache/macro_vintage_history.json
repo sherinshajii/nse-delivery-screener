@@ -80,6 +80,15 @@
       "original_value": 104.732,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 105.517,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "brent_crude": [
@@ -161,6 +170,15 @@
       "retrieval_date": "2026-12-09",
       "revision_date": null,
       "original_value": 88.01,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 90.06,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
     }
@@ -246,6 +264,15 @@
       "original_value": 3.634,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 3.987,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "gold": [
@@ -327,6 +354,15 @@
       "retrieval_date": "2026-12-09",
       "revision_date": null,
       "original_value": 3807.1001,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 3741.0,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
     }
@@ -412,6 +448,15 @@
       "original_value": 5.6595,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 5.55,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "aluminium": [
@@ -495,6 +540,15 @@
       "original_value": 2809.75,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 2789.5,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "usd_inr": [
@@ -569,6 +623,15 @@
       "original_value": 92.427,
       "revised_value": null,
       "revision_status": "INITIAL_RECORDED"
+    },
+    {
+      "observation_date": "2026-12-10",
+      "original_publication_date": "2026-12-10",
+      "retrieval_date": "2026-12-10",
+      "revision_date": null,
+      "original_value": 92.657,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "india_vix": [
@@ -639,10 +702,10 @@
       "observation_date": "2026-12-09",
       "original_publication_date": "2026-12-09",
       "retrieval_date": "2026-12-09",
-      "revision_date": null,
+      "revision_date": "2026-12-10",
       "original_value": 14.4325,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 14.45,
+      "revision_status": "REVISED"
     }
   ]
 }

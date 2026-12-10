@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-09",
+  "scan_date": "2026-12-10",
   "initial_capital": 100000.0,
-  "final_value": 99722.98,
-  "total_return_pct": -0.28,
-  "max_drawdown_pct": -2.67,
-  "win_rate_pct": 20.0,
-  "total_trades": 10,
+  "final_value": 98716.09,
+  "total_return_pct": -1.28,
+  "max_drawdown_pct": -3.42,
+  "win_rate_pct": 18.18,
+  "total_trades": 11,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-30",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-07-31",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-09",
       "equity": 99722.98,
       "drawdown_pct": -2.44
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 98716.09,
+      "drawdown_pct": -3.42
     }
   ],
   "trades": [
+    {
+      "symbol": "NIVABUPA",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "entry_price": 73.04,
+      "exit_price": 72.07,
+      "pnl_pct": -1.82,
+      "pnl_rs": -162.54,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "GSEC10YEAR",
       "screener": "Golden Cross",
