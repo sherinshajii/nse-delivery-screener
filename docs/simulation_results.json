@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-10",
+  "scan_date": "2026-12-11",
   "initial_capital": 100000.0,
-  "final_value": 98716.09,
-  "total_return_pct": -1.28,
-  "max_drawdown_pct": -3.42,
-  "win_rate_pct": 18.18,
-  "total_trades": 11,
+  "final_value": 99224.5,
+  "total_return_pct": -0.78,
+  "max_drawdown_pct": -3.06,
+  "win_rate_pct": 20.0,
+  "total_trades": 10,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-07-31",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-03",
       "equity": 100000.0,
@@ -430,33 +425,38 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 99482.94,
-      "drawdown_pct": -2.67
+      "equity": 99434.56,
+      "drawdown_pct": -2.72
     },
     {
       "date": "2026-12-04",
-      "equity": 101049.05,
-      "drawdown_pct": -1.14
+      "equity": 100990.12,
+      "drawdown_pct": -1.2
     },
     {
       "date": "2026-12-07",
-      "equity": 101186.44,
-      "drawdown_pct": -1.0
+      "equity": 101123.6,
+      "drawdown_pct": -1.07
     },
     {
       "date": "2026-12-08",
-      "equity": 100639.02,
-      "drawdown_pct": -1.54
+      "equity": 100680.22,
+      "drawdown_pct": -1.5
     },
     {
       "date": "2026-12-09",
-      "equity": 99722.98,
-      "drawdown_pct": -2.44
+      "equity": 99611.79,
+      "drawdown_pct": -2.54
     },
     {
       "date": "2026-12-10",
-      "equity": 98716.09,
-      "drawdown_pct": -3.42
+      "equity": 99081.72,
+      "drawdown_pct": -3.06
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 99224.5,
+      "drawdown_pct": -2.92
     }
   ],
   "trades": [
@@ -468,18 +468,7 @@
       "entry_price": 73.04,
       "exit_price": 72.07,
       "pnl_pct": -1.82,
-      "pnl_rs": -162.54,
-      "exit_reason": "Below 50 EMA"
-    },
-    {
-      "symbol": "GSEC10YEAR",
-      "screener": "Golden Cross",
-      "entry_date": "2026-12-02",
-      "exit_date": "2026-12-09",
-      "entry_price": 30.27,
-      "exit_price": 30.13,
-      "pnl_pct": -0.96,
-      "pnl_rs": -91.06,
+      "pnl_rs": -153.96,
       "exit_reason": "Below 50 EMA"
     },
     {
