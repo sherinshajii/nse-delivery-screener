@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-14",
+  "scan_date": "2026-12-15",
   "initial_capital": 100000.0,
-  "final_value": 98672.8,
-  "total_return_pct": -1.33,
-  "max_drawdown_pct": -3.46,
-  "win_rate_pct": 20.0,
-  "total_trades": 10,
+  "final_value": 98155.02,
+  "total_return_pct": -1.84,
+  "max_drawdown_pct": -3.71,
+  "win_rate_pct": 25.0,
+  "total_trades": 12,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-04",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-05",
       "equity": 100000.0,
@@ -405,61 +400,77 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 101316.11,
+      "equity": 101270.54,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-01",
-      "equity": 102212.65,
+      "equity": 101932.5,
       "drawdown_pct": 0.0
     },
     {
       "date": "2026-12-02",
-      "equity": 101079.89,
-      "drawdown_pct": -1.11
-    },
-    {
-      "date": "2026-12-03",
-      "equity": 99434.56,
-      "drawdown_pct": -2.72
-    },
-    {
-      "date": "2026-12-04",
-      "equity": 100990.12,
+      "equity": 100704.36,
       "drawdown_pct": -1.2
     },
     {
+      "date": "2026-12-03",
+      "equity": 99095.34,
+      "drawdown_pct": -2.78
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 100469.55,
+      "drawdown_pct": -1.44
+    },
+    {
       "date": "2026-12-07",
-      "equity": 101123.6,
-      "drawdown_pct": -1.07
+      "equity": 100560.25,
+      "drawdown_pct": -1.35
     },
     {
       "date": "2026-12-08",
-      "equity": 100680.22,
-      "drawdown_pct": -1.5
+      "equity": 99977.15,
+      "drawdown_pct": -1.92
     },
     {
       "date": "2026-12-09",
-      "equity": 99611.79,
-      "drawdown_pct": -2.54
+      "equity": 98979.84,
+      "drawdown_pct": -2.9
     },
     {
       "date": "2026-12-10",
-      "equity": 99081.72,
-      "drawdown_pct": -3.06
+      "equity": 98441.88,
+      "drawdown_pct": -3.42
     },
     {
       "date": "2026-12-11",
-      "equity": 99224.5,
-      "drawdown_pct": -2.92
+      "equity": 98708.63,
+      "drawdown_pct": -3.16
     },
     {
       "date": "2026-12-14",
-      "equity": 98672.8,
-      "drawdown_pct": -3.46
+      "equity": 98146.56,
+      "drawdown_pct": -3.71
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 98155.02,
+      "drawdown_pct": -3.71
     }
   ],
   "trades": [
+    {
+      "symbol": "JSWCEMENT",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-15",
+      "entry_price": 131.75,
+      "exit_price": 122.86,
+      "pnl_pct": -7.21,
+      "pnl_rs": -684.52,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "NIVABUPA",
       "screener": "High Delivery (>4x)",
@@ -568,6 +579,17 @@
       "exit_price": 3500.6,
       "pnl_pct": -0.71,
       "pnl_rs": -71.49,
+      "exit_reason": "Below 50 EMA"
+    },
+    {
+      "symbol": "GALAXYSURF",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-11-30",
+      "entry_price": 2079.2,
+      "exit_price": 2089.7,
+      "pnl_pct": 0.0,
+      "pnl_rs": 0.31,
       "exit_reason": "Below 50 EMA"
     }
   ]
