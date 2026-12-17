@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-16",
+  "scan_date": "2026-12-17",
   "initial_capital": 100000.0,
-  "final_value": 98366.95,
-  "total_return_pct": -1.63,
+  "final_value": 98589.82,
+  "total_return_pct": -1.41,
   "max_drawdown_pct": -3.71,
-  "win_rate_pct": 23.08,
-  "total_trades": 13,
+  "win_rate_pct": 21.43,
+  "total_trades": 14,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-06",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-07",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-16",
       "equity": 98366.95,
       "drawdown_pct": -3.5
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 98589.82,
+      "drawdown_pct": -3.28
     }
   ],
   "trades": [
+    {
+      "symbol": "GEOJITFSL",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-17",
+      "entry_price": 78.27,
+      "exit_price": 75.66,
+      "pnl_pct": -3.82,
+      "pnl_rs": -381.73,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "SILINV",
       "screener": "High Delivery (>4x)",
