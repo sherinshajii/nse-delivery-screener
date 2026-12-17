@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-16 14:57 UTC",
+  "updated_at_utc": "2026-12-17 10:39 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 4.88,
-      "chg_1m_pct": -4.8
+      "last": 4.89,
+      "chg_1m_pct": -4.41
     },
     "dxy": {
-      "last": 106.31,
-      "chg_1m_pct": 2.67
+      "last": 106.29,
+      "chg_1m_pct": 2.7
     },
     "usdinr": {
-      "last": 92.08,
-      "chg_1m_pct": -2.0
+      "last": 92.29,
+      "chg_1m_pct": -1.26
     },
     "brent": {
-      "last": 84.0,
-      "chg_1m_pct": -9.13
+      "last": 85.95,
+      "chg_1m_pct": -7.72
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 4.86,
-      "date": "2026-12-14"
+      "last": 4.84,
+      "date": "2026-12-15"
     },
     "fed_funds": {
       "last": 3.88,
@@ -56,179 +56,174 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-16 13:38",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee trips on dollar rally; extends gains against euro, pound - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5"
-    },
-    {
-      "published": "2026-12-16 12:22",
+      "published": "2026-12-17 09:16",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
-        "NIFTY AUTO",
         "NIFTY BANK"
       ],
-      "title": "India trains 60 officials of Central Bank of Sri Lanka under specialised leadership development programme by RBI - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkpLWHB0eDhHOTR0QlpoTzcwbHZ6TWswdjJvYUJpQmZGbzc0ajF5ekVXc1FiX0Q0eUI5Z0NzdWJsbzkwZ0p6WFQ4ZFVDSl90Ym93NlRITHNHRE5MYml3RGtKOHVDT3UyZkV0OTk3ckFPbHBYQWNJUV9UbkxKZktJYWg2Qnk3dy1lZTFaTzRLQXVtU3FndmhjNHlJbmNJWHc3RUNCZEJ6M2dtbWprU3puM1B4ZUZFbnluZlcwengwZzVHSkw3U25oUXlfbU1nRTF4bTBKcw?oc=5"
+      "title": "India's bank cash deficit hits near 2-year high on advance tax outflows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmpCTXZLSTg2eGd2RDc1VG5KV0EzSGVyWDU5c3paMGpkSzRTblpPSWFGVzBSQjRkV3gzM05ZVmJrVklnVi1HaXdyRk1KSFZQNGpHN3JCN3h1WXdiNnU3RHUzMFM5RUFRdU51dHRqNHVaUmNIcEs1RGdQOHJrYnMxMHZYOUsyR0dhMy1mdl94WVZBS2owT1M5MU1hV2JXUWwtYUF5RE1QSDBhX3E0eU9CaWxpQjFHQQ?oc=5"
     },
     {
-      "published": "2026-12-16 11:45",
+      "published": "2026-12-17 06:07",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "Indian Rupee gains due to US-India deal, strong PMIs - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2dZQ3VNZlM5YTFwVU5GNDhJN2N2b1pJQmNQbmI2dEU4b1lrQnBXSFFzY3ZUMUVsNkVLQkhsS1QzOHZsQXBCOUVsT1BHX3BpeU5kTVJtTEZpSzRJUzNCMkg3ZEdyeUI1TGZUaGpUc3k3LWlaSnRpS0VnQms4eVFkTi1rSWVsRTVUQWNoY2hDUkFrNXZEMlU0U2FHczgyamR4d0RBSFc4V1RybXFTMk1sdVZrVnFydi1tWHRFYm1B?oc=5"
+      "title": "INDIA RUPEE-Indian rupee slips as corporate dollar bids rise alongside oil, dollar - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGRLZjFxSlE4TUV0aXlzLWpwNm9ndEpVMENJQ0NWRW9fMnVIRjltM2lCRVNINy14UU4zVFlxRXVvZGxJSGlSVXRjQ0x0S25MUGFnNUZwT29LeUFkY3NHWE12YVBNRHh3Z05PckhDMWV4QXVKS2Zfam9FRV9xbFNGck9IYW1yU04weTlLQmlGVFRwNzl2Y1ZXaUFLZk1aaEZvd2Zxd3BjU2RESXRBV3JDOTIzbUU5NVJiUXBLUVlkT0NHa0hCUEFldTBIUnpBZkk?oc=5"
     },
     {
-      "published": "2026-12-16 11:09",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPeUFPZzhGNnJYMXpRbXFfOWhaRnFFOUNaOFZWY1UxakI0a0QxWHhtOUQ5OWtLM1VXQkdVenpfNHdZM0Z5YjBIblpzS1pnSDZzT01yYlhoLTM3QVNEc0J3N0NuX01zWlhTSEV4SS1jeTNrS2NHYmxNMFd6YmxXSEhkX0syUlBSTkR6ZEFoRFdjdnVQay1HVjVxYkEtWDk4RlJZQkhmRmVXaXlNQWVfUTRkb3ZHOGk2WTJ4NHRka2tFZk5Pb0FJNnRYSVpqX2NxdlhZRk94SFQ3ZC0wRzRFTWh2Qld2Tk5nS2lEOWhxUXVBLThyU1dER3doeWEyOU9iamM4QTMxa3d5VVNvMmVNeFF4UUYwMC1nenFrVlRKclAxVzh0WjM3bk5ydzJxaXVlYVBIUVFndEprRTlreUHSAdcBQVVfeXFMTzh6S1FwZFZLU1dFMjZNM1RaSTJScjA4b2dUeWNiZTZqT3EzYkFOV082QXg1dExfMGVKNDJlUjlHYmk5UmExRTB5enlnYzZiMG04ZENvSnpIVGNlbHlvZkp6MGxqQ0RIemd0Z2kteGlPcVlHTUlrYlI3MFVjNGNPQjhFUlV4YmJhWVM2bjhOcDBjV3I4ZnNQNVVVMHdfWm5SN1BLV01fTWhBY0RkTEpzbjB5anVSY3NVNl9nMW5DVU95THpOdWtBOVpxMUVsazRaWllmTjRBNjQ?oc=5"
-    },
-    {
-      "published": "2026-12-16 10:40",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee Weakens to 92.11 Against US Dollar Amid Oil, Strong USD - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFRCcGY4cmRUYzNOY3VBRlBFSDF4NmJjUGtJcWtYMEZmeGdkd0NVZXlXa0pnSENETkdTMHpDN2RhdU40VkVWZzdvbTdBeDZOb0swQU15ckZicHZwXzVKeEN6TnlhLWR6SlRLcVA4LWFVdGw2YTBNa3hzMVRRVDA2UUZkQ3djcTZoNEtrNUp1X2FJZ21EZkhJdE9hNWlYLWNJZFZ5RDBYbWw2U0Jxa1BqZnlR0gG3AUFVX3lxTE9xdkdhUlF4VFE1aWw0aHlLOGZXVHBWMzQweV94WEJPRlUyUTNfTXBnUTVEYzJid3FETi1HN1BoNDlZM1BGTlVfT0JjUHRZRERxTGdrX3dnQ0xpVFBJM1pxNGpsVG84eDUxMTBNek5xeno4Mjk3VFJGV3JobkF2Um5sZ0FCaVVvNVpCTDZKZW1uS3I2bHBtX0JFbUpVVDVhMXdGTHhXSXIyUGxQSDBid09Nd1gzdmRuMA?oc=5"
-    },
-    {
-      "published": "2026-12-16 10:18",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "India's November crude oil imports fall to lowest since August - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTklLNUdNRGxYdTI2d1A2VzFkNkJWQzFrTDRtOF83OTJURzZxSlhLWGFNWG05MDQyc0NWOTZVZ2diY0xDSXR6M1A1dlQxNFhhUTRnTkl5Sk9SaTJESzZSM0lXQld1eEpENXlvTHo4czFfb25tdEpJX0lhUVJIVFdlNlNiRUp4anVMVGJVMXJKbmFKelF2TFUtSDZFc0o1X3d4VmlkdUlabGxhYlJNeVZRX0JMdHlHQ01IV1p0VHBfVGRLSUJNeFVReW5SV3kzMlBqWFEyOFlaVWwtSEdxTHVMbDZqMURlcnVxeU5CNnJESjd2Y2lkUGZQMFB0SE9MLTM1Vm1SNUJuTDFhQdIBjwJBVV95cUxOREtWU0lpNnJYWU5RajQyZy1qSlljTktibE9sYmVkYU1sMV9LYmlqYV9NdW02ci11aVJ1VENIOTByNWtxVkhNeDhPZ3VhV20xa09MZkhFNUUwTXd4TDdPRU9MUEthRTczSlo0Q245MkdsbjBrZjRvS3RSWkhRek5FTTlXemdYUWwxb2VHTUtUbGdrbG1UelE2c1dRcGp3UEhCT1JaS3AteFo4aVNMeVBNaXc3MU54Ul9ZcXNIUzVXelBFZDV2ZWZjaUxKbkg1ZVRvU3hIUnp3Q0hLbjA3d25jbGVQcklLbkstbkxhT0U4YnFNTlJWbFR5b0wyZVROZDhhUENNQjRKdW1oR2hYaFRN?oc=5"
-    },
-    {
-      "published": "2026-12-16 10:12",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "India\u2019s PMI, Trade Deals Give RBI Room to Tackle High Inflation - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5"
-    },
-    {
-      "published": "2026-12-16 08:53",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "India\u2019s crude oil imports drop 16% in November to 5-month low - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGM3RzFTNURLTUNHN0M0V2hUUTB3ckVMZzhKeV95YzJlazJ3M2pFWThJR2h0QkM1SFpZbGVFR3dudG9EUFlwdXJKYnBJTE1ZTVN3cWJYcWFySHMxdHk5X1h0bnJ5dThDLXpFMHd6Z2VnOUplNUMtcmxUQmJNOGxNak5TUUl1RDhPMElzSnZINVRiU2xLOExodDRianBjaF8ySEllcVNQTk5sbW8xSEhIREdxYlRLUEU5MUw0?oc=5"
-    },
-    {
-      "published": "2026-12-16 08:33",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "India's November crude oil imports fall to lowest since August - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5"
-    },
-    {
-      "published": "2026-12-16 08:26",
+      "published": "2026-12-17 05:54",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
-        "NIFTY BANK",
-        "NIFTY FMCG"
+        "NIFTY BANK"
       ],
-      "title": "Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzk1aE43ZEdMUGNJcTFuY1MzX01hZHMyYzJoOVp2elowdTBlYy10TE42a3RBUXpuOGRBNmdndzdVdWxscUo0NnkwSV8zR3lGOXE3Z1BXOGJTbUl1NkdQN3NkN1ZvaG5yWVIzWkw3SDJBRnNRel9TMVBkbHNNRmFHMTBDOGNoaWRWaU1uSHo3N3FqeEFWVXZFaG1kWnowX05Hb1h6VE9nd21wc1oxM2tZSXZqTko0NElnMzZUZTNRb0xNcHotS0VZRlo1VF9WR3F3blVVbDZn0gHbAUFVX3lxTE1TTkVHbW5TLVl2RG9WdFhtbVJRTGh4dmJNOFR1U2o4NlM1cm9NcE00M3VuU0kwOTFoUjRqT1llU2tnS2kwZmRoV2J2akE4LUlVUVpLeXNJZDFUajBIdEw2Y1IzX3JCU2EtcDlGclZzcjQtWTFzZGE4SWZ5V3BlV0s3OWhSMlVROS1JbHMwRy1fUkozWlpSZHJBSmhYaFRhRzFQNW1xUnBIN2M2ajVsTGVBOHdfN2kxTzgzaFRLUW5pSzQ0TjFXSDRGeFNUbGh6S1NNVnRPMUpEQ19aaw?oc=5"
+      "title": "India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTDZHS1pLd1lMWWZkWFd3Z2xiZFlNNnVvcFpEX1N1SGkxMVJlNnItSDJmenRERUIzcDQxSTl1SHBQSVgyVUNEN3dVaEhMa2dRdHNkVEluMi1fM29aaHJFWlpZWlk3ekFUTWZFb2c2ME9TU1ZvMWUtaXlLSjJ6WjE2bTRZSjMxNXVVU0l1TDlDbGlBS1pRM19jZC1OMXRObEpDRGlqTDVEcXVjRVlpMzJmb1NFaDNJMkVWUGt6MjBmb0ZXRTZoNHVjc3FkV3A2XzF4dWF5S2FRUlItNUhIQ0dCU1BZbDVtUE50NjFKcS1tUVY4cG5wQmfSAfsBQVVfeXFMT0tYNndpTXNsekZUNUFHNDN3T1NxZXcxWlB0Ukx1VmNmTXJwN21LXzliLUFFOWswVmVUN0N6elRSb0l3SGtGYmY5dGVibzhwNkQxWHNQUm1hVUFyVk8tLWFNYnFFUGFHU2lLTUpiZHBQQ0N6cGdHbEQ0OW1GVzl0S3dxUWxDYjBGZGhoM3JFbTZsUzBKRHJhQVZTaWdTdkxhMFBjdWFCcmJUZXRDbVJwZ1NyeGJvN2JSMnZOSnBuTmhTVklWSnVUY240d1VrRF9YajB0dFQzM2Nlc3RMUl9NOEdCTGJnc3k2aUhJZzFXdU5HUUFrYm8tNlZlWG8?oc=5"
     },
     {
-      "published": "2026-12-16 07:40",
+      "published": "2026-12-17 05:45",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN1hWcms5RVVQZmUtSjB6M3JPekcyNEp0aWd4aG5GaV9SNFNUZjg5SW5MZUN2N0QwMENvek1RYjBUNlJxQXJJbmJpYjlrejI5QVNXQlJ5OFZaWFdRZHRvWGFvTkFsZG44MElnSjMtM3o4dlhxOFFPemlMaUx4OHJ4cFRmVkh1ckVYTXpKSlZBaHZ0aDNiYjd3RGd4dlgxSjFxWDJlUU4wV1BBU016TEZBbFRMbW91WWwxQ0lDNkk5dVZ6M0xNV0pIUXJrblM0UUYzQ1RIWWJReGPSAd4BQVVfeXFMTTdpSkhod09MUVg5RkpXNDlZX0NOcFF1MWxGTlg3SXVINHd2a3JJZ01aOXdsSUdBNTFCSFN3ZWZ2NmUwOElfY3pmeW5wdE92UkVHYkZUeEwtcFB0Q0t6NmdlN0dxUVlSTGEweXNDNloyZVpTM1Zla2VSN08tbjZkRjJXbmFJLU9qQjBQaFlpZGp4M0tnc1B3RXh4Qm5fYlM3VzlreHlTUThubXVWdUVIN1lpVjVDeFJsWFB6Rm5VZXhLR2gyRlc1MkRUVmdRS3JFRzFNdll5eU43Q3BRVDVB?oc=5"
+    },
+    {
+      "published": "2026-12-17 05:27",
+      "source": "Google News IN",
+      "stance": "TAILWIND",
       "sectors": [
         "NIFTY INFRASTRUCTURE"
       ],
-      "title": "INDIA RUPEE-Rupee treads water as importer dollar bids offset modest inflows - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTGtSLXdabjFVel9rZTZ5aFBYTlVJa1czdnFkU1ZUb1FMU3RMaDQ1SnBreTQwaVJsbVdSaXpiZ3FCdThnVFlfX2xhakQ2S0dJTUJoeE1DV2U5Y3B4TW9Tcmt6dHFuZzNOeUF6eC15VkZWNXFrazZ3OTdlakFheEo1bjJwLXY3UW16SzFlWHhCejFtR2ZMT3FfTEt0RTZhWWxtTHA2Q2huTjNkTDUtYl81aWFmczE5MmVmOWxObE9Sd1FFZWFSSHdZZ3A5cHdGb3hEYnJj0gHYAUFVX3lxTE42YVhtc0lWRGxlTUNrdlBrOThicVcwWmZGTEZzTW44T1NPREFtcGZQdmNwSVY3MFoweDhyTTNXUDY5Z18teWstcUVHbVZyOUFvc0xPUXdBWWtFSW5tRGktcThXSmRXSlpMWFEyekV6MWl2TUpIbmdiLW9EWG9KZWtkU1RoY0h5Q1QzV2F2Z1RaVTJFbjMyX0tMUnlhbW96RFNTY3VvcWVCV2trQTNfXzJ4akdoRTZXN3B1WHNxR2I4RFFUUW03R3BSVjVJWk5JSEZwS0tJbk1ZbA?oc=5"
+      "title": "Carlsberg India IPO: Nilesh Patel outlines growth plans, capex expansion and margin outlook - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0JjS3JvM3NXZTRCeEczTUtJdE01ampQLTBuVzVvcHJ5TWJtRVdhSUpfOXBZenpReTdMSk9yUG9Nb3dvRlZOS3EzYVNsV2lySEZuNlVNMjhFUVpGc3BHZ0N5SU9aNEM3LUFKSnRia19CdE5uN1dfUVJqSmRPOTMwcDBJbTg1YmYyT1RfVFhTcGVEbExRRGVaSWhYOC1iQng3cTk4eHU0TlZaY1lhX29ySDdkMkVwOWYwRHotVms2Z3ZzQdIBxwFBVV95cUxPZVBOTDdlRTVrbXl1WHpMNXY1dHNMZS1XWmhQMzVkeG1xdDI3M0VXV2FwZDc2V3hNaFN0OGh5bWFxZWFrMG9jcGt0azhNLTJGMm40STFLOGZ3TlE3b2VIdTRmZ29zcEItU2poR2FyRzRaZnJNYlBGazUxN0tlV2NRQmdrTDlLWmkxUHNYQXBlRE1NRm5jUnlPRmZNQS1EbVFyenNaX1dRWlN4Y1Q3aWFkakNaMWpsenh6R1pGTUpLXzhhYlhhYi04?oc=5"
     },
     {
-      "published": "2026-12-16 05:37",
+      "published": "2026-12-17 05:10",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Stock Markets Today: Sensex, Nifty Dropped Despite India-EU FTA - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLXRtWndtN1JTU3ZaS2hSWUxSOWwxbVV4RENGUGpyd2luMTVuYUMtbnMzWXA5NS1adEt5dWV5MnpXT2lUWTJ0UWV0cmp1aDE3MGwwTFZDTWRHZG5LUjVQbDRXc29GZldjWGFDdjYwSmd1MlptUDMzVXZUc3pjSXpxNnpqY2Flc1JjQl9CN1lQN280SGhWa1RQbGRxbG9jSzRZcmFUWG5URi1TaFkzOVJYVmRtTnFVZFdaVTdNWHpId3QtbXY2OC1OWDc5VmJkRkY3TmhYYndhN0kzZTI0N2dJRHA4ejhPQ2FOWjdNZTMyWVh6QWPSAfYBQVVfeXFMTTNBbnotOXNlMkJaZmlJakV2NG1Ic0JqcUloZjdQN2xheUFhY2xqTFBwWUdwM0VFV04tOG82NGlrcVdyek1fMjQwVXhzWnRDTWtyZHJYX0pYQmk3c19nZml0LWhDUUwybWJMc2EtQVZDdU1MbjZOeERiOV85d2k2SUVRY0QxUHhZMlFPVUMzdWlDQVBsVS0xM25tNi1IbWdhWkp6SkZuX0JVTnVuNkNQWkdlLXNUM2M2b3QxSWdmMzYzM3MycmdzbGZaWVpreXN4dmRiOXFhZVZ3aWl0X3FxVUlBc0laV1pKN25mMklodHBTSTZCTGh3?oc=5"
+    },
+    {
+      "published": "2026-12-17 04:41",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVdLWW1kbnBqRncxY182eDNLeWxfbnVrUFBXalVRX0RYdjlkRXNrS3ZuVFNXdVlfNGFtMThmcXFlMW5jYkJ6N2hUellaTFFodzM0bmNzaGxUWG9Nc1F2bFljZ3V1WjJ0RVduSnhhd0JzajdUWUh5VlliQ1BER2lqRHB6N3VFN1l1N0gwcUJmQ3g1UVczRjVRazBnNDhWWHNZSXdrWmJBZ3JidHduN09yUHZoTXTSAboBQVVfeXFMTUFGQmE3U3VDSmx6ZG9qZ3FNSElKbE9tUlJpU2Q3SHdENmk3Z2lyaklCQTliUzR2NE1kUG5QYWphUDJLbnZiZ3dWQ01oTkQyel9YWm1QLVE5S0FoTkFiNUtyYllnQ3ZjNGRtMS1uMzJSQlMyLUdPT1BoaFJUa1JBZmk3NDdteXdRajBIY0tvYkRCWlFLYzVmal9YNUk1d3FLcmtLYmlmTjZzQmV4MVVkRnJxLV9jUVRBWWFR?oc=5"
+    },
+    {
+      "published": "2026-12-17 04:40",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Stock markets fall in early trade amid rising crude oil prices - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOTNYZnFkM2t4WlFMMGtydzFwVUFzQ0dlaXZZcUI3MTRTY05SZEhPcWFOeS1PUDJUNXFVc05FZkpTZ0Znd0VvNDB3LXV5WWpaUi1XbjlaLWw1b0xDRHY5bUNJWDFyMFZ2THJXVjdjSVZDdFMyUUY1OHI5aXhqRkZlVkFjQkotSEtRTXd2dDE1U0RyLTJjZUdaU2ZpcS0xQnpjTnc2cTFqVE9aYXdaOEJpUWJiT0Y1VTTSAcQBQVVfeXFMTjdudExDakRiTjltanhOYzh3anFlVXFRSXdDTjB5azBHcGNKQlo1U1hkT1p1ejg5NDYtcERWajduVTRlTFRoWkRULXBKWDJuTFNjODJqLWZxYXhhN2FsYjFHand2T2lQN0hzd3M4cWZHeEx3VG4xYjdVV1l0bkRfSWhEMUV0bXVUNFBRVXlSeWJhd3YzSWhBaFpBcUxkYUhReHBoQzBTTFREZWZTc2MySS1tLTlEOG04cWRHSWl5R2pXOEdmTw?oc=5"
+    },
+    {
+      "published": "2026-12-17 04:33",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "India stocks, rupee, bonds, swaps, call at 10: 00 a.m. IST - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenN0ZjV4eEo5LVV0LTdiLWJsU1RDT2dMbmJZa3F4M1VnVlBydVVtQmdDTmhYcFM5N2l3UENzV29OejJ2NUozOWdENWo0QmE5UnJ4Q0x6cV9WUGdsTlJUOW5hRnpmbzBnWmNUMmU0czgwWXI4X1RkTGFsd3d4TnAxbVJyU081THVONTZIc2g0NlRoQzJMbjJYYjRzT2lPVEdKOENXZGlYbks?oc=5"
+    },
+    {
+      "published": "2026-12-17 04:30",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Indian markets open lower as rising crude oil prices weigh on investor sentiment - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0N5VmZvVEFPVUpQN1gxTG1YeGZWellOQTVSTzhEbUpZRlFPa1dKZ1BueHV2OThFNklQSkxaOUVZT0pIc19OdXpQZ0ZsUVVqUVdLd3FIczBmU2FsQTIteGY4dGYwRktLOEFwNGVyWGpCYS1icXpHbDd4WXl6TkVmOUlqQm9UbnlyOFduMXZubkRVVFRPNUM0THBudllqZ1RMY0pZOWFrTzJPUklxX2gzU2t4QXNqM3U4a0Q0RGZxaWN4RVZ4MWRv0gHUAUFVX3lxTFBwVG50U1k4WXpCNEpFVnJHVUZLalZFMV9CdC1xUERZVDE4N2hBak1pZ2lta21iOTdoWXVoUzBNZjBxVmdNR1hhTl9mSHpKdG8tTHhFMGc5dHFIM0lXSi1RNDhGdDVsa3pFR3YzQ2ZCQTFSNnh4MldGSzZfRlhPQmpzZURCdlNKeEQtT2g4LU5zMUNITlA3NEhRNVl4SXVra2ZmSmUzOEU3QURtR0ZPNFBZbC1PcUt5dEhkMF9Zb2QyQmxWazJvTzJKR3dHYjAxWEZJSEJp?oc=5"
+    },
+    {
+      "published": "2026-12-17 04:25",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI's Forex Rule Shrinks India's Currency Derivatives Market - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWk45NjVDVHZ1R1pIRnlqb2F2Qkk1S1dKRHlRN0NTT28yN0FtQjBlQjVTMG1nT3BZaENZUnhzOWZ1NHJKWEdmUjF2aExNVGM3TXJmbl9VOThCamlDVVRYZllrN3RGYmZzZ2dGX3hPelRVRnNRYVVNT09xNWJTeVlWcGl0RDZyeGlXcUVUeUxKR3diNkxKS1ZEZzNiSHZRMktYSF9TMlh6dw?oc=5"
+      "title": "CCI, RBI approve Bank of America's Rs 18,268-crore investment in Jio Credit - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa003WWYyaHVKMi0waTZwR1pmd19DMXNPeUotWFA0cmVFamtZc29ldUtXRnhCeHg5RXFsZ044b0w1MzF0MXlGbGFaUENOcmIzMlY1THdWUmhzR0NwcDZVSXc3SXZ1YjBYWV9UeldXOWowM3VJUVdzdkVINTRISThiUndrbEJxQUpKTXV3QzhFdlBqd21pdUFXbFNzU3ROSU1fc2FNUTFKVE9mX09RUDhOVUhMV015bGxiVnl0cTVTQ2g2XzAxZUZqamNocjRQN05M0gHWAUFVX3lxTE9qcTRrWTFSaHlrbDh4di1mZlNSSWlIRThsODBYZ08takx6ZERXbEM5Q2c3OTBob3ZRd3FydDFoT19BRVkwWFNNUlllSnlFenZJNEVpMGhYdWVLTmd0d2F2YXhTaVdLOUpLMzNaNGF5SGYtMFd0U3RrcldVUTlPMERlSHFZYktEZVY2eXpCYkx2cl8zM1NxTlJReVRkaDQ1LU9GcUxBQzJhRTZyeDhjNnZxak9ZYm5NdUtiMktSUzBXUGF6ZzhkcENRYTlYQzBGc1BZRVFkTEE?oc=5"
+    },
+    {
+      "published": "2026-12-17 03:49",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Indian Stocks Open Lower as Oil Surges, Rupee Weakens; Gold Gains - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3dpN0o3VTFyMHh2LUh2TVZEUzhqcy1EbU1Za2ZkU2cyRnVPYkJwTmpCSmRsN3pTUXBNb0o1Z2M5UXdmem9SemhTU3NDX29HUUIwbVpEZ2s1RjkwSDVhVmlFUmpPX1NqVXZkSG5INTJsclBCSUJpU2xtT2lxRXI5TThTeUE1T0Q2OTNfSGNXN2g4UUtNTWF2bEJ3aUtuNVJUT1hOYi1zOTZZeGFtZU1JMzFWU29fanZmU293?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-16 13:38",
-      "title": "[Google News IN] Rupee trips on dollar rally; extends gains against euro, pound - Reuters"
+      "published": "2026-12-17 09:16",
+      "title": "[Google News IN] India's bank cash deficit hits near 2-year high on advance tax outflows - Reuters"
     },
     {
-      "published": "2026-12-16 12:22",
-      "title": "[Google News IN] India trains 60 officials of Central Bank of Sri Lanka under specialised leadership development programme by RBI - News On AIR"
+      "published": "2026-12-17 06:07",
+      "title": "[Google News IN] INDIA RUPEE-Indian rupee slips as corporate dollar bids rise alongside oil, dollar - marketscreener.com"
     },
     {
-      "published": "2026-12-16 11:45",
-      "title": "[Google News IN] Indian Rupee gains due to US-India deal, strong PMIs - FXStreet"
+      "published": "2026-12-17 05:54",
+      "title": "[Google News IN] India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times"
     },
     {
-      "published": "2026-12-16 11:09",
-      "title": "[Google News IN] Rupee sheds 12 paise to settle at 92.11 against US dollar - The Economic Times"
+      "published": "2026-12-17 05:45",
+      "title": "[Google News IN] Rupee falls 28 paise to 92.41 against US dollar in early trade - The Economic Times"
     },
     {
-      "published": "2026-12-16 10:40",
-      "title": "[Google News IN] Rupee Weakens to 92.11 Against US Dollar Amid Oil, Strong USD - Rediff MoneyWiz"
+      "published": "2026-12-17 05:27",
+      "title": "[Google News IN] Carlsberg India IPO: Nilesh Patel outlines growth plans, capex expansion and margin outlook - CNBC TV18"
     },
     {
-      "published": "2026-12-16 10:18",
-      "title": "[Google News IN] India's November crude oil imports fall to lowest since August - CNBC TV18"
+      "published": "2026-12-17 05:10",
+      "title": "[Google News IN] Stock Markets Today: Sensex, Nifty Dropped Despite India-EU FTA - Rediff.com"
     },
     {
-      "published": "2026-12-16 10:12",
-      "title": "[Google News IN] India\u2019s PMI, Trade Deals Give RBI Room to Tackle High Inflation - Bloomberg.com"
+      "published": "2026-12-17 04:41",
+      "title": "[Google News IN] Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-16 08:53",
-      "title": "[Google News IN] India\u2019s crude oil imports drop 16% in November to 5-month low - Investing.com India"
+      "published": "2026-12-17 04:40",
+      "title": "[Google News IN] Stock markets fall in early trade amid rising crude oil prices - The New Indian Express"
     },
     {
-      "published": "2026-12-16 08:33",
-      "title": "[Google News IN] India's November crude oil imports fall to lowest since August - Reuters"
+      "published": "2026-12-17 04:33",
+      "title": "[Google News IN] India stocks, rupee, bonds, swaps, call at 10: 00 a.m. IST - marketscreener.com"
     },
     {
-      "published": "2026-12-16 08:26",
-      "title": "[Google News IN] Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-17 04:30",
+      "title": "[Google News IN] Indian markets open lower as rising crude oil prices weigh on investor sentiment - PSU Watch"
     },
     {
-      "published": "2026-12-16 07:40",
-      "title": "[Google News IN] INDIA RUPEE-Rupee treads water as importer dollar bids offset modest inflows - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-17 04:25",
+      "title": "[Google News IN] CCI, RBI approve Bank of America's Rs 18,268-crore investment in Jio Credit - cfo.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-16 05:37",
-      "title": "[Google News IN] RBI's Forex Rule Shrinks India's Currency Derivatives Market - BW Businessworld"
+      "published": "2026-12-17 03:49",
+      "title": "[Google News IN] Indian Stocks Open Lower as Oil Surges, Rupee Weakens; Gold Gains - Investing.com India"
     }
   ]
 }
