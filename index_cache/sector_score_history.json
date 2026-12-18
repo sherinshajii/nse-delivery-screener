@@ -142,11 +142,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 79.6,
+      "leadership_score": 79.5,
       "leadership_rank": 3,
       "future_potential_score": 95.7,
       "future_potential_rank": 1,
-      "combined_score": 87.7,
+      "combined_score": 87.6,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 84.1,
+      "leadership_score": 84.0,
       "leadership_rank": 2,
       "future_potential_score": 83.8,
       "future_potential_rank": 2,
@@ -598,11 +598,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 62.7,
-      "leadership_rank": 12,
+      "leadership_score": 63.2,
+      "leadership_rank": 10,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 62.7,
+      "combined_score": 63.2,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -751,7 +751,7 @@
     {
       "date": "2026-12-18",
       "leadership_score": 69.0,
-      "leadership_rank": 7,
+      "leadership_rank": 6,
       "future_potential_score": 60.0,
       "future_potential_rank": 15,
       "combined_score": 64.5,
@@ -902,11 +902,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 58.3,
-      "leadership_rank": 16,
+      "leadership_score": 58.8,
+      "leadership_rank": 15,
       "future_potential_score": 60.0,
       "future_potential_rank": 18,
-      "combined_score": 59.1,
+      "combined_score": 59.4,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1054,11 +1054,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 49.5,
-      "leadership_rank": 26,
+      "leadership_score": 54.8,
+      "leadership_rank": 22,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 49.5,
+      "combined_score": 54.8,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1206,11 +1206,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 69.2,
-      "leadership_rank": 6,
+      "leadership_score": 68.8,
+      "leadership_rank": 7,
       "future_potential_score": 60.0,
       "future_potential_rank": 17,
-      "combined_score": 64.6,
+      "combined_score": 64.4,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1358,11 +1358,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 58.7,
-      "leadership_rank": 15,
+      "leadership_score": 58.4,
+      "leadership_rank": 17,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 58.7,
+      "combined_score": 58.4,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1510,11 +1510,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 52.9,
-      "leadership_rank": 21,
+      "leadership_score": 52.7,
+      "leadership_rank": 23,
       "future_potential_score": 74.0,
       "future_potential_rank": 5,
-      "combined_score": 63.5,
+      "combined_score": 63.4,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1662,11 +1662,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 63.1,
-      "leadership_rank": 10,
+      "leadership_score": 62.9,
+      "leadership_rank": 12,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 63.1,
+      "combined_score": 62.9,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -1814,7 +1814,7 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 63.0,
+      "leadership_score": 62.9,
       "leadership_rank": 11,
       "future_potential_score": 67.0,
       "future_potential_rank": 8,
@@ -1966,11 +1966,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 44.1,
+      "leadership_score": 43.7,
       "leadership_rank": 31,
       "future_potential_score": 66.5,
       "future_potential_rank": 9,
-      "combined_score": 55.3,
+      "combined_score": 55.1,
       "classification": "MACRO-STRONG / MARKET-WEAK",
       "confidence": "HIGH"
     }
@@ -2118,11 +2118,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 42.1,
+      "leadership_score": 42.3,
       "leadership_rank": 33,
       "future_potential_score": 68.5,
       "future_potential_rank": 7,
-      "combined_score": 55.3,
+      "combined_score": 55.4,
       "classification": "MACRO-STRONG / MARKET-WEAK",
       "confidence": "HIGH"
     }
@@ -2270,11 +2270,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 71.4,
+      "leadership_score": 71.0,
       "leadership_rank": 4,
       "future_potential_score": 60.0,
       "future_potential_rank": 19,
-      "combined_score": 65.7,
+      "combined_score": 65.5,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -2422,11 +2422,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 59.6,
+      "leadership_score": 59.7,
       "leadership_rank": 13,
       "future_potential_score": 60.0,
       "future_potential_rank": 16,
-      "combined_score": 59.8,
+      "combined_score": 59.9,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -2574,11 +2574,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 50.1,
-      "leadership_rank": 24,
+      "leadership_score": 50.4,
+      "leadership_rank": 25,
       "future_potential_score": 76.3,
       "future_potential_rank": 4,
-      "combined_score": 63.2,
+      "combined_score": 63.3,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -2726,11 +2726,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 57.0,
-      "leadership_rank": 18,
+      "leadership_score": 56.9,
+      "leadership_rank": 19,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 57.0,
+      "combined_score": 56.9,
       "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -2878,12 +2878,12 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 54.2,
-      "leadership_rank": 20,
+      "leadership_score": 58.3,
+      "leadership_rank": 18,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 54.2,
-      "classification": "RECOVERY CANDIDATES",
+      "combined_score": 58.3,
+      "classification": "WEAKENING LEADERS",
       "confidence": "MEDIUM"
     }
   ],
@@ -3030,12 +3030,12 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 52.6,
-      "leadership_rank": 22,
+      "leadership_score": 56.9,
+      "leadership_rank": 20,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 52.6,
-      "classification": "RECOVERY CANDIDATES",
+      "combined_score": 56.9,
+      "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
   ],
@@ -3182,11 +3182,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 64.7,
+      "leadership_score": 64.5,
       "leadership_rank": 9,
       "future_potential_score": 61.0,
       "future_potential_rank": 14,
-      "combined_score": 62.9,
+      "combined_score": 62.8,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -3334,11 +3334,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 59.6,
+      "leadership_score": 59.4,
       "leadership_rank": 14,
       "future_potential_score": 66.3,
       "future_potential_rank": 11,
-      "combined_score": 63.0,
+      "combined_score": 62.8,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -3486,11 +3486,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 56.2,
-      "leadership_rank": 19,
+      "leadership_score": 56.7,
+      "leadership_rank": 21,
       "future_potential_score": 63.0,
       "future_potential_rank": 13,
-      "combined_score": 59.6,
+      "combined_score": 59.9,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -3638,11 +3638,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 51.0,
-      "leadership_rank": 23,
+      "leadership_score": 50.8,
+      "leadership_rank": 24,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 51.0,
+      "combined_score": 50.8,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -3790,11 +3790,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 39.2,
+      "leadership_score": 38.8,
       "leadership_rank": 35,
       "future_potential_score": 57.5,
       "future_potential_rank": 22,
-      "combined_score": 48.4,
+      "combined_score": 48.1,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -4094,11 +4094,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 45.0,
+      "leadership_score": 44.8,
       "leadership_rank": 29,
       "future_potential_score": 72.4,
       "future_potential_rank": 6,
-      "combined_score": 58.7,
+      "combined_score": 58.6,
       "classification": "EMERGING LEADERS",
       "confidence": "HIGH"
     }
@@ -4246,11 +4246,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 38.3,
+      "leadership_score": 38.1,
       "leadership_rank": 36,
       "future_potential_score": 58.7,
       "future_potential_rank": 21,
-      "combined_score": 48.5,
+      "combined_score": 48.4,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -4398,11 +4398,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 41.9,
+      "leadership_score": 41.8,
       "leadership_rank": 34,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 41.9,
+      "combined_score": 41.8,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -4550,11 +4550,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 64.7,
+      "leadership_score": 64.9,
       "leadership_rank": 8,
       "future_potential_score": 66.5,
       "future_potential_rank": 10,
-      "combined_score": 65.6,
+      "combined_score": 65.7,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -4702,11 +4702,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 58.2,
-      "leadership_rank": 17,
+      "leadership_score": 58.4,
+      "leadership_rank": 16,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 58.2,
+      "combined_score": 58.4,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
     }
@@ -4854,11 +4854,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 49.7,
-      "leadership_rank": 25,
+      "leadership_score": 49.6,
+      "leadership_rank": 26,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 49.7,
+      "combined_score": 49.6,
       "classification": "RECOVERY CANDIDATES",
       "confidence": "MEDIUM"
     }
@@ -5006,11 +5006,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 44.8,
+      "leadership_score": 44.6,
       "leadership_rank": 30,
       "future_potential_score": 65.6,
       "future_potential_rank": 12,
-      "combined_score": 55.2,
+      "combined_score": 55.1,
       "classification": "EMERGING LEADERS",
       "confidence": "MEDIUM"
     }
@@ -5158,11 +5158,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 70.4,
+      "leadership_score": 70.5,
       "leadership_rank": 5,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 70.4,
+      "combined_score": 70.5,
       "classification": "STRONG LEADERS",
       "confidence": "MEDIUM"
     }
@@ -5311,7 +5311,7 @@
     {
       "date": "2026-12-18",
       "leadership_score": 48.0,
-      "leadership_rank": 27,
+      "leadership_rank": 28,
       "future_potential_score": 59.5,
       "future_potential_rank": 20,
       "combined_score": 53.8,
@@ -5462,11 +5462,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 33.0,
+      "leadership_score": 32.9,
       "leadership_rank": 37,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 33.0,
+      "combined_score": 32.9,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }
@@ -5766,11 +5766,11 @@
     },
     {
       "date": "2026-12-18",
-      "leadership_score": 47.7,
-      "leadership_rank": 28,
+      "leadership_score": 48.6,
+      "leadership_rank": 27,
       "future_potential_score": null,
       "future_potential_rank": null,
-      "combined_score": 47.7,
+      "combined_score": 48.6,
       "classification": "LAGGING SECTORS",
       "confidence": "MEDIUM"
     }

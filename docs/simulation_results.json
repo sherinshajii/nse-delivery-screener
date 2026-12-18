@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-17",
+  "scan_date": "2026-12-18",
   "initial_capital": 100000.0,
-  "final_value": 98589.82,
-  "total_return_pct": -1.41,
+  "final_value": 99029.27,
+  "total_return_pct": -0.97,
   "max_drawdown_pct": -3.71,
-  "win_rate_pct": 21.43,
-  "total_trades": 14,
+  "win_rate_pct": 20.0,
+  "total_trades": 15,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-07",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-10",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-17",
       "equity": 98589.82,
       "drawdown_pct": -3.28
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 99029.27,
+      "drawdown_pct": -2.85
     }
   ],
   "trades": [
+    {
+      "symbol": "FOODSIN",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-18",
+      "entry_price": 48.39,
+      "exit_price": 46.85,
+      "pnl_pct": -3.67,
+      "pnl_rs": -352.6,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "GEOJITFSL",
       "screener": "High Delivery (>4x)",
