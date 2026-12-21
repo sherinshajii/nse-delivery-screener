@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-18",
+  "scan_date": "2026-12-21",
   "initial_capital": 100000.0,
-  "final_value": 99029.27,
-  "total_return_pct": -0.97,
+  "final_value": 98444.23,
+  "total_return_pct": -1.56,
   "max_drawdown_pct": -3.71,
   "win_rate_pct": 20.0,
   "total_trades": 15,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-10",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-11",
       "equity": 100000.0,
@@ -457,6 +452,11 @@
       "date": "2026-12-18",
       "equity": 99029.27,
       "drawdown_pct": -2.85
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 98444.23,
+      "drawdown_pct": -3.42
     }
   ],
   "trades": [

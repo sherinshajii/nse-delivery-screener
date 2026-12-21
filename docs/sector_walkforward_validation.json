@@ -1,7 +1,7 @@
 {
   "module": "WALK_FORWARD_HISTORICAL_VALIDATION",
-  "generated_at_utc": "2026-12-18T18:32:50Z",
-  "as_of_date": "2026-12-18",
+  "generated_at_utc": "2026-12-21T11:21:10Z",
+  "as_of_date": "2026-12-21",
   "benchmark_used": "NIFTY 500",
   "step_trading_days": 21,
   "weight_schemes_tested": {
