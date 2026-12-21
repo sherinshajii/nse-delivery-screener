@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
-  "generated_at_utc": "2026-12-21T11:18:59Z",
+  "generated_at_utc": "2026-12-21T21:54:29Z",
   "as_of_date": "2026-12-21",
   "benchmark": "NIFTY 500",
   "weights": {
@@ -56,9 +56,9 @@
     "risk_off_votes": 1,
     "indicators": {
       "india_vix": {
-        "latest": 13.61,
-        "chg_1m_pct": -15.49,
-        "date": "2026-12-21"
+        "latest": 13.39,
+        "chg_1m_pct": -14.0,
+        "date": "2026-12-18"
       },
       "nifty_500": {
         "latest": 23916.5,
@@ -71,23 +71,23 @@
         "date": "2026-12-21"
       },
       "dxy": {
-        "latest": 106.14,
-        "chg_1m_pct": 2.16,
+        "latest": 106.18,
+        "chg_1m_pct": 2.2,
         "date": "2026-12-21"
       },
       "us_10y_yield": {
-        "latest": 4.98,
-        "chg_1m_pct": -1.72,
-        "date": "2026-12-18"
+        "latest": 5.01,
+        "chg_1m_pct": -0.83,
+        "date": "2026-12-21"
       },
       "brent_crude": {
-        "latest": 87.92,
-        "chg_1m_pct": -4.41,
+        "latest": 88.76,
+        "chg_1m_pct": -3.5,
         "date": "2026-12-21"
       },
       "gold": {
-        "latest": 3663.1,
-        "chg_1m_pct": -0.61,
+        "latest": 3633.8,
+        "chg_1m_pct": -1.4,
         "date": "2026-12-21"
       },
       "usd_inr": {
@@ -109,7 +109,7 @@
     "rbi_policy_context": {
       "repo_rate_pct": null,
       "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-21",
       "status": "MISSING",
       "india_10y_yield_pct": null,
       "india_cpi_yoy_proxy_pct": null,
@@ -118,12 +118,12 @@
     },
     "supporting_evidence": [
       "NIFTY 500 1M return positive (+1.21%).",
-      "India VIX subdued (13.61 < 15), indicating contained implied volatility.",
-      "Brent crude 1M move contained (-4.41%).",
+      "India VIX subdued (13.39 < 15), indicating contained implied volatility.",
+      "Brent crude 1M move contained (-3.50%).",
       "Market-wide FII net inflow: \u20b94126.17 Cr."
     ],
     "conflicting_signals": [
-      "US Dollar Index (DXY) rising over 1M (+2.16%), a headwind for EM flows."
+      "US Dollar Index (DXY) rising over 1M (+2.20%), a headwind for EM flows."
     ],
     "regime_sensitivity_note": "Different Indian sectors react differently to the same RORO regime; historical sector outperformance by market regime is computed per sector in the output rows below."
   },

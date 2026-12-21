@@ -148,10 +148,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 106.141,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 106.183,
+      "revision_status": "REVISED"
     }
   ],
   "brent_crude": [
@@ -303,10 +303,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 88.0,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 88.76,
+      "revision_status": "REVISED"
     }
   ],
   "natural_gas": [
@@ -458,10 +458,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 3.533,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 3.485,
+      "revision_status": "REVISED"
     }
   ],
   "gold": [
@@ -613,10 +613,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 3665.8999,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 3634.2,
+      "revision_status": "REVISED"
     }
   ],
   "copper": [
@@ -768,10 +768,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 5.5055,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 5.495,
+      "revision_status": "REVISED"
     }
   ],
   "aluminium": [
@@ -923,10 +923,10 @@
       "observation_date": "2026-12-21",
       "original_publication_date": "2026-12-21",
       "retrieval_date": "2026-12-21",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 2793.0,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 2813.25,
+      "revision_status": "REVISED"
     }
   ],
   "usd_inr": [
@@ -1197,10 +1197,10 @@
       "observation_date": "2026-12-18",
       "original_publication_date": "2026-12-18",
       "retrieval_date": "2026-12-18",
-      "revision_date": null,
+      "revision_date": "2026-12-21",
       "original_value": 13.4075,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 13.39,
+      "revision_status": "REVISED"
     },
     {
       "observation_date": "2026-12-21",

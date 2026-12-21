@@ -110,7 +110,7 @@
         "ATH_1Y": 1077.85,
         "DIST_ATH_PCT": -7.63,
         "SYMBOL": "INDUSINDBK",
-        "DELIV_MULT": 4.35,
+        "DELIV_MULT": null,
         "MOM_SCORE": null
       },
       {
@@ -258,7 +258,7 @@
         "ATH_1Y": 4446.8,
         "DIST_ATH_PCT": -3.57,
         "SYMBOL": "BSE",
-        "DELIV_MULT": 5.94,
+        "DELIV_MULT": null,
         "MOM_SCORE": 7
       },
       {
@@ -856,7 +856,7 @@
         "ATH_1Y": 435.25,
         "DIST_ATH_PCT": -9.66,
         "SYMBOL": "NAZARA",
-        "DELIV_MULT": 7.37,
+        "DELIV_MULT": 23.65,
         "MOM_SCORE": 7
       },
       {

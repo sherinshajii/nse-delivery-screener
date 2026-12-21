@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-21 11:18 UTC",
+  "updated_at_utc": "2026-12-21 21:53 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 4.98,
-      "chg_1m_pct": -1.72
+      "last": 5.01,
+      "chg_1m_pct": -0.83
     },
     "dxy": {
-      "last": 106.14,
-      "chg_1m_pct": 2.16
+      "last": 106.18,
+      "chg_1m_pct": 2.19
     },
     "usdinr": {
       "last": 92.36,
       "chg_1m_pct": -1.0
     },
     "brent": {
-      "last": 87.9,
-      "chg_1m_pct": -4.44
+      "last": 88.78,
+      "chg_1m_pct": -3.48
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 4.99,
-      "date": "2026-12-17"
+      "last": 4.98,
+      "date": "2026-12-18"
     },
     "fed_funds": {
       "last": 3.88,
@@ -54,176 +54,6 @@
     "budget_capex": "\u20b912.2L Cr Public Capex & Infra Execution",
     "pli_status": "PIB/DPIIT PLI Schemes (Auto, Electronics, Pharma, Steel)"
   },
-  "sector_alerts": [
-    {
-      "published": "2026-12-21 11:11",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Sensex and Nifty decline amid high crude oil prices - Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGFyQy0zcnVtNWVuSTRYS2xxYkpUSHJENnJ4eEdYcUpoOE95ZUNZYTdRaWVOcGt0SmVhaGxfa2hkMEtHUnBrYURvWElYRTBycTczOUUxcUo4RWZXcDhGajR2NjBTTVRPdTBWTjFkN0ZQNU5lMDF5RDZBVXA0WmVOZHlPR0NvRVlfa2lqNDllMXVpRVJjdzVjSTRQQXBNWGRK0gGmAUFVX3lxTE1SQlpZOG1KZE1xcmpMMGlsREVYZGxENnlmdEFNV3locFFCS1ItUUFlSGIxRC1JcWJJdHM5QTA2bm9STFNmamJwVG5DeHRqQUlkWnpEZkQxdllPOV9wWWRRc1dsRF9IVkpfY3dEUEdUdDhKY2p1VV9nUWNaOHhPSTdEMW8wdVh2ZHhmUTNuT294OXFRdjZSUGhOakdpNk0tRTNVV2tzcUE?oc=5"
-    },
-    {
-      "published": "2026-12-21 11:01",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Quantum-proofing Indian finance: Can RBI\u2019s SETU bridge the 2029 deadline? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnh4MC04V2NCVXhzbC1pellvRTBtUk1FU0w5Nld0QUxOUjU3N2JCN1NDZS1aUUtSclFZN18yMUNnZG02bTAxQTJIbGlGcG4zeTJHWGZxMDJQVWZMZVpSa1FiZzZ1UzdHeFdqLWVBVXFwNkFxVldQS0VydmM4ZEtJcllsRGs0OVNuX3pvQUZ4QlpmZ3FTanRabFJrMzFxRlYxaVZrSzRndC1pR0p2cWkwemVUUdIBuAFBVV95cUxPeEp1MkFXTTE0S1dlbldVREl4aHBieUtZNTVlbWJ5dnNObUhPbHl6OFMxUXllVGwxRE5oVDlrU3FfeU5rTjZuaFNsWDVaWld6Zm93Vm9pNmFweGRGUkNXMWhqSGE4YWF1RFQ2QjJ0SDZyVE1zYWQzSXEwemFrVnNWSTFreFdUaUhDbzI5ZXNYTHBwQktzX1QwbHpLWl8ySG9aNXM2SThUOG82Z3hCYzJma1drUDZmUVR0?oc=5"
-    },
-    {
-      "published": "2026-12-21 10:17",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "BharatPe gets final RBI nod for online, offline payment aggregator licences - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNjcGx6YU9wNXVpX0NHVHZueHJzTUtySWhneXh3NFEtU1pNcjQ5b0g0djFYdFp3YkhhNU9zVGJ1WklTT2RnRFpDYW9ndzAtMXZUeTFLQi1vRzdKUEpSS2NoT1lDYkNaVGNXbF81YXhzd2RrUWVZZG92SmRZRExZNHdHdm5ZMG5POFRZMnhUb2FZRWs1OG1mOEpOOVJGczJzRkRzY2NVSjFicjZKSDNNbzZmaVdzcFZZRm9DcXZfZHhZT3VIaDE2Uk5lOVVaaVZ50gHeAUFVX3lxTE9oQl9pNGRyMzVrTjNDaWJNdjV5WGVWOW90bTMyLXBXNDhlNnFjUS1oRFdsVi14eVRWT0VabUNiUGhnS3E5U0h5TkF2VVdvZnFkUXBpTWU0R1ktOGZUQi1sT2x6RF9HdXZLdDdwdUppQVl4YWVQektzWjNZWFFRLXJfdTJlSHhPWU90c1dXWlJmVzh0bXJkRGpqOWcwTnpnbnpZVDRoZ0VZbVBxT2N2cllUQ0NNeGtqdThGR0oxbkQ0dldaQnBFaUNBeTZRS05oZUxiY2diOFZGNWNtdXJwUQ?oc=5"
-    },
-    {
-      "published": "2026-12-21 10:01",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "BharatPe gets final RBI approval for its payment aggregator business - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVjBZWGNiU3lNTnh5d2NTSENtRTJUbVVFWVdCWWdST3BsM09rM1ZRSk83RXVRMzdSYk9WVlcybFhYYjFOZFdHMkFVMzZUVzdTUDBUbFY2UzF2ZHJGTE9ZMTQxN0wxQVZsOHVkTmJuNkpoaHhJV1BneHRaWFdWVlJuX09KMGtNUWZSUTJKWVV3OVRRMGl2ZnVzSWFmRnpCMzNfM1g0b3hYLW5DWUV2MWVpNUQwWTFKbGFfa29GUTdUdjFFTlZWS2U4OEZlYU1Fd3VhTUl1M3h30gHbAUFVX3lxTE1xejVUQm03NklkSTRBMnMzcXphMFRVNXlIZ1lZS19YdjdOYzd1VHpfZnA4Z0dUMjNTQTRyTlFvX3JqTDhvREY4dUlOaWNUQkR2V2NRSi15LW90S3NFYk5vX0U1cE1maVl6LTZfTk5XX3hSWUx2MER5X3VyYnJJZW5IeG1vazJkM1J3d0EtcC1vWlRjd3V3QkhfV1NDTEpJVmJsWW1xWGRBV1NzbjFqTFhNMmpUWTJNMFBzZFFIc2xhVmlpazUtZ3Q4R05PcV95SVk3aFpBNndmTG43dw?oc=5"
-    },
-    {
-      "published": "2026-12-21 09:45",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "BharatPe secures RBI's final approval for Payment Aggregator Licences (physical and online) - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOeXZIYVktalJKQjJxMmpyTnY2cXpua2dvbWd6LUtuOXF6UmUtWHhNeEMtb05iRzlQbV96Ry1fYVBHVWlFbmpfLUNHV2Vhbmd6VVBmU3pPMkJrMVVSUzVxS3c1dWRaS1BaLVN2cG01dTVvNWxkeE5SWWhoVi1CaFJYMlFVcHRMR0pvclh0em9fdEZHT3o4UEdMUU5vekFJYTRVcUlBTHY0a01UTzVmR19fN3VwTUZwdjhtV041LTgxUldBZ3dJZlVPQ0c1d1RKVXdJZk9FVVBuRlQ3NnBmNDFUUnhKTFFnaDM2TGE3aHJhOWF4VndGbkFxZmhFVnJPWVd5a1V3MVBKUnpvQTVidDFGX2pwcVRPOEcxQ2tKcXdCakLSAegBQVVfeXFMTVd6Yi1HS0tERkM1S0F3Y1NYSU52eUFUcUhGcksyN1lkUlBNalRqOWh0VEVFUVo0Y3dHRU05ZmVHdVlfY0N2eGpEdlpQRTJFcEpwS2poZ3VVUEd4c21MdGlVOEh2bXJfMGdlLTE1SWx2Rk00WEFwNEtuSjRjV3Z4OUVybGJHQzM2TGNnV2piYVdEMk9fVkRnek1iUDA1c3JzWFJvenUwbFZPOW82ejhUbnR2cVdMX0tycm5BY0puSnN4VXl2Z3dQeXBZU3ExWEVBMmdDSU9MS0l0OVloRmFfS0RyXzRiY2FFcw?oc=5"
-    },
-    {
-      "published": "2026-12-21 09:27",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI money mule rules put bank debit holds under scrutiny - FinTech Global",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2QwN3pqdWRaLVV1NlQwcE53TXZ0ckE3UGR5N01jaWlIWVcyUW96aFlwWk9pS25CQTFmdHE5Y1N0TUpXSThUWmJtd18tVWk3VkU2RWZORVVod1NfR3kxdWpyNzdERmpXcno5U3BqdnhiUEJrOVdhTEZqOXdIZlFxUWxCWDVjSGNGS21zODJsMzZEeEF6ZHc?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:58",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Indian Rupee faces cross currents as higher G-Sec yields and RBI hike bets collide - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlFXalIwTTY5UnN5VnEwenJUcnhHQ2lDTVN0bFc1U2RybE9qQmVNZlFHZTl1UTVwSzNUN1hkZk1QTVQwdjBTNlU3a284ZlNsMHcyTV81anNBa2g5bTl6WmNtbVlHUUFsS3VQTkF3SnBTWEkzMlVac3RiT1p3cDY1ZmpDb202Nm1aX29rOEJHR1Y1SDYxM25DUW11ZTNWZWpCcnIzcGxfbGNTM29ZRFhRYkZkNjZJYTJCSzRjNUNiSmM2Z00?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:44",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY2RrMTFVd1JONkVSY1BrQWdJZkNBTkI4blZGclhrZWducENEbFppMWt2NEI5MGNZbUotRnJua2Rkd1RGYW92Q3lzOEE1bldHUm5meHFhTl9FNHRJSFQwR3FmOVVHYVJVRGw4VFJPUjNDbS1zaU9Demd0dVJJZnlVd1NabHd5aVNSUlJYYk5QaHRsZjVzbmNjNGhLVjdZTm1VOEkwLWxyeVdBX3lwQ2xURkNYVG1idmF5NHFqbkp5MWo3VXl0X2V3Zkl3QV9DekJ2cVQ5Y3R4Y3MxRjQtNDBZeGxRMVhOQ3RVbEdPZ0F2aUo?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:29",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI\u2019s New NBFC Rules | Scale-Based Regulation & 2026 Deadline (Video) - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOenlic19mU25RMTJSMlhmZnl3UGZSVlhWaTBzVVdBRHlOTjlqT2xIV0dESWo0SmRCb01rYW84R1RVVDFDaFprSFRkdnhsNHhwcklMV2cyV0tCN2hueFk3eVFScnBUcTRPaHZkaTFhSHNWRW1aYzhQcU9qWGtFZUdUVGwzQUZMcmtRRlZLRy1adGp2WlZCcHFseTVDbG11aEowUk5aZ1VNczVERWxDYUZJMU1WWXBfcDRFYklod3V0ZHBaTTdiSGlNb0pB?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:08",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Not US, China Or Korea: This Stock Market Stole The Show In 2026, Where India Stands? - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFctbElqb3BiT2l0SlNGRW5UeWZLSWdOU1RQZkNGUllLNkFCMmxIcGs1RktuTzNZbHBHRkRxWGU0aFZ2NFo1aThYNlY0RnBVamtzdDgtVUlETVRSX0hXVUNHNER5Q2pxNXRseDZxeFF1VzVLbGVEMllDZ0FXaWZsRFRYcHdkRmZ2bUdOcEpnN0g1YVpuaFNfR3hEeVlZdmk3RVBBVnhJcjR6NlZrZjFNMFZzdTFXbW0yekM5Um9WQ2J4b2PSAcsBQVVfeXFMTXFNelBzcWxadkRiWFlmR005a1FkUXJKclgyWGV1dnFIZXI3ZXZudHRFR2dQSmNoc0ZiSTAwQXZoUVBIYW9FV0pjbXdlSmZJbi1oN055OFhpMVMyRWo1QkJBaklEVUplMVJab2pXN3p0VE5jeWRBeWJ5T0lpd2QwbGdRcW55eDZjVGYyc0JnMU14QnFZT3Y1U3ZxR09XV3JzMnFJNHFOWmVGTG1mcEJpdl9QUzhWV29ZRVh4eEozVVhZSkJQUF9JUmc3eXM?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:03",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE"
-      ],
-      "title": "India's capex cycle gains pace, but experts split on its sustainability - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNZ1BkMGpJQ08xWlFFakdpZ3VjdzFzT01USmpSX25wbkhzYlJJd3ZCZ05LUk1mbmphZnBoNFI1OTdGSVRsSmpKcVRZMkp5U2xFTzR1TGNOM0REWW1yYllTaC1IZUtOVFFNY2ZXdUtFaUZWdWszdGktV19zeGJRbk5ORXZtMXNsSDdMVzhjcEF6a1lfOGhQOXYwZ3dfUjVERy1ZZXF5VVBiTUszT0pGcFM0T0l3U0FJT3RSNzg1Tkk1MEF1OUcyUDZNbXpiY1RBRzhqTjVSSzQ0MnQtdXFPUnZOUVlhelhweVlLVVAxdmx3My1pSEMtS3h0Z3Y2cV9TM3ZtVEJJaU9jWXZ0VmFvTVlFd2l5UW1aMmZqWGdCeFhOUE1tTGozNWxUN0VBVFVUNEQ2YzNz0gG4AkFVX3lxTE0yUl9rLTVfQW9tNVRnUUFmZDZHYVROYkt2Nkg4LUlQWTNlLWM2QjY3aG94bGhYeHFlY2RELV8wM29Jamt3b2tVdld2REhZOC1DRjNMSzZWVUdZR3UyQW05WEMtMkN5Z25aVGxWV250QzRmaEctUXBDdDlyVDR3RVprUW9iWFM5dDdUOVBWQ1ZJUFVOaGxicFBsWE1EUDFMNzNOcTFudGlsZjZCU3hiS1BJOWFjNkpyT3gxLVRwRGp4R054UXpHNWdTQkY4VEdHblNLSzlwek1HTkxHcVdvSmRmWUpnN28xU0hTLUZaaG94dExYUFl2T1pwbjJDUW5qelE5cjhwZkZoTy1GRk0tQ3MxVDA2UDhhclZURHgtYUVSOXZsLUFZU1pEbmktYll6WGd5S1RJbHg1cQ?oc=5"
-    },
-    {
-      "published": "2026-12-21 08:03",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Gold loans: Finance Ministry says RBI advises NBFCs to give borrowers more time, auction as last resort - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVDdubk1oUEoyaGlQN3k0R3Qwd3R4dEZOVF9HQVBlMUVvbkM0X2FhS0hfMFNNcnBTU1RnYUZWSi15Y0xabGxwZ3hYZmpkeGJHUVZRbzNDTldJSlR4dU1FZXJKVmlVM3N4b3NIZjl5ZFRZVlI4RjhqN3VBTURXTDM2YzNYNE1YVjhIMnFQdFlhOWRiNDJiaEtZV19LemJYVld5LTZqbzFBS1R1aS1MMTFPeXhDaTlMSzdJMFo1d1FTRG1USEk1amx1b0c5YTFRbnRZYnRBakxlNVdWNVdTdG05Z1JBVEdxMUFZMjRvaTJZY0FsY1BWSTZlTVJaeWJPS2MxQWdDeA?oc=5"
-    }
-  ],
-  "live_headlines": [
-    {
-      "published": "2026-12-21 11:11",
-      "title": "[Google News IN] Sensex and Nifty decline amid high crude oil prices - Mathrubhumi English"
-    },
-    {
-      "published": "2026-12-21 11:01",
-      "title": "[Google News IN] Quantum-proofing Indian finance: Can RBI\u2019s SETU bridge the 2029 deadline? - Livemint"
-    },
-    {
-      "published": "2026-12-21 10:17",
-      "title": "[Google News IN] BharatPe gets final RBI nod for online, offline payment aggregator licences - Fortune India"
-    },
-    {
-      "published": "2026-12-21 10:01",
-      "title": "[Google News IN] BharatPe gets final RBI approval for its payment aggregator business - Business Standard"
-    },
-    {
-      "published": "2026-12-21 09:45",
-      "title": "[Google News IN] BharatPe secures RBI's final approval for Payment Aggregator Licences (physical and online) - bfsi.economictimes.indiatimes.com"
-    },
-    {
-      "published": "2026-12-21 09:27",
-      "title": "[Google News IN] RBI money mule rules put bank debit holds under scrutiny - FinTech Global"
-    },
-    {
-      "published": "2026-12-21 08:58",
-      "title": "[Google News IN] Indian Rupee faces cross currents as higher G-Sec yields and RBI hike bets collide - FXStreet"
-    },
-    {
-      "published": "2026-12-21 08:44",
-      "title": "[Google News IN] India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say - TradingView"
-    },
-    {
-      "published": "2026-12-21 08:29",
-      "title": "[Google News IN] RBI\u2019s New NBFC Rules | Scale-Based Regulation & 2026 Deadline (Video) - Legal 500"
-    },
-    {
-      "published": "2026-12-21 08:08",
-      "title": "[Google News IN] Not US, China Or Korea: This Stock Market Stole The Show In 2026, Where India Stands? - NDTV"
-    },
-    {
-      "published": "2026-12-21 08:03",
-      "title": "[Google News IN] India's capex cycle gains pace, but experts split on its sustainability - CNBC TV18"
-    },
-    {
-      "published": "2026-12-21 08:03",
-      "title": "[Google News IN] Gold loans: Finance Ministry says RBI advises NBFCs to give borrowers more time, auction as last resort - Upstox"
-    }
-  ]
+  "sector_alerts": [],
+  "live_headlines": []
 }
