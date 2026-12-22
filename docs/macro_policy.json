@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21 21:53 UTC",
+  "updated_at_utc": "2026-12-22 10:53 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -7,16 +7,16 @@
       "chg_1m_pct": -0.83
     },
     "dxy": {
-      "last": 106.18,
-      "chg_1m_pct": 2.19
+      "last": 106.11,
+      "chg_1m_pct": 2.22
     },
     "usdinr": {
-      "last": 92.36,
-      "chg_1m_pct": -1.0
+      "last": 92.79,
+      "chg_1m_pct": 0.13
     },
     "brent": {
-      "last": 88.78,
-      "chg_1m_pct": -3.48
+      "last": 89.56,
+      "chg_1m_pct": -3.25
     }
   },
   "fred_macro": {
@@ -54,6 +54,178 @@
     "budget_capex": "\u20b912.2L Cr Public Capex & Infra Execution",
     "pli_status": "PIB/DPIIT PLI Schemes (Auto, Electronics, Pharma, Steel)"
   },
-  "sector_alerts": [],
-  "live_headlines": []
+  "sector_alerts": [
+    {
+      "published": "2026-12-22 10:49",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Sensex falls, Nifty below 25,500 as crude oil nears $90 - DD India",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDhLZXNvV2hwdXRsdmhJclNkaFhXcnJOT25mUnZLamtJZXY1c0EtMHVhaHU0d1k3RVpsa04wdkl1bm85d05fSEtaV2VBbU05X0xkSjBZOXI2bnQxdVJMUGdueTVDZjd3ZDducFlNYTRjZGpxSTE5SmR1eTY5U2NrcUtfdFNkVkxHMnZv?oc=5"
+    },
+    {
+      "published": "2026-12-22 10:31",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Rupee Falls 39 Paise to 92.79 Amid Strong Dollar, Brent Spike - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWphRGRQVE42WlF5cWVvUXVMTlRyZUlHN25xWDJrOTNYRE1CUnNYUWZvRjVZcHFMNHhhZDJPLThIbkthbG9qYXhTQVdELTRhVlNiWTJmY0JwSnNqdUNobk5HQi1zRE4wUXZuSm12cU1VcUJBd0xIeG1MdE4ySVo0MS1TZnAxeFQ0UklRQUU5bXNKU1d5TUVZdUw0OFNpQ1R1UkE4ZGRsRWtlMW9HaTRxX2Nn0gG3AUFVX3lxTE8wSXV2UkR4SHlWZGVGOE1FRW9Lbm1IVGlzSUUtNVBaOHpMcFdMNFRhUGxKd2dVck43NEx6Zms3RjZWWXFtU2ZCZmpuZEtfQS1maUkyWHEwV2NISlVfWjBJNDk1dWg5allqZzN1dmtQZXlObnBLNXlHTWE4VW16RmpRWThEZk5EWXJuSTRTWW5SRHhyMzA5aWxrNU9TeFZtMHJ1Y2VhWHBNbXZORnFGREtyV1UyV2ZFYw?oc=5"
+    },
+    {
+      "published": "2026-12-22 10:11",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "INDIA RUPEE-Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHRiRHAydzJNbjRRcGp4bTdxZEpBcmJORE9YazRITTRpdkpPSU5aRFYyQnJLVVIzV0JGZWJiSjJOM1lTYnUyTlNDR21yQW9xeF8wWl9iWGJad0RoTEJJRFl5d19faHFFWDlnenRPZ3VDSnNZQldmME0zYkYzMkZIRjRxTTlFVzBHUTJGSk5fYmFmczhrYzZIckVpQWJxY1cxNHNsQ1c3LVo4NWFYSWNpbkJVSkNmZkFQU1I5bWFQRmlBd0FwTkdkWlBTNlp3WXp0U3c?oc=5"
+    },
+    {
+      "published": "2026-12-22 09:50",
+      "source": "Google News IN",
+      "stance": "TAILWIND",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Union Budget 2027: From SEZs to power companies, a look at India's \u20b94.45 lakh crore corporate tax breaks - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTjhrMEtlUFRnWmNKT2lnQ2VyVlZ2OGk1QS0wbjZSMGsyMDRVVU05WGtza2lUV1JWajRYR1RRbUhDT3RORlcwbmZjR2VDZlQtVVE1aXVma1ZuU016dEZVdGF2ZEw4YVFaaHMwR3BmQnAwNzdVU29Zc0hFb1I4aHpQMVA2a3pkUHdmX3Iydndsd3IwdTNJZmVLZ2V0eFFwY2NvU0xhTmt0b3dlR2tPOUJyQzVfUEllNG44ek54SUpUdkd1bHk2ekdmQXp0NlIyQ2dNbENkQ1c2eDZzZFc2S2dFVHQ2b3NsdlhfUXpHMmhNSXFPRzI5d1VLUmdiZ0rSAYICQVVfeXFMUF9KMlVfQ193cS1KWHhoeDVRZU0yazUtNjZiY2Vja0h4REtoUjVlcTh4RWpEeDJ4V1B4aDVndlRybE9WcVEwVWE5QmlfRk1PX1hfZGtwdmszMjZZU2ZRQ204Um1EcFdiaGdnNmxUWlFlRHd1anpOVTFQMXJ1d25lUXlja2VNdEJZc2dMWG1hQ1h4QWNXMnM5Y1ktaDY5WC1rNkp6SXhYMkhrMjdQbm54TGlGaG14c05Jcmg2dXdCWHBTQ3dKYWM4bnFWOTJwek5taURqRkJiSjBwNnRvNWdNZWxheUxGMFE1WnN0Q3R6TGhXS0M1MmNzNGRNRThvd3pIemFB?oc=5"
+    },
+    {
+      "published": "2026-12-22 08:23",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWVVVQ21sRGRNMzU1OEtRdlhpWDRkRWNiVWcxajMwbDhlX0FhbzlSRUh5Y1FUcTF5Rk1jU3VTNTcwTy0tcTlOUEJmanZud3NsRjFjMXctTWJoTl90RHY2cGRrODdhR01fa1VlekhSSmFONlJpNWlTVmdzUkZidDk1R1dnZG1GZzhYVURudWl5aVVXOVBPcDJYdUltQ0JWOWhoWFIwck05QkFWYXhpbTZXeGFjRHNjc2J4WEtHQXM1c3VRb0F5NXVWZ05PM0U4endYMHM1dEFteC1JTXo2UGRDR2ZJNDE0LXFrcnhZX01oUkNCUdIB9wFBVV95cUxQMHlwRXQtUjVuWDFzdVdCYWVyczFYc1RaczM5ZXhyc1RzdllPZVo1N1c5TUFQSHY3S3UwU1dRTFUzaEVUV2NCWGRhMEpPYmhBYWVTZnhIcUVKZWdDNFIyU0VHM2RVQVY2TEw3cnNaYmhzYjU3T0I3WVJQV2V0clUtRE5heGcwbGJEM1BtVjA3Y1VOUzlhWU5FNnBxX0djYW4zVlRkTFpxQ0hzQ0taV0NNV3JnQ2JlT3VZbC1RQjY4MVB1STB2SFFRcF9YOTNJbVZ4MG92UnBhNWRmd0lwa0prSUM1SThKVWY4YS1Uei1vc3BNd2xUMnhv?oc=5"
+    },
+    {
+      "published": "2026-12-22 08:04",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Indian banks face worst cash crunch since 2010 on tax drain - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc3MzaE1xU3VZQ1dGQklyZUdHaG91WlFaWElJUGlMZVR0WDFhdUw0dzA2ZTRjTUQ3ck4tUk9PcHFMVW1sZTdEVEh1SVZ0UUFYOFdSWndOQWxFUVpxNVo2QUJISUdVX3BBZ0RlUmZQS3VLV3FoYjVld1NVTFF4U2YzS0dJUlJXa1dMYUpBLU0xX0d2aDJiTTFRcC04YjVZMk1CQmxRVlBCb1BuS3JaalFNQ04tYTBNWVN6Mkd2QU5UV3lNVUN2cE1VNXRoMmgtWDFHWkVoTUx0VVY3RXBmU3lR0gHkAUFVX3lxTE9yZGhhaHc2NXdCZGRDcFd6OXdNZ2RHZ1U5c3hGMjRzR1Z6Q3FoMGgyY0VhQUlZaDlyc19oWTVqWGRkWjdvZ2JNUXJPYTM3WlpFSFV4c0Q3RE5sSE16MG56UWZ2WGhwTXRvWmczN1pKV19TOGVjaVhRbHNtZExEVGtndzluWWlnWnhRbUN6TWRCeUNaWEZBMnBnZW94SWp1LVQ4RkhlT1pHN2d5a1FId3d3VFMtVDR4MWp3bG1rYlpOM0JBM0x1V0VlcHdzQnFuWGNiZlluQWZuUngxLTcyTU1nWUl2Yg?oc=5"
+    },
+    {
+      "published": "2026-12-22 08:03",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRUb0N6SFBRQmVBSjZWVTNjT1FvM3FiQ2cwOEppQWQydmYtVTl6dVY4MHlMUE81Ulo5ODVDeXZDRjF4Y2lfeVRXLTVFWlRybUVtbGt6T0JHTGhaWk1tajhoZEdSRlMwNjZ6dTNHX1l6aEJMRW5wRXlubmhLbm1rZ3JRTUNwczVlbEUzbEY3X0hmdDhHbmoxcEV4LWJFWkJCVl9vb2xDNVVNZkJ00gGyAUFVX3lxTE1GTU5lQkVnQWZJMThyNmRvcWd1Z0FXMUFqcURTcHNMaFlkNlQ2VFBIUVF4SzUxcDlxSllJendOQkVhLXEyQ0pBNmZoTTc0MTVKak5pUG9CNVdaLWtpOWpSY0d1V1FPTUtHVHczRFRjT0ZpUjJTV2hmWGRZdnY5QWNrRWM0alBKdGw2eTlNQUF0T21VRlhrOVBEU1pDME1tUWl0ZTE0ZTdOSjdTdktYV1k2Q1E?oc=5"
+    },
+    {
+      "published": "2026-12-22 07:42",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Indian Rupee falls further as US Treasury Yields remain firm - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORnhhUGxpdjlXU1NLQzVUN05vdjFscGFFTGRhRGVvZHNXZUt1RWxGbVRnaVF1WVp2aUtZcHduNDUxVXJVQjZUNll6YWhqN2txbXJVZ1BFZlE2Rm1JS010TWxnQ3ZJb0JPR1d2WnpuNFd5RXJwQnhfUmVGV21Cekx2ZUpud0szX010bFR1QXY2ZDN1ckdnZmhUSmRJd0N5ZjQ?oc=5"
+    },
+    {
+      "published": "2026-12-22 07:00",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY BANK"
+      ],
+      "title": "RBI Governor-led FSDC Sub-Committee reviews financial stability risks, stresses monitoring of weather uncert.. - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPSEhhUG9mc3NDZXNYMUxjVFRTX25ZOGZhVE1TOXpnbTZlbGk2N1pOUDhyODFLbUx0R2EwVVdFYjBpSDVwSm1jTFVPUm1YZUM3bVo1VmR3ci1XcEc4aWRtWVMxX3ZrS3p5ZUsyYmUzNWM0TEd1VWx1dWI5N21WT1JuMm53VXNjTlQ4VFFfWDdINWZiMDFsSjBPakFzc1NTbFFpYkRHMGFRQ2VtaE9lYmxoZm0ybHRVaXBDYmlYRXJKVjNnaGR6Y3lXdzJLQUNvUkhhNWtGVXM4MFlDWU9pOVVOWGdvYXh4MWo1TzJBQUhiaXZuUkVBVWVJSjRXdWFGNG0tdlA4VUc1ZzdleW9KdHRCTlZ3Zm5mbjJ0UHB1a3pzQmnSAaYCQVVfeXFMUDRURzJhOHhTNUpJejdnc21HVXhBbDd0MmhzOVNES3dVR3Nzb0UxcEVRb18yc0NpdTd5TjA0UUlmVXdUOEQ5YU9QTndMNU5KazlQZElDN3U3SXZ2YVVpdThpai1ZUk0zLS03aWhhLUZId1NnNHVwa0RSaUdGZEVreTBuV2JvQy1rMkhza2Nmczd4Vng4TjJldmVFTVpBc2dyd3N1YURYS1pJNDktN2cxTnFBYldoSmVuVzN6SU5HM2lmSTNWSVc0SnpuV0FsbnlSellOejNJWWRtQ2d6NEczVld2VW9ZRWs4Rnhpd2dTaW9ha1ZxZjZzNnRpcDd6eENTdWFxSGJqVDhKdlNGaHNPM3ZSakNCTndPT1pLNlczRnVBb09zTDhn?oc=5"
+    },
+    {
+      "published": "2026-12-22 06:56",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "5 reasons why the market is falling today: Sensex plunges 850 points - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemg4Z2hYQzVCU0NtcmlFckFkQlZDRG5ud1RVbFdHYjl0VDNuS1dfcEJMMFVhTnluTnc0ZkNnZWl0RUVCUmIxLUttRk41bFd5LU9kUG5XSUQwWDFDcWhnMTJiV2VaamlkaFA4cW5IdFNobW5fNm9RUjN0OG9DN3ZvWUFuazc4cXdrdDJfRUE1XzZ3anZpczJfRXlzaG80a05MWEozYTl6U3dwbjJiVThyMDhQWXlvYVXSAb4BQVVfeXFMTU8zZURXSTVlcEw0X19vWWRlQUhVeDdGODVWc3JiWkJvR3VWbnM1Y0xxSlp3Sk5jNE1iMDg3TVhCNFo4bDNIeUVnanlXSVNzMnhBeG5JYVpGcTk1eGpJZ1ZTWEVVYllaOVNVV1dGRGFibGl3dTRDUzUtM2dybVlGbktoaEI2bzJqX2piRExaei15WnFIcjZ3Sm1zZ0pid2JESlQ3MXBpcjgyUW1MWW1qYTh0T1lhR3BTZUtiMVY2UQ?oc=5"
+    },
+    {
+      "published": "2026-12-22 06:39",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "INDIA RUPEE-Rupee weighed down by fading inflows, oil pressures and waning momentum - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQTU5SNXI3VzMyZENoaFNiT0xyUDRuQUFpeXZ3V1JUQ0NIeTVaNlVnR1JjSi1JSVZrOHVsR0FhV2ltV2RjN2xJVjFuZEotTTRJNGVJbDBrYXhlc3g4eEx0ODNnQW9ObHBMUWtsR0hBWXV6X3JzSkJlNTFUQ0Zrc05ENW5fNlRta3NSYk9kTkRBMHlrMXpUaHpvd2pERXVZbEpUU2dHZFZsbXV4OERrMkhlY20wR3ZseldwWjJpMWVvMDI5VEVsNUpkcWFGSGNpRUhQOFcyNTBBUFhMczBNbnYzWEttc011UTd1UEkxVk9nN0hvX2NKZ2VKSmxKLWdvZUZveURwTmhIbWl2VnU0dFdFRkl3ZkF6Q3lCd0JaS9IB2gFBVV95cUxPdUZpdS1SeUdHbVRZdFlQRF9lWjhCdFRVYVhtRUw5T05tRGNIdHJMSWlfTVZzOEl1aHIyRzl4cWtQR3RPaFh2dUplQmRrOUNYd0tyLU5xRkIzUUt0UTk3RVdjVlRxajZ0TzNEbk1NazNoeVhpMmdnM0hEVllGREl4aEs0OFBzOVZyZkJ6UDd1eml3aWEwM01Ob29GUDZiSmJ3WVZMMTVsUFRpNUhNRFJyblIxMVV0MnljYl8zRFMxSkgtSU55Z09HbFJ0cDM4dnZYQ0dDSFRHbW4wQQ?oc=5"
+    },
+    {
+      "published": "2026-12-22 05:39",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Indian Stock Market Extends Losses as Rising Crude Oil Prices and Global Uncertainty Weigh on Sentiment - Bold News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnowVElLYlBLQzFwVGFXS0FYRVVVa0ViRjdzbktzQW5wUFN6WHRkVzEtNFZ0b1I0aFh6MXVYUExDZUNrcFpEV19BV2pwbTByMkFmbHJKbHR4aWFpNFlKUFk3Z3hQMm54akY2V0tSekQ0Z1kxZHd0ZTVCT05OTEZPeFF3ZFdob3Y4OTJMM3NHRDVMZFFrYWF6NnJLb1NKRzhoNWFibDc4NE4zMFBKOVZnMEpUOGtpdnVZTHNQckhycVhEVmRFaksyVGdINA?oc=5"
+    }
+  ],
+  "live_headlines": [
+    {
+      "published": "2026-12-22 10:49",
+      "title": "[Google News IN] Sensex falls, Nifty below 25,500 as crude oil nears $90 - DD India"
+    },
+    {
+      "published": "2026-12-22 10:31",
+      "title": "[Google News IN] Rupee Falls 39 Paise to 92.79 Amid Strong Dollar, Brent Spike - Rediff MoneyWiz"
+    },
+    {
+      "published": "2026-12-22 10:11",
+      "title": "[Google News IN] INDIA RUPEE-Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - marketscreener.com"
+    },
+    {
+      "published": "2026-12-22 09:50",
+      "title": "[Google News IN] Union Budget 2027: From SEZs to power companies, a look at India's \u20b94.45 lakh crore corporate tax breaks - Business Today"
+    },
+    {
+      "published": "2026-12-22 08:23",
+      "title": "[Google News IN] India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say - The Economic Times"
+    },
+    {
+      "published": "2026-12-22 08:04",
+      "title": "[Google News IN] Indian banks face worst cash crunch since 2010 on tax drain - The Economic Times"
+    },
+    {
+      "published": "2026-12-22 08:03",
+      "title": "[Google News IN] Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost"
+    },
+    {
+      "published": "2026-12-22 07:42",
+      "title": "[Google News IN] Indian Rupee falls further as US Treasury Yields remain firm - FXStreet"
+    },
+    {
+      "published": "2026-12-22 07:00",
+      "title": "[Google News IN] RBI Governor-led FSDC Sub-Committee reviews financial stability risks, stresses monitoring of weather uncert.. - bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "published": "2026-12-22 06:56",
+      "title": "[Google News IN] 5 reasons why the market is falling today: Sensex plunges 850 points - The Financial Express"
+    },
+    {
+      "published": "2026-12-22 06:39",
+      "title": "[Google News IN] INDIA RUPEE-Rupee weighed down by fading inflows, oil pressures and waning momentum - cfo.economictimes.indiatimes.com"
+    },
+    {
+      "published": "2026-12-22 05:39",
+      "title": "[Google News IN] Indian Stock Market Extends Losses as Rising Crude Oil Prices and Global Uncertainty Weigh on Sentiment - Bold News"
+    }
+  ]
 }
