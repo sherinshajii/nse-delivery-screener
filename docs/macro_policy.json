@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-22 20:04 UTC",
+  "updated_at_utc": "2026-12-23 11:01 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 5.02,
-      "chg_1m_pct": 2.12
+      "last": 5.01,
+      "chg_1m_pct": -0.83
     },
     "dxy": {
-      "last": 106.1,
-      "chg_1m_pct": 2.21
+      "last": 106.28,
+      "chg_1m_pct": 2.38
     },
     "usdinr": {
-      "last": 92.78,
-      "chg_1m_pct": 0.12
+      "last": 92.85,
+      "chg_1m_pct": -0.08
     },
     "brent": {
-      "last": 91.34,
-      "chg_1m_pct": -1.33
+      "last": 88.6,
+      "chg_1m_pct": -0.86
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 4.98,
-      "date": "2026-12-18"
+      "last": 5.02,
+      "date": "2026-12-21"
     },
     "fed_funds": {
       "last": 3.88,
@@ -54,182 +54,6 @@
     "budget_capex": "\u20b912.2L Cr Public Capex & Infra Execution",
     "pli_status": "PIB/DPIIT PLI Schemes (Auto, Electronics, Pharma, Steel)"
   },
-  "sector_alerts": [
-    {
-      "published": "2026-12-22 16:54",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Sensex Falls 446 Points as Crude Oil Prices Approach $90 - INDIA New England News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJiSDdCSFhGXzJlSUZHREd4QW9fQ0U3cF9ONVV6ZkRuNS1UNGZSclBsMjlNSlRPTTdXY1RUMkpqZzRmS3BYZVFjX2NaWjNoanB5elJFc21TUnVSVk5INW1QZzNJWnRsMkptb2xJb2YzSlhEWUg2QjV6TEFFQ2Z2MjdjUmRQaVF1Q3pEUQ?oc=5"
-    },
-    {
-      "published": "2026-12-22 16:09",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Dec 22: Sensex Falls 446 Pts, Nifty Closes Below 25,500 as Crude Oil, FII Selling Weigh on Markets - The Indian Awaaz",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWDY5dnlzVkY5WmFJd0puYWlVb2dFdmxOVjdrUWpPaXRqODljQmhUTGlqcGp6ZFRyZkdyc0F0M0EzZkdBSlkzZ0taU1B5dUdqLWZ5aXgwM2U5WGtVbEktT0JyRUl4YkV1VVRlWERnT0luSzVTZ0hlRDZnZjVQSXZZcHVlYTd3Nl9VQXdCeTdja01ZVnlQbTdxOFFwTEZkbVBGS3A1YVlPY05JWHI1ME9JeXlncnE0WGl3LW1EdUIxNA?oc=5"
-    },
-    {
-      "published": "2026-12-22 14:02",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY REALTY",
-        "NIFTY BANK"
-      ],
-      "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5"
-    },
-    {
-      "published": "2026-12-22 13:38",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "INDIA RUPEE-Rupee weighed down by fading inflows, oil pressures and waning momentum - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONG12TzdjYlpuRm5ZcS1EWUx6bXZXbHlzYWlNQmUtTTBxc3JPYkI5NjhucEg0M3AxOFVQdmhsdVJKMVFTYnVVZTZRU0RoRUZ0TEFLVWN3Rm8wS3psc1JHMW44OTJLYUQ2dHJYUzY3dU1lNHIySE5TQjc5d25NdUhfNlEtM0hoaVl0V3c0X3dmSGhJT1JmeUdvUWVRS0gyVG5aMG5FT2l5MzNudkdVQi1OTktWaFNOQ1RqYWFiTm5kUUJsT1l5eVA0YkF6MkZuc1J5Y1dhcFc4X0hrZ1nSAdoBQVVfeXFMT3VGaXUtUnlHR21UWXRZUERfZVo4QnRUVWFYbUVMOU9ObURjSHRyTElpX01WczhJdWhyMkc5eHFrUEd0T2hYdnVKZUJkazlDWHdLci1OcUZCM1FLdFE5N0VXY1ZUcWo2dE8zRG5NTWszaHlYaTJnZzNIRFZZRkRJeGhLNDhQczlWcmZCelA3dXppd2lhMDNNTm9vRlA2Ykpid1lWTDE1bFBUaTVITURScm5SMTFVdDJ5Y2JfM0RTMUpILUlOeWdPR2xSdHAzOHZ2WENHQ0hUR21uMEE?oc=5"
-    },
-    {
-      "published": "2026-12-22 13:22",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5"
-    },
-    {
-      "published": "2026-12-22 13:20",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee falls to near three-week low on dollar demand, foreign fund outflows - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHJJLV9nNUtUWElZaEtGV2FuM1NpT0VxUGdzbU05ZldOS0pNWTUtU3NFX2k2cDRlbi1EUEtpa1lYeG1Hdnl5c0IwYkZZN1JFTTU2VjNYSWxWZk9zLVdBaHRzZ2d4RGoySnR3SDJleTlUdDBQQlZ3eG82QUEwQnVya1BONFpReE9EcW82TEhoYmlnZ0s1LVhmVUFNbTJzSlVZaVJFX2hLZ2JCU0FZZ1FramFzSmxsT0Q1U09fRVhoRkVaSFVfRV9MNmZBalBKbmxiZGtVTkZINNIB3AFBVV95cUxNU2lYOF9XMUZ1bHZPejM4UGZvSUlPNm9DVXJwOFptaFBIME4tbEttWXNCUlFtaFk5aGRDelZuT2NPSzhWU3d0LUtBSGR1TTI1RTJCc1BlUDl1QjBEc3ZWc2RuVUVQb1FHQlZTREpBWThqczNCRGtZY05taFA0SWJjdlRNZHcyckZJRW1OZDRCS21jU3BFX1ZwVDRoSHk0TFBtd25hU3lmVDg3Mi1XUWtITFNIZFd4a3pqc3AwN3ZvSUprQ2JuTS1kWXF6aFJKX1ZmQWZ4MFRsQmw2RV9D?oc=5"
-    },
-    {
-      "published": "2026-12-22 12:59",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY AUTO"
-      ],
-      "title": "Crude surge, elevated US yields and rupee weakness deepen sell-off in Indian equities - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaFJNR05BdS1CaW5ZcHI0a3Vxd3NmQ1dqMzJZb01VbVFpV29TTzIteEpfVXctN20wbXpBY1ZSYlAxZ09ES20yQUszZ0dLM01GTVl2SmR2RG13by1WWnZ3c3JWeFBnNWJGcWtvcjNtZHBpVHlTMzJVWVpRZjUwNEU2UF9kb08yV3MtRUljaGNaMDNTY1Iyel9wY2ZRTzBLLTY2OFcteGFFWXZfMU5xY0s3U2VBSnVfNEkwc3RyVy1yWTRmRF94c1MxbXJKLWdodFZFeDNfQlg0cVg2MGNhLU51NUFOc9IB6gFBVV95cUxPVnJCcmNjZ2duNlhOMzZhWFpINndKYURTNXd5SEU3VnFjYUFIZ1NWa1RCWjdyaUtCbG0zZVR2bnNIV3lJdVRqQVRNdDA2cF9TMDVYaFRXcHExOTFtam5Jand6eHpLR2hlTU9uVmtCX0VzdS1iU2MzdDVQWmhUOHFLVi1sLVlzQjFXcmhfMjFSUDZCUTFZallVY0ozOXVGcjNLVl9JTUkzal9hV0xzUzg0UGJobVRXVjhKNnBieGJ3SVVpbnhHQXpWM092bWYxTzhlYVFzV29EVHFKQklVOEhQdkVWdEFtS1NIQVE?oc=5"
-    },
-    {
-      "published": "2026-12-22 12:53",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally - The Federal",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnc4YktlUWJHRUhxRFVIUWlXaml1clY2ejJIYWtCMEhPemNJeGJHZTdCTEFhSm5fNFdrSHJsMEEtbnZkOU96WElYdFFKckM2Vk91UFFlamFEU1VveDRwWXlPNTF4djBYUmE0ZGFvOXNwdzVUZWJfZkpqVkFOT2F6aGY2bXdubVVCRThPVld1TEpQUTBCM3JnVlpUWk5sVjJOZHVpUnRkNFlwSUcxblNUcA?oc=5"
-    },
-    {
-      "published": "2026-12-22 12:40",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY BANK"
-      ],
-      "title": "RBI strengthens bank control functions; CROs, CCOs to report directly to Board - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0VENjJpR1FNbGx0UDNxbEVpTWYxWEVJcmlzMnRTQXk3Skw2QjF5Yk5uQW5xRmcwbEgtdmRiSHhsaTNCLUNwaTdhczY0YzFVanRGUUlySkdTWUlIem5ZQ1A2d1lnMVVSZ0dHdktRczJ5dHF1Uk9LU2Jkd20tQnpYbVFvMnZiUVBEazQ5N0FhcjZnbjF5QmhwelVQOWpabFZzRFFEMGNMSkR2RDJlRXl4eEc3eHI3cEptalBWM2U0WVpoeDNnaGE3b05hb0ZVZTJsUm9j0gHYAUFVX3lxTE01MnRlbDZXd0NwaVhNcnNDa0FsTG9KTS1KcmdKb01pWm02R1loMjJld1RTUVdrRkhCM3VtMHlPUWcxM1JKUF9rRG9oQm9TbWpXTE5UNHg5WGFTdEJPUVotcXNZdzU3ZFdyallSUjJEYjlsLXo4elhHRmJNYlFtNG1rT3dTWHFOYTJBc3V6Qy1Ba05HdldTSFFfLXRIbDBiaDZIcGV5dlBHbVNwa0lhcDhZOFIybnNKRWNyc25pY0M4NGlwQjhsT2dRelJYYmxzVHg0d041M2tvUg?oc=5"
-    },
-    {
-      "published": "2026-12-22 12:27",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY AUTO",
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY BANK"
-      ],
-      "title": "Indian infrastructure debt market revives as lenders turn to long-term bonds to fund credit growth - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdThVaGJEOFlJc0NwZ1JBU2p1aV9tSlU5U3owN2xpa0tqYWduM2dMb0w3SUNDeUdwTndzYnBNWE5JWXdyZUdNeE12VTd6U3pUR2VwN2owY3d0NW9WMDJZUExWR1UzaTNsMzFDTXRaMDF0WUF1SjhjT21EWWRHTDVBb1c2elJQWUlMNjJHSXlsdG8xOVJDdVFwUWt5WnNiQUlFTW44cWx5QUZmSjFfZDVYc3BHSVVJcklPMlozNnN2UWk?oc=5"
-    },
-    {
-      "published": "2026-12-22 12:26",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Notifications - Reserve Bank of India",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQcGs0d0lPaFBRcno1NFRsRE5GRTFQUnhyXzJJYU1jTnpJRWxBRzV0MVBPcTR5UHJrWDdFakM3UW5YODNIRFQ2Slh2QnU1U285TGpyVHhTYzNzTl9UcHlDYUlGV0pzbzhoOXRTc2FXcVJSVjBGU05z?oc=5"
-    },
-    {
-      "published": "2026-12-22 11:43",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Indian Rupee falls significantly amid firm US bond yields - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORnhhUGxpdjlXU1NLQzVUN05vdjFscGFFTGRhRGVvZHNXZUt1RWxGbVRnaVF1WVp2aUtZcHduNDUxVXJVQjZUNll6YWhqN2txbXJVZ1BFZlE2Rm1JS010TWxnQ3ZJb0JPR1d2WnpuNFd5RXJwQnhfUmVGV21Cekx2ZUpud0szX010bFR1QXY2ZDN1ckdnZmhUSmRJd0N5ZjQ?oc=5"
-    }
-  ],
-  "live_headlines": [
-    {
-      "published": "2026-12-22 16:54",
-      "title": "[Google News IN] Sensex Falls 446 Points as Crude Oil Prices Approach $90 - INDIA New England News"
-    },
-    {
-      "published": "2026-12-22 16:09",
-      "title": "[Google News IN] Dec 22: Sensex Falls 446 Pts, Nifty Closes Below 25,500 as Crude Oil, FII Selling Weigh on Markets - The Indian Awaaz"
-    },
-    {
-      "published": "2026-12-22 14:02",
-      "title": "[Google News IN] Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express"
-    },
-    {
-      "published": "2026-12-22 13:38",
-      "title": "[Google News IN] INDIA RUPEE-Rupee weighed down by fading inflows, oil pressures and waning momentum - cfo.economictimes.indiatimes.com"
-    },
-    {
-      "published": "2026-12-22 13:22",
-      "title": "[Google News IN] Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express"
-    },
-    {
-      "published": "2026-12-22 13:20",
-      "title": "[Google News IN] Rupee falls to near three-week low on dollar demand, foreign fund outflows - Business Standard"
-    },
-    {
-      "published": "2026-12-22 12:59",
-      "title": "[Google News IN] Crude surge, elevated US yields and rupee weakness deepen sell-off in Indian equities - BusinessLine"
-    },
-    {
-      "published": "2026-12-22 12:53",
-      "title": "[Google News IN] Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally - The Federal"
-    },
-    {
-      "published": "2026-12-22 12:40",
-      "title": "[Google News IN] RBI strengthens bank control functions; CROs, CCOs to report directly to Board - bfsi.economictimes.indiatimes.com"
-    },
-    {
-      "published": "2026-12-22 12:27",
-      "title": "[Google News IN] Indian infrastructure debt market revives as lenders turn to long-term bonds to fund credit growth - Reuters"
-    },
-    {
-      "published": "2026-12-22 12:26",
-      "title": "[Google News IN] Notifications - Reserve Bank of India"
-    },
-    {
-      "published": "2026-12-22 11:43",
-      "title": "[Google News IN] Indian Rupee falls significantly amid firm US bond yields - FXStreet"
-    }
-  ]
+  "sector_alerts": [],
+  "live_headlines": []
 }
