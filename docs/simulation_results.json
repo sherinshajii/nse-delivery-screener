@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-23",
+  "scan_date": "2026-12-24",
   "initial_capital": 100000.0,
-  "final_value": 99180.89,
-  "total_return_pct": -0.82,
-  "max_drawdown_pct": -3.71,
-  "win_rate_pct": 18.75,
-  "total_trades": 16,
+  "final_value": 98060.61,
+  "total_return_pct": -1.94,
+  "max_drawdown_pct": -3.8,
+  "win_rate_pct": 17.65,
+  "total_trades": 17,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-13",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-14",
       "equity": 100000.0,
@@ -457,9 +452,25 @@
       "date": "2026-12-23",
       "equity": 99180.89,
       "drawdown_pct": -2.7
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 98060.61,
+      "drawdown_pct": -3.8
     }
   ],
   "trades": [
+    {
+      "symbol": "MOMENTUM30",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-24",
+      "entry_price": 30.52,
+      "exit_price": 30.14,
+      "pnl_pct": -1.74,
+      "pnl_rs": -153.06,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "ANDREWYU",
       "screener": "High Delivery (>4x)",

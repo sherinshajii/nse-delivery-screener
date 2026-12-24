@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
-  "generated_at_utc": "2026-12-24T11:01:40Z",
+  "generated_at_utc": "2026-12-24T19:43:44Z",
   "as_of_date": "2026-12-24",
   "benchmark": "NIFTY 500",
   "weights": {
@@ -56,9 +56,9 @@
     "risk_off_votes": 2,
     "indicators": {
       "india_vix": {
-        "latest": 12.65,
-        "chg_1m_pct": -28.38,
-        "date": "2026-12-24"
+        "latest": 13.07,
+        "chg_1m_pct": -26.16,
+        "date": "2026-12-23"
       },
       "nifty_500": {
         "latest": 23664.05,
@@ -71,28 +71,28 @@
         "date": "2026-12-24"
       },
       "dxy": {
-        "latest": 106.27,
-        "chg_1m_pct": 2.37,
+        "latest": 106.06,
+        "chg_1m_pct": 2.17,
         "date": "2026-12-24"
       },
       "us_10y_yield": {
         "latest": 5.03,
-        "chg_1m_pct": 2.24,
-        "date": "2026-12-23"
+        "chg_1m_pct": 2.61,
+        "date": "2026-12-24"
       },
       "brent_crude": {
-        "latest": 88.25,
-        "chg_1m_pct": -3.45,
+        "latest": 88.22,
+        "chg_1m_pct": -3.48,
         "date": "2026-12-24"
       },
       "gold": {
-        "latest": 3663.7,
-        "chg_1m_pct": 2.86,
+        "latest": 3646.7,
+        "chg_1m_pct": 2.38,
         "date": "2026-12-24"
       },
       "usd_inr": {
-        "latest": 92.92,
-        "chg_1m_pct": 0.12,
+        "latest": 92.83,
+        "chg_1m_pct": 0.02,
         "date": "2026-12-24"
       }
     },
@@ -109,7 +109,7 @@
     "rbi_policy_context": {
       "repo_rate_pct": null,
       "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
-      "as_of_date": "2026-12-23",
+      "as_of_date": "2026-12-24",
       "status": "MISSING",
       "india_10y_yield_pct": null,
       "india_cpi_yoy_proxy_pct": null,
@@ -117,13 +117,13 @@
       "source_name": "FRED / OECD / RBI DBIE Macro Series"
     },
     "supporting_evidence": [
-      "India VIX subdued (12.65 < 15), indicating contained implied volatility.",
-      "Brent crude 1M move contained (-3.45%).",
+      "India VIX subdued (13.07 < 15), indicating contained implied volatility.",
+      "Brent crude 1M move contained (-3.48%).",
       "Market-wide FII net inflow: \u20b914.33 Cr."
     ],
     "conflicting_signals": [
       "NIFTY 500 1M return negative (-0.35%).",
-      "US Dollar Index (DXY) rising over 1M (+2.37%), a headwind for EM flows."
+      "US Dollar Index (DXY) rising over 1M (+2.17%), a headwind for EM flows."
     ],
     "regime_sensitivity_note": "Different Indian sectors react differently to the same RORO regime; historical sector outperformance by market regime is computed per sector in the output rows below."
   },

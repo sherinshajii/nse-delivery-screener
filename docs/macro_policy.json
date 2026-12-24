@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-12-24 11:00 UTC",
+  "updated_at_utc": "2026-12-24 19:42 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
       "last": 5.03,
-      "chg_1m_pct": 2.24
+      "chg_1m_pct": 2.57
     },
     "dxy": {
-      "last": 106.27,
-      "chg_1m_pct": 2.37
+      "last": 106.06,
+      "chg_1m_pct": 2.17
     },
     "usdinr": {
-      "last": 92.92,
-      "chg_1m_pct": 0.12
+      "last": 92.83,
+      "chg_1m_pct": 0.02
     },
     "brent": {
-      "last": 88.21,
-      "chg_1m_pct": -3.49
+      "last": 88.22,
+      "chg_1m_pct": -3.48
     }
   },
   "fred_macro": {
@@ -56,176 +56,177 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-24 10:14",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Fiscal Consolidation and India\u2019s Union Budget 2027\u201328 - INSIGHTS IAS",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnNsTmZxVlJRRkJwOXU1d2tnSnlheUp5bm9fYnBrV3paNGxfbWtqVGhnNDRaNnNUS1NmTWE1V2VyTmdsWm8tUzB0NTNRam5faTFsV0k0ak1wTUtYZnNzMHNSS1d1UTVhQTJiaXFiWEJHMGtHSmZidVFoX01FOU5xVElVUTRMekNqQmthREE0c1Y4Y3pVS2FOUFhQbXo?oc=5"
-    },
-    {
-      "published": "2026-12-24 10:08",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "INDIA RUPEE-Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJUUDJDUFc3dXRRWlJyMU5TaVRJdENsdzFDNjgyVmhVLVF1ZkI1eDZxSnBOTWZTUFpZT09GcFdOUzB5b3BXYkFFdWd2UmJpYVg5d0xXbng1dXpfeDRQOGp6VkE3SWJxWWxiRzZNSWdUZHBPRE5HUUt2ZG15X2piYTdFbVNYa0Y5d01pOFlQZG1SWE5iSU1hYUdQSUdmVTdJUk5LZXlFNjV3UXBZaVlFWW83ejE2dUI3dUt4cWtnQUtOYzd6bDFDZkU1OTdaM29RNzVV?oc=5"
-    },
-    {
-      "published": "2026-12-24 09:34",
+      "published": "2026-12-24 17:08",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI net sold record $48.79 bn in October as rupee faces pressure - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzVURldZTUlnRHNQZW1QS1BQMEJyVjZ2dVZQTG9GTEp0Y1p6NWVOVnFjZ183VW9zb1VJai10TmRwN3RFekc5RjdlcjctN28tZTNWb3RLT3FrbEJvV0pLOHFYdG1pVVA1NzFVY0tjYjZrRlFMODBLSmlwMEVyVWJSTnBGdWtaelRTVnFyUW5kYlh6c2k4RkZVMDJqc1NCbmNRTDJMZXBBcExXcWszT1VkeTA3LTY1cTZyMk45ZnYwSUxPZmFhODRoM0N30gHPAUFVX3lxTE8xQUlUTmp5d3drelRacE1xR1lXY3FmOUVCak52TkRsTmt4RTRwVWx5ZHJSOGpxVjhmNnJwZEg0TzJBMFpJV0d6d2dPMmlNUUVBZHdUb2UyLUFsODZpLUtCU2hpYVZLT25ISTNWRmpVcnFKVTRTWURCWHFjWkw0bkZENGljSnlHMHF6X1psbG5MS2lwQUZuVU84bUhWTjJQX2t5dUZsVHBaZUZadmpHaVh2S3o2RUU3OG5EOFRud2RiV09nWkZuZi1ZSnppTGh2QQ?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:58",
+      "source": "Google News IN",
+      "stance": "DEFENSIVE",
+      "sectors": [
+        "NIFTY INDIA DEFENCE",
+        "NIFTY FMCG"
+      ],
+      "title": "Sensex Tanks 786 Pts, Nifty Below 25,300 on IT, FMCG Drag - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWkxV0JKZUNYVkV5VG9WVVFkV3lWZ2VIY1BiX1pWVWJ3bEZ0QUxIZ2tCY2ZRa013Sk9yNlNCQk5RX0EzSHdicXZ2eFRETjQ0RC1kRC1scVVjTnJ5VmdWRTVSX0xZMDNsSTZueHlsaEpGa3pTNzZqeWQtMUg2UFhBemdxbVhRUG4wcjVtdkYxT3U1NmR0WFdHT0s4Ym5mV3YzVkZDZC1lOGd6anZVOGQzZGtR0gG3AUFVX3lxTE9rSEM4c2x4d0dMQTkxbkdEQW1JaG9Eakx0Umc5eGk4enBxR3FzSW55SWRudjNQTExiNHJuRkFQODg4dERJVUFUZko3RWNLTUtEOUxaMHFIa19NMm9WMXhNWGJpdnNxSm9JTy16N2gzREtFV3JqMUIzT2VNdGhiYXlFUnVzYnMzQ3ZIRUdjQjZDendxcGlNVUlHRzdNQkFhXzVyQUQyQUhadUVzR0JMT05kUXFMUzR3bw?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:54",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOXVPUmMzYWw5OFJhS0dlQ0ZRMUJ4OG1DWHplQ2R5OEFqX1dIWkh6WU16eHkwOTVaNDUxdjdsTy0wbktWLUpCZURiQ0hrV0xwMGlWdERDdGVZdjJ5STRzZEpZUjFHTzZxNG1aWHdUa0xacmkzOEI0ajkya09NczhfZlNXOEN0NndYbGR1d2tKREJfR085TnVuN2UxVFdIU3JOcGdleURma2RId1U5d09Xc1FIRTlWVlhHa2hKMHppbldxaWtoUFFzR2p1anLSAdIBQVVfeXFMTXFFVHZpVUplOXFRd1VOWHJmVG1hTVEzbzUzUEJzcVluZWY2Y1ZTMWk4YXUwME1qQVY0TmNtWGJ5YlFKS0RyazBUSWNjZlh1dmN0T2VvaV90dkdoSDg4WEt2S0FGOXFlb3NTNjhoQk9waG9ZZkVGVEF4NzZOVmRxYWxncUF6NThuYzJMTTQyRTZyNjZlUkk5UDg4R19lMDRhWXpaakxGZDdQR1ZBSHNSbkI1ZjhJemdGdmt1eFZiT244NnlRMk93WjkzcFBEa2U0NXRR?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:50",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK",
+        "NIFTY FMCG"
+      ],
+      "title": "Food inflation broadens as price pressures spread across states: RBI - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmF2MU1nd19FMmh4c0gxcEFvMkFIZ1dfVXRIeG1iYWVITU5Ub01rMWhNVnU0aUJXT2I2eExBMlA4eE9VUlRaajZiNWRzZmNvTDFPM3h4RWI0dGVFVnpaN1I5Z011WHl2TFhxYzVidWtVb0t5NVdtZjktYWRrdUEzLVJXWkJMTHAxdXNDT2dXN0tVUGFYTUJNVENFQWpRZjNSSHQ2bklpZXpGWVQwTldzeXppUExfX1JfN0tBNXR2X1Z1NVltVEJXcNIBzwFBVV95cUxNSFRtVDNZTWMzQ2pwNDNXYXZhTGhuWkdsSXNRbmJyaXUyVm5tdzRRT3daLTRhQzRaY3l2QzhGUFgtbWstdDJuOFB4QUZOaGhGQ2hYTk8yaTV1SENLOWdBblB2aEsyaEJRR3ZDNHFrUS1QMmZ3MG1WQnI0aXFZbkNueno4SllrSVR6ZTNtMjdEMUY3Wl9ldzlVV3ZWam4tZFMtam1yaVF6MC1kbGdtUXdWS0l6R0tuVG8xNkIzVUdZb1JRdEpJamdZNWNHU08zUVU?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:12",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "West Asia conflict, supply chain disruptions hit India's H1 FY27 finances: RBI - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjBxNWZiTW5KMkFyTlRycG1rcFNwSVJnMmxEOEs0c1NyamZZWDNHcFlPTHFFcmtmUWllSEFEbFdqOHFRNy0yQ1NOVWdqRUpYd1BaTW5qR2djbnZpRlUzRDJ4VnYtS3FLSl92SE01TEtXdUdBNHg4dE5iYWN3bXlnTzNiZnAtYnFxSm1zT25zaXE1NW9EOWtrVmdOR2JPc0JROXN6VUdKbkxPT0FSbU4wYmthNk10RElMbDNnS1Z3?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:09",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Money supply inflation link weakens sharply after FIT framework: RBI - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORXBuS29zMFhxSFFuSWxaNWNCLUtvSm5xZjBndWxQMHE3U01zZ0tubmQ0Z0pBSHFJQ2lmVm5ZT3doTWR1Qk1YLVZuNF8tRFNXTmVReHRJNHNnQkxjZ3VHcmRscnZNUENSTnBKaktJczltUmVUWUpJVVktN2VIR1gxZzZTQW5sWGNFbXM2YXZ6MkEzeEkwOWFHNndGcHhXeHc0cnI4SEhGU1p6VU5QVHZ5a0J2SG92WFptMHdGYUxlVkVzTzFKNTZz0gHMAUFVX3lxTFBzNXNlNFFwY1pTZWdUcWhiOVBYVHc3cjJqV1hnMWtpVW9NMFVsVm5XcW1iRTdIT2hXakl2VS1NTHdZZnJObXBjUXVkQWJ6RkJOdy1EWHQ0STF2RFpsTWE5SFdsdFRjY3BMTnRORzQ2ZTRWT0M0OEI5ZENIUEdNQTVNX01WcktUdy1hTlFhUzMxRkdtaGNNTjBZajVraVRNRzM4b1hyZXJOWmxKZ0JBSS1IeF9uT1pJZEtfOTBBeXNnYW1ZVFUxMXppVzIyRQ?oc=5"
+    },
+    {
+      "published": "2026-12-24 16:02",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
       "sectors": [
         "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "Indian Rupee weakens as investors look past RBI's currency-support measures - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHpfcWU3a2pXOE5Qbi1idW5uYzRvZFZEc1c3cEZVak9XekdiZjFsTTRXWkFNVHlKMFhSOExGUV9WaDJXV3NibDJ4NHNDendjTEpOUG9QWlA5N1RvQ09UQ3NKbGpCVEl5V0d0MlJ4MXFEX0VnLXcxNFlLNC1CV1hGSFlQQms3N2xMdkdLSkw0S3FmVl9tYkttNHZqOV9mNXhNVm55OGdKZTJzZXdvTEVYS1F4UTNSMGk2VVFmUGFB?oc=5"
+      "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSFZ1Q0xOdVpaaWw2bWNiYWM2NElIN284bUlET2hYQmRabjFhY28wTE1QSmJIR0otYVlUazBrUU1VbGUxOWxYMGZJUmlzbVotUk51VUpyZlZCSVlKSHhYY29GSFRwWWV2YU9aV09JVllXTXZFOG5QaHhsdWhwek9Xbm9NX19aNGtxQWpzVV8yZ1AyZkRiQTRDMmdmSEZ2YmFqRkVtTmx1c2tLOVZjQUszMlZPR2swajdDUzBuLUwzajZiR2xKMUREV2MwV2FKdTY1VlVxQmlBcUp5NVdmYXVXdmwtY0FvMnBYVTBHMm91a2JXcXc5WXVqTG9Nam5yZEFkcWFUcGdXOFpPVXdFOFdkakxDdy1oYjZJ0gGfAkFVX3lxTE5uakJ1dU9XSXJfdi1mSFVQQWdKLW1IQ0NVUlFraFB1N0ptWTNLRmdnZGNwYkJOT2NEZkk1a2M5b3RGd3dOeXBhSmVtQ1Y3THladEZHX1A0ZlkzWUNudjZ6czVTUm5PX015S1lOOVVKWmtmaDRkTUFNUTRkMkoxeDRCOVFDcW5iN0tiNGtuTm1CaUVrX1ltbUxyZXpzOTl5U1hmNmxjSmdHSFpiZC04cGhKSnZ3MkE2Slg1OE1lNm1TZ3lHVVpKUTZiY1kyTnRxWjhIQnh2alQ4WWJGMk9ueUlxM1hFTnJRRVRHYjJxWldZenZKbDBETWtyV3dGNnVvNmJQS2JsTDBERnJoeF94X1FVbmFpd3FxX3VnWmpmTHFv?oc=5"
     },
     {
-      "published": "2026-12-24 09:32",
+      "published": "2026-12-24 15:38",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "Fitch Sharply Raises India's Inflation Forecast To 6.4%, Sees One More RBI Rate Hike - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5"
+      "title": "India-US Trade Deal: RBI Bulletin Sees Effective Tariff Falling to 11.5% From 18% - NiftyTrader",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOUxzaDd4ZjlyNlhyYWVFdDd3b3libWoxRmVwRHVLdU5wWTVhb01fZEl3OXRJRUtXdTZpOWdLbXVYd0dyTW55RUdTbmJsTjZhQjVGVngzbzAwYTRUV1V6Ni1nYWNtQ0huSHppMklvOHhsZ01jUkxSNE5waW5YdGdqYg?oc=5"
     },
     {
-      "published": "2026-12-24 08:30",
+      "published": "2026-12-24 15:29",
       "source": "Google News IN",
-      "stance": "HEADWIND",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI, SEBI Step Up Cybersecurity Watch As Cyberattacks Target India's Banking System - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZjlDOGgyNmNSYlZWYTNta3F6bVhGbGkwd0p6ZE5pTURaQ1FWS3hqcGEtOUJmRVc2VjFpUU5MYmQtSUdYZGd4ZHpBSWt3RmtzX2xSU2cwZHFQb05UY01vSWdqTng2TDY0TE1MU2t3Q0VvQmdwUDRDbEZNMDJKeElvWExwRmxQS3V0R25lTG5WOXVpVFRDRzdCamtTZkZWbmFrNkJfZUJfbDNMa3FEdF9tdEVWTnh4bW16cXQ5RTVGem9FN2F3Z0x4THNDd29NS05lMzhCZ3pyamFrOWZxSTJXMU94Qm3SAeoBQVVfeXFMT21kdlE3YXRwakp6Yk5HUXU0VGlwLVU1UThhTWRVbGdhazNrYnpEZWx2ZkV6azI1dFMwNTdEWHFaa2VLSDdrWkx4UENleXM3aExMSkpab1Q0OXFYX1RZMjJKMHJTS25nZGhmX0pSd3Y1QkRYNmdlTDgzZTRURC11NnFNYW1PZi1QR05Na0RqWEM4eVlCNVNhN1U3M0kxYnRiZUZLU1J6b2FkZlFDalF4MUN4RzgxZUdfdWZGb21vU2N1R2ZEeE9hLTFRcC1TbHdJZ0J4bzZteGdZcFhWWUFFZEhqZ09vWmdhLTRR?oc=5"
+      "title": "Inflationary pressures becoming entrenched and broad-based: RBI Bulletin - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajY4YjBLZ1B5Mkd5d3kzc0xmV2hNUmhFWkd4U3QzQnhDQnJIQW5nOWlja1h2SUNwV2JxTmVhQkhOVlBiNGJRd3R6SXBNZVIyMVZCS2RCT2pHMDV5ZHZoVnc1SEd1clduRlM0Q001T3BLU054REhBOHFmTmR1TC1BUURXeDdlWHB1YjFHSGFiNWVfUWlHZ0NPVWVsbnNNQUhia0RTNFI4ajVUdjRNcHV4aTV6YkF6cnl0WEFnN1o3NEJpRm4wQXRic1poYUk4eFlqa0dxYtIB2gFBVV95cUxQSVl5cDduWUpTVXlDblY4bXhuZHNDdHFhbUFRTF9IRVZGVU0waTcwMEVmc3BxenRaQXlXcDg5UGQ4cXdVUUlXbkZEUlBZcjU3djlUU2hGdUdvREY3YVdYZjRDUWYzRnJPbjVHRUx2VGJQdmRlUkFuZkpIVzYzb0k4ZVZKQllyd3lSVGhuTTJFcWtSS1Zub3hoT083NU9NYjkzMGpNRkZYd0p3TW1hVnRJVkdDWEpFdE5hQld2TWVRRzFHc0N1ai1veUY2LWEwRmg3ZGtIZU5kZWJ5UQ?oc=5"
     },
     {
-      "published": "2026-12-24 08:11",
+      "published": "2026-12-24 15:27",
       "source": "Google News IN",
-      "stance": "TAILWIND",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "India Union Budget 2027-28 - kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZXl4Y3pSVWo4ZlRtN0l6eGJtV0g5ak0wdzVma2JUdDdxempuaVZONXRaTElHQmo3VklfWGhFTUpkU19Kai01WXo5b1dpQk50YWZWV1JYUHM2aFZNUGtWNkhpS285WXdydElrLTZxMGRhM0t0YWc?oc=5"
-    },
-    {
-      "published": "2026-12-24 07:30",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
         "NIFTY BANK"
       ],
-      "title": "RBI wants India's banks to prepare for quantum hackers. Here's the challenge - CNBC TV18 - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHVTaUdEamtzRi1aNXFCcWpoY18xRUJvMlpkUnZRcVJXa1o2TUF2VTRFWmlyQkJiSUdZdDVkbFNjZUJ6dExwTlgzTTB4Ylk1NF9URjMwS3RONkdzWEZYTEY0MkhJY1h5UGhxcXF4amRsbVNmblE0LUx4MGg5ZjhpRFZ2U0tJOEJfQUQwc2tYM0RuVmlCYllvMjFDSUxvdGVZWXhDQ0tad0oydElGbGM1Vld3OWtielNhVWJGUg?oc=5"
+      "title": "India shows resilience amid global uncertainties, but inflation risks deepen: RBI Bulletin - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSU91ZFZzZkFMaENBSE42NkJHanR1OW0zaW1GQ1ViT2ZaX3AtLURsa3VESTBvaUIzWi1sNjJDWTJ0QXg2S1RqcmJlTS1RdjdUZWQzQmRSTnVad21TX3hRRFVYOFcwQzhUalJDaHNXMVRpdmQ3N3U5Z0g1V0pxNmxCd29oUDIxcUxtaGVqbi1acDc3a0gyZWFWOE5GeUJ4SF85dkdaUm51dFhnMk9DVDdpNUZrQzBpRkc5UU9wQjJR0gHLAUFVX3lxTFBUUVRFZC1xY0Y4Y2hBZGkwMURWRFdwbXVWaW51OXVVR3h3d202REUzN2NnaktLdzB3VXNKdWp6WnBCa2hEZ3c2NUFHQ3pZTEhlcDZxU21MeFhlZ2dTVFNObW9ETkZDRFh2OHNLUUxWWFB1VnQxaVRycE1GeG9ubmQxZTY1M2ZpUXp2SGU3b2FhVEJkODZqWFVSNnk3SEw5Z0huSkF4TWtaNEwzTE1ENmFaWGpkcXFMS1A4d3dSN1UxbUt6ZndDS0VtTjkw?oc=5"
     },
     {
-      "published": "2026-12-24 07:17",
+      "published": "2026-12-24 15:04",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "India Inc takes a turn in 2026 after years of coaxing and cajoling - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQZnktSnVrT1NvQVVOei11bGhKQUo3OWlubWR0MWFycFR5Ui1WcVNqbWlGSXVuVnpyM1FBTThlQVVtQWU5aDRjZkdWUndtSFJwV3Y3eXU0ZUxRa3RudUROU2l1cXdNbmdySXdJN19PMGNaN1BVRUNhekQ2eTZRSUl6LWdJWjc2TW9scmQ3U1NnTzR3angzLVpaZVcteXZrUEo0MFJ4ckgzb1p2UmRUeTZDak5KUzdmd3h6RUgtZVFYZGdhRmJaQWFzOUtmVnFfQ3pINEtmcDIxTHF5UTdwTWhnbE5BUkEyNHlxWjVGUmdUZU1uQ3Q5WTRiOXpHSDc3TkVjWW1Ub042bG1mRHltcEQweWdQM2xkVHE2YWthS1VHV3BZYjJEMzgxMjNPeEt2b0I0dGFFMWt5NngwWTQteUcwdUtxTFJ3c1Z1VnVoY2k0aDFEb2NGREtZ0gHcAkFVX3lxTFAza3AwZ0RyNVNKQ3BTcVJnU1RaejZNRC0zcFlOYUhyWHNuU0lrT0xibkRZdThjb2RJWGVVY05BQlRXVjVJSl91Z2gtczIydzFBdDdpa3lYTDB1TzBsbk9SR0JFaU1nME95ZHpCYUR5NWlJUndGeGZ4ZndOdlFFVzlSOGNNaFJaZ0pnbDlkRHo4MEpmOTY5bnB3UXdOWHlTdXlITVFFTjd1dFVlS1pLTkliUVBjY0tmWk5fRlVPRnhKcDFXSHM2X0piczNRNTU0M0puMmt2azl6Q1Z4dG5lYU5CUHVEdl9nbE03MXd1RGtOWE80OThEZVRzdzVIWFZpamtuSF9hd1I3VlVlVW0xZTFfekE0al85OHg0X2lFT2hhRlR0UThWTHVadjlSMVV3RVhCTC1QckYwNThna295WU1GNXktSGNYVDZvRk9BdFVZQklJVDZrWkhJY2RlRA?oc=5"
+      "title": "RBI Bulletin flags rising subsidy pressures as West Asia conflict, El Ni\u00f1o threaten Centre's finances - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORjJORnl4X19ETmw3YlJ0X0dNRmdZZUNDUlk3VURzdWM2YVpycUlMQjNvTVNBYlc5bHdfMzVrc19QXzBIUWFCcE5OTnVHZnJxYURsTnpoSlRJS1htZTJEcGxrVnFJTGZrcVdhd0ZhLXRuQnIwTmRRd2prV2VxdDdTLTkzUzhYOVJGVjgwRVVlYzdFaFFJQVNOcjVYUlBqV2VKUEZ3SWxSQ3pSN3ltMkF6a2Y0QTVDZUZZTm1Ma091UEI1R05ScU8tVHZ5MlFMU0dZWXY3U3ltdXVyaHlNbG1VN3J6MkZTd1NhRHZveDNBV05BdzFaQWlrMFRlblR3XzhRbndpRFNzVHFlcm9jTmJHUGo2eUtzLTjSAZwCQVVfeXFMUGZ1OWdxNnpSMUk0RmQ4NXJtU1RXWFdOWHJvaXBrNDZYOFVjal9OZVdzbk40Tk9iR1FCS0pzQk45Y3BYZ1RQbHhDWGczMkFYa2xuWFFOenVpdElIcmNZOVZ2SW1OaktnaU0xeFZwbkhFRFpNbHJackw4QnZVR1AxbzdEVUhhRFh3Mlp0S1B4SHdKbXNhOVN3bkxaN1FvWlhTaFRWeGk2RDlmTWJfOUZJOThPekt5eUJibWdwQnRmYXNVa2FBb0g4Mndfa3JEdWxhXzJZWWdEZmhBZGItMXZaTG1hTTN1UFEwb2xnalF2WXl4NDJhMU90eS1CQ1NENEdmbGlGWlZuTUtvMklZU2lRN3BLdEdTcVV0VkFDMVI?oc=5"
     },
     {
-      "published": "2026-12-24 07:16",
+      "published": "2026-12-24 15:01",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "NIFTY OIL & GAS"
+        "NIFTY BANK"
       ],
-      "title": "Sensex Falls Over 600 Points as US Inflation Concerns and Crude Oil Prices Weigh on Indian Markets - Bold News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenR2THdiNFlRSkdrSGRMaFZmT2N4NnJNYTYxa0tsU3hFaUlfdjJ5bFZvM0E0eDVvOENzeElyOHdMbGROWkp0dG1YNlhjWVB4MlpIQmFBY2F6NXowRGZUWFg5SVV6UkZKV0FLWnBCUkdOdWVRWVJZNlpwT3lqUEZJc0FrZUNUTmJSVmxDaFpzX1p6WnNZQzVDWWNWVmVNVjBrV2tlNkE2ZFZ1M2hsNFp3WENBcFg3Snl4M1hzMEs5TTcxQnB0?oc=5"
-    },
-    {
-      "published": "2026-12-24 06:34",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "INDIA RUPEE-India rupee on track for weekly fall, troubled by dollar, corporate flows - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVFPNW1lYWtwWVozZ1RtZTN0Yk5KVTh6NUVhc0t0WG1Rb3pEb2pTUUxiMGVlLXRhZHhjanNCQ19WOE5raWR6TmtacnNRM3MxYzdIVzFkemw1Zmp2TXFvZ1JvSXZPMzhHOV85TUM1blJyVEFSM3A4UGxyRWhPOGp2UVBJRkpVSTNmeUJCZUlJQmNoT3pIYWdSMkRLV05IMzQtRUFyOTNEaEE1cFpEcDJIbGNtOUl3OFdCOVFxWUFzSXVYX3Q5VVpRdl8yNE9ld1hCQnc?oc=5"
-    },
-    {
-      "published": "2026-12-24 06:18",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee Surrenders Early Gains as Rising Dollar Demand and Equity Market Sell-Off Weigh on Indian Currency - Hindusthan Samachar English",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1MzUVRpS2dnWW5fckRHc1RKcVdSd05iX0pwTTV4akRTa2ZuUmRjUHpWTHI3YlNnUk5hQ3E2cFZmUE10TVFQSG9PTFVrNjBQVndKQjU4YnNBdms1Z2RrWXVQel82cGVSY1A2S3hLWmFnMjk2dkhZTUt5NllCUXhwX1VvMzZuckVPT1ZnVVVIOA?oc=5"
-    },
-    {
-      "published": "2026-12-24 05:37",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment - PSU Watch",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5"
+      "title": "Money supply growth has weaker impact on inflation since FIT: RBI bulletin - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzloX2NJLXZ2Mm5qNHFzMjFYUWM0RmpGVzdrQVNhS2lIVHAzWlU0V3pyR1h5OXNvVmNGX3A0a1ZPWTlIZGdlMmxQYjF6UWl1RGE0bTFLZUZtMUM2Y2tsR0lxRE9sZHprbW5OZXFlTkZ5ZUphMGx2RjZnMG92RlUzNDdOTXEzMUpsN2t6UFZBbTBULVVhUXlMWkswMmkzcFdub2tfQ0NaM3JFQVBkNlVVcWo3anJqSlI1NUVycFlRSmxoY2hNZkFuS0F1a0ZuYjNtYjY3NDl3TdIB3AFBVV95cUxOSmtDcWdiMFJaRkJmQjJBdEpXSUgxck9adU85U2FPbnFxZG1HR3VaQS1YajBKbThCM2hVVExTZnY4eWxGVGtkdlhvMmo4Rllrd0Rwdk03ZlhXbF9jMzJMelI3UWFqcU10YmFhMzFkR19qYVh1WlNyek9yN1IyUXpBSDN4ekRyRzB2dWlzZUdBWTJuUmNZMkY5MWxmSWdSZVZZc2tHZFVyLVd2bk9XVG5LUUEyUG8tSlBxUHVSb3A0YmhxazRmWF9nNHNEb0RUejlkQWdsSXJhRG15aEhY?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-24 10:14",
-      "title": "[Google News IN] Fiscal Consolidation and India\u2019s Union Budget 2027\u201328 - INSIGHTS IAS"
+      "published": "2026-12-24 17:08",
+      "title": "[Google News IN] RBI net sold record $48.79 bn in October as rupee faces pressure - Business Standard"
     },
     {
-      "published": "2026-12-24 10:08",
-      "title": "[Google News IN] INDIA RUPEE-Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - marketscreener.com"
+      "published": "2026-12-24 16:58",
+      "title": "[Google News IN] Sensex Tanks 786 Pts, Nifty Below 25,300 on IT, FMCG Drag - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-24 09:34",
-      "title": "[Google News IN] Indian Rupee weakens as investors look past RBI's currency-support measures - FXStreet"
+      "published": "2026-12-24 16:54",
+      "title": "[Google News IN] RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit - cfo.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-24 09:32",
-      "title": "[Google News IN] Fitch Sharply Raises India's Inflation Forecast To 6.4%, Sees One More RBI Rate Hike - NDTV Profit"
+      "published": "2026-12-24 16:50",
+      "title": "[Google News IN] Food inflation broadens as price pressures spread across states: RBI - The Hindu"
     },
     {
-      "published": "2026-12-24 08:30",
-      "title": "[Google News IN] RBI, SEBI Step Up Cybersecurity Watch As Cyberattacks Target India's Banking System - Business Today"
+      "published": "2026-12-24 16:12",
+      "title": "[Google News IN] West Asia conflict, supply chain disruptions hit India's H1 FY27 finances: RBI - Deccan Herald"
     },
     {
-      "published": "2026-12-24 08:11",
-      "title": "[Google News IN] India Union Budget 2027-28 - kpmg.com"
+      "published": "2026-12-24 16:09",
+      "title": "[Google News IN] Money supply inflation link weakens sharply after FIT framework: RBI - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-24 07:30",
-      "title": "[Google News IN] RBI wants India's banks to prepare for quantum hackers. Here's the challenge - CNBC TV18 - LinkedIn"
+      "published": "2026-12-24 16:02",
+      "title": "[Google News IN] India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study - BusinessLine"
     },
     {
-      "published": "2026-12-24 07:17",
-      "title": "[Google News IN] India Inc takes a turn in 2026 after years of coaxing and cajoling - The Economic Times"
+      "published": "2026-12-24 15:38",
+      "title": "[Google News IN] India-US Trade Deal: RBI Bulletin Sees Effective Tariff Falling to 11.5% From 18% - NiftyTrader"
     },
     {
-      "published": "2026-12-24 07:16",
-      "title": "[Google News IN] Sensex Falls Over 600 Points as US Inflation Concerns and Crude Oil Prices Weigh on Indian Markets - Bold News"
+      "published": "2026-12-24 15:29",
+      "title": "[Google News IN] Inflationary pressures becoming entrenched and broad-based: RBI Bulletin - Business Standard"
     },
     {
-      "published": "2026-12-24 06:34",
-      "title": "[Google News IN] INDIA RUPEE-India rupee on track for weekly fall, troubled by dollar, corporate flows - marketscreener.com"
+      "published": "2026-12-24 15:27",
+      "title": "[Google News IN] India shows resilience amid global uncertainties, but inflation risks deepen: RBI Bulletin - PSU Watch"
     },
     {
-      "published": "2026-12-24 06:18",
-      "title": "[Google News IN] Rupee Surrenders Early Gains as Rising Dollar Demand and Equity Market Sell-Off Weigh on Indian Currency - Hindusthan Samachar English"
+      "published": "2026-12-24 15:04",
+      "title": "[Google News IN] RBI Bulletin flags rising subsidy pressures as West Asia conflict, El Ni\u00f1o threaten Centre's finances - The Economic Times"
     },
     {
-      "published": "2026-12-24 05:37",
-      "title": "[Google News IN] Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment - PSU Watch"
+      "published": "2026-12-24 15:01",
+      "title": "[Google News IN] Money supply growth has weaker impact on inflation since FIT: RBI bulletin - Business Standard"
     }
   ]
 }
