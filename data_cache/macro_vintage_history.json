@@ -175,9 +175,9 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": "2026-12-24",
+      "revision_date": "2026-12-25",
       "original_value": 106.278,
-      "revised_value": 106.064,
+      "revised_value": 106.06,
       "revision_status": "REVISED"
     }
   ],
@@ -357,9 +357,9 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": "2026-12-24",
+      "revision_date": "2026-12-25",
       "original_value": 88.31,
-      "revised_value": 88.22,
+      "revised_value": 90.8,
       "revision_status": "REVISED"
     }
   ],
@@ -539,9 +539,9 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": "2026-12-24",
+      "revision_date": "2026-12-25",
       "original_value": 3.101,
-      "revised_value": 3.125,
+      "revised_value": 3.444,
       "revision_status": "REVISED"
     }
   ],
@@ -903,9 +903,9 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": "2026-12-24",
+      "revision_date": "2026-12-25",
       "original_value": 5.52,
-      "revised_value": 5.5135,
+      "revised_value": 5.455,
       "revision_status": "REVISED"
     }
   ],
@@ -1085,9 +1085,9 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": "2026-12-24",
+      "revision_date": "2026-12-25",
       "original_value": 2674.25,
-      "revised_value": 2644.5,
+      "revised_value": 2735.5,
       "revision_status": "REVISED"
     }
   ],
@@ -1262,6 +1262,15 @@
       "original_value": 92.92,
       "revised_value": 92.827,
       "revision_status": "REVISED"
+    },
+    {
+      "observation_date": "2026-12-25",
+      "original_publication_date": "2026-12-25",
+      "retrieval_date": "2026-12-25",
+      "revision_date": null,
+      "original_value": 92.93,
+      "revised_value": null,
+      "revision_status": "INITIAL_RECORDED"
     }
   ],
   "india_vix": [
@@ -1422,10 +1431,10 @@
       "observation_date": "2026-12-24",
       "original_publication_date": "2026-12-24",
       "retrieval_date": "2026-12-24",
-      "revision_date": null,
+      "revision_date": "2026-12-25",
       "original_value": 12.655,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 12.66,
+      "revision_status": "REVISED"
     }
   ]
 }

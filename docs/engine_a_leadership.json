@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
-  "generated_at_utc": "2026-12-24T19:43:44Z",
+  "generated_at_utc": "2026-12-25T11:12:44Z",
   "as_of_date": "2026-12-24",
   "benchmark": "NIFTY 500",
   "weights": {
@@ -56,9 +56,9 @@
     "risk_off_votes": 2,
     "indicators": {
       "india_vix": {
-        "latest": 13.07,
-        "chg_1m_pct": -26.16,
-        "date": "2026-12-23"
+        "latest": 12.66,
+        "chg_1m_pct": -28.35,
+        "date": "2026-12-24"
       },
       "nifty_500": {
         "latest": 23664.05,
@@ -77,12 +77,12 @@
       },
       "us_10y_yield": {
         "latest": 5.03,
-        "chg_1m_pct": 2.61,
+        "chg_1m_pct": 2.53,
         "date": "2026-12-24"
       },
       "brent_crude": {
-        "latest": 88.22,
-        "chg_1m_pct": -3.48,
+        "latest": 90.8,
+        "chg_1m_pct": -0.66,
         "date": "2026-12-24"
       },
       "gold": {
@@ -91,17 +91,17 @@
         "date": "2026-12-24"
       },
       "usd_inr": {
-        "latest": 92.83,
-        "chg_1m_pct": 0.02,
-        "date": "2026-12-24"
+        "latest": 92.93,
+        "chg_1m_pct": 0.75,
+        "date": "2026-12-25"
       }
     },
     "fii_dii_context": {
       "scope": "MARKET_WIDE_CONTEXT_ONLY",
       "sector_level_flows_available": false,
-      "fii_net_cr": 14.33,
-      "dii_net_cr": 160.5,
-      "as_of_date": "2026-12-23",
+      "fii_net_cr": -1855.15,
+      "dii_net_cr": 2211.2,
+      "as_of_date": "2026-12-24",
       "status": "CACHED",
       "source_name": "NSE India Provisional FII/DII Cash Market Activity",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact"
@@ -117,20 +117,20 @@
       "source_name": "FRED / OECD / RBI DBIE Macro Series"
     },
     "supporting_evidence": [
-      "India VIX subdued (13.07 < 15), indicating contained implied volatility.",
-      "Brent crude 1M move contained (-3.48%).",
-      "Market-wide FII net inflow: \u20b914.33 Cr."
+      "India VIX subdued (12.66 < 15), indicating contained implied volatility.",
+      "Brent crude 1M move contained (-0.66%)."
     ],
     "conflicting_signals": [
       "NIFTY 500 1M return negative (-0.35%).",
-      "US Dollar Index (DXY) rising over 1M (+2.17%), a headwind for EM flows."
+      "US Dollar Index (DXY) rising over 1M (+2.17%), a headwind for EM flows.",
+      "Market-wide FII net outflow: \u20b9-1855.15 Cr."
     ],
     "regime_sensitivity_note": "Different Indian sectors react differently to the same RORO regime; historical sector outperformance by market regime is computed per sector in the output rows below."
   },
   "data_freshness": {
     "source": "Engine A Index & Constituent Breadth",
     "last_data_date": "2026-12-24",
-    "age_days": 0,
+    "age_days": 1,
     "stale_after_days": 5,
     "freshness_status": "LATEST_OFFICIAL_EOD",
     "notes": ""
