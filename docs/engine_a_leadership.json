@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
-  "generated_at_utc": "2026-12-25T11:12:44Z",
+  "generated_at_utc": "2026-12-25T19:30:36Z",
   "as_of_date": "2026-12-24",
   "benchmark": "NIFTY 500",
   "weights": {
@@ -109,7 +109,7 @@
     "rbi_policy_context": {
       "repo_rate_pct": null,
       "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-25",
       "status": "MISSING",
       "india_10y_yield_pct": null,
       "india_cpi_yoy_proxy_pct": null,
