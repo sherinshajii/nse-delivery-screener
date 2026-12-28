@@ -1,24 +1,26 @@
 {
-  "scan_date": "2026-12-24",
+  "scan_date": "2026-12-28",
   "fundamental_filter": "Screener #4121261 (ROE >= 20% & ROCE >= 20%)",
-  "total_matches": 44,
-  "created_count": 43,
-  "creating_count": 1,
+  "total_matches": 47,
+  "created_count": 44,
+  "creating_count": 3,
   "stocks": [
     {
-      "SYMBOL": "ENGINERSIN",
+      "SYMBOL": "SUDEEPPHRM",
       "SECTORS": [],
       "BUCKET": "BOTH (Leader + Ignition)",
       "SCORE": 8,
-      "CLOSE": 333.65,
-      "RET_1Y_PCT": 72.2,
-      "SHARPE_1Y": 1.36,
-      "RSI_14": 65.9,
-      "ADX_14": 27.5,
-      "VOL_RATIO": 4.12,
-      "CMF_20": -0.04,
+      "CLOSE": 1601.0,
+      "RET_1Y_PCT": 140.9,
+      "SHARPE_1Y": 2.73,
+      "RSI_14": 66.3,
+      "ADX_14": 34.2,
+      "VOL_RATIO": 4.22,
+      "CMF_20": 0.16,
       "EMA_STACK": "50>100>200",
       "BADGES": [
+        "4x Deliv",
+        "CMF+",
         "VCP"
       ],
       "ROE_ROCE_20": true
@@ -28,13 +30,13 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 2594.8,
-      "RET_1Y_PCT": 64.7,
-      "SHARPE_1Y": 1.16,
-      "RSI_14": 66.8,
-      "ADX_14": 36.3,
-      "VOL_RATIO": 1.17,
-      "CMF_20": 0.15,
+      "CLOSE": 2719.0,
+      "RET_1Y_PCT": 81.4,
+      "SHARPE_1Y": 1.5,
+      "RSI_14": 72.3,
+      "ADX_14": 37.2,
+      "VOL_RATIO": 5.17,
+      "CMF_20": 0.23,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+",
@@ -43,33 +45,33 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "SHREEJISPG",
+      "SYMBOL": "ENGINERSIN",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 938.3,
-      "RET_1Y_PCT": 179.7,
-      "SHARPE_1Y": 4.2,
-      "RSI_14": 57.7,
-      "ADX_14": 28.9,
-      "VOL_RATIO": 1.15,
-      "CMF_20": -0.06,
+      "CLOSE": 341.15,
+      "RET_1Y_PCT": 75.7,
+      "SHARPE_1Y": 1.44,
+      "RSI_14": 68.8,
+      "ADX_14": 29.2,
+      "VOL_RATIO": 1.66,
+      "CMF_20": -0.01,
       "EMA_STACK": "50>100>200",
       "BADGES": [],
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "RPEL",
+      "SYMBOL": "KRISHNADEF",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 1995.4,
-      "RET_1Y_PCT": 105.9,
-      "SHARPE_1Y": 1.85,
-      "RSI_14": 52.5,
-      "ADX_14": 26.2,
-      "VOL_RATIO": 1.03,
-      "CMF_20": 0.24,
+      "CLOSE": 1440.2,
+      "RET_1Y_PCT": 77.0,
+      "SHARPE_1Y": 1.21,
+      "RSI_14": 51.6,
+      "ADX_14": 39.9,
+      "VOL_RATIO": 0.85,
+      "CMF_20": 0.07,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
@@ -77,20 +79,140 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "CPPLUS",
+      "SYMBOL": "SHAILY",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 4393.8,
-      "RET_1Y_PCT": 180.5,
-      "SHARPE_1Y": 4.0,
-      "RSI_14": 54.7,
-      "ADX_14": 25.2,
-      "VOL_RATIO": 0.73,
-      "CMF_20": 0.03,
+      "CLOSE": 3789.8,
+      "RET_1Y_PCT": 60.9,
+      "SHARPE_1Y": 1.06,
+      "RSI_14": 65.9,
+      "ADX_14": 36.1,
+      "VOL_RATIO": 0.66,
+      "CMF_20": 0.11,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "BSE",
+      "SECTORS": [
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 4222.5,
+      "RET_1Y_PCT": 62.0,
+      "SHARPE_1Y": 1.49,
+      "RSI_14": 60.0,
+      "ADX_14": 43.6,
+      "VOL_RATIO": 0.57,
+      "CMF_20": 0.22,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "ACE",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 1324.5,
+      "RET_1Y_PCT": 35.8,
+      "SHARPE_1Y": 0.82,
+      "RSI_14": 57.1,
+      "ADX_14": 38.3,
+      "VOL_RATIO": 0.54,
+      "CMF_20": 0.11,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "RUBICON",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 2042.5,
+      "RET_1Y_PCT": 218.2,
+      "SHARPE_1Y": 4.73,
+      "RSI_14": 56.5,
+      "ADX_14": 41.5,
+      "VOL_RATIO": 0.49,
+      "CMF_20": 0.11,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "HAL",
+      "SECTORS": [
+        "NIFTY PSE"
+      ],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 5645.0,
+      "RET_1Y_PCT": 32.5,
+      "SHARPE_1Y": 0.91,
+      "RSI_14": 65.8,
+      "ADX_14": 37.6,
+      "VOL_RATIO": 0.44,
+      "CMF_20": 0.06,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "ZYDUSLIFE",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 1300.7,
+      "RET_1Y_PCT": 42.3,
+      "SHARPE_1Y": 1.38,
+      "RSI_14": 61.0,
+      "ADX_14": 27.4,
+      "VOL_RATIO": 0.38,
+      "CMF_20": 0.29,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "NEULANDLAB",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 23380.0,
+      "RET_1Y_PCT": 45.0,
+      "SHARPE_1Y": 1.06,
+      "RSI_14": 63.0,
+      "ADX_14": 37.6,
+      "VOL_RATIO": 0.37,
+      "CMF_20": 0.14,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
       ],
       "ROE_ROCE_20": true
     },
@@ -101,13 +223,32 @@
       ],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 717.3,
-      "RET_1Y_PCT": 49.4,
+      "CLOSE": 713.9,
+      "RET_1Y_PCT": 49.0,
       "SHARPE_1Y": 0.83,
-      "RSI_14": 59.5,
-      "ADX_14": 25.9,
-      "VOL_RATIO": 0.64,
+      "RSI_14": 58.5,
+      "ADX_14": 25.4,
+      "VOL_RATIO": 0.34,
       "CMF_20": 0.16,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "GROWW",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 240.2,
+      "RET_1Y_PCT": 66.5,
+      "SHARPE_1Y": 1.46,
+      "RSI_14": 59.5,
+      "ADX_14": 40.2,
+      "VOL_RATIO": 0.33,
+      "CMF_20": 0.27,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+",
@@ -122,204 +263,16 @@
       ],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 7570.0,
-      "RET_1Y_PCT": 43.2,
-      "SHARPE_1Y": 1.13,
-      "RSI_14": 63.9,
-      "ADX_14": 25.5,
-      "VOL_RATIO": 0.61,
-      "CMF_20": -0.02,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "KRISHNADEF",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1496.5,
-      "RET_1Y_PCT": 83.9,
-      "SHARPE_1Y": 1.33,
-      "RSI_14": 58.1,
-      "ADX_14": 41.9,
-      "VOL_RATIO": 0.55,
-      "CMF_20": 0.12,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "NEULANDLAB",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 23675.0,
+      "CLOSE": 7550.0,
       "RET_1Y_PCT": 44.0,
-      "SHARPE_1Y": 1.03,
-      "RSI_14": 67.3,
-      "ADX_14": 37.6,
-      "VOL_RATIO": 0.44,
-      "CMF_20": 0.18,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "RUBICON",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 2098.7,
-      "RET_1Y_PCT": 229.7,
-      "SHARPE_1Y": 5.0,
-      "RSI_14": 62.6,
-      "ADX_14": 42.6,
-      "VOL_RATIO": 0.42,
-      "CMF_20": 0.16,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "BSE",
-      "SECTORS": [
-        "NIFTY FINANCIAL SERVICES"
-      ],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 4251.0,
-      "RET_1Y_PCT": 60.5,
-      "SHARPE_1Y": 1.44,
-      "RSI_14": 61.9,
-      "ADX_14": 44.7,
-      "VOL_RATIO": 0.39,
-      "CMF_20": 0.14,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "BBOX",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1021.9,
-      "RET_1Y_PCT": 98.0,
-      "SHARPE_1Y": 1.8,
-      "RSI_14": 52.2,
-      "ADX_14": 40.5,
-      "VOL_RATIO": 0.31,
-      "CMF_20": 0.04,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "SUDEEPPHRM",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1490.6,
-      "RET_1Y_PCT": 122.6,
-      "SHARPE_1Y": 2.39,
-      "RSI_14": 57.6,
-      "ADX_14": 34.6,
-      "VOL_RATIO": 0.29,
-      "CMF_20": 0.0,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "ACE",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1323.2,
-      "RET_1Y_PCT": 32.9,
-      "SHARPE_1Y": 0.74,
-      "RSI_14": 56.8,
-      "ADX_14": 39.7,
-      "VOL_RATIO": 0.29,
-      "CMF_20": 0.21,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "GROWW",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 239.82,
-      "RET_1Y_PCT": 64.4,
-      "SHARPE_1Y": 1.41,
-      "RSI_14": 59.2,
-      "ADX_14": 41.7,
-      "VOL_RATIO": 0.26,
-      "CMF_20": 0.25,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "ANTHEM",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1068.2,
-      "RET_1Y_PCT": 52.8,
-      "SHARPE_1Y": 1.53,
-      "RSI_14": 62.1,
-      "ADX_14": 39.3,
-      "VOL_RATIO": 0.26,
-      "CMF_20": -0.15,
+      "SHARPE_1Y": 1.15,
+      "RSI_14": 62.5,
+      "ADX_14": 25.1,
+      "VOL_RATIO": 0.32,
+      "CMF_20": -0.04,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "ZYDUSLIFE",
-      "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
-      ],
-      "BUCKET": "Created Momentum",
-      "SCORE": 7,
-      "CLOSE": 1310.2,
-      "RET_1Y_PCT": 42.2,
-      "SHARPE_1Y": 1.37,
-      "RSI_14": 63.9,
-      "ADX_14": 27.3,
-      "VOL_RATIO": 0.2,
-      "CMF_20": 0.2,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
       ],
       "ROE_ROCE_20": true
     },
@@ -328,16 +281,88 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 7,
-      "CLOSE": 2613.0,
-      "RET_1Y_PCT": 81.7,
-      "SHARPE_1Y": 2.12,
-      "RSI_14": 58.1,
-      "ADX_14": 38.7,
-      "VOL_RATIO": 0.14,
-      "CMF_20": 0.08,
+      "CLOSE": 2607.8,
+      "RET_1Y_PCT": 81.0,
+      "SHARPE_1Y": 2.1,
+      "RSI_14": 57.6,
+      "ADX_14": 38.1,
+      "VOL_RATIO": 0.25,
+      "CMF_20": 0.09,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "ANTHEM",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 7,
+      "CLOSE": 1067.9,
+      "RET_1Y_PCT": 58.5,
+      "SHARPE_1Y": 1.73,
+      "RSI_14": 62.0,
+      "ADX_14": 38.8,
+      "VOL_RATIO": 0.21,
+      "CMF_20": -0.15,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "GABRIEL",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 1457.9,
+      "RET_1Y_PCT": 49.5,
+      "SHARPE_1Y": 0.87,
+      "RSI_14": 48.5,
+      "ADX_14": 10.8,
+      "VOL_RATIO": 7.31,
+      "CMF_20": -0.06,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "SKFINDUS",
+      "SECTORS": [],
+      "BUCKET": "Creating Momentum",
+      "SCORE": 6,
+      "CLOSE": 2730.6,
+      "RET_1Y_PCT": 13.4,
+      "SHARPE_1Y": 0.2,
+      "RSI_14": 57.4,
+      "ADX_14": 32.1,
+      "VOL_RATIO": 1.54,
+      "CMF_20": 0.01,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "QPOWER",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 1743.6,
+      "RET_1Y_PCT": 121.7,
+      "SHARPE_1Y": 1.9,
+      "RSI_14": 59.1,
+      "ADX_14": 19.4,
+      "VOL_RATIO": 1.01,
+      "CMF_20": 0.11,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
       ],
       "ROE_ROCE_20": true
     },
@@ -346,51 +371,13 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 4540.0,
-      "RET_1Y_PCT": 178.4,
-      "SHARPE_1Y": 3.8,
-      "RSI_14": 73.7,
-      "ADX_14": 33.8,
-      "VOL_RATIO": 0.8,
-      "CMF_20": 0.22,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "FORCEMOT",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 26525.0,
-      "RET_1Y_PCT": 53.3,
-      "SHARPE_1Y": 1.04,
-      "RSI_14": 80.4,
-      "ADX_14": 65.8,
-      "VOL_RATIO": 0.72,
-      "CMF_20": 0.24,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "PRIVISCL",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 4116.5,
-      "RET_1Y_PCT": 31.1,
-      "SHARPE_1Y": 0.76,
-      "RSI_14": 73.0,
-      "ADX_14": 43.6,
-      "VOL_RATIO": 0.69,
-      "CMF_20": 0.4,
+      "CLOSE": 4490.2,
+      "RET_1Y_PCT": 165.0,
+      "SHARPE_1Y": 3.51,
+      "RSI_14": 69.0,
+      "ADX_14": 34.4,
+      "VOL_RATIO": 0.98,
+      "CMF_20": 0.23,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+",
@@ -403,13 +390,221 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 363.65,
-      "RET_1Y_PCT": 74.1,
-      "SHARPE_1Y": 1.43,
-      "RSI_14": 56.0,
-      "ADX_14": 11.9,
+      "CLOSE": 366.5,
+      "RET_1Y_PCT": 75.5,
+      "SHARPE_1Y": 1.46,
+      "RSI_14": 57.6,
+      "ADX_14": 12.5,
+      "VOL_RATIO": 0.93,
+      "CMF_20": 0.1,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "PRIVISCL",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 4181.0,
+      "RET_1Y_PCT": 36.5,
+      "SHARPE_1Y": 0.94,
+      "RSI_14": 75.6,
+      "ADX_14": 43.9,
+      "VOL_RATIO": 0.93,
+      "CMF_20": 0.41,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "CPPLUS",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 4413.4,
+      "RET_1Y_PCT": 187.4,
+      "SHARPE_1Y": 4.16,
+      "RSI_14": 55.4,
+      "ADX_14": 24.8,
+      "VOL_RATIO": 0.78,
+      "CMF_20": 0.03,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "GLENMARK",
+      "SECTORS": [
+        "NIFTY HEALTHCARE INDEX",
+        "NIFTY PHARMA"
+      ],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 3271.3,
+      "RET_1Y_PCT": 66.4,
+      "SHARPE_1Y": 1.99,
+      "RSI_14": 69.8,
+      "ADX_14": 66.3,
       "VOL_RATIO": 0.67,
-      "CMF_20": 0.07,
+      "CMF_20": 0.25,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "CEMPRO",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 1383.4,
+      "RET_1Y_PCT": 69.5,
+      "SHARPE_1Y": 1.2,
+      "RSI_14": 59.2,
+      "ADX_14": 19.5,
+      "VOL_RATIO": 0.66,
+      "CMF_20": 0.14,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "FORCEMOT",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 26625.0,
+      "RET_1Y_PCT": 53.6,
+      "SHARPE_1Y": 1.05,
+      "RSI_14": 80.8,
+      "ADX_14": 66.2,
+      "VOL_RATIO": 0.63,
+      "CMF_20": 0.26,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "SHRIPISTON",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 4624.4,
+      "RET_1Y_PCT": 49.5,
+      "SHARPE_1Y": 1.08,
+      "RSI_14": 60.6,
+      "ADX_14": 22.7,
+      "VOL_RATIO": 0.61,
+      "CMF_20": 0.24,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "BBOX",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 994.05,
+      "RET_1Y_PCT": 94.7,
+      "SHARPE_1Y": 1.73,
+      "RSI_14": 48.9,
+      "ADX_14": 38.1,
+      "VOL_RATIO": 0.46,
+      "CMF_20": 0.04,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "RPEL",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 1986.5,
+      "RET_1Y_PCT": 106.6,
+      "SHARPE_1Y": 1.86,
+      "RSI_14": 51.9,
+      "ADX_14": 24.4,
+      "VOL_RATIO": 0.42,
+      "CMF_20": 0.24,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "MARICO",
+      "SECTORS": [
+        "NIFTY FMCG"
+      ],
+      "BUCKET": "High Score (6+/8)",
+      "SCORE": 6,
+      "CLOSE": 958.4,
+      "RET_1Y_PCT": 29.7,
+      "SHARPE_1Y": 1.05,
+      "RSI_14": 58.5,
+      "ADX_14": 44.4,
+      "VOL_RATIO": 0.4,
+      "CMF_20": 0.17,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [
+        "CMF+",
+        "VCP"
+      ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "SKYGOLD",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 901.15,
+      "RET_1Y_PCT": 177.9,
+      "SHARPE_1Y": 3.27,
+      "RSI_14": 50.4,
+      "ADX_14": 9.8,
+      "VOL_RATIO": 0.31,
+      "CMF_20": -0.02,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "POWERINDIA",
+      "SECTORS": [
+        "NIFTY ENERGY"
+      ],
+      "BUCKET": "Created Momentum",
+      "SCORE": 6,
+      "CLOSE": 31100.0,
+      "RET_1Y_PCT": 61.0,
+      "SHARPE_1Y": 1.24,
+      "RSI_14": 50.7,
+      "ADX_14": 14.3,
+      "VOL_RATIO": 0.31,
+      "CMF_20": 0.04,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
@@ -423,50 +618,13 @@
       ],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 775.3,
-      "RET_1Y_PCT": 42.4,
-      "SHARPE_1Y": 0.89,
-      "RSI_14": 51.2,
-      "ADX_14": 13.3,
-      "VOL_RATIO": 0.55,
-      "CMF_20": -0.27,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "HAL",
-      "SECTORS": [
-        "NIFTY PSE"
-      ],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 5678.0,
-      "RET_1Y_PCT": 31.4,
-      "SHARPE_1Y": 0.87,
-      "RSI_14": 68.6,
-      "ADX_14": 37.6,
-      "VOL_RATIO": 0.53,
-      "CMF_20": 0.09,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "KSHINTL",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 1170.4,
-      "RET_1Y_PCT": 229.7,
-      "SHARPE_1Y": 4.11,
-      "RSI_14": 67.2,
-      "ADX_14": 21.6,
-      "VOL_RATIO": 0.44,
-      "CMF_20": -0.47,
+      "CLOSE": 771.75,
+      "RET_1Y_PCT": 39.5,
+      "SHARPE_1Y": 0.82,
+      "RSI_14": 50.2,
+      "ADX_14": 13.0,
+      "VOL_RATIO": 0.31,
+      "CMF_20": -0.28,
       "EMA_STACK": "50>100>200",
       "BADGES": [],
       "ROE_ROCE_20": true
@@ -476,13 +634,13 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 371.5,
-      "RET_1Y_PCT": 225.0,
-      "SHARPE_1Y": 2.1,
-      "RSI_14": 55.4,
-      "ADX_14": 22.0,
-      "VOL_RATIO": 0.39,
-      "CMF_20": 0.27,
+      "CLOSE": 372.0,
+      "RET_1Y_PCT": 225.4,
+      "SHARPE_1Y": 2.11,
+      "RSI_14": 55.5,
+      "ADX_14": 21.1,
+      "VOL_RATIO": 0.3,
+      "CMF_20": 0.29,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
@@ -490,17 +648,17 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "CEMPRO",
+      "SYMBOL": "IGIL",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 1385.8,
-      "RET_1Y_PCT": 68.2,
-      "SHARPE_1Y": 1.17,
-      "RSI_14": 59.7,
-      "ADX_14": 19.7,
-      "VOL_RATIO": 0.36,
-      "CMF_20": 0.12,
+      "CLOSE": 458.95,
+      "RET_1Y_PCT": 43.6,
+      "SHARPE_1Y": 0.95,
+      "RSI_14": 51.4,
+      "ADX_14": 22.5,
+      "VOL_RATIO": 0.28,
+      "CMF_20": 0.11,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
@@ -508,22 +666,19 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "SHAILY",
+      "SYMBOL": "KSHINTL",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 3868.3,
-      "RET_1Y_PCT": 63.5,
-      "SHARPE_1Y": 1.11,
-      "RSI_14": 72.2,
-      "ADX_14": 35.7,
-      "VOL_RATIO": 0.36,
-      "CMF_20": 0.13,
+      "CLOSE": 1121.9,
+      "RET_1Y_PCT": 216.0,
+      "SHARPE_1Y": 3.85,
+      "RSI_14": 57.8,
+      "ADX_14": 22.8,
+      "VOL_RATIO": 0.26,
+      "CMF_20": -0.48,
       "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
+      "BADGES": [],
       "ROE_ROCE_20": true
     },
     {
@@ -531,114 +686,16 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 2686.8,
-      "RET_1Y_PCT": 133.5,
-      "SHARPE_1Y": 2.75,
-      "RSI_14": 75.1,
-      "ADX_14": 51.1,
-      "VOL_RATIO": 0.31,
-      "CMF_20": 0.4,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "SHRIPISTON",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 4530.1,
-      "RET_1Y_PCT": 41.0,
-      "SHARPE_1Y": 0.86,
-      "RSI_14": 56.7,
-      "ADX_14": 21.6,
-      "VOL_RATIO": 0.3,
-      "CMF_20": 0.21,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "MACPOWER",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 2411.0,
-      "RET_1Y_PCT": 138.3,
-      "SHARPE_1Y": 2.35,
-      "RSI_14": 51.0,
-      "ADX_14": 18.9,
-      "VOL_RATIO": 0.29,
-      "CMF_20": 0.21,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "GLENMARK",
-      "SECTORS": [
-        "NIFTY HEALTHCARE INDEX",
-        "NIFTY PHARMA"
-      ],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 3292.8,
-      "RET_1Y_PCT": 65.8,
-      "SHARPE_1Y": 1.98,
-      "RSI_14": 72.0,
-      "ADX_14": 66.8,
-      "VOL_RATIO": 0.29,
-      "CMF_20": 0.28,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "QPOWER",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 1694.6,
-      "RET_1Y_PCT": 115.5,
-      "SHARPE_1Y": 1.79,
-      "RSI_14": 55.3,
-      "ADX_14": 19.2,
+      "CLOSE": 2678.8,
+      "RET_1Y_PCT": 136.6,
+      "SHARPE_1Y": 2.82,
+      "RSI_14": 74.1,
+      "ADX_14": 51.7,
       "VOL_RATIO": 0.26,
-      "CMF_20": 0.07,
+      "CMF_20": 0.42,
       "EMA_STACK": "50>100>200",
       "BADGES": [
-        "CMF+",
-        "VCP"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "MARICO",
-      "SECTORS": [
-        "NIFTY FMCG"
-      ],
-      "BUCKET": "High Score (6+/8)",
-      "SCORE": 6,
-      "CLOSE": 950.0,
-      "RET_1Y_PCT": 28.8,
-      "SHARPE_1Y": 1.01,
-      "RSI_14": 56.2,
-      "ADX_14": 44.6,
-      "VOL_RATIO": 0.25,
-      "CMF_20": 0.12,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [
-        "CMF+",
-        "VCP"
+        "CMF+"
       ],
       "ROE_ROCE_20": true
     },
@@ -662,17 +719,49 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "IGIL",
+      "SYMBOL": "EMCURE",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 6,
-      "CLOSE": 465.05,
-      "RET_1Y_PCT": 44.4,
-      "SHARPE_1Y": 0.97,
-      "RSI_14": 53.9,
-      "ADX_14": 23.7,
-      "VOL_RATIO": 0.21,
-      "CMF_20": 0.06,
+      "CLOSE": 2219.9,
+      "RET_1Y_PCT": 60.7,
+      "SHARPE_1Y": 1.61,
+      "RSI_14": 50.1,
+      "ADX_14": 23.1,
+      "VOL_RATIO": 0.14,
+      "CMF_20": -0.49,
+      "EMA_STACK": "50>100>200",
+      "BADGES": [],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "SHREEJISPG",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 5,
+      "CLOSE": 844.5,
+      "RET_1Y_PCT": 155.3,
+      "SHARPE_1Y": 3.5,
+      "RSI_14": 37.9,
+      "ADX_14": 28.9,
+      "VOL_RATIO": 1.15,
+      "CMF_20": -0.12,
+      "EMA_STACK": "Below 50",
+      "BADGES": [],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "MACPOWER",
+      "SECTORS": [],
+      "BUCKET": "Created Momentum",
+      "SCORE": 5,
+      "CLOSE": 2329.0,
+      "RET_1Y_PCT": 131.9,
+      "SHARPE_1Y": 2.23,
+      "RSI_14": 45.9,
+      "ADX_14": 18.6,
+      "VOL_RATIO": 0.64,
+      "CMF_20": 0.17,
       "EMA_STACK": "50>100>200",
       "BADGES": [
         "CMF+"
@@ -680,51 +769,54 @@
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "EMCURE",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 6,
-      "CLOSE": 2235.7,
-      "RET_1Y_PCT": 60.2,
-      "SHARPE_1Y": 1.59,
-      "RSI_14": 51.6,
-      "ADX_14": 23.6,
-      "VOL_RATIO": 0.1,
-      "CMF_20": -0.49,
-      "EMA_STACK": "50>100>200",
-      "BADGES": [],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "SKYGOLD",
+      "SYMBOL": "SOLARINDS",
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 5,
-      "CLOSE": 897.85,
-      "RET_1Y_PCT": 174.8,
-      "SHARPE_1Y": 3.21,
-      "RSI_14": 49.8,
-      "ADX_14": 10.3,
-      "VOL_RATIO": 0.54,
+      "CLOSE": 19680.0,
+      "RET_1Y_PCT": 65.1,
+      "SHARPE_1Y": 1.58,
+      "RSI_14": 49.7,
+      "ADX_14": 16.9,
+      "VOL_RATIO": 0.46,
       "CMF_20": -0.01,
       "EMA_STACK": "50>100>200",
-      "BADGES": [],
+      "BADGES": [
+        "VCP"
+      ],
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "NAZARA",
-      "SECTORS": [
-        "NIFTY MEDIA"
+      "SYMBOL": "TENNIND",
+      "SECTORS": [],
+      "BUCKET": "Creating Momentum",
+      "SCORE": 4,
+      "CLOSE": 523.2,
+      "RET_1Y_PCT": 13.7,
+      "SHARPE_1Y": 0.18,
+      "RSI_14": 65.7,
+      "ADX_14": 25.7,
+      "VOL_RATIO": 35.05,
+      "CMF_20": 0.22,
+      "EMA_STACK": "Above 50",
+      "BADGES": [
+        "4x Deliv",
+        "CMF+"
       ],
+      "ROE_ROCE_20": true
+    },
+    {
+      "SYMBOL": "QUESS",
+      "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 4,
-      "CLOSE": 377.5,
-      "RET_1Y_PCT": 65.6,
-      "SHARPE_1Y": 1.5,
-      "RSI_14": 46.7,
-      "ADX_14": 18.7,
-      "VOL_RATIO": 0.66,
-      "CMF_20": 0.11,
+      "CLOSE": 316.05,
+      "RET_1Y_PCT": 50.8,
+      "SHARPE_1Y": 1.13,
+      "RSI_14": 41.9,
+      "ADX_14": 16.9,
+      "VOL_RATIO": 0.88,
+      "CMF_20": 0.05,
       "EMA_STACK": "Below 50",
       "BADGES": [
         "CMF+"
@@ -738,31 +830,35 @@
       ],
       "BUCKET": "Created Momentum",
       "SCORE": 4,
-      "CLOSE": 4235.0,
-      "RET_1Y_PCT": 31.4,
-      "SHARPE_1Y": 0.73,
-      "RSI_14": 36.0,
-      "ADX_14": 22.0,
-      "VOL_RATIO": 0.59,
-      "CMF_20": -0.06,
+      "CLOSE": 4229.4,
+      "RET_1Y_PCT": 33.4,
+      "SHARPE_1Y": 0.79,
+      "RSI_14": 35.7,
+      "ADX_14": 22.5,
+      "VOL_RATIO": 0.44,
+      "CMF_20": -0.05,
       "EMA_STACK": "Below 50",
       "BADGES": [],
       "ROE_ROCE_20": true
     },
     {
-      "SYMBOL": "GABRIEL",
-      "SECTORS": [],
+      "SYMBOL": "NAZARA",
+      "SECTORS": [
+        "NIFTY MEDIA"
+      ],
       "BUCKET": "Created Momentum",
       "SCORE": 4,
-      "CLOSE": 1413.1,
-      "RET_1Y_PCT": 46.3,
-      "SHARPE_1Y": 0.81,
-      "RSI_14": 41.7,
-      "ADX_14": 11.6,
-      "VOL_RATIO": 0.45,
-      "CMF_20": -0.11,
+      "CLOSE": 375.65,
+      "RET_1Y_PCT": 53.1,
+      "SHARPE_1Y": 1.2,
+      "RSI_14": 45.9,
+      "ADX_14": 19.0,
+      "VOL_RATIO": 0.41,
+      "CMF_20": 0.12,
       "EMA_STACK": "Below 50",
-      "BADGES": [],
+      "BADGES": [
+        "CMF+"
+      ],
       "ROE_ROCE_20": true
     },
     {
@@ -770,49 +866,13 @@
       "SECTORS": [],
       "BUCKET": "Created Momentum",
       "SCORE": 4,
-      "CLOSE": 14960.0,
-      "RET_1Y_PCT": 64.6,
-      "SHARPE_1Y": 1.19,
-      "RSI_14": 47.6,
-      "ADX_14": 17.8,
-      "VOL_RATIO": 0.42,
-      "CMF_20": 0.11,
-      "EMA_STACK": "Below 50",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "QUESS",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 4,
-      "CLOSE": 317.2,
-      "RET_1Y_PCT": 50.5,
-      "SHARPE_1Y": 1.12,
-      "RSI_14": 42.6,
-      "ADX_14": 16.0,
-      "VOL_RATIO": 0.35,
-      "CMF_20": 0.04,
-      "EMA_STACK": "Below 50",
-      "BADGES": [
-        "CMF+"
-      ],
-      "ROE_ROCE_20": true
-    },
-    {
-      "SYMBOL": "SOLARINDS",
-      "SECTORS": [],
-      "BUCKET": "Created Momentum",
-      "SCORE": 4,
-      "CLOSE": 19440.0,
-      "RET_1Y_PCT": 59.4,
-      "SHARPE_1Y": 1.42,
-      "RSI_14": 45.3,
-      "ADX_14": 17.7,
-      "VOL_RATIO": 0.3,
-      "CMF_20": 0.1,
+      "CLOSE": 14884.0,
+      "RET_1Y_PCT": 66.5,
+      "SHARPE_1Y": 1.23,
+      "RSI_14": 46.8,
+      "ADX_14": 18.0,
+      "VOL_RATIO": 0.27,
+      "CMF_20": 0.12,
       "EMA_STACK": "Below 50",
       "BADGES": [
         "CMF+"
