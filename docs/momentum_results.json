@@ -130,7 +130,6 @@
       "CMF_20": 0.14,
       "EMA_STACK": "50>100>200",
       "BADGES": [
-        "4x Deliv",
         "CMF+"
       ],
       "ROE_ROCE_20": true
@@ -792,7 +791,6 @@
       "CMF_20": 0.2,
       "EMA_STACK": "Above 50",
       "BADGES": [
-        "4x Deliv",
         "CMF+"
       ],
       "ROE_ROCE_20": true
