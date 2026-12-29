@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28 23:34 UTC",
+  "updated_at_utc": "2026-12-29 11:47 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -7,16 +7,16 @@
       "chg_1m_pct": 3.88
     },
     "dxy": {
-      "last": 106.42,
-      "chg_1m_pct": 2.65
+      "last": 106.3,
+      "chg_1m_pct": 2.21
     },
     "usdinr": {
-      "last": 93.48,
-      "chg_1m_pct": 1.35
+      "last": 93.57,
+      "chg_1m_pct": 1.21
     },
     "brent": {
-      "last": 88.02,
-      "chg_1m_pct": -6.97
+      "last": 88.05,
+      "chg_1m_pct": -7.74
     }
   },
   "fred_macro": {
@@ -56,178 +56,176 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-28 22:35",
+      "published": "2026-12-29 11:25",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "MACRO_NEWS",
       "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY BANK"
+        "BROAD MARKET"
       ],
-      "title": "RBI pushes for robust cyber defences amid rising threats - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVN3bWVIM0tkWVczNTdvSmtZblZacG8wOVhkRlZCLWE5VFVvSE44NWRNdExYMktKb19tN3FRNVhUZnRVeUNQTUIyd1dCbGlLM0JHUjRwXzN2LXYzZU4ySmNSdkNGejZlNlhhZi1ab3NVeHd3QnQ1LWFwRmo0OS1va2JTNk9PdVY2VFVaSE5qS0F0bFVFMmhOWEJqV1J3MXBjaU1ILW1BQVVGZnFGRUpUbE1fRkZtLVd6WkR1QnVzVjNhM3EtT2JxTmlMaWluSUZUdFpjOHFIWS1KZ9IB3wFBVV95cUxQeXRyRDJsLTJMWDFqZl9wV1pZWnFuajVJcDdDM1pIRnVKYlVReUtMY1MtTFd3WUJESGtGUnN1MXQtN3BtQ1RzT205TWVfY1I1b2FoLVh0YnhDdGJWTEQ5MFBNQjYyTkQ5WXlYdmEwVnotZjJ5U0ZYblB1QkdiejUxc3YtdzNDRVg0MGlzY3l0S1VFaGVNWGNzVWpXZk8xQU83RTBEcE5VYVliYkhTNExRMGV2b2lwNTdpSUVhNUdUeElqYUY5T3c1WVhsWUpqVGY3Znh0QlRpemxuVWZra3Zr?oc=5"
+      "title": "Indian Markets Slipped Despite Positive Global Cues - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWURxQnFTX0QyRGNBcU9rN1JXTzlab0I0cWtrNHF4UDZ5QWV6UFVIYXVaUVpMWGpaUWllYzNRUjZ5WjJ4NG1vSEptNUswM0ZVd1pjUktpMHdfb1ZHZER6bHJMRW5qd2JvOXFBa0cwYndXUlhRYk9lSHpvWlplYU5qbVl5LXdaU21nQm95TE1pb0RZSDNoajJGRzJlOHY1QjQ?oc=5"
     },
     {
-      "published": "2026-12-28 21:06",
+      "published": "2026-12-29 10:28",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "TAILWIND",
       "sectors": [
-        "NIFTY BANK"
+        "NIFTY PHARMA"
       ],
-      "title": "RBI Releases India's Overseas Direct Investment Data For October 2026 - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWZZZFB0YlViYjJpMHR6ZkFFZVRTWVNqLWQ0SGhyeXJfU3VQQjdLRnJnM1d2QjFadnZSMmc3b2dzdUREdjRUNWU0ZlNtTVpIbTAyZ1g4X3U2OWFOUjBZc0FycmltMHlPUDg4SGhFaFVNVURNMlNuTkY2RFhZY0h0RWJvM0YwZzNyQnh5THVTY3FHQzhqdU5NQ2RrWmRPZDViN1k4QlVPZHlFbE1YUHIwSGkxQQ?oc=5"
+      "title": "First TReDS ABS transaction operationalises Union Budget 2026-27 announcement to unlock institutional capita.. - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWm12Q0JaMmctWVExSnNNVDYwVDI1MHJsLXdaSTR2N29yVVF6Q1Q5SFA3VzluZl82NDhxS3VoVGd3OE1TUnh0c2NIaC1QaUJiNzZMRXgtdUZzOHFGaXl2M2l1UmJDMTliVXpDOWNJVFZsS3NmUUZ2SGJwS0ZaUWUwOXVaNVlfMF9QdV9ldlFSb2diaE9nejRYcjFYTHl5VVhVLUpMYzZvUWU2R2RRSnBPTXpmR3gycl9reU5fd2NJYWJhcmstcS1SZEd0aVRWeFN5Z1dZSjlIU0JORHMtZEdWdVM2YVNON1c0SU01bXc5ME5IMEJCTFpIOHkzQWU0MW9hLTdxQjV3SjI5T0RDbEFoNUVuUmp4ejN5SWROZTlWelNWV0XSAagCQVVfeXFMTm5vZjB5c1hvSnFIcmhQcjNGTUhEWmZISmZ3UmZ2eUhQYURHQkVnZFR2RHdfUzdjUV9SSW1kZmUtTEhaWkIzd3NhMW5hSnRUSlhaeFNHc0RTck90Z1U2SDJwZkFabDlEbmhjbE5yZkNHMVZVMXRCdG1NeGVnQXhic0dVOW52WlFORVJ3Mk5nOUIyb0ppWmZfUFZnZi1VX2NNT2tVUk1rcHlhY0JkQ18zTWJZUmxETDFnMFhPT0UwOXpsc3czMjhDb09fS2M2eXV2LVcyQ3NiREVteVc1ZnROSXJBSUQwRzJqMTJGWW1hM0N6b3NCTTJhTDJHM05iejJzdklyZGU1YUg1elVmT1EtdUg3YVY5T2NBaEs4UnhFZmZiM3dxTGo3dHE?oc=5"
     },
     {
-      "published": "2026-12-28 18:24",
+      "published": "2026-12-29 10:10",
       "source": "Google News IN",
       "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "India's banking sector braces for major leadership churn in 2027: RBI Governor, SBI chairman and six private bank CEOs in focus - CNBC TV18 - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWdxZGF0b1dRQjF1MmNsaEdXRktIdkU4ZHZSSnFHb3AxNDBwMmd6YVNGbENWY284Ylh4cWd6a3o2U1RsQUVTNnlaWmpDMFFuQXlvcFFkMUM5RkhVNzJnMG11ckptZlB1SDVvYnFqeWMzX1BZUTVvSF9kNzJDeVdFcURaMl83Mk43TzVmRnFNTkxXQ21kZ2doQVNia2l1Wm1ERk9MQmJhak9xSXlPRmNBbWVkVDNSVmFJX0h0X25zSGxWUQ?oc=5"
+    },
+    {
+      "published": "2026-12-29 09:24",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY AUTO",
         "NIFTY BANK"
       ],
-      "title": "Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN0J6NUpMSzdHdVctWmFBMmVidnliMFRhQTdqWjdWemIzbFAxZHhPNGV2RUx6aWxpNllZTVpyb1VIaDZHcENLRjktNGZteGQxdE5rcVozcjN2Nk5CZ1hWVDBiTHV1SFgwbXZDYXNaMHJWa2NyZnBQamNON01kY2ZKNVpsYkdVRGktZFNkQXRkWF90S1ozSjhKM2FhaU5wa3dlR2d5TWpMdXFKU2lhcEJTbVRZQVpYU3diX3JlWV8tN0xWN2FsdnJ4a3ZGNkdDLXNZb1lCNFVUVVMwd1XSAeABQVVfeXFMUE5wYmlOOGRLMlE5TW5LQk5NS1NXNk9PN0ppb1JublJWTW5jb19uLXE4VkpJS21LQ1VTbS1lck5DVVhrTnhlOXZiMy1ZTk9tNHYtX2dqZ3B5bHBrSEdhUWxvNTlQcFRvekRZZHJlN21uUkxpRmRvaVAtQ0cxT2hKNkdmMTlacTU5SzZjVXdRM3Nad010Qi1fVzJ2QnF3Y2xxZUFybUZ0aUtWMi16NVd1YjlONkJ3SVE2c1d1QXZyYUxkc0hLUDM4SXR5R09ZZTVnWXhMQXoxRHJkQ0psZE9Od1I?oc=5"
+      "title": "RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZGtCSHhGWWdJMU1HemI3RHltSTZUNHp3VmtaU3hVWktNZFNMSTNuV0F4Z3BxMEZZMnh2OU9sckNwY2NSOGJmUEo3VVgwTzEwM2hBNElvSkd4aUp5cl92am5Ec3JRNWIzcWw3VkpXUzItLUVDT295ME1hRFB3aUJweUZwd3NUcFZaNkxfam40TGRMdGNGTnNvalpOcVNyRnBYbWg2RDloRFhhRTZneHZZdDNnT2ZFMXlJZDlyX3lkQTdKZlR6bF8tMWZwVVN6NlA3MW1IYVRYeXo4UG42Nmc5UHVpekQtM1RzN3ZpX1NjVkVMVzI3SzFobzZxZlNrakV5TnlzNk9icFRZaFZCLTVzNmJMM0dTSTFuLWg2a2liQTJlejdtaVBjVkN1ZGJkdzNDa0daNllicE9KRFhWb1c40gH-AUFVX3lxTE84VmYtandWN2JaNWxYRTlmRFBfU180RjFVSWZ0ZndZMEo2THJiTUlMUXhjTGVmZWF2c0xOUVJPYTJ6a0IydW1zODNQV1hybkNTeDB6V1VMcmtuTERhakVOVGJ5S0VvUjFKamhka2xYZW9hRjRmMWFNVlU5RmtCMExHdExwcDZhN2VITEVPOUpnOVhwTGpyaVdJRlVYZHRDcEZBSkJKeFE3U0IzYnotQjBCMVZSdjV1Ykg3akFNeDd5Nkl5MTB3NW9SVVotOVJSQUcwY250NFVMcU5OWVdOTUZDMjQxeHU1aGRZTElUb1FiWWRBUG1hREhsOUEzc2V3?oc=5"
     },
     {
-      "published": "2026-12-28 17:36",
+      "published": "2026-12-29 08:58",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "MACRO_NEWS",
       "sectors": [
-        "NIFTY BANK"
+        "BROAD MARKET"
       ],
-      "title": "RBI steps up digital lending oversight, blocks 674 fraudulent loan apps and cancels registration certificat... - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY3pXLV94MjhFSUlwYlh1ZnJ5NlFaNkZDY2pxaTVtd3ludnhEcWlBejN2M25xT2xBYUQ5ZVpBZmoyeHRkMElaNWtvSHJ2M3JVX2Qtd2hTM1ZxZ29tVWdHSG0tM0xUWm5qRTBQZjA3NGs3OG5NUHZudFY3eFhwR1k0cDU5SV9hMjZWX3Z3M3Vqdnh1eDlLYlVKNVozUG1wR2N3em5ycjJMTERzNDU5QzJtbzUzQ1l0dzRaZG1rQ0xpTjBwYkFZQmgzbFpIYjdVSDhLMkdhaWdoRkRGVDc4Nm9ySFI3LVh4dG11M1FUTE5WY1lLSXQ3Qm0xTFdsWk7SAYICQVVfeXFMT2FIZTlnR3hUejhUWVBnUVp1UEV1R0gyX1N5U3Fkek5LbFNoMEdDeDluTG5QYy1aSjg3TExGcGVGOVgyVHVBVmVreS0tN1ZpT0IwVU04VGRmZ0plODdqTEc2ZXYxMExXcXY1ZjdlQUxFNHY4eElObXMtY19lVlU0amZyZS1McHVEMEhFSFRXSEdnN2I4eFFCNThDdm5fcUFaZFpjZFAtVVhGb2hxRVVqc2I3SlFQUDRjNGg0TmFhOUg1cFF0N0dtWjdXSklHR1EyM0lISXdQMUtJNUhta2tRV1gyYXlsNy03X0hyUVVmLU9RTjRBdU00WlJmd2hiOVZUXzdn?oc=5"
+      "title": "Indian Rupee slides to multi-weeks low due to foreign inflow uncertainty - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjBBYXhtZnBYdDlXRTZ6MWNwZ1lNSURvc3IxSWRNRlJFT1dIc0E2WDF1amVnWHVWNGg4aTZpNTcyNXhJb0JFbXlVZkV5VlAtNHU5R1ZuZEFjbVByLWo2NVFHMWhGQ2VNVmd5a1BYUWFDd0VEZHRUbWlOOFByUEtGRjB0dFdxbHE5NUMxZjdaaU1UTkNNdWVNZjd6VVFCOExJUGlITkYxNnlISzVoU05F?oc=5"
     },
     {
-      "published": "2026-12-28 17:07",
+      "published": "2026-12-29 08:20",
       "source": "Google News IN",
-      "stance": "HEADWIND",
+      "stance": "MACRO_NEWS",
       "sectors": [
-        "NIFTY BANK"
+        "BROAD MARKET"
       ],
-      "title": "RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt - ETLegalWorld",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNelN3by1sWENpX3lORnlyb1hGd3NqUVdkR1pCVm8tMm8ydUhucDF0OTdPZGtlU1hsNGhqekFaTjRiSFdnR2NxaUNDOTRlNzhwNEwtTVRtRGhxWmtqbDVHS0dXTERaelpnRS16ZnRGUjV5dF9yN1RNdGtLRWJFbTV0R3RDb2RGOEx1aEY5Y3QxN2hKQm4yN0lPVEwtVkFLdTI0bDhzcXpQR2NIYVVMZzNwSk15OEprdDFnNkZSRG04YkEzTTdkcEx4X09PT3pWenFjNmlyZUxybWNVQ2F6SHpTZ0lHN0FQbER4VFZr0gHwAUFVX3lxTE1IN0ZKYlhJSzJjR2N0eEJRc0xRSm1meE85NVAwOTNSeV9zNTJHOXhJNVhwc2RiWG1MTEg5djQzb1pXQ0FYSmJaaUc4THYyRUUzY2FJZk9MbUg4X1FfM0NtaHQ4VE9vZmdIb3QyVm9nZjdDNG1DR1VrMmdEZUV6TVV0N19ES2JoSE4xTTNnbWlUbXNEZDdDTXE3LWthZElNYWNWbnRyWUF4STlXZHhhZ3ZxNlEweU9CRzBrMkhLclhySjdKMm1kUXlSSktHZmRqcEpYRUdjY2pXYUZxVjlHVGFiSmF5cmM4aEdCMjZhN0JBMw?oc=5"
+      "title": "Rupee's turbulent 2026: From record low of \u20b996.96 to late recovery; what lies ahead in 2027? - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcnZ0RTVyRjU1c0NsUkJROTF3OWVjcXRDXy1QX3hfcmtMSzFPZk5ldThsZXFTZ29jMEFDeFV3MHdwQV9GYnVYbVRHSzJvWXgzNE9OME80YURDOU1CRlM4ajd5dFZzeXJOOFNvX19ObFNlaUNYVzFGS1V1eEREemlHeWh0Y182X2x4dzNmdUZKUC1raDBHOUUtVUdxeHlSaXl2UlczVTBJelg5YVUyeXprcVgtMHJvamhzZVc5R1kwUEM5T05sbmtVN21sYVFoZUFXQl9yVEkwZVpSSXpDQUlDRGg2R0ZRcjFIeWRlSW9oQdIB9AFBVV95cUxOV1lsVGZEZnRRSDV0OFRBVGh6Y1MwMnRwM0hqRjJvRmFlVE5RdFh6M2UzQXhJVS1GTFRnWndQVm9zd2hGa1oxb1FCOERQTTJpWDh3eWVCWjlCa2tnV0xqekVFQTJKZHktcW5QQkpaTTlzLWx5eUNFMmdVMndIMlRCQnR5VVFmWkRwdnF1djlVN2xjNDFIWlhuelc4TGZDUXhTQWJjbWdEendpYThWb1hpU3lVTXVxVEo2RXdGRncyZXdJaDVlcHhSN1hGSEhwbUNuTy1VN3VmSDZrS2JuRkI3aXFCa3BNdWgtbXVJLVd0ckJBd2dv?oc=5"
     },
     {
-      "published": "2026-12-28 16:27",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Govt blocks 674 fraudulent loan apps, 3,207 listed in RBI directory - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHZRUDV5UHZOTHlKMWhhaDdSNHBBS21BdGt3WTB5SGo0N0FFRHRleFh3WE1fM1BjbFFXTUFQbUR3V1dTMGtYbWg3ZkozemRRbXNXUWxZRG1UUDBPOGNXQ0dyODRROGtsRmUwT3JFRW02ektlX1ZUNTM4S0M2QjV5SHZPanFXQU9pdndoNmF4a2RMamh3RWFVd3VOaUxfMVFVbThGd1hTeU1TOVBmeWFRTGdvTkt0aHNVOGtDZHoyUi1UNDFKMlhzNWdzRmN3MUFVaTROWW9wd2l4M0ZY0gHiAUFVX3lxTE1QLVM5Ui1jZG91TFhmbjVRYTA2S1NVeG4zQzRyRmtmWjBFYXNIZzFwZFh3bldkZmdac0ZsMlY5cGJWNU9KU2w4WUhmQlpVeGM1MDhiVnlkSkxFdDFxcVNrVFNiM3lQcWYwWmVES1A1cHNmV2lDZmsxV0xwSVlmQWpEYUF5dmxHZFRvSm1QUllYMk9oTDIxMmZPRWxieElMTzZwUDJYd3VlNzFaSlRGQWM4NUR2WWt0N2lpUGN5bFBVVDZuZEdlYmQzTlN1VzBoeVJJRGwxc3hzenBCZXMxc0hWT0E?oc=5"
-    },
-    {
-      "published": "2026-12-28 16:17",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Bank fraud cases fall, amount involved rises to Rs 48,379 crore in FY26: RBI - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUQ2em5LdXlQUmxRVVcyWlM3WXMyOVVpRXhhalliNWh6QVBCWHJNUDZzaGdtYjFGUzVDSWZQU0dGMXJmSXVEOUFfMVktc1Z6YU44RzhTWkNPMW5EREp5Vno5RFVVOVRMSUlmN2RjTzM3cURmVzBVclVKLUxPNDRXNENjMmJIVEpBazJQNHdOOHplMGl4TmhWdjhSOWpMc0M2Um1lZUYyNDBmbi1BSTlpZXFJc0xCdms2aDVxZ2JlcVZKa2dXM1ZsM2Vhc19FWGPSAdQBQVVfeXFMT2pPV3QzMHJBQVg4bFpwUFVRd3dPTll4RVh1TjRLZmJHcUFBRGJfWXpvY3ZkMkRRMmxPQy0yN2dGdlZORmNhOEwyZVNQYkhULXl1SDdKOTltVTBucENCd0RYR1FMeXNuNGxHcXNVMTJvQkxNZjN2QzNxM2RrV1htTTk5ZVVCYUpLcVBDSldfbGZ4ZlZuWEFIUW8yMkhOZHBZTS1Makd2Nmk2eWdRRmRrWlBuZVdSOEI0bGNab2Itczc4Vlp1MVVpeERZNGFPdXZ3cTJXaWo?oc=5"
-    },
-    {
-      "published": "2026-12-28 15:59",
+      "published": "2026-12-29 08:18",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "RBI flags governance, cyber risks as NBFCs grow in systemic importance - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS2IyWkVja2lpU0ZqdF85NFl2WDhpMjZnRUpqWHFoMFBBX0FvOURxSTFQOERnTWpXSThMbHJRUGx1ZE1lQjgzNEV1U0M2cjBRUHVpSWxRcXpNZWpmVXQ4eTBqNUdENXRQdV9YOHhGaGFhanhIbXNFbXZOXzdmWDZjOXJHVDZjcXhXNWQyekNVaGlUN2dBQUwxd1hCeThaNGpicV94SzVTb3lRSWtENzd5UmlacXVscVhHcXJzb1U5MVhVWlo3VEcwdjMyRFZMSUVLMkHSAdcBQVVfeXFMUERiVlpvSVh3ZU11V3ZiS1RtanF4Y0hDUHFIdFc5WDlNLWhqYmUxanpBMFlVQzJjamtQaHppWGpaV281NDk1QmxOemtFWVpEUHhOWkxDdlZ3anZCeDVGbmdBTDQyNmVWaEdYT0hueHJWVFJ1dmFYVlE2U0xua2JfVEVDbURKRDZtYXF1d2xseXBQV1BLYUFFWTlVSXY5ZkRTSEVYUVo2ZWRWSVNkOFk0cUN4ekd2SGJ4VUFDQzMzcDE5S1pxcGFZX3BvMnNWTnp5ODNhMjV0YlE?oc=5"
+      "title": "RBI calls for stronger governance, risk management as NBFCs grow in importance - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNjJRTTJMTTlzdEtXUlpjV2tuTWdPMlYxRXVHVFNLcmx4bmVFOS1zWGVQanp3SlNNRW9ybl9zeUlaS0toZjJVVEtQd1lIbGJGNWFhaFFNWlFyWXJSMTl2NXlfM0J4LTcwZmdoTi01elFmSHVsdjlpTHNyRFRGUzVUZXl0YTVHTjlmNXNHUkdnVmx5T2VhblpIc09ISFZSN2JxV2Fuem9ZTmpJa2xoWkFnZG9NTnlGNGFITk51TGdxUW1hMEpqWmg3U1A4aHdKdjVDNTAtUnVidi1OcVoxLVozM1plMHV3b3c1Q0NlYUc4Y0Y4bGF1d09qTy1Oa2pJLXczaEN2YXFPUi1lNGtVeGlTU3F5eHNldDhPaHZhYXVfd9IB3AFBVV95cUxNRHN2dlJXMExvVVh6clBqWUNnMVhUdFpLM082cXRvRy03dUk1eEptdUlJRk41VUh0UjNaa1Yyd09IdHdqQk1UWnY5MHRjcmdoeHQyU1dSaWlHemlqRHBuUHBlVVdRZ3VrdlFnSkRWV0RNMjZXSVl0VUdqUkxFNElKOWJVTUY2WlRjS1FZYTZRWlRxRnlpNXJSSUVUS1JBVFFVcnlKdW1kYlZPVENqN3FjWVdEQ3VmeENMSkhEM1JWc2VJQmxMT2JKd3RoUHpkbGF5UFdJNlZmUEdTbmNj?oc=5"
     },
     {
-      "published": "2026-12-28 15:45",
+      "published": "2026-12-29 08:00",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Jio Financial Services Gets RBI, CCI Nod for Bank of America's \u20b918,268 Crore Jio Credit Investment - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSk5EWXdSdFZ3dE04LUJURE9iLWk3bkJCQkdXZVVZR2VCaWVmUWIwbjFSR0cxcDJVWVZ0b0pEeFR5MUFnNUtWN1ZIcTQ3aEp1VVFIN0JwcjQ3bW1qTlRiUFVGd0I1c2o2M3lRWm40ZjVaeEUwZlFYOFlaekY2WU1WQnpoVDJvVkJVZVdCRGQ0eXZDX3c2SzZLaXNFZFdkQjFmZEpCbl84c3hQTjFranB3THRDOVNrNUNlOGlJazlFYTVMLXZVUUhmbGF0UW9NdlE?oc=5"
+    },
+    {
+      "published": "2026-12-29 07:55",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "NIFTY INDIA DEFENCE"
+      ],
+      "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5"
+    },
+    {
+      "published": "2026-12-29 07:47",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "Rupee Slumps to Six-Week Low Against US Dollar - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY2Q1THFxWThkTlhNazVJNmZZSzVNd1VtYVBidE5LeGVpZUk3R3hMODg1Z2RGVW9VM3o0eG9LUVFDRHpJU1JEa0g3WG82ZG1XQVpPMkxIU3pfM3dfdFR3Y1o0NUV4NjJDSnlSY0ZDRzlMb1c3QmY0ckNMTUVMNWtaNG5sSWxmV0lzeE1ZTlJqX3dxMmhCcjliY0piWm84YnZiOHfSAacBQVVfeXFMTzdtY1pXYzhZNHlmeVpER282MVkxQWFSMy1ERWdLemFNSldvLVhHaFlqdmF6YlBLaVpjbXpkeFNrRnlYZnZmUWlpTExMdFhtNW1HcEtLWDR5LUtMZWROWEhMWjVDbE9pcEdYTnk5Q1AxUGY0dG9fOFZMY2d5TnRqcWZ5OHFzbjFPQi0xcDRSTmFvczFqcWlzTHgxY3dfYUVXMDY4UmlsYXc?oc=5"
+      "title": "India's high FX hedging costs weigh on overseas borrowing, foreign inflows - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWEl5cGVxVi1DT3dKcXlnR1doZDliSU92WVpHQ1dHNGJpNEgxY3locmV2YkVfS1ljX3FLZXRYMmJRdVVsMW44SlpycC1RZkl6SXpBeTB0dm1yWlB5TmNwX1ZIYzRrYzFyQkVyNEFYZUVHNm5hRDRqMWxRZFc0OHJ6QkEyY2NQMGZwY0xSTGx4b2dqYUNkdFdocVlHRmVXX3ZfaVQyMkhiXzgzcHVyMUJzNF9pcmFsNjg2OEJydE9fUmN0d0VvWTZfSnRYd3pEUdIB0wFBVV95cUxQVWlFV1VEcGtlUFFpU3BIZkVSOFVtTFF5RHdSM21RUTJjTWpCU0RSc0xHTmNOVVNyY05MZFpWdGxRRHpSV0lTQTFEczJyVmNIU1FFYWh6bkFFUTdNR1lBRTJSdU0zRmU1djFIUS1hSEw2c3djRTNIanlSZlpEb0xieXVpMTBuZG1IRnB5N3E1N1dLR0VtZFc2TVdGaURZX2FxWnl6Z3ZpQk1FYXh5eEplc0RrZ2Y1UGU2S3FNTjktRUJtelBmeGQtOTVJRk5MdlJXWVcw?oc=5"
     },
     {
-      "published": "2026-12-28 15:42",
+      "published": "2026-12-29 07:28",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Govt blocks 674 fraud digital lending apps - YourStory.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBES2hQd2ktZ3dQa092dHNtOEp5TzdldnV6Um9fUGY3cHR6XzVjQ1pKZVhZSmI1b0U2YjkxV3FvMVVNMnlweC1SRGRHRGdGRDgwMHdIdndHSG9VV3NOSzV2LWNqZmlNTm53dU1ONGsxblQ3YU9SNkhWRmJ5THQ?oc=5"
+    },
+    {
+      "published": "2026-12-29 07:25",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "Bank branches, digital banking units expand as ATM network shrinks: RBI - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeE95MFVmaTF0ZWY1LXZFanBoUG9KT1RoeUxEaGQ4NkU2WTZWYkNQUjctZDNOc0k0OXRqcEtfc1I3RHlNU3ROZGxscHFuNFUwaGVfMTZyZk1tZXRfaHR5TVJyQzdzOXhsY0FTUWR2dTVlT2t4SkJ5amFDeWxHX1VNZ3pxQ2VIbGhJVG5mU1BRTTY5ZERhandVRGVjZkRxMXNuUndUcHJRVFU2VFNFc1VXQjJVQ2wta1dIbW5Ra2VEaG5vcUZOQkRXcng3cXRNYTc2SHVhSGlZb9IB3AFBVV95cUxOc2U5US1ldHVtbXpMYzcwMDR1SWJocTFFWmhhd1VLVnNxcWpwTC1ucl80MzJ2dzAzT2l1bmFabTJocFJpUEFPQjZrTjdaNmtIdlpab05tQXNQWWc1UTNDemhxSFlaYkxNazlmSzBsQzFfbjVueGZaSjdjcm9VZWZrZTZoOUF6a3hsbzltUHJkLVpXV1NCT2lpV0VUWmJCS0pXUThxVks4ZXVMdjdYdG5VNHdiNF8xX3N6UU91cW1leGpJZENBRDlMRFZxci1hQjhZWU5JNUtxaFdSZE9t?oc=5"
-    },
-    {
-      "published": "2026-12-28 15:28",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Bank's gross NPAs fall to multi-decadal low of 1.5% at end-Sep 2026: RBI - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTE1Ndlg1SjZTN1BNSVVNblVYZGNMV1M5RE83NDJSWjUyX2lRaGNtRXE1WWRvVVRvQmFVYk4ta2w5b0YxRTFTbmtITGJkVFlMTUU2cGppa19nRDdudzFCazJoZlp4WTFMZmxodDlrRHBEZWVLTHpNcTQ2QnA2VGdyLUktaURXNHJ4ZkpHOE1BQVJVNllmVWM0YU91WVgtUzltS1RsNWhxdW1Qb01JSG5YY3RocUdYYjJRSFJMUG1seG9ObE5FR09Za2JBc3RieGxVYnBMVk5mOWctYUE0NC1tWDFtbjN2TDJ6R0Ew0gHwAUFVX3lxTE1NbU5aUS00QzJTWmczMWJUUWFQMmJFb1lOeG52cDZFRmxGdUMxc2t5ejh0Q3lBY2dlUXVLbEtLeEdsN0FZOFBJQ05kWXhod2Vrb19ia3RKNGk3eVU5WXVuN281bXg1WjhncEwxb2xlLTFxeEdDRWViN2I5SThCSUNTNDRMWDN0ME8zeURrS1plSzFZQWZiRFgtVmxpYmhzWDRZQ2w2ZVZiak1jN25HYkM5STdfWHF0c3lrUm0tdUFLY0Y3RHBhUWxxRGVCdGlGWlZaRlJ5MDcxSUtEblRuWUVKYmdyWk9wbl9OMV96eF91Uw?oc=5"
-    },
-    {
-      "published": "2026-12-28 15:27",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY AUTO",
-        "NIFTY BANK"
-      ],
-      "title": "RBI eyes continuous cyber risk supervision; govt reviews preparedness - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmZNOU5sWDZINjFuQzZvakc2aVpUelpzYk85Z3ktYUN3bmt0SHYzTENveGd4SHN3QWJHZFRIVjJtLWswTGFieEVUWXR4ekhEbU12WER3YnFzVVdZdnJmTlJsc1N6SFpMTVdkWkN3b1ZVZ3prRE1Vd1prczh5N3FvdG03VnhCTi1qNGp4ckt0akp1a1Q4enZrYWdLV1pZU25IbzI1cWlPbUdmUV95Zzc2WFNBME1pMmFSdEFQZW4zbElRdFFlZjh3TEEwQlhLb2xa0gHWAUFVX3lxTE5sZHIzZjd5X25Qa25zeHFDV0xwTTdfSHdrcjZMblVWcWRhci1HT1ZfeUFSNWJhZjJ1Y05BcURDTk1fWXpWd3hodk5rQ0ZGNk5uRXlJbEFZeUxCd1lhdGNkS1RQT3Nnd1MxRkxVTWFMbHVNbmdzNWpOa1ZEcDlJTmhvV3o2eG9uYmVwYUEzSWR4ZTEtdFhzRFUtZFVOVXBLSWtJVXZIS2txc29pTGZ6b0xlRTA5Z2VBZVUzVnpiOTUxM1lObG0waW9GUHUxbll6bEFEU3ZMV1E?oc=5"
+      "title": "RBI Flags Cyber Risks: Are Indian Banks Prepared For The Growing Threat Of AI-Powered Attacks? - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNDA0Z01rRVZaM0VzX2NsRWQwc3JlNFBnVS1hdEk5NHBNWDBqd3VhSklUblloMVRWdWNTeXJrWmJsT1V3ZlRiNWNyeHp2VDhCekRPakREaExCdGV1VVY5RzVaWk1DWWxuYWpuLWRidE1BWVhwT2loZHpicHp1c1R0S0lKdFVobS1oeEIzekJVYTE4X3huVnNIMWYySUdpbHZOUjhWdGc0ZUJSVENaeVVYTi1FdkNaZ3FndjNaTEcwdHZXclRMVndQUmJ4WEF5cS01Rkd0anpPbnRVbEhHR1d1TjU1RWw2S292RWNDYlJiTG9ONk3SAfgBQVVfeXFMTzg5bDZ5N2hjc1ZEN0VwSHZqcGtHcDhQZDhIaU1JenJYWTI5ZkRTb2FJLXBwb2RmdU16QWJLYTV2WFZzZ1hXS3pwNFByd3AyYTJ4TXBOaEdMeC1BMEtjNG5ya0NPeUJNcW1PVm5lZzRZREZ0Z09wdU4zdDRrTk1GSXRaZmM0UDNJdVFndnlidDd2YXJVX2toaEtKR2t6Z0JxcXBrcGVKVXhtMnlJd0pmbVpxQUpoWG84bUtkUFZLYlBVUDdYeXFjWG1VdlprdXlGdTJHbnRheGt3aFFEWEU3Q2s3WW5KTTZDcFBTbGtIMW1OTUVSTk1uNFg?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-28 22:35",
-      "title": "[Google News IN] RBI pushes for robust cyber defences amid rising threats - The Times of India"
+      "published": "2026-12-29 11:25",
+      "title": "[Google News IN] Indian Markets Slipped Despite Positive Global Cues - Rediff.com"
     },
     {
-      "published": "2026-12-28 21:06",
-      "title": "[Google News IN] RBI Releases India's Overseas Direct Investment Data For October 2026 - BW Businessworld"
+      "published": "2026-12-29 10:28",
+      "title": "[Google News IN] First TReDS ABS transaction operationalises Union Budget 2026-27 announcement to unlock institutional capita.. - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-28 18:24",
-      "title": "[Google News IN] Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs - Business Standard"
+      "published": "2026-12-29 10:10",
+      "title": "[Google News IN] India's banking sector braces for major leadership churn in 2027: RBI Governor, SBI chairman and six private bank CEOs in focus - CNBC TV18 - LinkedIn"
     },
     {
-      "published": "2026-12-28 17:36",
-      "title": "[Google News IN] RBI steps up digital lending oversight, blocks 674 fraudulent loan apps and cancels registration certificat... - Firstpost"
+      "published": "2026-12-29 09:24",
+      "title": "[Google News IN] RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-28 17:07",
-      "title": "[Google News IN] RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt - ETLegalWorld"
+      "published": "2026-12-29 08:58",
+      "title": "[Google News IN] Indian Rupee slides to multi-weeks low due to foreign inflow uncertainty - FXStreet"
     },
     {
-      "published": "2026-12-28 16:27",
-      "title": "[Google News IN] Govt blocks 674 fraudulent loan apps, 3,207 listed in RBI directory - The Economic Times"
+      "published": "2026-12-29 08:20",
+      "title": "[Google News IN] Rupee's turbulent 2026: From record low of \u20b996.96 to late recovery; what lies ahead in 2027? - CNBC TV18"
     },
     {
-      "published": "2026-12-28 16:17",
-      "title": "[Google News IN] Bank fraud cases fall, amount involved rises to Rs 48,379 crore in FY26: RBI - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-29 08:18",
+      "title": "[Google News IN] RBI calls for stronger governance, risk management as NBFCs grow in importance - cfo.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-28 15:59",
-      "title": "[Google News IN] RBI flags governance, cyber risks as NBFCs grow in systemic importance - Business Standard"
+      "published": "2026-12-29 08:00",
+      "title": "[Google News IN] Jio Financial Services Gets RBI, CCI Nod for Bank of America's \u20b918,268 Crore Jio Credit Investment - Kotak Neo"
     },
     {
-      "published": "2026-12-28 15:45",
-      "title": "[Google News IN] Rupee Slumps to Six-Week Low Against US Dollar - Rediff Money"
+      "published": "2026-12-29 07:55",
+      "title": "[Google News IN] Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times"
     },
     {
-      "published": "2026-12-28 15:42",
-      "title": "[Google News IN] Bank branches, digital banking units expand as ATM network shrinks: RBI - Business Standard"
+      "published": "2026-12-29 07:47",
+      "title": "[Google News IN] India's high FX hedging costs weigh on overseas borrowing, foreign inflows - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-28 15:28",
-      "title": "[Google News IN] Bank's gross NPAs fall to multi-decadal low of 1.5% at end-Sep 2026: RBI - The Times of India"
+      "published": "2026-12-29 07:28",
+      "title": "[Google News IN] Govt blocks 674 fraud digital lending apps - YourStory.com"
     },
     {
-      "published": "2026-12-28 15:27",
-      "title": "[Google News IN] RBI eyes continuous cyber risk supervision; govt reviews preparedness - Business Standard"
+      "published": "2026-12-29 07:25",
+      "title": "[Google News IN] RBI Flags Cyber Risks: Are Indian Banks Prepared For The Growing Threat Of AI-Powered Attacks? - Business Today"
     }
   ]
 }

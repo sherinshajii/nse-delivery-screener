@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-28",
+  "scan_date": "2026-12-29",
   "initial_capital": 100000.0,
-  "final_value": 97695.64,
-  "total_return_pct": -2.3,
-  "max_drawdown_pct": -4.16,
-  "win_rate_pct": 17.65,
-  "total_trades": 17,
+  "final_value": 96774.87,
+  "total_return_pct": -3.23,
+  "max_drawdown_pct": -5.06,
+  "win_rate_pct": 25.0,
+  "total_trades": 20,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-17",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-18",
       "equity": 100000.0,
@@ -457,9 +452,47 @@
       "date": "2026-12-28",
       "equity": 97695.64,
       "drawdown_pct": -4.16
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 96774.87,
+      "drawdown_pct": -5.06
     }
   ],
   "trades": [
+    {
+      "symbol": "PTCIL",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-29",
+      "entry_price": 24415.0,
+      "exit_price": 24675.0,
+      "pnl_pct": 0.56,
+      "pnl_rs": 46.51,
+      "exit_reason": "Below 50 EMA"
+    },
+    {
+      "symbol": "WAKEFIT",
+      "screener": "High Delivery (>4x)",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-29",
+      "entry_price": 152.67,
+      "exit_price": 140.22,
+      "pnl_pct": -8.61,
+      "pnl_rs": -791.23,
+      "exit_reason": "Stop-Loss (-7.0%)"
+    },
+    {
+      "symbol": "TIPSMUSIC",
+      "screener": "Momentum (0-8)",
+      "entry_date": "2026-12-22",
+      "exit_date": "2026-12-29",
+      "entry_price": 739.4,
+      "exit_price": 757.85,
+      "pnl_pct": 1.98,
+      "pnl_rs": 176.75,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "MOMENTUM30",
       "screener": "High Delivery (>4x)",
