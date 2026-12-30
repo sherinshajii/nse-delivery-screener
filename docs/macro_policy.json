@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29 20:59 UTC",
+  "updated_at_utc": "2026-12-30 11:23 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -7,22 +7,22 @@
       "chg_1m_pct": 2.59
     },
     "dxy": {
-      "last": 106.8,
-      "chg_1m_pct": 2.68
+      "last": 106.9,
+      "chg_1m_pct": 2.41
     },
     "usdinr": {
-      "last": 93.57,
-      "chg_1m_pct": 1.21
+      "last": 93.68,
+      "chg_1m_pct": 0.74
     },
     "brent": {
-      "last": 86.91,
-      "chg_1m_pct": -8.94
+      "last": 85.17,
+      "chg_1m_pct": -10.97
     }
   },
   "fred_macro": {
     "us_10y_fred": {
       "last": 5.04,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "fed_funds": {
       "last": 3.88,
@@ -56,174 +56,177 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-29 18:57",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "NIFTY OIL & GAS"
-      ],
-      "title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWEZwdFlLdVp3V2VEWmdBeWlNT010Qmw5Z19CRFh2V0RaRTlhYklzTlNLaFp3c0kxU2VxSUtnZTFiTXF4ejduMkxYTjV6elhjbnlyZU5TeU9BbXNUN294NDZiRTdFSkR6cXgtYXVJcm52OGFRdzZCSGpIa2pjMnVoZVlsUHNESW9EYzVmXzIzY0Ztb1dWSUJmbUhiUHpncDBQOGk5eXZ1bHAtYjFfV0FUakR1dGh0TU1QUEVZNzd1WVRlbzdLelpsT0IzTGpKcUZPTjZzNNIB2gFBVV95cUxObGFEOVJ1WDVTMHZ2OGhWYmM5aE01YjNBaTRyeEg2RWthN3Jya1VoeW5NMnZGc21FVmN6Ym93Qk93dDk2OE9CZnRnbXE1dERyQThoWVZZZlZzeGVsN3o0NVAxUXRFTkhISlJaRURjdkt4MmRZTngzRDZnMXl5V016OGtrUDdvdUFVZUozUUpTcXFWWUV0cmVqTDNhUS1QczZLcTZYSnJxbl9kR3lzRy0tZ3lPTlRxMUJ6eDRXbDA0clgxRElrRnR1N1lLRFRIRVFOejFlalFjT2k2Zw?oc=5"
-    },
-    {
-      "published": "2026-12-29 17:23",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "India inflation outlook: Food prices and West Asia risks to cloud 2027 trajectory - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdldnYxRW10R3libGtEWnNZOW9ZZlVtMUUyUGIwQlNvaVE4R20tdm1KenowNWlySkthYmdna0ZYa2F4WjNsZTBxb21RWWVlRkp0MlZOZ2tERFVvcm00REtfZkRzZEtQV2I3Y05CZF9ST2UwMzAxRlpKZGRvenZQeUZ0VkNEWGlSV1loYldSZGNvLXRKRVVqWTFfQ0R5S0M0RzhScmN2YXlQdUE5c21hNDl0Zmw1VUJydGc3V2ctbVrSAcMBQVVfeXFMTUZPRDVadF9UVW9zWWtrNU9HWjVxckw5bEN3bXM5SmZCWFRUX2gzTURBeXRXazlPX0tCeXYzSWl5MDdEeVVPSVhIMGVKZ0hHZndWbng2c1pVeDI4OWR1WlVwVzZnaHhyOHJWVnNfUF8xVFBnOG5LdThFeUVhY1pYVkYxbV9TelVoUEZweEE3RFdwSE52YzV1T0lta1NaYTY4WHJYUXNnOHJLOFJURldjNnpLRlFlcUU5Rm9TNldwZVFOVFpF?oc=5"
-    },
-    {
-      "published": "2026-12-29 15:47",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE"
-      ],
-      "title": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSEF0M2RXQWhKZkNFdmZaTEQ4OFFJS2hXcmJnbTJnTFNjLTNpR1laY25vZHhmY1dKVmFuSjR5RzNSWmZPWUpQcFFGMGJrNC11MFlPcmdwSnZ6ek0yWDctaUE1YzZWNEpFN29lRHdsdEtyOXBEX2tDNkRUMXl1M2dTaFk3RFBLWUJaN0xkYVY3WTNPdTJGNERMN2hYQjlWUmpZT0VwUFRjdHNfU0ZFSGRuZkwtZ0FQM0YzTm1FSFpSRkpiTmFDaExYdjVDb0Rib2hERllMcUYxZldUTk41OGxRWkxMUC1wUXVHbDhwWWNjUXpmTUJSdGh4dW1XMTRFczjSAYQCQVVfeXFMT3dDN1Vidk1pdzhBazYzZUVsMUFxRWo2dzZ4UHhxSVM4cUg4cDlLUUVWQ2VMNkQyQ3g1T0hCck9nU2pwaHFWSzFpZzdNcFduMnFDelFweUY2TmNDaUdZaFpScV9FaTRRZGdNZGVXV3A5YnZVVExueWlxQ2xHX293N0VVTFEzSERBMzJDUjQ0S0lkQlJIanQyY2V6VVMtSUpVY3ZYcjJMY3RJNUs0SnNZbG81cXJ1Y1N4dUhsU0VGSXo4dVFMRDE0VURpdnBRY09UZW5WREMxYmhMSERtUy1OTkZtUUsyeHhiSmFHT2dxZm5ESHR0UFcwaFFLcm8yWnNqZGhRTW4?oc=5"
-    },
-    {
-      "published": "2026-12-29 14:48",
+      "published": "2026-12-30 11:01",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
-        "NIFTY BANK"
+        "NIFTY IT"
       ],
-      "title": "RBI extends forex transaction disclosure norms to all authorised entities, sets January 15 deadline - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTk12Y1hzLVNTVzlhRzZuV2d3SzBPMXJpdFc3TDIxNHZkcVp5eUdXaTh5M0VxbDVPREhGa0pFNWg0NW14S2Y0cW9vLXphOVYwZEtFeEktYXdsM1p5V0ZZb0Z2R3ZsR1l1c09VN19VMnNvR3NBUVFfYVFMdUFxRmFaT2tGVVZtT3pmSTJPVkNfTXVaTEJEb2FUb25ibG9ZNmdBalZzeHJYX2tfLVQwS2R5M0duOEdtQU1EbzV6SGhuWXRROFNiTFZ0VWUybm1CNEY5VEJFUXJ3WERac3RhNTRaVVdlNURXNzZBdmJNZ1FPZkXSAfYBQVVfeXFMTmtwZG10ZUYwZFd2WkNIMlNKZHhRcDRXOW5taFZPdGpWUFlmTlltWkJMWkt6UElreTlpWWZ6X21pTEFZMl9kTkVkV2pKdldzUlludWc2N0NvS1FKZnBzbjVJcFZ3QTl4ZzFJNVppbllVVXhvdHgyUm9tUmR6OG5FSmszU2gyOEhuVGVubTR6N2JzeFB5S0RrN2l4X3hseTNNMUhsMU5vbHlzVThIM01hTUZBdVZhY2ZGaU44V0o2cHI5N2pCTm5BOFhRX3REVWlrUEtaVzhWM0dtbzA2ckxJMUJyd29rZjlINFBKb2Mxc3JzQ3hRNmdn?oc=5"
+      "title": "Indian Markets Fall 2nd Day: Sensex Down 635 Pts Amid US Fed Fears - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFQwOGtpTFR4NVhtYVNnaHZHTnE4Y0FTUEZTb1NVcnVEWXFDTDZCMmxPb01OM2J6YWZoV28wYWw5bWdFRTFvRGlJNnltcG5XeGdWbHYydldaaTg1ZXRkbWJXb0hqeVRtVU9EaW9jclFEZWtURkQtcW1NaFBkWGllbklrZVdkUWl4Q082Ym5iVWctaF9CbzhpaDRfMFVLZEk3eUN1bEYxclhSVjNMbWdHNVFUdFhxQnBz0gG-AUFVX3lxTE1KRE5sUk5rbjdNMFBoeG0yVF9lU3Bnak1reXNWZ081ckpTdldleEZwbFhjUkdmR3Vzb2lBMC00R2hWcGJsczRkNjFfa0UxVVlOUjBTdWp2eHppUHQ4S1FSVzlEWm5NV0drZkptR3hyY3J2UnFHbnRCWlBxYXBRTUpZN1NjVXFrQVJJbVBJZHktdXNSVnRmRmpwRVNrVXNUS2JnVVdXTzhvU3JHM3pYQV9wbHlZQjZiZEx5YkRNT0E?oc=5"
     },
     {
-      "published": "2026-12-29 14:42",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Cybersecurity incidents at RBI-regulated entities double to 384 in 2026; losses touch Rs 419 crore - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT0RZeGxMUnFpR3B3bl9TNUV6ZWd3cTFDcjQwQnkwNEtlMDJ4N29xRnEwQ25na05pSURJRlpEZzlEajB5cFMyVVRkTXJoVWNnYVhxY2dVTnNGMEJLb2N3UThiUHhPdGk3UTJxRkJLa2llbHhHNVZDYU1FeHBtbHlodEFmcUlTUl8xeVhRbEEwc3FydWJIZG45MEdRT05YS3Iwc0UtMTczSHFLTEFtUWdiQUtGbXBFbDR1RS0zdUxsYUJ1N2phMGtnbVlxSGxhRHNndHlpNzIxN3ppdTROS3lWbTFZT3RSMXFKQ2lpNFdxaWlhdlRv?oc=5"
-    },
-    {
-      "published": "2026-12-29 14:34",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI proposes easier branch closure rules for NBFCs: What it means - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXBxeFhUTHphUUhWSlNIMXB0eEpsNGNrcW56dHlESXpwRm5uNGluRG5BUzdoVTBhZWU3SFZ1b2ZrT0hOUkJwLUFyeDVmSXZtYUQzbUt4OGVEYnltQW5vLXZaNlRtN2RjdXN4RWhRY2IyenhUUGNyWGlDbUpqb1BsMHVlSkw5NHVTVXZxZFgyNmZsSHJ1RVZGZHZRRG9WV3o2ZDBVaVFuSkRqU1JTUTBaZFd2eUpjbWMzaEJ2OHlxbXlCUdIBxwFBVV95cUxNWDkyOEplWTgxNmdYaEdNU3VrT2M0eWk3Nzk5WHJWbjl3RFBMU1NjRC1sbWowdkdwWThWMUZXU3hndkw5b1RXRmJiU2xpZ1Nscll6d1hvcjVSYmdpLTRPLUY1MFNkNDV4TmJVa1J1MnNjUzlnM0QtSFRoWVdHUjM4RkZEcDYyb1BXaTQ0a3hLemJzamdnTWszYXBDUXZlYjVkZW84LXNzcEhmT2E5ZDRORUg3WEhITjdfMkY4UUNud2twLS1FUHNz?oc=5"
-    },
-    {
-      "published": "2026-12-29 14:10",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI extends forex disclosure norms to all authorised service providers - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcTNYTERtS1RtckFwTFduclpwY1lQM1BUdmNKYW5keHhCOFQzTVZzVVRNWmN2NnBZQU9QMW9wRVhPUnRJMEs2R1RXTkxNODAyeVprMTFUMTdpaEVZZ1ZxalNlQjE5Vm52QUZPdkhGdHVraUttRVBaZ2JLbFVfTDU4OTlqZmpCTDVpNW5IXzJ2bmMtQlpLamxLeUFPZlRFUzZaMlVMWENTbGhFelZ2a2xEczV0ZFhZZ19ESkdER2U5bnFJclhFTVhHSm0xdzk3VHgyTXlF?oc=5"
-    },
-    {
-      "published": "2026-12-29 13:59",
+      "published": "2026-12-30 10:33",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI scraps norms allowing banks to be special clients on bullion exchange - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1lmOGx4Vk92blkzVnBiblZjSkxCMGxlbFBvaEJIS1ZINF9EaGpGUGVmR3pEbDhFOTlKbFJRdnU2a1BJWlhBSHFVT3VDcVpxbGtZT2lqVkNhNHppeFhONTVkLUEtQXMwMW1kV3ZaR1BTVkh4ZU5WVndYRGtwVlEzcHkxenZQTEN2YkIzejVHT2MxUTVJREpIMnBvaEtza2RGelNJc1ZCSmdJam5rNkJCckZqZE9MX2hfeGEwdUlrVUJ0czBXLUYwdkI2S2pRR0V0WklQMWktRdIB3AFBVV95cUxPTkg3NFZSSUZ1ZHBpa1I1bUtkZ0FRM3JrMThKdDFWSnVaZU5wUldqRjVYUGlRTDE0ZkZHSFpzTWVxR2Nvc3k0MWZFakVxb3l5dWtLMUNwcDRTdFVNMF9GckVnYzZBQlM0Slp0VXFlZktTa2FtQ0RrZWtMRklQMjdqbXBjcFRfcnFaNVJnemhZbGVjYXVBR0ZsMlRSRDQzTm9VNFF6ZUs5Q1Z0a0V1SzVRNTl1V2NCZmJrendqSWxFTHZfZE90STJmanQwOGgxUnhYTXo3ekk0YmxKaDJy?oc=5"
+      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
     },
     {
-      "published": "2026-12-29 13:56",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Union Budget 2027: Will India's 1% crypto TDS stay? Nearly fourfold rise in tax disclosures offers a clue - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVUzWHBkTjBveDBZVEZLdmFmalNXMW9WdVdoZW4tYkRkTk9nZmJEYUNQS29pQ2FDeHBtY3oyNHVwQ0lLT3FLY2E2VXJMb25ORE9ueHMxTUs2TUd5eUJDbnZhNmE5OWtTT2JwMkhzOWtaY3lPRThyTEtXYkh3ZmpEeDVlY0Q2QV9nZ2dKM2JFb05VSDZBS0ZXWFMwdHB5ZHlNWWhTUmNab0d5NldXdVY1ZEF5Sm5IbkV1ZU1qZXRqZXVWQW11eDdGQTQtRHhHN0I2WF9ZQzVoSFBmRFQ5UmRhdjBxWE9FRXdaZ3ZUREdpVm84YmkxY2t5dXJKc9IBgAJBVV95cUxQcURjTHZMbkxZSnVMSlBoaTBtQVNrRUc4LXZOUVpsU0dFcWV1bjl5Qms5WGZlSGZBMjBFNVgtRlRXbC03VlE2OHZKdllrTmc1Zkt5cU9qMHB6QmZrVEVPOHJEMmNCWWpOYXJiN25FOTRPclpURTR6UGZjYkxwdDRja25SVlFXb1FZQWhXTmJYY3BUelh5SEg1V0tCbU12Sk5NY2tjY1AyZlktVDQ4U3RhZzhMOTZRazNQQnVGVnViNVJtV1pNZTAxem96RGpBeHhIcm01eWxhVmFZS2Ewc2hHMFpGc3hBSDJvMUtzSlQwRlplSkdTZVEwcFMzSWVPZ0d5?oc=5"
-    },
-    {
-      "published": "2026-12-29 13:44",
+      "published": "2026-12-30 10:26",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "Indian Rupee Appreciates 2.65% Against USD in FY27: Govt - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTWtsUG50ZjZZRUxnWEZ3NENOZkpCTkd4Wjg3aWZVNTFjWGJpaV9PQjR4dHdUUDZKbzBVYUpDM21tX3o5ZWVyS0poZTlpbWhzcFdPcWg3RGIwc0dFMlEySGdYbGtWV19udmJSN2RnTXByMVliNDFUTFZhcGJpUDRMRUZodUVkbGZwLXlYS0NEbklUWllNQUVvcVI0VTdMTlAxdl9haFNpbm9KZ9IBrwFBVV95cUxQMG1sRDRZdzdzbkpwT0FnMUJVbTJkQlpxUTJIczF3VmVGdGFxYzN6SUViQzVudFUxeng4UjhIWUZMblpBX3BGMlVYbjVqSWpMSE9zZmppNXE3aXNzemFJOXFtbFhyS3V6LTBITEpabGJxb2FLRWh5dFlKUjU4RUgwQkpLWnMxdUJ3aFZQRWU2WE5HSEJtVUJtOWg3b1pQcm5udW5MM1lMdDMzazdvclkw?oc=5"
+      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZHhuekh3cnZ1NFUyTHNrcUlzTGQ3eHhPcENia0E4QWlzaHNUZG9BRm05c1hxS2JiZmh3VThqX2lNRkNZd3gzeGdjUWpJSkpHWXpJYzY1NkRSZDRUaEpPaVlLM3haX0NYQ2RpZkowa18zaUJVZ0VmZzE1cmJGWEJZM0FrTEw4TDVxTEh4YW9tOF9ZRnR3SzBPdzNqSXdJNkRpY0lidGhyNVhvVGZmcWNvOXI4T0dzV2I2UEgxR2VBa1h6Y18xMWY1aW1BRlJHOWE0ZE5Oa080eXNIbFlpSVVpVEVWY3hTOE5ZazJJSkdoZnBIanB5eUHSAfsBQVVfeXFMTjZnZmFiTHNMWTR4dmQ0VDEtQl9aSUZocFVaaDB0TFVZXzN5OHRKT0VjQWJ2djR6enkzaThxNU05amJMWDZYQUZsdXZ0eDBEYVVkNFNyZm5xVjV1UXZHdXFOMXZyX2N2SlFBR1FhTTdNNkpod0NQbUNZYWZTQmcwcGhZS2sxMXVVXzV3djBQME14SHI3bWxBaXhQRlZjbElSZG9CYld5dFJvYjBIaUVaaHNuZ3pwT1MyeFFiMHV6anVUQ1kwa0lkZEtRSXNqQzVzd3E3anZQWVFVbGlQeEI1RWRDRk9VOW5mTE1EZlJaU0w1d1d2eVRWQ0RBRDQ?oc=5"
     },
     {
-      "published": "2026-12-29 13:43",
+      "published": "2026-12-30 10:10",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
-        "NIFTY BANK"
+        "NIFTY INDIA DEFENCE",
+        "NIFTY BANK",
+        "NIFTY METAL"
       ],
-      "title": "RBI removes special category client route for banks on India International Bullion Exchange - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLWRnSkl1WkFXN1pHZDBrWUdSc2ZUYnZ3ekJvVnV1dndVUEU0NVNxcGVMZzFLN1BzbnVWSEdOWmlidDBYSW5vNWhmMmFyamdZQUVtdzVYd3k5RFV5TlVUeXN2QjJjRWpIYks3SUI1TktuOXlnVGNlaXFjS3dGbXEwRnJXejBBc0tHRFdGMlV4WXloTm9pdjhtOHVsS2E1VjlQOWd5Yzh2dVFBdmpMVk5lNm53dmpWNkVCSTdQa0tvaWJ2ZzR1WUloV3o1Q3BOdng1OVI4b3M4bXhmNGg2VFV3dHNzVlFhd1RLaWc?oc=5"
+      "title": "Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXBBN0dOY2VOVnU2WlR6MkFnc3pZaHJ2Mkt0M0k4dkduczdweE1BUDRjOXROM2h4UjN1WGVxVXJrN25rcjRORW9IQ1paYkZZb21hR0RJOXBVX05wOVRHOF85Z2dJd3A4N1dIOUx0aWRJUUxmS1pvZTBDX1ZWcnRjUVpPM0FZRk5VZl9mT2MxeEVEUzg1RmN4aDJVbEJEWTNNWXBoZ1pLc1dBckdlYUFuTUhuSlRxMm0yZnl4UmFLU3NYWkhPOGQtVGNoN0ticGcwQWVqZDdkaUl4ak5IRWlZTE80WnVkY0ZULXFVRFpQMVhWWkxIcm5fMTlpaTE3QdIBhgJBVV95cUxQYWNfQlk0XzM3YWVZM1dkZnNDY2JmUk1QNmdnM083WVdjVFVVMVk2QVlha3M4Q0dWS3R5Qk9DY2xuSXQwM05yUU9wU1Mzc2J3WEYwYkRhWXhSLWhDR0c2cHJNc3NXRDdnNkZiZTdLb2FwZ0U1TEtsUTg2ZUNUWU91MW1GMF80dnQ3US1iSTQ5VVBCX2ItMkNiekQ4WHRYbnRDMFkxQ2lUdTVCeExmVzF5Q3pMTTNDU2JsckdFSGcweHUtOW83bmxLR2lzNzBvQzQxcGcyUl9MZzhUeWlYV2pjeEx2c0h6ZHQyYjg1VzRmRXItU3QzQy02Nl9ZX0Vyak8yVE1JYm5B?oc=5"
     },
     {
-      "published": "2026-12-29 13:31",
+      "published": "2026-12-30 09:00",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
+        "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "Press Releases - Reserve Bank of India",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUMVhueGxnWTRuWnl6R2EzUmNyd1hNT3dxUDNxczVPU1JfN1ZDbDFueS1vMDhOYjZ5S25UeEI5djRiTDlPcVJocVVYUWpYWmVFcmtQWHNoQWJ4UU5vTFl5cTExbEhWakRuVEdQaVhJZmU?oc=5"
+      "title": "Indian banks report cyber incidents: When must banks refund customers? What RBI rules say - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOTNxQ0RHWkRlTlBvMUF6bXJOd2l0TWZBOWlJN29OT00xNUJuUFpseldpeVo5YWFXMWx0T3NhVS1GTEpfdl8wUi1LUzV6V3l0YnRwYTZ2RE53eHRObnB2WEZXNFBlRDlZZkhJODhqQ3NwbDVDRm11WERtX1dQVDhxclBwWkJDZjZkYXcwTF9nQkN2S1JhR0F6NGk2dGdVelZlVFR2eFNEcFM3T0l5cHhXNXVPZHZmTW5LZUV2RXpuaEJycEFCUjZYRlA5T2l2RGF1anV3WERPaElad3g5ZFRITG8ta2hGMTB5aktteFBlaVNnV2NvU3E2OUJB?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:42",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee Recovery: Is The Worst Finally Over For The Indian Currency? - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUZVenAyYlh5c0dZZWNGZ2pLamo1bmFUUVpSU0k2TVZNMHJTYUNyYlZwa0pLajNXX0VKMjBINzhwQ3V1N2FlVE9qYmlzWGRnbUJSTkx6eG0tS2x3eFI0c1Rtc1JLM0NtU0JrWURhOVRUYzlSNjVFbkxZeGE2cXNEY2dGdmNQQlBjX2NDZjZQOU1fWnM4NXBBLVBlUU5WbjhsdXdYVWZ0LV9zMG5ORGVFWlNfdkVhY3phUS03ZzR5S3BWYXZtUml0SExSS2VMOThHT0HSAdcBQVVfeXFMT2dHb2FYZTFwV2hRZXJQbTZCUy02X1pmS2NRTlVsSF9fZTJCbFVFNEJ0Nk5OMjN2TXB2Z0xGMEtqNDF6aG12UWFla2dGTDNYaXJKcGoyaV82YmZSeVlydzdCWnNPM2FHdHF4SVJ2bDFSckc4d1dtalU1dGpISm8xOEdZS2sxY3dLakNxc214Sk5KTno0eXJ2c1RtbnFDUUxOa045dVAzdUtDSGdqejFpRXBTYXIySUJkNldMbG1FTEpEd2lPbjNmUFI5bjliSEFiQUdsVVNFbEU?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:40",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "From West Asia war to weak rupee: Five factors that battered Indian markets in 2026 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9fUmVEX3U1NHBRY3U2NEdqSzF6bU1kYlVmQWtkUGl1ZVNKUmQ1WDRYSzZIaC1CUzlIYU5ZV3FkbkdxcWpOVFVXcGVVektpVlU1VjhRWkprTlAxT0syRXo2bUd3d3pfLWxvZ1c5VUtlQzd2RFA1a2E2aWI2ZVZVcXhFVUVlc2h2b0FjaWpDTFpzT0haLXluSVpFdHJObXhzaUNDU2RkdVpjamVaa21RbEUwRVkzVUdhUFpPVmpVS29GSXZTTk5lalVOczFUM3dtR2FfMmZR?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:31",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVZQdlY4QXllTHBHSGF0bjlMWEUwRDM5aDc2Z3RnT1lhbVc3dkhWZGo5YXR3NEdvakJ2UFdFN0NRZlpxNDRnSlBSeGx4Sk5PVmV3ZlVvd2M1cW11dkhxdmxyRzVyQ0xnV0g5dVVSZ3YzR1M2NWFsWDZhc1JSQ21jTVpac3gzdTFvT05jeDBsMng2N1g3YUJJLVhpSXZXeTlNWlE0a2R6SGdvQ3lGekNTMjl3MDYzZmhuWmFtNTZ1M1drY05NSUZMQmVvV2tYQ1l1OW5VY2VmNnQtTUlXNk5kd0FfQm8yR3VDV0tGNWlpc1FHUdIB9wFBVV95cUxNZlEtMW9uVzVaR2NCVlQ4X1dHdXN2WkthX3NGWHNzaUtaMEVJN0Q0S3VNY3pES0N5ZXhteUt4aWJHTnR2X1IzMXRPU2xoZjV0ekFQa05nS0kzMC01ZTJhYzctRDdGeE1MSjYyMFh2QzA1NWtUZDh0Sm1UVUNIWFllel9yeUwtNVNGdUdpbGE0elUzVVVjQkJ0Rzd4eVVKZXdzTDdISi1IUkpPZDRmQlVEZXJCeThBWmFDcVkxc01JZXdqU1BfckNfRjdVNmstR2N1ZjhiUTBkX1JaS2RmbDdybm00MEt4SXlBaEFzMEgteFVBNWg1RGtJ?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:30",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkx5TWt6QUk2cFdEaFd0NDBUNDhodHpGYUtTTktfanByNFlOMDR6aXgyaTUtdl9VM0tOS2dlZlVyWnVSc2JITHl4Q0RCbk5ZSVhzWkEzUFlkeW9GNUFyVDBqb2VycEtpNXhGa2NTemlyYk5maGxNbG9mdFQyQ1lSY1lWWEl0SkE3dnFSTnZHVmhpZ25EUk1BQzBBTl96b3h0aW5qV3RDemE3ejFGTU1WTVI3Zkp1S0RQc2cwWWV5dmM2OVRCT1lqbVFFZ2Z5V0tLSGdtQ3J5RDlLSUxRNGdDWdIB5wFBVV95cUxOa05UdWQxNWhROTYtWFV0UEY3VkxhaU55aFJJR3ZGemI2WXVUS3lEN2d6OTZoSzIxVC1Dc1FELVlJMU1HdE82eHVzcmkwOHJyb0VQZEdnRHJWNUV6RHpfSmN1cDgtUmF2c0kxQUlfX0lOdGNvMnNnM2RjU3I2elNQOEZxMmlGajJFVWxOZEJEME00N0dkeTZUMkZqdVowTFhveGVRWkdvclRYUlpXMHVQcGdEaE9hN0JOTjNaWWo1Y3hZUm1md3g4RDlaM1JTZUs4dVNmdmFlTnpIS1hablVtSzJwQ2hXd3M?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:20",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGc1NnZGQW1ld2RqSFo0ODdLRWl2Vk13djROeGczZWZsSGlGek5MRVMtWENPaWZyZHJRa284UVNZaWRwaG55OFhvQXBuZFltUlp3ckxUWFBRZGhQRFZYWGlfY1daSTc3b0hzODM3M29DVWxlUndxOU5VNkJFNzVuYmJmUHZ6UkRZd2RiWl9YMDR4RXJIRVBwQjg2U2dmWS1NaXpZcEx2TXNjMFZRdmhoZU5YUC0?oc=5"
+    },
+    {
+      "published": "2026-12-30 08:02",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "India Opens Wider Dollar Market Access to Oil Refiners, Testing Rupee Rebound - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemZtTlVSZGdFNVJCUkJla1plcWRHaGdZaE80LWN1WTlYZVlEbWxJSDBLVmVQQ3RpcmdyeWk0LTdMeFAyUW12dk1NZHVYLXZYQ3hUS05tNkc3V3NUOEVIby1tUGdtVHdYNXk0aTVvUnNxSTRYSXhpNks5eVlVZUU2TDVpcnVlam1IaE5pSzllanZCU0IwaVltLVlCbE9RSVVLU3VMbGNR?oc=5"
+    },
+    {
+      "published": "2026-12-30 07:52",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemJvR2RscXh0UnV2VlNILU1wQk1QQm96QVEzZnE0LUt4MW5tSncydWhpOG41bDE0Y1R6M1dfZ25EZVVpR18ybDBkamNRb1FDek5wd09PaTdGOVgzSnBFWGMtLWhpS256aTRqRE1TUElyck53N0YtMXpTeGxXcWVqS0VqVXZWdHlvbmpoN0VBZjhmNktrU05jRDlma0xUaVpGR205UGNuU2hzUl9teG56NGJ4TFlmbWPSAbwBQVVfeXFMT2Zmck93b2Iza1hoSEJnZE8wZW1Xb0N4eE44ajBXdVkzRXdrX3lMOE93Y2t4YVJQRFVXbkFSMWNibHdfZXJ3c2VnVU84bUVzYmk1S2lBN0FrWWxHT2VpYUVNdXdkZzRNUExMRFhkTFRlaFU2UVp4Zmhxb0d6UU9BMWtQYkJ0QVk2WTNPa0JJSWh2U0pEUnBLcU5EN3hPRnhiMFYyUjBGNk9rZ2UydEZnLTVNbkJtbDRPLUh1Ums?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-29 18:57",
-      "title": "[Google News IN] Crude oil and Nifty break 26-year pattern as supply shock hits equities - Business Standard"
+      "published": "2026-12-30 11:01",
+      "title": "[Google News IN] Indian Markets Fall 2nd Day: Sensex Down 635 Pts Amid US Fed Fears - Rediff Money"
     },
     {
-      "published": "2026-12-29 17:23",
-      "title": "[Google News IN] India inflation outlook: Food prices and West Asia risks to cloud 2027 trajectory - Rediff.com"
+      "published": "2026-12-30 10:33",
+      "title": "[Google News IN] EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters"
     },
     {
-      "published": "2026-12-29 15:47",
-      "title": "[Google News IN] India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists - The Economic Times"
+      "published": "2026-12-30 10:26",
+      "title": "[Google News IN] Rupee lingers near one-month low as dollar climbs, oil firms step up bids - The Economic Times"
     },
     {
-      "published": "2026-12-29 14:48",
-      "title": "[Google News IN] RBI extends forex transaction disclosure norms to all authorised entities, sets January 15 deadline - bfsi.economictimes.indiatimes.com"
+      "published": "2026-12-30 10:10",
+      "title": "[Google News IN] Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains - NDTV Profit"
     },
     {
-      "published": "2026-12-29 14:42",
-      "title": "[Google News IN] Cybersecurity incidents at RBI-regulated entities double to 384 in 2026; losses touch Rs 419 crore - The Economic Times"
+      "published": "2026-12-30 09:00",
+      "title": "[Google News IN] Indian banks report cyber incidents: When must banks refund customers? What RBI rules say - Upstox"
     },
     {
-      "published": "2026-12-29 14:34",
-      "title": "[Google News IN] RBI proposes easier branch closure rules for NBFCs: What it means - India Today"
+      "published": "2026-12-30 08:42",
+      "title": "[Google News IN] Rupee Recovery: Is The Worst Finally Over For The Indian Currency? - Business Today"
     },
     {
-      "published": "2026-12-29 14:10",
-      "title": "[Google News IN] RBI extends forex disclosure norms to all authorised service providers - Business Standard"
+      "published": "2026-12-30 08:40",
+      "title": "[Google News IN] From West Asia war to weak rupee: Five factors that battered Indian markets in 2026 - TradingView"
     },
     {
-      "published": "2026-12-29 13:59",
-      "title": "[Google News IN] RBI scraps norms allowing banks to be special clients on bullion exchange - Business Standard"
+      "published": "2026-12-30 08:31",
+      "title": "[Google News IN] RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 - Business Standard"
     },
     {
-      "published": "2026-12-29 13:56",
-      "title": "[Google News IN] Union Budget 2027: Will India's 1% crypto TDS stay? Nearly fourfold rise in tax disclosures offers a clue - Business Today"
+      "published": "2026-12-30 08:30",
+      "title": "[Google News IN] Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine"
     },
     {
-      "published": "2026-12-29 13:44",
-      "title": "[Google News IN] Indian Rupee Appreciates 2.65% Against USD in FY27: Govt - Rediff MoneyWiz"
+      "published": "2026-12-30 08:20",
+      "title": "[Google News IN] Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg.com"
     },
     {
-      "published": "2026-12-29 13:43",
-      "title": "[Google News IN] RBI removes special category client route for banks on India International Bullion Exchange - TradingView"
+      "published": "2026-12-30 08:02",
+      "title": "[Google News IN] India Opens Wider Dollar Market Access to Oil Refiners, Testing Rupee Rebound - PrimeXBT"
     },
     {
-      "published": "2026-12-29 13:31",
-      "title": "[Google News IN] Press Releases - Reserve Bank of India"
+      "published": "2026-12-30 07:52",
+      "title": "[Google News IN] Rupee dips 2 paise to 93.65 against US dollar in early trade - cfo.economictimes.indiatimes.com"
     }
   ]
 }

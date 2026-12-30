@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-29",
+  "scan_date": "2026-12-30",
   "initial_capital": 100000.0,
-  "final_value": 96774.87,
-  "total_return_pct": -3.23,
-  "max_drawdown_pct": -5.06,
-  "win_rate_pct": 25.0,
-  "total_trades": 20,
+  "final_value": 95033.32,
+  "total_return_pct": -4.97,
+  "max_drawdown_pct": -6.77,
+  "win_rate_pct": 21.74,
+  "total_trades": 23,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-18",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-19",
       "equity": 100000.0,
@@ -457,9 +452,47 @@
       "date": "2026-12-29",
       "equity": 96774.87,
       "drawdown_pct": -5.06
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 95033.32,
+      "drawdown_pct": -6.77
     }
   ],
   "trades": [
+    {
+      "symbol": "BODALCHEM",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-29",
+      "exit_date": "2026-12-30",
+      "entry_price": 133.63,
+      "exit_price": 127.47,
+      "pnl_pct": -5.09,
+      "pnl_rs": -437.93,
+      "exit_reason": "Below 50 EMA"
+    },
+    {
+      "symbol": "FILATEX",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-29",
+      "exit_date": "2026-12-30",
+      "entry_price": 107.67,
+      "exit_price": 104.95,
+      "pnl_pct": -3.01,
+      "pnl_rs": -259.43,
+      "exit_reason": "Below 50 EMA"
+    },
+    {
+      "symbol": "TIMEX",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-29",
+      "exit_date": "2026-12-30",
+      "entry_price": 757.95,
+      "exit_price": 710.4,
+      "pnl_pct": -6.74,
+      "pnl_rs": -580.47,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "PTCIL",
       "screener": "Golden Cross",
