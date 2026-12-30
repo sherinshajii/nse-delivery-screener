@@ -24,7 +24,7 @@
         "ATH_1Y": 1016.45,
         "DIST_ATH_PCT": 1.73,
         "SYMBOL": "SONACOMS",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 4.39,
         "MOM_SCORE": null
       },
       {
@@ -72,7 +72,7 @@
         "ATH_1Y": 4636.1,
         "DIST_ATH_PCT": -6.19,
         "SYMBOL": "TVSMOTOR",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 6.9,
         "MOM_SCORE": null
       }
     ],
@@ -110,7 +110,7 @@
         "ATH_1Y": 89.61,
         "DIST_ATH_PCT": -9.86,
         "SYMBOL": "IDFCFIRSTB",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.14,
         "MOM_SCORE": null
       },
       {
@@ -194,7 +194,7 @@
         "ATH_1Y": 378.05,
         "DIST_ATH_PCT": -8.74,
         "SYMBOL": "FEDERALBNK",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.17,
         "MOM_SCORE": null
       },
       {
@@ -246,7 +246,7 @@
         "ATH_1Y": 1176.4,
         "DIST_ATH_PCT": -5.19,
         "SYMBOL": "BAJFINANCE",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.51,
         "MOM_SCORE": null
       },
       {
@@ -332,7 +332,7 @@
         "ATH_1Y": 4808.6,
         "DIST_ATH_PCT": -9.54,
         "SYMBOL": "RADICO",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 7.97,
         "MOM_SCORE": 5
       }
     ],
@@ -382,7 +382,7 @@
         "ATH_1Y": 2038.0,
         "DIST_ATH_PCT": -10.74,
         "SYMBOL": "IPCALAB",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.03,
         "MOM_SCORE": null
       },
       {
@@ -442,7 +442,7 @@
         "ATH_1Y": 13280.0,
         "DIST_ATH_PCT": 0.08,
         "SYMBOL": "DIVISLAB",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.49,
         "MOM_SCORE": null
       },
       {
@@ -540,7 +540,7 @@
         "ATH_1Y": 6599.0,
         "DIST_ATH_PCT": -6.97,
         "SYMBOL": "PERSISTENT",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 6.62,
         "MOM_SCORE": null
       },
       {
@@ -874,7 +874,7 @@
         "ATH_1Y": 2038.0,
         "DIST_ATH_PCT": -10.74,
         "SYMBOL": "IPCALAB",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.03,
         "MOM_SCORE": null
       },
       {
@@ -934,7 +934,7 @@
         "ATH_1Y": 13280.0,
         "DIST_ATH_PCT": 0.08,
         "SYMBOL": "DIVISLAB",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 5.49,
         "MOM_SCORE": null
       },
       {
@@ -1054,7 +1054,7 @@
         "ATH_1Y": 2596.0,
         "DIST_ATH_PCT": -10.9,
         "SYMBOL": "WOCKPHARMA",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 4.98,
         "MOM_SCORE": null
       },
       {
@@ -1154,7 +1154,7 @@
         "ATH_1Y": 1344.95,
         "DIST_ATH_PCT": -9.28,
         "SYMBOL": "LODHA",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 4.15,
         "MOM_SCORE": null
       },
       {
@@ -1178,7 +1178,7 @@
         "ATH_1Y": 2564.7,
         "DIST_ATH_PCT": -6.33,
         "SYMBOL": "PHOENIXLTD",
-        "DELIV_MULT": null,
+        "DELIV_MULT": 6.12,
         "MOM_SCORE": null
       },
       {

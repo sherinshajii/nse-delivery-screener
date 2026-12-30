@@ -1,6 +1,6 @@
 {
   "module": "COMBINED_SECTOR_INTELLIGENCE",
-  "generated_at_utc": "2026-12-30T11:26:53Z",
+  "generated_at_utc": "2026-12-30T20:31:41Z",
   "as_of_date": "2026-12-30",
   "benchmark": "NIFTY 500",
   "roro_regime": "Neutral",
@@ -391,7 +391,7 @@
           "horizon_score": 65.5,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
@@ -403,7 +403,7 @@
           "horizon_score": 68.5,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
@@ -416,7 +416,7 @@
           "horizon_score": 83.8,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
@@ -1574,7 +1574,7 @@
           "horizon_score": 65.5,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
@@ -1586,7 +1586,7 @@
           "horizon_score": 62.5,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
@@ -1598,7 +1598,7 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+2.40% 1M) supports export realization.",
+            "Firm USD/DXY (+2.46% 1M) supports export realization.",
             "INR depreciation (+0.74% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
@@ -3293,7 +3293,7 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.40% 1M) increases imported component costs.",
+            "Stronger USD (+2.46% 1M) increases imported component costs.",
             "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
@@ -3305,7 +3305,7 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.40% 1M) increases imported component costs.",
+            "Stronger USD (+2.46% 1M) increases imported component costs.",
             "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
@@ -3317,7 +3317,7 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.40% 1M) increases imported component costs.",
+            "Stronger USD (+2.46% 1M) increases imported component costs.",
             "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
@@ -3625,7 +3625,7 @@
           "horizon_score": 55.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Brent crude 1M move (-10.98%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-11.78%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -3637,7 +3637,7 @@
           "horizon_score": 60.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Brent crude 1M move (-10.98%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-11.78%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -3649,7 +3649,7 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Brent crude 1M move (-10.98%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-11.78%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -3734,7 +3734,7 @@
           "horizon_score": 72.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Copper 1M move (+0.78%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+0.27%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
@@ -3746,7 +3746,7 @@
           "horizon_score": 60.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Copper 1M move (+0.78%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+0.27%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
@@ -3758,7 +3758,7 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Copper 1M move (+0.78%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+0.27%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",

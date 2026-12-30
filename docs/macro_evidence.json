@@ -1,6 +1,6 @@
 {
   "module": "OFFICIAL_MACRO_AND_POLICY_EVIDENCE",
-  "generated_at_utc": "2026-12-30T11:24:47Z",
+  "generated_at_utc": "2026-12-30T20:29:35Z",
   "global_macro": {
     "fed_funds_rate": {
       "status": "MISSING",
@@ -28,10 +28,10 @@
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 106.893,
+      "latest_value": 106.963,
       "previous_value": 104.39,
-      "delta_1m": 2.503,
-      "pct_change_1m": 2.4
+      "delta_1m": 2.573,
+      "pct_change_1m": 2.46
     },
     "brent_crude": {
       "status": "LATEST_OFFICIAL_EOD",
@@ -39,10 +39,10 @@
       "source_url": "https://finance.yahoo.com/quote/BZ=F",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 85.16,
+      "latest_value": 84.39,
       "previous_value": 95.66,
-      "delta_1m": -10.5,
-      "pct_change_1m": -10.98
+      "delta_1m": -11.27,
+      "pct_change_1m": -11.78
     },
     "natural_gas": {
       "status": "LATEST_OFFICIAL_EOD",
@@ -50,10 +50,10 @@
       "source_url": "https://finance.yahoo.com/quote/NG=F",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 2.738,
+      "latest_value": 2.758,
       "previous_value": 3.383,
-      "delta_1m": -0.645,
-      "pct_change_1m": -19.07
+      "delta_1m": -0.625,
+      "pct_change_1m": -18.47
     },
     "gold": {
       "status": "LATEST_OFFICIAL_EOD",
@@ -61,10 +61,10 @@
       "source_url": "https://finance.yahoo.com/quote/GC=F",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 3553.5,
+      "latest_value": 3532.3999,
       "previous_value": 3665.8,
-      "delta_1m": -112.3,
-      "pct_change_1m": -3.06
+      "delta_1m": -133.4001,
+      "pct_change_1m": -3.64
     },
     "copper": {
       "status": "LATEST_OFFICIAL_EOD",
@@ -72,10 +72,10 @@
       "source_url": "https://finance.yahoo.com/quote/HG=F",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 5.5045,
+      "latest_value": 5.477,
       "previous_value": 5.462,
-      "delta_1m": 0.0425,
-      "pct_change_1m": 0.78
+      "delta_1m": 0.015,
+      "pct_change_1m": 0.27
     },
     "aluminium": {
       "status": "LATEST_OFFICIAL_EOD",
@@ -83,10 +83,10 @@
       "source_url": "https://finance.yahoo.com/quote/ALI=F",
       "observation_date": "2026-12-30",
       "publication_date": "2026-12-30",
-      "latest_value": 2581.75,
+      "latest_value": 2570.75,
       "previous_value": 2826.75,
-      "delta_1m": -245.0,
-      "pct_change_1m": -8.67
+      "delta_1m": -256.0,
+      "pct_change_1m": -9.06
     }
   },
   "indian_macro": {
@@ -105,12 +105,12 @@
       "status": "LATEST_OFFICIAL_EOD",
       "source_name": "NSE India VIX",
       "source_url": "https://www.nseindia.com/",
-      "observation_date": "2026-12-30",
-      "publication_date": "2026-12-30",
-      "latest_value": 13.3875,
-      "previous_value": 16.16,
-      "delta_1m": -2.7725,
-      "pct_change_1m": -17.16
+      "observation_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "latest_value": 13.1,
+      "previous_value": 16.55,
+      "delta_1m": -3.45,
+      "pct_change_1m": -20.85
     },
     "india_cpi_fred": {
       "status": "MISSING",
@@ -138,9 +138,9 @@
     "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "scope": "MARKET_WIDE_CONTEXT_ONLY",
     "sector_level_flows_available": false,
-    "as_of_date": "2026-12-29",
-    "fii_net_cr": 4731.02,
-    "dii_net_cr": -2094.09,
+    "as_of_date": "2026-12-30",
+    "fii_net_cr": -369.08,
+    "dii_net_cr": 2479.38,
     "status": "LATEST_OFFICIAL_EOD"
   },
   "rbi_policy_state": {
@@ -627,10 +627,10 @@
       "relevant_sub_industry": "DXY",
       "impact_direction": "UPWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 106.893,
+      "latest_value": 106.963,
       "previous_value": 104.39,
-      "change_pct": 2.4,
-      "evidence_summary": "ICE US Dollar Index (DXY): Latest=106.893 (Prev=104.39, Chg=2.4%).",
+      "change_pct": 2.46,
+      "evidence_summary": "ICE US Dollar Index (DXY): Latest=106.963 (Prev=104.39, Chg=2.46%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -647,10 +647,10 @@
       "relevant_sub_industry": "BRENT_CRUDE",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 85.16,
+      "latest_value": 84.39,
       "previous_value": 95.66,
-      "change_pct": -10.98,
-      "evidence_summary": "ICE Brent Crude Futures: Latest=85.16 (Prev=95.66, Chg=-10.98%).",
+      "change_pct": -11.78,
+      "evidence_summary": "ICE Brent Crude Futures: Latest=84.39 (Prev=95.66, Chg=-11.78%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -667,10 +667,10 @@
       "relevant_sub_industry": "NATURAL_GAS",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 2.738,
+      "latest_value": 2.758,
       "previous_value": 3.383,
-      "change_pct": -19.07,
-      "evidence_summary": "NYMEX Natural Gas Futures: Latest=2.738 (Prev=3.383, Chg=-19.07%).",
+      "change_pct": -18.47,
+      "evidence_summary": "NYMEX Natural Gas Futures: Latest=2.758 (Prev=3.383, Chg=-18.47%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -687,10 +687,10 @@
       "relevant_sub_industry": "GOLD",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 3553.5,
+      "latest_value": 3532.3999,
       "previous_value": 3665.8,
-      "change_pct": -3.06,
-      "evidence_summary": "COMEX Gold Futures: Latest=3553.5 (Prev=3665.8, Chg=-3.06%).",
+      "change_pct": -3.64,
+      "evidence_summary": "COMEX Gold Futures: Latest=3532.3999 (Prev=3665.8, Chg=-3.64%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -705,12 +705,12 @@
       "retrieval_date": "2026-12-30",
       "relevant_sector": "MULTI_SECTOR",
       "relevant_sub_industry": "COPPER",
-      "impact_direction": "UPWARD_SHIFT",
+      "impact_direction": "STABLE",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 5.5045,
+      "latest_value": 5.477,
       "previous_value": 5.462,
-      "change_pct": 0.78,
-      "evidence_summary": "COMEX Copper Futures: Latest=5.5045 (Prev=5.462, Chg=0.78%).",
+      "change_pct": 0.27,
+      "evidence_summary": "COMEX Copper Futures: Latest=5.477 (Prev=5.462, Chg=0.27%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -727,10 +727,10 @@
       "relevant_sub_industry": "ALUMINIUM",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 2581.75,
+      "latest_value": 2570.75,
       "previous_value": 2826.75,
-      "change_pct": -8.67,
-      "evidence_summary": "COMEX Aluminium Futures: Latest=2581.75 (Prev=2826.75, Chg=-8.67%).",
+      "change_pct": -9.06,
+      "evidence_summary": "COMEX Aluminium Futures: Latest=2570.75 (Prev=2826.75, Chg=-9.06%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
@@ -760,17 +760,17 @@
       "category": "INDIAN_MACRO",
       "source_name": "NSE India VIX",
       "source_url": "https://www.nseindia.com/",
-      "publication_date": "2026-12-30",
-      "observation_date": "2026-12-30",
+      "publication_date": "2026-12-29",
+      "observation_date": "2026-12-29",
       "retrieval_date": "2026-12-30",
       "relevant_sector": "MULTI_SECTOR",
       "relevant_sub_industry": "INDIA_VIX",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 13.3875,
-      "previous_value": 16.16,
-      "change_pct": -17.16,
-      "evidence_summary": "NSE India VIX: Latest=13.3875 (Prev=16.16, Chg=-17.16%).",
+      "latest_value": 13.1,
+      "previous_value": 16.55,
+      "change_pct": -20.85,
+      "evidence_summary": "NSE India VIX: Latest=13.1 (Prev=16.55, Chg=-20.85%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"

@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-12-30 11:23 UTC",
+  "updated_at_utc": "2026-12-30 20:28 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
       "last": 5.06,
-      "chg_1m_pct": 2.59
+      "chg_1m_pct": 2.7
     },
     "dxy": {
-      "last": 106.9,
-      "chg_1m_pct": 2.41
+      "last": 106.96,
+      "chg_1m_pct": 2.46
     },
     "usdinr": {
       "last": 93.68,
       "chg_1m_pct": 0.74
     },
     "brent": {
-      "last": 85.17,
-      "chg_1m_pct": -10.97
+      "last": 84.39,
+      "chg_1m_pct": -11.78
     }
   },
   "fred_macro": {
@@ -56,177 +56,181 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-30 11:01",
+      "published": "2026-12-30 17:48",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "TAILWIND",
       "sectors": [
-        "NIFTY IT"
-      ],
-      "title": "Indian Markets Fall 2nd Day: Sensex Down 635 Pts Amid US Fed Fears - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFQwOGtpTFR4NVhtYVNnaHZHTnE4Y0FTUEZTb1NVcnVEWXFDTDZCMmxPb01OM2J6YWZoV28wYWw5bWdFRTFvRGlJNnltcG5XeGdWbHYydldaaTg1ZXRkbWJXb0hqeVRtVU9EaW9jclFEZWtURkQtcW1NaFBkWGllbklrZVdkUWl4Q082Ym5iVWctaF9CbzhpaDRfMFVLZEk3eUN1bEYxclhSVjNMbWdHNVFUdFhxQnBz0gG-AUFVX3lxTE1KRE5sUk5rbjdNMFBoeG0yVF9lU3Bnak1reXNWZ081ckpTdldleEZwbFhjUkdmR3Vzb2lBMC00R2hWcGJsczRkNjFfa0UxVVlOUjBTdWp2eHppUHQ4S1FSVzlEWm5NV0drZkptR3hyY3J2UnFHbnRCWlBxYXBRTUpZN1NjVXFrQVJJbVBJZHktdXNSVnRmRmpwRVNrVXNUS2JnVVdXTzhvU3JHM3pYQV9wbHlZQjZiZEx5YkRNT0E?oc=5"
-    },
-    {
-      "published": "2026-12-30 10:33",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
+        "NIFTY AUTO",
+        "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+      "title": "RBI flags household debt risks even as private capex shows signs of revival - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDlrLTU0aGtZTUhOa1NhRzNrVWVPR2hjQ05RVE9aUVc3aGJGTUN6VVdpQkE0bHRNRHZJV1dlWFBtUHo3Q2QxamExam9QN2FJTm1DX1B5eEwtZDdBSDkwVEZNUkNZRS1zeG9XeERSY3pDbWdWLTJLVkVnUWdBNjAtZGRWckRoRnM4U2E4eEh0QlZITklaRzVfVVpRVkY2U1R6MVMtTnlYeVZrajJKQXdOM293WVR2XzBCaEMw0gHIAUFVX3lxTE1YUUtCdi1sTVlBemlzR21kSjhaQ0JpN2N4MXVQMkJkczJBeER5ZGFnNHJ5M1VWZFUzRjJhTkkzVmZFb2pwQW1faURXVkRaQk9Ob2cybDZ3X0lqeml3R1NnOUFwb09SS21COXBTdVhleDJhNTd3VXo1bFNkcXdTU0VQcUNuMTFjejdWaENIZEVYU2ttVFptQ3g0RWdxU1J1d1lKM1NxT09rRjB3ZVhXMkJpNkhyVDc3WFJoRXdCUkI1Y29Gci0tbGJq?oc=5"
     },
     {
-      "published": "2026-12-30 10:26",
-      "source": "Google News IN",
-      "stance": "MACRO_NEWS",
-      "sectors": [
-        "BROAD MARKET"
-      ],
-      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZHhuekh3cnZ1NFUyTHNrcUlzTGQ3eHhPcENia0E4QWlzaHNUZG9BRm05c1hxS2JiZmh3VThqX2lNRkNZd3gzeGdjUWpJSkpHWXpJYzY1NkRSZDRUaEpPaVlLM3haX0NYQ2RpZkowa18zaUJVZ0VmZzE1cmJGWEJZM0FrTEw4TDVxTEh4YW9tOF9ZRnR3SzBPdzNqSXdJNkRpY0lidGhyNVhvVGZmcWNvOXI4T0dzV2I2UEgxR2VBa1h6Y18xMWY1aW1BRlJHOWE0ZE5Oa080eXNIbFlpSVVpVEVWY3hTOE5ZazJJSkdoZnBIanB5eUHSAfsBQVVfeXFMTjZnZmFiTHNMWTR4dmQ0VDEtQl9aSUZocFVaaDB0TFVZXzN5OHRKT0VjQWJ2djR6enkzaThxNU05amJMWDZYQUZsdXZ0eDBEYVVkNFNyZm5xVjV1UXZHdXFOMXZyX2N2SlFBR1FhTTdNNkpod0NQbUNZYWZTQmcwcGhZS2sxMXVVXzV3djBQME14SHI3bWxBaXhQRlZjbElSZG9CYld5dFJvYjBIaUVaaHNuZ3pwT1MyeFFiMHV6anVUQ1kwa0lkZEtRSXNqQzVzd3E3anZQWVFVbGlQeEI1RWRDRk9VOW5mTE1EZlJaU0w1d1d2eVRWQ0RBRDQ?oc=5"
-    },
-    {
-      "published": "2026-12-30 10:10",
-      "source": "Google News IN",
-      "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY BANK",
-        "NIFTY METAL"
-      ],
-      "title": "Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXBBN0dOY2VOVnU2WlR6MkFnc3pZaHJ2Mkt0M0k4dkduczdweE1BUDRjOXROM2h4UjN1WGVxVXJrN25rcjRORW9IQ1paYkZZb21hR0RJOXBVX05wOVRHOF85Z2dJd3A4N1dIOUx0aWRJUUxmS1pvZTBDX1ZWcnRjUVpPM0FZRk5VZl9mT2MxeEVEUzg1RmN4aDJVbEJEWTNNWXBoZ1pLc1dBckdlYUFuTUhuSlRxMm0yZnl4UmFLU3NYWkhPOGQtVGNoN0ticGcwQWVqZDdkaUl4ak5IRWlZTE80WnVkY0ZULXFVRFpQMVhWWkxIcm5fMTlpaTE3QdIBhgJBVV95cUxQYWNfQlk0XzM3YWVZM1dkZnNDY2JmUk1QNmdnM083WVdjVFVVMVk2QVlha3M4Q0dWS3R5Qk9DY2xuSXQwM05yUU9wU1Mzc2J3WEYwYkRhWXhSLWhDR0c2cHJNc3NXRDdnNkZiZTdLb2FwZ0U1TEtsUTg2ZUNUWU91MW1GMF80dnQ3US1iSTQ5VVBCX2ItMkNiekQ4WHRYbnRDMFkxQ2lUdTVCeExmVzF5Q3pMTTNDU2JsckdFSGcweHUtOW83bmxLR2lzNzBvQzQxcGcyUl9MZzhUeWlYV2pjeEx2c0h6ZHQyYjg1VzRmRXItU3QzQy02Nl9ZX0Vyak8yVE1JYm5B?oc=5"
-    },
-    {
-      "published": "2026-12-30 09:00",
+      "published": "2026-12-30 17:09",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "Indian banks report cyber incidents: When must banks refund customers? What RBI rules say - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOTNxQ0RHWkRlTlBvMUF6bXJOd2l0TWZBOWlJN29OT00xNUJuUFpseldpeVo5YWFXMWx0T3NhVS1GTEpfdl8wUi1LUzV6V3l0YnRwYTZ2RE53eHRObnB2WEZXNFBlRDlZZkhJODhqQ3NwbDVDRm11WERtX1dQVDhxclBwWkJDZjZkYXcwTF9nQkN2S1JhR0F6NGk2dGdVelZlVFR2eFNEcFM3T0l5cHhXNXVPZHZmTW5LZUV2RXpuaEJycEFCUjZYRlA5T2l2RGF1anV3WERPaElad3g5ZFRITG8ta2hGMTB5aktteFBlaVNnV2NvU3E2OUJB?oc=5"
+      "title": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmfSAZoCQVVfeXFMT0QtaWV6YVplTE52eWRQdmVJaXU2RkZ0TEJNejFFMGpNMlEySEgwVHpNdnh2MmJ1UFdtY0Jxa0tyQko2NXVydHZUdWRwazNZZzJESTRkOVVka2NndjdmUDhzcGJlNEJyUG9GWEZqWDhXdXFxQ2dscE5YbEhuaTlKNWNjT1A5eTlvajRzemhxT2hsUmVKNVIxY010WmQtNHNZczF3M2pSWjl5Q1l3bThRMjZBbzV0QXRZOHF2SEVrM2dPc1RFOUJWeFRiWDVOdFctd202NzlVX0xVamR4ZV9UNlZUSmNXXzlxd1lBcXVaUHNJMFl2LXFUZmc4LVBFWGNDQV9rM3c1dHFEVU5YSUl1WlF2WThVWnRRRWJR?oc=5"
     },
     {
-      "published": "2026-12-30 08:42",
+      "published": "2026-12-30 16:52",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "HEADWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY IT",
+        "NIFTY BANK"
       ],
-      "title": "Rupee Recovery: Is The Worst Finally Over For The Indian Currency? - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUZVenAyYlh5c0dZZWNGZ2pLamo1bmFUUVpSU0k2TVZNMHJTYUNyYlZwa0pLajNXX0VKMjBINzhwQ3V1N2FlVE9qYmlzWGRnbUJSTkx6eG0tS2x3eFI0c1Rtc1JLM0NtU0JrWURhOVRUYzlSNjVFbkxZeGE2cXNEY2dGdmNQQlBjX2NDZjZQOU1fWnM4NXBBLVBlUU5WbjhsdXdYVWZ0LV9zMG5ORGVFWlNfdkVhY3phUS03ZzR5S3BWYXZtUml0SExSS2VMOThHT0HSAdcBQVVfeXFMT2dHb2FYZTFwV2hRZXJQbTZCUy02X1pmS2NRTlVsSF9fZTJCbFVFNEJ0Nk5OMjN2TXB2Z0xGMEtqNDF6aG12UWFla2dGTDNYaXJKcGoyaV82YmZSeVlydzdCWnNPM2FHdHF4SVJ2bDFSckc4d1dtalU1dGpISm8xOEdZS2sxY3dLakNxc214Sk5KTno0eXJ2c1RtbnFDUUxOa045dVAzdUtDSGdqejFpRXBTYXIySUJkNldMbG1FTEpEd2lPbjNmUFI5bjliSEFiQUdsVVNFbEU?oc=5"
+      "title": "Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFQwOGtpTFR4NVhtYVNnaHZHTnE4Y0FTUEZTb1NVcnVEWXFDTDZCMmxPb01OM2J6YWZoV28wYWw5bWdFRTFvRGlJNnltcG5XeGdWbHYydldaaTg1ZXRkbWJXb0hqeVRtVU9EaW9jclFEZWtURkQtcW1NaFBkWGllbklrZVdkUWl4Q082Ym5iVWctaF9CbzhpaDRfMFVLZEk3eUN1bEYxclhSVjNMbWdHNVFUdFhxQnBz0gG-AUFVX3lxTE1KRE5sUk5rbjdNMFBoeG0yVF9lU3Bnak1reXNWZ081ckpTdldleEZwbFhjUkdmR3Vzb2lBMC00R2hWcGJsczRkNjFfa0UxVVlOUjBTdWp2eHppUHQ4S1FSVzlEWm5NV0drZkptR3hyY3J2UnFHbnRCWlBxYXBRTUpZN1NjVXFrQVJJbVBJZHktdXNSVnRmRmpwRVNrVXNUS2JnVVdXTzhvU3JHM3pYQV9wbHlZQjZiZEx5YkRNT0E?oc=5"
     },
     {
-      "published": "2026-12-30 08:40",
+      "published": "2026-12-30 16:18",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "TAILWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY AUTO",
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY BANK"
       ],
-      "title": "From West Asia war to weak rupee: Five factors that battered Indian markets in 2026 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQU9fUmVEX3U1NHBRY3U2NEdqSzF6bU1kYlVmQWtkUGl1ZVNKUmQ1WDRYSzZIaC1CUzlIYU5ZV3FkbkdxcWpOVFVXcGVVektpVlU1VjhRWkprTlAxT0syRXo2bUd3d3pfLWxvZ1c5VUtlQzd2RFA1a2E2aWI2ZVZVcXhFVUVlc2h2b0FjaWpDTFpzT0haLXluSVpFdHJObXhzaUNDU2RkdVpjamVaa21RbEUwRVkzVUdhUFpPVmpVS29GSXZTTk5lalVOczFUM3dtR2FfMmZR?oc=5"
+      "title": "RBI sees signs of revival in private capex, envisaged spending rises to Rs 3.2 lakh crore in FY27 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTnJQVmRMY3VUS3BVTy05czBZSEJEb2h5TVQ1UkRld0RSRlk4eHA2OHRKN2VFY2lHVG5jNVJMeFFjMWU5SVlUSzktWDlHbmUwVmdkUTQ1Y2wydjVIM3hiOTVoUVN5Tm9YeGFRU2tOcUp6VC00UHdqajlUSmFsdnRJcl81c2Y0dm1aSExzbjllQ0d4MnAtd0drMGNoNkIxbElhdUJULVlJeGkzSUY2eXctS21LZTktMW1DdUtXd1B0dU13eVVxZ1ZkUnlWbWctQUhidVAwdVYzVUxQM19TaEdGa05INDJTUWRNYmExWmZsQm9GX1dYMjhsQTBzS3A4cmdkdEM5T9IBigJBVV95cUxOYWRwM1FNX1VMQk5uWkhPUG5oVmlxWVRPWUJrUkM5d1pJRnVDUUZSYXVOcU4xUklSRjIwZzZscFZzVW5tTUh0bEtjQ2ZfMEFzRVJtNkdHOEhPTGhMLURTQUpiSmxabFFrVjM2XzcwLXRLODBrZU00cjhDYUpLaWplMHRwLXhHLXFtT29EeU82eUE2cGlCcjlVMVFuRmZWWjRFNUFhdW1ueEt5aExsWEF5VGkxQUhQc2lWRDVDZGFlck5taDFoRWNkUXdLZ0xiNXRpWW1Uc1lNVEdJWlpmZTBTc2p3YW5nNWhVdi1tZ0tWdnk2NVpRb0d1dEpieFphaVlhbm45UVdfSk9MUQ?oc=5"
     },
     {
-      "published": "2026-12-30 08:31",
+      "published": "2026-12-30 15:50",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK",
+        "NIFTY PHARMA"
+      ],
+      "title": "Indian banks can withstand prolonged wars and economic shocks, but six lenders face capital risk in extrem - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdC1IZDZTTHp2TEtOSGM2TTZob3luTnc4SDE3V0JNNnBqV0J1U2o5djZHTkwtQVR6MkV0YlJqVmpieW02T291ZlBpZFVnaVAwRkdxTjNrWDFXWm96RFVsUEpkVTBrRl80OTVITGZ2S3l5Y2QxVVBHWFg4aDlBdm9zMTBqSHpHMlJDR1VjTFo1MGVmQkZIOGU2MDc0RUVuTk0tY3FhM2tGTk1Dc1MxY21qS2hndHVWQkRrbXZOZ0N5R2NKSGdVOG5Bb3ZSUUNTZTBNelhXNDVtTWU4b1dnNzdpQUtpTGNCYm1FTEhqSkMwLTVxQTVqREsyNk1qWTZOc3pjYUNSMTVUQTVmWVhUMnBZVXFyODFFbEI1RXhHU2xkM0N3ZlcwbUpRV1hyV2rSAbICQVVfeXFMTmNfNjA4TUlKanF6czZhM2VwbnAwLWwyVnlXSjVmSWZJazVxTEIxTjRzaDROMU03dmI4bkh6Tno2T0RHSUpHYWg3aWs4MmlRTkpQcEQ4VUYyS0s2anZ4bU1hUXh0WnZOU3RHYzNURzl4X3U0aGl0TkRMWEJNa1RJVmFPeEJvai1XcS1HdmNJVkVxaVJ4dzBrRFN4dHRydVYwSGhqMnZ5V3EwQTNEYm1Qakw1eUhLTkFxV25XSDh3TG9wejFzejVaZXF1Y19mWEJ4V3c5b0NlNFB6SXhON0pJcDZLRzNuaUpwZ3dNLVc0U25uVnRfbGhfdzRtQ1pLTG16cDFkMlFJUTFvUnVjUkM5S2RSdVEzMU1yUDgydVhEN3d2TjVhR296dkZfWXNMem5adERB?oc=5"
+    },
+    {
+      "published": "2026-12-30 15:04",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Mutual funds' growing role in bank funding raises rollover risks: RBI - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0Zna2tsRXFNZ1doTXpZRjNxODZpWEROZnN5OHIzTnB1dmdSLXBNd1d4TEVvSDRWaldvWnFzWlBXbElnVGotRnBNZGJpXzJUemRrTVZ3NGV2eU1SX1pINVNac2R1ckRiY2o0WFBYVGY1QzZKUVRjaFR3M3BUeVVoZ3NRLVJoT3lIU2ZtWTh1c01RWTJ4N2E4SDVsSmNEOF8tb3JGam5PU09KYmpKRGxZb3FFUXBHbEllTWZEYmwyaE1tRXJFT251SjFJM0tPYjTSAdQBQVVfeXFMTXdjaGhOenplZFhkNU8wUEt1WHU3WkhtSFkyZkhBYlVRU29POU9HV1dEVUd4N0RnVjdjZ2g5R2RPVUxpVTVfUldJemhwZXVTY1VRbHhnSGgwUFJoT1B4aWlOanZiU2RLcWRMc0E5djNBbE1PclpxVFp3UVVycDQ5UmNEYXRGZkJDeGstbHMxU3kzeXNsZmQySnRGWXBrYl82OTdidjZaUFgyWjFiT0FPbUc4NGZnSXZWSnBIYW1fT3ZQV0pFU1NBTEFzaDVyTDJOclFzVXE?oc=5"
+    },
+    {
+      "published": "2026-12-30 15:00",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Banks' gross NPA ratio may remain at 1.6% by March 2028: RBI - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2lmZ25mZTJUSzR0aHUxbWs1LVotbkRubHRFeTVSUnBabHM2RmdpUWV4ZlNQWEJfUVhOVGE3T3VubklyUGRjSmVOVW1WQkhmcEZYRURNcEdCQ2VlOG4xLUZoaTJ3VWdUTnRNaTdjdnI2SjZSN0lsY2MwS2R3TWY1Zzd6NjdFcll5NEU5cDl1bTJwSkRyQ2pvZzhvYzFIU0RmWU5pRHlvY3QtMjBmRmc2WXNwRllYUTlFbzVNTEZrUjdzZ9IBxwFBVV95cUxPeFdVZXlKLWRUU1NWNWlDRDh4TTNkMW9CMWlYVTZZWFY4V2F2aDFoOVU3ZDRaZXdzNExRWG5Qajd3N3Y2c1V6YzJkRjByU2dMRnFXeEF4YkgyUER2Q2pTR0pJSExNMk5aNlg0cjBCOXh0N3B4SXZxS3B0QVg0UVRRWDdkdTQ1SG0yVnBKMTljZG1HYWVVdEFLRU9qTktqMDE0bDU1emNfSnNzbFVKX2M2UXBCSk44X0ZRWUNGNmhHWW0yVFFqb3VR?oc=5"
+    },
+    {
+      "published": "2026-12-30 14:54",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVZQdlY4QXllTHBHSGF0bjlMWEUwRDM5aDc2Z3RnT1lhbVc3dkhWZGo5YXR3NEdvakJ2UFdFN0NRZlpxNDRnSlBSeGx4Sk5PVmV3ZlVvd2M1cW11dkhxdmxyRzVyQ0xnV0g5dVVSZ3YzR1M2NWFsWDZhc1JSQ21jTVpac3gzdTFvT05jeDBsMng2N1g3YUJJLVhpSXZXeTlNWlE0a2R6SGdvQ3lGekNTMjl3MDYzZmhuWmFtNTZ1M1drY05NSUZMQmVvV2tYQ1l1OW5VY2VmNnQtTUlXNk5kd0FfQm8yR3VDV0tGNWlpc1FHUdIB9wFBVV95cUxNZlEtMW9uVzVaR2NCVlQ4X1dHdXN2WkthX3NGWHNzaUtaMEVJN0Q0S3VNY3pES0N5ZXhteUt4aWJHTnR2X1IzMXRPU2xoZjV0ekFQa05nS0kzMC01ZTJhYzctRDdGeE1MSjYyMFh2QzA1NWtUZDh0Sm1UVUNIWFllel9yeUwtNVNGdUdpbGE0elUzVVVjQkJ0Rzd4eVVKZXdzTDdISi1IUkpPZDRmQlVEZXJCeThBWmFDcVkxc01JZXdqU1BfckNfRjdVNmstR2N1ZjhiUTBkX1JaS2RmbDdybm00MEt4SXlBaEFzMEgteFVBNWg1RGtJ?oc=5"
+      "title": "Household debt rises to 45.9% of GDP, RBI flags unsecured loan risks - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdkpwV1pod1lsS0dOUzFwejVVR09zdUstY2RmMnpKbjdrZXc1b1VYaGRrbVIwWmFOcUFOMXFkdkV3cmZjODlQeVBDTklVVjM3ZVljOUVYLWtveWxvU1JiZHhQR1JwQ3FBaHFqenAwaW5pdDVnTFJ0M1c4cnZIT0h4dVlXVlhlanZpN2g1a1AtNnRESVhiWF9mWEJwVkVWeHBVRko0Nk8zQVJvQWZGVzM4dVNHejdnYmdnQWNVeTM3R1B3M0RBR2k0M2w0SC1Kd9IB0wFBVV95cUxQU3VVUDdVZ2xuZVlRbWxfNi1ZdUdpRlhveHRGcHdFbTFJRFpMOWxJRThDYkVvYXRvU0hSVV9IZW5ZRWRsLXQyQUo5WnZFdkI2WmVhaVlSOUVLcE95NmI4STFSQjBDLW1sb1NrbzNIWFFkLXN2QVJJcEFzdUYxOWRSNVBRVFVVUTA4TzE3akpGQzJ2QVFUcDlBTk8wdTVTVVdtVGJLVEZVdnJod1JrRkprS1V4cndBeWFPOW5HT01pc2FHbHpKZW5yTnRyMmNyVS1pOWx3?oc=5"
     },
     {
-      "published": "2026-12-30 08:30",
+      "published": "2026-12-30 14:14",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "HEADWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkx5TWt6QUk2cFdEaFd0NDBUNDhodHpGYUtTTktfanByNFlOMDR6aXgyaTUtdl9VM0tOS2dlZlVyWnVSc2JITHl4Q0RCbk5ZSVhzWkEzUFlkeW9GNUFyVDBqb2VycEtpNXhGa2NTemlyYk5maGxNbG9mdFQyQ1lSY1lWWEl0SkE3dnFSTnZHVmhpZ25EUk1BQzBBTl96b3h0aW5qV3RDemE3ejFGTU1WTVI3Zkp1S0RQc2cwWWV5dmM2OVRCT1lqbVFFZ2Z5V0tLSGdtQ3J5RDlLSUxRNGdDWdIB5wFBVV95cUxOa05UdWQxNWhROTYtWFV0UEY3VkxhaU55aFJJR3ZGemI2WXVUS3lEN2d6OTZoSzIxVC1Dc1FELVlJMU1HdE82eHVzcmkwOHJyb0VQZEdnRHJWNUV6RHpfSmN1cDgtUmF2c0kxQUlfX0lOdGNvMnNnM2RjU3I2elNQOEZxMmlGajJFVWxOZEJEME00N0dkeTZUMkZqdVowTFhveGVRWkdvclRYUlpXMHVQcGdEaE9hN0JOTjNaWWo1Y3hZUm1md3g4RDlaM1JTZUs4dVNmdmFlTnpIS1hablVtSzJwQ2hXd3M?oc=5"
+      "title": "India's banks are strong, but RBI warns against complacency as gold loan stress builds - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0prdzlsejJBaDBhR0RoRC1GQjk2Y1I5eFlUTTV3QllTSmQwLXpiU0JJSk9wanIweWxEc1BnQUxMX3gwTmo1Y0QzeWdOMTJyaURIdEdTdXZ3RmlVSlBJQXRMY004Z05vTTllLXd0cHlYOHhXQTVETWdhazB3V1pvRkxKX1cyREs3d0k3SGgwd00yTkpzVTVIYkNHLU4xLTYzdXdvZWhydUVBNHFzb2ljaUVzRGpSU19LaW5rcFZkbndrRm9qMTgzN2k1cF9Nb0h1Q3VhT9IB4gFBVV95cUxPWTNZTHFuTFBLcXJzanlYbzMzMEg4V0RJQlhsZ2lqNTY2R2VuckhnVHY3VmV3UmpsVGZ1clNZLXdPckkyemI1anJqZk44TllGYUlEVWhEd0pLX3hMVkVZeUhodmwtbkZVU3ItRE1LYzF1R3hMUEtmUjh0NVFqczRVdE1kUXBvRDJ0SUFSSURIcUtxeFBaY1RFdXdKRlZqYmhMVXMyZkJrenhWR053bUR5TXFFQnE5Y19KU1VkWTlnOXdTRU44R1VkVWNpdkM1N191R0F4MFltRGxpel9paFdDZUlR?oc=5"
     },
     {
-      "published": "2026-12-30 08:20",
+      "published": "2026-12-30 14:12",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGc1NnZGQW1ld2RqSFo0ODdLRWl2Vk13djROeGczZWZsSGlGek5MRVMtWENPaWZyZHJRa284UVNZaWRwaG55OFhvQXBuZFltUlp3ckxUWFBRZGhQRFZYWGlfY1daSTc3b0hzODM3M29DVWxlUndxOU5VNkJFNzVuYmJmUHZ6UkRZd2RiWl9YMDR4RXJIRVBwQjg2U2dmWS1NaXpZcEx2TXNjMFZRdmhoZU5YUC0?oc=5"
+      "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEQ4a2czV0ZIblJEZ0pVUGZMLVM2dmo3LU44SVFsTUFDbm43a01RNE5tSGhhYW5tOTlQczBSRnlTaU44V2lrOFVyRW1HOEJIWFlkeXF4MXZvQjEtanhNbUFRZlhIWGpNdzctQm9wOXRlX3IxMHpnNjd1cHY2RDNka3Z1M1haNm9zNEhNM0xUQlNJd0o1ZVVjQmFTTlh5d1YxS29HWlFuOVJWYml2cnJ1QnpmWHByc2FFU3ZFNEt4QWptYU5fMWVB0gHOAUFVX3lxTE83SmJDbWtnOGZnYWo5YVdpcGV3Q0RlYndHcklsNDBJSGVDSTEzT1JQVWR4VmJ3ZnNybnpBbVlpaHg5STNNUmpTVDBYcnM0U09KcDFPaWQ4RnI2bUhDU2xqa1JHWkU2UnNMNk8wQThfNEZHM3ZNTGtWX0pEQzNKelpMMGN0eXlQNEtrR280NDBJOVFEaW5tOVBncmpIaEpVNmtmZDF2Vi05WVRqZjI5YzBMUGN2UEVPbndZM3dMekhhNExRZ0JwaVdxeHE2bjNn?oc=5"
     },
     {
-      "published": "2026-12-30 08:02",
+      "published": "2026-12-30 13:53",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "India Opens Wider Dollar Market Access to Oil Refiners, Testing Rupee Rebound - PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemZtTlVSZGdFNVJCUkJla1plcWRHaGdZaE80LWN1WTlYZVlEbWxJSDBLVmVQQ3RpcmdyeWk0LTdMeFAyUW12dk1NZHVYLXZYQ3hUS05tNkc3V3NUOEVIby1tUGdtVHdYNXk0aTVvUnNxSTRYSXhpNks5eVlVZUU2TDVpcnVlam1IaE5pSzllanZCU0IwaVltLVlCbE9RSVVLU3VMbGNR?oc=5"
+      "title": "RBI flags inflation, external risks and emerging financial sector stress - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS2ZOUkJ1YVBlcTJmZFhlTTQ2OGNtYnJvNHdHdEtxLVFKNlVySmpNN080bEdaVzc0em9XRkJ4U2gxMnp4ejZlRG1lOS01ZDNDNVFPc1JDM1N2d0RjTU80Y19FVVloNVF3ZU45M0J2djhRNllHMzhDVk5KUWVvYkNTMXM1QkpRSmJZNk9SOUt3RVV0RldqZ3JTQnNEYlNfT2JLOGJrbk5ZeVNWS1Jtb1NKUTZjMjNvRUpBT2FMMmxEV095ZEV5OGx0cnVHcHRnelB6djFvNtIB2gFBVV95cUxPZVFlT1ZsQU5fRXJ4cWpPZHhabFd0MUJiSlFEcTNndmo4MjZmMDJ2WHdXbmRjYndpYlpyUGZ2Q0x2a21zaXM2dkt6cW13VmZNS3p3VHV0VkFUMTVpS21MMlNwUS1KT3ZMbmtqTmJUNm1IenBJaUJ4THpfazZCRExOcWhvamFKMElBR3I2UjgyeWhNeVVNNjlNY0RQaXRNNlAtWFZXcXVqZWJad0pPRjM0ZkRYX0QzaTg4bm96R1JWdWVhbnpOQnp3cWcxVkhnOUpzTlNWSXRYWkNRdw?oc=5"
     },
     {
-      "published": "2026-12-30 07:52",
+      "published": "2026-12-30 13:49",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "RATE_SENSITIVE",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemJvR2RscXh0UnV2VlNILU1wQk1QQm96QVEzZnE0LUt4MW5tSncydWhpOG41bDE0Y1R6M1dfZ25EZVVpR18ybDBkamNRb1FDek5wd09PaTdGOVgzSnBFWGMtLWhpS256aTRqRE1TUElyck53N0YtMXpTeGxXcWVqS0VqVXZWdHlvbmpoN0VBZjhmNktrU05jRDlma0xUaVpGR205UGNuU2hzUl9teG56NGJ4TFlmbWPSAbwBQVVfeXFMT2Zmck93b2Iza1hoSEJnZE8wZW1Xb0N4eE44ajBXdVkzRXdrX3lMOE93Y2t4YVJQRFVXbkFSMWNibHdfZXJ3c2VnVU84bUVzYmk1S2lBN0FrWWxHT2VpYUVNdXdkZzRNUExMRFhkTFRlaFU2UVp4Zmhxb0d6UU9BMWtQYkJ0QVk2WTNPa0JJSWh2U0pEUnBLcU5EN3hPRnhiMFYyUjBGNk9rZ2UydEZnLTVNbkJtbDRPLUh1Ums?oc=5"
+      "title": "Gold loan stress builds at NBFCs as larger loans raise risks: RBI - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV05SMW1jUTJfc3FuNXZYaUtTTGNmYUprLTk5bGFsNkx6X2VPWmtQdXQ4MUVsMEJheFNaWDEyZHJPU1dVbXRhRXFMRWt1c2VRaUMzdjYxYURaQXlYb3ktSU1wLURUaXZKbDhkeUlVeHhjNW5IWDEyN05GRnE1ZFI0RGlJZ2NiMl80NjBMdVdOcWstUlphUW1xMUdqS3hQOGFIYkF0U0ExeUZ1NEFkZnJBTDVGWjlfV0k1V2pzZVhiQ1lmc1VmU0czOEpvSdIB0AFBVV95cUxQSDFkQndvaVJpNWhsTTE2Nk02TXRXYUZsaDBVejV1TXgxY1c1QWR3Uzc4dVZOZHQ0RDc0WW53eUZwZkx0VXhPeHhCRHVZS2VFbFhPUlBCRkxxWkhtc3RiaTJUWTJxR011MnpkSFNlNUluWHNJcmJPRWdzNXA1LWtaN2JrRFFwVG5GeFhiSnB4ZWdyUWR1Y3Vvd2htX3RoRVd4ajZId2ZXcGUwRWxvcTVFWHltX05RUUwtVGVyS3NaVEQxYUVBVG1XTUxOTTRmWVhY?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-30 11:01",
-      "title": "[Google News IN] Indian Markets Fall 2nd Day: Sensex Down 635 Pts Amid US Fed Fears - Rediff Money"
+      "published": "2026-12-30 17:48",
+      "title": "[Google News IN] RBI flags household debt risks even as private capex shows signs of revival - Fortune India"
     },
     {
-      "published": "2026-12-30 10:33",
-      "title": "[Google News IN] EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters"
+      "published": "2026-12-30 17:09",
+      "title": "[Google News IN] RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report - The Times of India"
     },
     {
-      "published": "2026-12-30 10:26",
-      "title": "[Google News IN] Rupee lingers near one-month low as dollar climbs, oil firms step up bids - The Economic Times"
+      "published": "2026-12-30 16:52",
+      "title": "[Google News IN] Indian Markets Fall 2nd Day on Bank Sell-off, US Fed Hike Fears - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-30 10:10",
-      "title": "[Google News IN] Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains - NDTV Profit"
+      "published": "2026-12-30 16:18",
+      "title": "[Google News IN] RBI sees signs of revival in private capex, envisaged spending rises to Rs 3.2 lakh crore in FY27 - The Economic Times"
     },
     {
-      "published": "2026-12-30 09:00",
-      "title": "[Google News IN] Indian banks report cyber incidents: When must banks refund customers? What RBI rules say - Upstox"
+      "published": "2026-12-30 15:50",
+      "title": "[Google News IN] Indian banks can withstand prolonged wars and economic shocks, but six lenders face capital risk in extrem - The Economic Times"
     },
     {
-      "published": "2026-12-30 08:42",
-      "title": "[Google News IN] Rupee Recovery: Is The Worst Finally Over For The Indian Currency? - Business Today"
+      "published": "2026-12-30 15:04",
+      "title": "[Google News IN] Mutual funds' growing role in bank funding raises rollover risks: RBI - Business Standard"
     },
     {
-      "published": "2026-12-30 08:40",
-      "title": "[Google News IN] From West Asia war to weak rupee: Five factors that battered Indian markets in 2026 - TradingView"
+      "published": "2026-12-30 15:00",
+      "title": "[Google News IN] Banks' gross NPA ratio may remain at 1.6% by March 2028: RBI - Business Standard"
     },
     {
-      "published": "2026-12-30 08:31",
-      "title": "[Google News IN] RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27 - Business Standard"
+      "published": "2026-12-30 14:54",
+      "title": "[Google News IN] Household debt rises to 45.9% of GDP, RBI flags unsecured loan risks - Business Standard"
     },
     {
-      "published": "2026-12-30 08:30",
-      "title": "[Google News IN] Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive - BusinessLine"
+      "published": "2026-12-30 14:14",
+      "title": "[Google News IN] India's banks are strong, but RBI warns against complacency as gold loan stress builds - The New Indian Express"
     },
     {
-      "published": "2026-12-30 08:20",
-      "title": "[Google News IN] Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg.com"
+      "published": "2026-12-30 14:12",
+      "title": "[Google News IN] Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI - The Indian Express"
     },
     {
-      "published": "2026-12-30 08:02",
-      "title": "[Google News IN] India Opens Wider Dollar Market Access to Oil Refiners, Testing Rupee Rebound - PrimeXBT"
+      "published": "2026-12-30 13:53",
+      "title": "[Google News IN] RBI flags inflation, external risks and emerging financial sector stress - Business Standard"
     },
     {
-      "published": "2026-12-30 07:52",
-      "title": "[Google News IN] Rupee dips 2 paise to 93.65 against US dollar in early trade - cfo.economictimes.indiatimes.com"
+      "published": "2026-12-30 13:49",
+      "title": "[Google News IN] Gold loan stress builds at NBFCs as larger loans raise risks: RBI - Business Standard"
     }
   ]
 }
