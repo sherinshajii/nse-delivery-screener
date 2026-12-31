@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-12-31 11:42 UTC",
+  "updated_at_utc": "2026-12-31 20:43 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
-      "last": 5.06,
-      "chg_1m_pct": 2.7
+      "last": 5.2,
+      "chg_1m_pct": 2.89
     },
     "dxy": {
-      "last": 107.01,
-      "chg_1m_pct": 2.19
+      "last": 107.46,
+      "chg_1m_pct": 2.62
     },
     "usdinr": {
-      "last": 93.46,
-      "chg_1m_pct": 1.29
+      "last": 93.58,
+      "chg_1m_pct": 1.42
     },
     "brent": {
-      "last": 89.42,
-      "chg_1m_pct": -5.67
+      "last": 90.16,
+      "chg_1m_pct": -4.88
     }
   },
   "fred_macro": {
@@ -56,61 +56,79 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-31 11:30",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY BANK"
-      ],
-      "title": "Why India's Rising Household Debt Is Setting Off Alarm Bells At The RBI - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSE9mdmVTTXRHbUlxVHp5QWJqM2tpVl9iSXBhczM1aVNxem5Xang4US14RGllLXcxRzIydllQa25QOEJJVHJXMThMTkxCbi11a2tzZmo5SWdWWVpUN3Z5WGE2OVJyWW1ZNWNpVVJremhHUTFpaFBlQm4zaVVXc2ltcTZGX0plTWc4RGJ5U25yRWl0N3lyYnBnMWkzb0NnR1VNSGR2SXNiWDhlMlNQYTVWM05sbXcyZExlcGVUbGpNRW5UUVRMdUhZblhvc2pZdHU2M0JpdWFnM3ZCY28yS3hHRW9sNzlheGtrS3JFR2h30gHwAUFVX3lxTE1RTDdnY1MtOFhrU0xBWjhYUnRHZDRmcm9FMXBTZ2JBMEFzMGwzOXhfZGJ6WTYzcG1EbXBKVE5Rd1VBQW02N092NEhlV1hVYUhpUEZFNnBXQmxXd0lQVXp0MFVScG5KeUZFSmZLM0dGSnVlRXpoNjRiRXlMVHdzTUx6M0IxSi1Fay1oaTBUdHhvc01CY2dfZS1tX1FZZGlRel9tajExclJvYzIyNHhxREdDY0NYYURxM2VoSjZXZy1IamQ5X0NzNktsRFR5RndodU96S3dycGtWcU1xRGM1c2h6ZHVKQ2o1Njg5U3hZUTFHUA?oc=5"
-    },
-    {
-      "published": "2026-12-31 10:57",
+      "published": "2026-12-31 17:55",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "India's Growing Debt Burden: What Is Making The RBI Worried? - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFaQkExWnE5RzUzSmV5U0dudkY5czh6c1FfbEw0Wl9LZFJoRzVFSkJ4d280eWkzbktsaGE1YkZCZl9NRHlRVU9ST3BJNTg2d0F0NHBBa21obm9xRnNvd19NR21nV0dpdkNLQkNXaWNkSVpRZFFreTRNd2g0MEtzc3pGR29aRm1BV0tvYXlQSHBacG4wVDBpVkp5cVkxZzU1cURr0gGrAUFVX3lxTFB6RVVFUUtsTTdjbC02dnJNV3p0aGNsMHB1MmZzZVZETWFYNnZqOEFyT3d6c2NZSjJwOXdMVEM4WmV0ZDA4X1lnMkhPc0UxQmJQemU3UUExOFJaQ1BSMGM4NmVRZS0zdExaTVBFcmpfRXpQZE5jVnF6UGhDOU9OSEYwVV95T1B5OVhCeGYxOU1JaGVqWVUtQlRfX1lvUk1ENVpSVEhtWEx2X2lpMA?oc=5"
+      "title": "Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGhJd3NuUU1YQ0ROOTJVMmFWbUNvb19LcXhTR21wWHVkNEllNzJmQ3hiTktDemlkTkk0UUJqSkRDeVBzSGg0a2RNWEVWSG9aVzlxV0t2UHFZUVA5cHhGS0tBVll5cmFnM21BTUo4RXB3dTRJVDR5MXc2eU0tdEcyb0RhV1NteXZLT2RSZHl2R1BTVFAtSGFsemowWV9BektrVVJjMjZWSnVZMHZGTkRzRkRZWDViSWNxLU16X3d6Y2hRaUtPNDZ3dk9SQzNhdE5FbjE2Uzl0bWMyNjTSAeABQVVfeXFMT0lfQWdKcWxmOGZjaVlxeWVpNGRIUWp4TDhFQkJIb3IxQnlsbVlwd1VOOWdoLVN6ODNycF93UEttRzBiOW1TcVVzN18ycWhoQWpVanZkYWdXZGQ1MGNlQnZaZlh3ZHFPd3FYbEVzT2tpNVlISXgxSWdzNmtXQUhBYUFHSFkxMUpQTE5TbnZldWpyQ19GQXBfcEI1a1VzVjEwQkphYm1tRnNNWjdSZjZWVXc3cDRZWktzeHhUcGdGV2JxbzdhVVVQdFdXUWREUWZhbUxId294a0owNEpDRDFmajE?oc=5"
     },
     {
-      "published": "2026-12-31 10:22",
+      "published": "2026-12-31 16:42",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbFk0VnU2MzdidTJfTmJWTU1oVkotblRfNEp2Z09Rb1Y5YmxUSmNFRkFQTVV3YXRaWGJtX0pQZ3pQNmtJTXdfaW5oM19yUHJwTGlwbWRISDdzWXptaXRKZkN6OEltejBRVk43RkV2UXJOWm51czhwLTMtcXdnWHJXV2Vtc2I2X1hjbUotcHN3US05Z18tQlk1bkU0TnEtTXZGdTRyYXFNT0RsT0FRRUl0RlA1MHNQUjZMdk1TYmgtZGRUcW1ZU2NNYU5FOWV4UmlxS09ta0hGS2ozZWpuYW5QaWloVHhWRWl4bkJZcnRpNTDSAfYBQVVfeXFMTmw3dE1hTVo0Y1dCSFlPaFM5eFNCTnllQWx3RWJvclZiQW1sUWRNWWN3YTRuYWxXSzVpVjFBWUdmU0F4ZXVFMlBnWWNZa0xackZpVGlyRms0Z1J5SDdOUFBraFA5UmZTd2xqenROMGJyRjZldW5zaHJIUm1fRnc5WHBUT2pNUEoyY0c0bUhRN01xM2xSWmVqRThORXJyNy1sMmVDbnRXUHR2TDdmWkF5TFlFQy1nd0FHNEkyLTVoVDhXMkJjeU5LdnI5YjAxQ2lOdjg0b3RGTzNyekhBWTJOY0FsRDJGVjlJR01BQjFNLUUxWnJuQVlR?oc=5"
+    },
+    {
+      "published": "2026-12-31 16:22",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "59% of new unsecured consumption loans go to borrowers with 3+ loans: RBI - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMDBweW03NVMzc0FBSXJEUF9UTTBVeXlCVThKZXBjdWxLbVY3S0ZtTXE4LVBoX1VVYVdjXy1GZjN6Z0gyMUhMS291cmJCQVc5aUZZVkJHTVV6aGE2OTlFdDkzcWs5Q2c4TGFrMVVqZFN4QVNIOWhZV0t5Nm9OWmNsZWUwRTNhM2FwaEJYZF85d25MXy04RFB1UWxTNFpZeFAwUFdWNXRGNkFlVnVwR0RTWDk3NU5oRXg1bEJxek5XaDQ4OTljUkFLenN4emZqdW12NXhMdms5TDdRU0l2WlpTMGoyR0F3STFSQmRBS0txcnEtUdIB9wFBVV95cUxPQzVnMUZfQXpBOXd2OWJhTDNoc05yS3ZFRExvT0xnVWQ5YVJJN1BlSXZybjNrdmhPZXhvS0ZUQUVVMV94XzFBdnl5dlI2RXlIb25mMWtRWURXS3Y1SVRPS3hqNWk5c1BvUWk5cXRobmNqWGJCYVY5MUVZTjF4N1FWUHlfV0N1VUQyYnZ4S0RKYm00RUtka2kzUGx5cnJtNUY3Q1BwcUZ0N1NJS05ZR2hfQUFNVFFEcmxGSUFJenlfUWFRalZKcEVVRVhOZXYtYkRMR3E1N2cwMjNYcHhLUGZubXNXa3oxTWp4Ql9Ob2N6OEVmckU0ZWk4?oc=5"
+      "title": "Cyberattacks put India\u2019s banking system on edge as RBI flags emerging risks - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5"
     },
     {
-      "published": "2026-12-31 10:14",
+      "published": "2026-12-31 16:13",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
-        "NIFTY INDIA DEFENCE",
-        "NIFTY BANK"
-      ],
-      "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5"
-    },
-    {
-      "published": "2026-12-31 09:58",
-      "source": "Google News IN",
-      "stance": "TAILWIND",
-      "sectors": [
-        "NIFTY AUTO",
         "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "Private capex showing signs of revival, envisaged spends jump to \u20b93.2 lakh cr in FY27: RBI - ET Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNUpUdGZXYVRtS3BHVHRqMVVjMjB4MGZVWDZxYWhydExuQzVUN19rN3ZTUlRMWXJfZ0t0YWJSbXJjbU56MUk1UmE2ZmdSMkY4SndmeGJkcFNTdnhDcGNkcDVGLXdPVHg3MWVCLUZuUzRxclRJaS12ZUhyOWQ3Vmhlc0NCamd2VFdxUE5vbHNqd2oxZ0NVS2FXaF9yVzFFcWJPWXRxamxma3QzNUtTM0gyU19DY293RnJfQ3NfNEFrMGJ4OF9jcjZYUGhuRnNJcE1aLWxQRnZQQzlXVnFtQXRYYnhZLW9JTi1Sek55T2NvZkFGVW9h0gH6AUFVX3lxTFB3ZlFjSFRkUzlCM0RkSXp2eGJZQ05xTEdaZTE5VHVJbjI1dlVNSmV5eWlQcjdTaEdMRnVRSldZMWhqdVlRc3hObHB5S19tMm9QTTBPTDduNGhObzByWmJqaWJYaVItMGVJdWNGX2QtUVk0amtrX3lYSHQwQlFTMGhvdmVxLW90dFpQZkZ3SVdKbi1OYUgyUExhaTk2LW9OOUlsUFRKQXlJdzFKcVJPNHRhNUpCS2huUThCU0xFNFdSZ2d4TnJTUmhpMzE2MkV3YUNYWGpMZ0lSckhVMUJmcmZEMUNEZ3BXcWJIYkk0Yk5xQWlGdld0NGliLWc?oc=5"
+      "title": "India's Services Exports Rise 8.8% YoY To $37.29 Billion In November: RBI - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR255UjZQcHNob2Z4NS1rNDF3eTRBOFVmZ28xTXJ3RjZwdE9qT3NHMTAzZ25VbXJEZWUyc1ducElua1lJd1h3WVFCMGFSNXRqZlpVckg4UHlCSU5RUXVxUFY1dk90bk5lRHZ0U3lqWXhvb3p0WUQ0WDVicGs2NGNoSjVZVFhvbWh3U1I4Mk1UcWxyNWF5TWFqSFJpcjBlTnQwZVp0Ul9hMmwyOFlXeDd5aDBCTdIBuwFBVV95cUxPNHFTc1dPbnRjd1V1TmxxTTYza1VEbXpBNGdqeklKTnVOMzRlbVVkbGdxV2pqdVRlbEYwVS1ubmhQMmhocXY3N0pfek9vV3F3dTA0N2dhaGtHN3NEc2xCRjJVYVlEN2hWaTZwNXZMcHNybnpjcTlXZVhsaF9LX0loNVF4bERpV0MwMVVSMlpsMm1KcC1tRXhxQk1NM2hhT1RMVTlCSWpZLVhGQ2sxQmt2Q3FyNEtXR0UwMC1F?oc=5"
     },
     {
-      "published": "2026-12-31 09:26",
+      "published": "2026-12-31 15:28",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY INFRASTRUCTURE",
+        "NIFTY BANK"
+      ],
+      "title": "India's services exports rise 8.8% to USD 37.29 bn in Nov: RBI data - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmo4RUh6bnpxcVdoU083YTMwUmp2OXdzNnlLa2hfZzZnWERDa3dZTUtHajhOeEhuZUZvMVIxRzFyYTBsZG05VFRYMElrdzZIZVZMLVBMeVNFQk9CWFBlUklSZ2dmdjZxaXBIWjVjWlBhSG82VmlqeFl4Q0lINkdzOUtZRUIxbVRKTmczYzBoVVFfU3pCXzBKZGFNZWFkMl8yQ0F1UUxaZEI2ZTlacHIw0gG0AUFVX3lxTE12SDRVcUJVT2gtT3o2REVHTTFJQkpaYnU2UU12THdjTWk2cF9sRVU5b0VIUmU5bU9RWm8yWEljYTBEX19DUWxNX3VjeWtfNVdhQ2FzQlA3bmV6djNjbV9DRUdxQWlCM2Z6b0ppOXY4YS1kUHVKY0FmeW4tSWJ3ajY4bC0weG5sc0E4Y0dhZjFMT1VabHlWQVVtNkhMS1FucmU1Z0J3WVFoWG5RdlY4QWo2ai1rRA?oc=5"
+    },
+    {
+      "published": "2026-12-31 14:40",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI raises states' WMA limit by 11.2% to \u20b967,839 crore from January 1, 2027 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb2h5eEVFVEtpNlJaQzV1cUNYaDhwLVRoaFNOUkZxZS00dFdWSWRmQWhlUjFkMDF4Szc4eG54Z19TRHpTUlhRV3hjU1Nha0M2YVFCdkotTS15OFVZd2dzdHZKd1pXa3JwNkY5LW9ZTFI3a1E0TFc4ZVhtbTlIeVpCSHEwNjZ2Q3RPV1UyTk1xYlFpeWo3NGcxcGJZd1habWUxc1dnOHdNSUxOLXhESGpxWlhwSHBCdXlGdEN2QlVjTDByVTZXbmhTYUFjT3I4dWRvb0dtYdIB2gFBVV95cUxOYzM1eC1ncEtMcjNvTHdyQWt2Rjh5eXFBZ0ZwRzduRTlmSmJPUzFKQ2NoN2RURVZwbEtYeVlsZ2ttdC02V2ZvaWxfcG9sYkRhazZNWFg2T2w4UGdzRVpySUVfMXkwR1BIdXh2ZnQtcnVKZmh2dEhzaEpTYmphbi1vZ2xKV1NPcEpVLU1ydkdhak1lMDU3bGdEbjFDUEl3V2dSaEd1d2YwR2w4U3I5X0gwbURtZVhXYmdodXEtZ0VkOXNHZnZ6MkxXcjlNUUozckpSNHBrd2FuRl9LZw?oc=5"
+    },
+    {
+      "published": "2026-12-31 14:29",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%? - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWk2UU1NbGVUX29nVFBPNmVkM3g1SGZxTE9XWTg3eXFGTmFyYjRCU3pFSFlCelplTndQXzVOaWMybjUzZFNLYTFIZEJHLTllam1DbEtBM0sxVHZCWE0xbC04S0pPcXpvakZPb2tIcTF2ZFk1Nnp3Q2FnM2hZVkZuSXFsRzVXVjhZZVFGOWhYUWxfWkJLSVhLODRRLXRvRmctY2pxUVJGOUxMTmMyZDNPZFZuY3VlbFJSMmgzRlJHTnRrWUHSAcsBQVVfeXFMUEZraDBZU0hEbUpjV3MzcmF4QzdSckdSMHVBWEp1aEJ4QkcwWGVUVzJmUDlHRHJtRWVsbHZWRDdMaE1RN0ljUk5iUlA1YjRTNkZjVDY5TUl6RVd3WUs1eFkydmd1c3lkSmFtSkpYSDFDS0IzMmFlRW9WYzNrUmFQQzBObUQ3STR5b1dEb2MxUEd2cVpvckpma2Z5aS1Sd2RaNFFIU0ZULUlwSHo1dGhWaWlRSDA3WUdxNkgxQ2p0WGs3WXNub0RsYjh1ZFE?oc=5"
+    },
+    {
+      "published": "2026-12-31 14:23",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
@@ -120,114 +138,96 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFxOXR1SHhkQ1hxckEzZVY2VVlTRFhLNVdWY0dGbGxWSENBd1M2WElySDFGT2g4WjVuOE1kcVVoVEQ5SFpEcjRfdmJZRmpOVnNmb0RrUDh2WFpsZWd3R0N2YXRpRzZUN3hQQ2J5UXZTQ3RpakNmVTdCdTVwNzk0cFozcVNoOHc3U182N2x0Z0ltSVM3ZGVzYkRETUtrWEI4OUtJRkdjMmFqekZqX2dXY0Y5aVpQQ3FOaTdYM25xb2FQWkxX0gHKAUFVX3lxTE0yc1A2ZzdSbEU4N2YzTXNwSV95bDA1WW9oVlAxU2NjMktBNFhrTVAxRnVTUTVIUVFUeTFZQmZqcmZ2cVNWeEoyTnZoZ24tVzYydjVPUUFGWGo0Tzl6RVRibFlHUmY4UGt6YTFDSlF3T2VnZlBNLVZHQzVnYmxxVzdKTUFYYVROSVYxaHlYUnZLaEUzQnVETVhwVFRSREw4ZW5SYzFXRXBZUXZWa0J5N0I4bHBrQ2YwTzlwT0Q4bjRwU3YxSFZ2SjF5U0E?oc=5"
     },
     {
-      "published": "2026-12-31 08:58",
+      "published": "2026-12-31 13:58",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
+        "NIFTY INFRASTRUCTURE",
         "NIFTY BANK"
       ],
-      "title": "RBI Launches New Foreign Exchange Help Desks to Enhance Customer Service - FF News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2JyMzFMb0U4bUtxSEhSUVFQX0lUMC05bjQ1Z0pQRE1yTGdSNFhNWk9TNld6eDVBMFhCZjZTMmdOSk5ENmlrYmxIb2FNdFZJNmZMb1NXRTFodFF0SWRUWkFVc2FiSnJJcThNa3R2RkNOaXQ1N1RlenNZaDRVaFhJbkUyVDZSajFlNW01QVgxdlhGVmx4TE1ERG5IV2ZsQQ?oc=5"
+      "title": "India's services exports rise 8.8% in November, imports jump 22.7%: RBI - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOUQ1WUk0MXQyT2dqbk4xbG1OMWoxMnlTbEN4clVXNFpjZ0ZVdG5wb1ZQaEJ4LXNhR09wVHNjVjRnd1hxamdZOVpZYm5JRVJPWFo2cXZyMF9OaVY4ZG1OWUZzZTZjQmsxNno1V2FuRXNOZjFieWgwZmJ2djlHTVc2Y2FlcTlKVmh2Z1lOVW1ocHowdEFzUExIQ3RuU2V4Nk9yMkE1cmt2cGF5VjQ0SUNCc1hrVlhxdVktY3JpM0pCVmI0eVBtSUVVc1BqY0VDM0hYU3diNVdKMjhLUHV50gHiAUFVX3lxTE1GYU9uQllwcXFTTTlDdTVHQ2RFbU80RXVaS1pQblJmS1prbGlDZUxlWGtGbzJaX1ZaY3l4YWdkSVQwa18xQzZnZmd0eVBZSTNIRWVUYm9JNW1ZN0hXR0dMWTB1WGJXRlBET0hudW1RMU5hQzZfdTlEMG5rbktwMk9GV1BvXzlmNXJMdVdjTkx0TWxFU25fUmh6U3ctU3pMSkR3REFDSy1DWmxXMF9tV3FRLWg2LWhXN0MyM3dhbnJvOW9oSm9NNTI4TjRQUmt2eTJiNkxyU0huOU1ObnIyZFhaZ0E?oc=5"
     },
     {
-      "published": "2026-12-31 08:50",
+      "published": "2026-12-31 12:26",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
+        "NIFTY INDIA DEFENCE",
         "NIFTY BANK"
       ],
-      "title": "India\u2019s balance of payments expected to turn surplus in FY27: RBI - ChiniMandi",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFpjQWdBYnAzSGtSOW4xTTV1NDJ1b25uRHRCZmJ5b3ExVkpJQzdqbjFZNS1KY0N4S2dnalVscF9zSHdOZlN0ZVNyTk84M2RfZ3BsUWRObjBsRzlIcHJfcjdkdDYzN21XaFZkTTM3dnFhUkVmUUFnMkxzOXZKNE4tY1l5RkJFXzFiRDczMmVFWjZPbzExbmc?oc=5"
+      "title": "Rupee recoups over half of 2026 losses on RBI intervention, foreign flows - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWVyU05LLWpGeDdRWnRYMk1YOVhNYXF1YWNMNk4yVFZqb3dxTERhLVNzby1PSXJiaWdBN3VJZHdRNDMwcXJPUFpNeW9OT2NsdXRoeWx1Y2ItUTNMY081WTRRZUQ3eUpXaVFZMUZ0elMtamR0VGgzNmtMemE4blY5Ry14RnNoNWlyUy1wekpmUXNPVExabmc5ZXRhVHNnUU9BT1l3bEZ3Ul9xQ2VCeXZCY0ZvSHVpbjBfVW91Q1AtMHRsb25qek9HOFREOUluMUl6OE5hdzNB0gHbAUFVX3lxTFBxLWNYRlRzcFR3MnNuLUhYRERmNUFNR3o0LXFfS0N3am5JRTVmeGVzcmlCdk9EQzVDTFdCUGFRcGdMY1JTM0owaVljNXd0Tk5WV3habTAtbFVQNFF4YVNvZUtrQWIxbVJqWjZmVWVJQkdzQnkzdktqWUZvSGNhRU1vNm1qMHlDYVhyR2UtaXRyM1RHbENKZDB6RWY0S2ZSbUtnMGdZNVJTaG1VWmtCRFhhX2c0REREalNjTE1NNmhVR3A2TG95TUNhVFBXcmt3S3VaSTYxblpBZVFsSQ?oc=5"
     },
     {
-      "published": "2026-12-31 08:17",
+      "published": "2026-12-31 12:23",
+      "source": "Google News IN",
+      "stance": "HEADWIND",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5"
+    },
+    {
+      "published": "2026-12-31 11:46",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "Rupee under pressure as oil prices rise: What it means for India\u2019s economy - Tehelka",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjIwV3liYXpfcXowYkZ0WjJRWXhUU29qOGF4ZldPdFFnMWkxWV9YNDJtTkE3am02N3E3ZnVVdzFFQWlhSTBleWlhT05LU0F2Y0Q2azY5eTZORjBqNGNtYi1BdjdJbkZUdUNGMHI3WDluaHFpVnpvN2NHU0N6SVB1MVRhUF83dGNuSlBoVlVUdmNiYUNOU01lSw?oc=5"
-    },
-    {
-      "published": "2026-12-31 07:45",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "India's balance of payments expected to turn surplus in FY27 on foreign inflows: RBI - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlNSUzhqazJXMm5sTi1NU3lPTlFjTVBqSDRucTJnZU45RjZQdlQtUlNRZ05VdkkycW5WaW5fYlhqQ2lTdlJwVXlCaHlucTlZN2lRYm8tLU9zaGMyRHdSY0Vpc0FmdXVvODl2a3dtS3h3WTBDWEtGM0RxWm8wdTU1dXp2OVRtM252NHY5N1pGQjRQdTJnZzlVYVNnNHVMbkNvZHdfR0NCWE9WZy1NRzFvZDhJUDFSU245SzNYeXd5aHl0RG1WQVkw0gHOAUFVX3lxTE1TeXBCYV9fNWV3UGZ6STM4M09SVGdaUmlCbHhzWXFIOXFycXVja3o4ZTBlcm5tVWh1d0x6bGp1eTFYUWhBTFhQdkJWZjhzbDRkdWN6a05RVkVzcWhIblBCcmNXVDROajBMZXYwOU4yTmFEWmVWQUxlUURicV9BbXU3akJZbWVVOEY1b0JUcXVVT0JOLVZLX1JGOWJQRHlYaVJIU1JkZ013NkV5TTJaZDNJMGVkRm1Hd2NuNFhsc1RaaFNSb1RHaVVTTEtsZGVB?oc=5"
-    },
-    {
-      "published": "2026-12-31 07:28",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Indian economy resilient amid global uncertainties, but geopolitical, AI risks persist: RBI - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZFRZd25XeXZYTEtWQXM4Rm0xYjNYU21LQTdmSTlSWEZpM0NQQ3JaSnBrcy1tZ2tXNDdmdHBNM2RyX2hncFdpd3FHMWVCOHBDcHg0VU91WFIzRWdBQWI2eEdQTnpDbWc4Nkdpd1Fzc1haWG9uR3hvVXN2SFRYaHczXzA0OGtleEt6d25XOUZCUmlMbWRlQ0tEMzRpQmhlM1VIdENnTWhDcUs0MElTUTJWeVRPbTgtRFNaaXFINy0yYVVUVFdaZ1h6U19SR0l2OUVGa21VZnFCV3lhaHQxODlBckY0WTZBZUHSAewBQVVfeXFMTk5xWEotWlFFQ2JNeGNscWZObElUTUxtSG8tSzFreDdXbG0yaGEtTjEzWW1QTXhJWUljNjFoVlJRN1RaMER0dzlKbVlTdmw5d2ZKR0ZFVm02YlBiM0ZEekt1UFgwNl9RREh2ZlNsSDhoLXNGSi1HLWxSQTI5SEJ6UlpyZ2w1MXNGdGxXZDFWM2lBamdGXzF3c00zWDRUaUtuQ1F6anNKakJTRlhNUGg0a1I3VjVoU3k0ZFpmODJETVBCazRYdDByVk1PZ3V5cy10dUo0OVNRb21Yd0lQUlRJOHQzc0NkaDZzaVg4VWU?oc=5"
-    },
-    {
-      "published": "2026-12-31 07:03",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "India's household debt hits 45.9% of GDP; RBI flags rising dependence on multiple, unsecured loans - CNBC TV18 - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1Rxa2w0R0tENC1Md2dMaGlrRHNhZjJ1c19mbzdGY3Vuc09RbUhHVnlKRXJacUFnVk9zRmNFcEhMTGt3SlZJZk9XR2JTM0hpUExYUmFJQktVSThkd1hDcHZST3hXbTlMeHpKRjRSdU5GVFR0TGJzNDJaQ29xUVZwWHZWV2Jxd3RHUmlsWTF5NGtJTFBwMFVja09HMkRUeEIteUFJNVpTRVAzZE9UalVmNl93?oc=5"
+      "title": "India stocks, rupee, swaps, call at close - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa3pNbmNaVDlBaEpqY2tYQWlOTHdhWkVqbDM1NEVzUUZXcl9sVnRwMDMyNG5ybk9uTENsOHR3MUZQZFRReldEd0puX1hPRkoxdWJHR0QzQ2tQVzJ1ejRBVFFuM3dMS0xqM3hhNTBOSUYtdlgwenF3RTZDVUZZZmRPSXJVWjNIZm9tZ0swZWV1OE5PX3NaS3c?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-31 11:30",
-      "title": "[Google News IN] Why India's Rising Household Debt Is Setting Off Alarm Bells At The RBI - Rediff.com"
+      "published": "2026-12-31 17:55",
+      "title": "[Google News IN] Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs - Business Standard"
     },
     {
-      "published": "2026-12-31 10:57",
-      "title": "[Google News IN] India's Growing Debt Burden: What Is Making The RBI Worried? - NDTV"
+      "published": "2026-12-31 16:42",
+      "title": "[Google News IN] Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-31 10:22",
-      "title": "[Google News IN] 59% of new unsecured consumption loans go to borrowers with 3+ loans: RBI - Business Standard"
+      "published": "2026-12-31 16:22",
+      "title": "[Google News IN] Cyberattacks put India\u2019s banking system on edge as RBI flags emerging risks - The Indian Express"
     },
     {
-      "published": "2026-12-31 10:14",
-      "title": "[Google News IN] Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters"
+      "published": "2026-12-31 16:13",
+      "title": "[Google News IN] India's Services Exports Rise 8.8% YoY To $37.29 Billion In November: RBI - NDTV Profit"
     },
     {
-      "published": "2026-12-31 09:58",
-      "title": "[Google News IN] Private capex showing signs of revival, envisaged spends jump to \u20b93.2 lakh cr in FY27: RBI - ET Manufacturing"
+      "published": "2026-12-31 15:28",
+      "title": "[Google News IN] India's services exports rise 8.8% to USD 37.29 bn in Nov: RBI data - CNBC TV18"
     },
     {
-      "published": "2026-12-31 09:26",
+      "published": "2026-12-31 14:40",
+      "title": "[Google News IN] RBI raises states' WMA limit by 11.2% to \u20b967,839 crore from January 1, 2027 - Business Standard"
+    },
+    {
+      "published": "2026-12-31 14:29",
+      "title": "[Google News IN] Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%? - NDTV Profit"
+    },
+    {
+      "published": "2026-12-31 14:23",
       "title": "[Google News IN] India's balance of payments expected to turn surplus in FY27: RBI - cfo.economictimes.indiatimes.com"
     },
     {
-      "published": "2026-12-31 08:58",
-      "title": "[Google News IN] RBI Launches New Foreign Exchange Help Desks to Enhance Customer Service - FF News"
+      "published": "2026-12-31 13:58",
+      "title": "[Google News IN] India's services exports rise 8.8% in November, imports jump 22.7%: RBI - The Economic Times"
     },
     {
-      "published": "2026-12-31 08:50",
-      "title": "[Google News IN] India\u2019s balance of payments expected to turn surplus in FY27: RBI - ChiniMandi"
+      "published": "2026-12-31 12:26",
+      "title": "[Google News IN] Rupee recoups over half of 2026 losses on RBI intervention, foreign flows - Business Standard"
     },
     {
-      "published": "2026-12-31 08:17",
-      "title": "[Google News IN] Rupee under pressure as oil prices rise: What it means for India\u2019s economy - Tehelka"
+      "published": "2026-12-31 12:23",
+      "title": "[Google News IN] Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters"
     },
     {
-      "published": "2026-12-31 07:45",
-      "title": "[Google News IN] India's balance of payments expected to turn surplus in FY27 on foreign inflows: RBI - BusinessLine"
-    },
-    {
-      "published": "2026-12-31 07:28",
-      "title": "[Google News IN] Indian economy resilient amid global uncertainties, but geopolitical, AI risks persist: RBI - cfo.economictimes.indiatimes.com"
-    },
-    {
-      "published": "2026-12-31 07:03",
-      "title": "[Google News IN] India's household debt hits 45.9% of GDP; RBI flags rising dependence on multiple, unsecured loans - CNBC TV18 - LinkedIn"
+      "published": "2026-12-31 11:46",
+      "title": "[Google News IN] India stocks, rupee, swaps, call at close - marketscreener.com"
     }
   ]
 }
