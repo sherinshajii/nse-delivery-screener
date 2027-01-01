@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_A_CURRENT_SECTOR_LEADERSHIP",
-  "generated_at_utc": "2027-01-01T11:56:55Z",
+  "generated_at_utc": "2027-01-01T21:05:10Z",
   "as_of_date": "2027-01-01",
   "benchmark": "NIFTY 500",
   "weights": {
@@ -56,9 +56,9 @@
     "risk_off_votes": 2,
     "indicators": {
       "india_vix": {
-        "latest": 13.36,
-        "chg_1m_pct": -16.99,
-        "date": "2027-01-01"
+        "latest": 13.37,
+        "chg_1m_pct": -15.22,
+        "date": "2026-12-31"
       },
       "nifty_500": {
         "latest": 23613.1,
@@ -109,7 +109,7 @@
     "rbi_policy_context": {
       "repo_rate_pct": null,
       "policy_stance": "DATA_DRIVEN_NEUTRAL_TO_ACCOMMODATIVE",
-      "as_of_date": "2026-12-31",
+      "as_of_date": "2027-01-01",
       "status": "MISSING",
       "india_10y_yield_pct": null,
       "india_cpi_yoy_proxy_pct": null,
@@ -117,7 +117,7 @@
       "source_name": "FRED / OECD / RBI DBIE Macro Series"
     },
     "supporting_evidence": [
-      "India VIX subdued (13.36 < 15), indicating contained implied volatility.",
+      "India VIX subdued (13.37 < 15), indicating contained implied volatility.",
       "Brent crude 1M move contained (-4.71%).",
       "Market-wide FII net inflow: \u20b91492.62 Cr."
     ],

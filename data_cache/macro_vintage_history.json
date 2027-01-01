@@ -1728,10 +1728,10 @@
       "observation_date": "2026-12-31",
       "original_publication_date": "2026-12-31",
       "retrieval_date": "2026-12-31",
-      "revision_date": null,
+      "revision_date": "2027-01-01",
       "original_value": 13.3875,
-      "revised_value": null,
-      "revision_status": "INITIAL_RECORDED"
+      "revised_value": 13.37,
+      "revision_status": "REVISED"
     },
     {
       "observation_date": "2027-01-01",

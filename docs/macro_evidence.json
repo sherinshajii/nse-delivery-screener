@@ -1,6 +1,6 @@
 {
   "module": "OFFICIAL_MACRO_AND_POLICY_EVIDENCE",
-  "generated_at_utc": "2027-01-01T11:56:56Z",
+  "generated_at_utc": "2027-01-01T21:05:11Z",
   "global_macro": {
     "fed_funds_rate": {
       "status": "MISSING",
@@ -105,12 +105,12 @@
       "status": "LATEST_OFFICIAL_EOD",
       "source_name": "NSE India VIX",
       "source_url": "https://www.nseindia.com/",
-      "observation_date": "2027-01-01",
-      "publication_date": "2027-01-01",
-      "latest_value": 13.365,
-      "previous_value": 16.1,
-      "delta_1m": -2.735,
-      "pct_change_1m": -16.99
+      "observation_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "latest_value": 13.37,
+      "previous_value": 15.77,
+      "delta_1m": -2.4,
+      "pct_change_1m": -15.22
     },
     "india_cpi_fred": {
       "status": "MISSING",
@@ -138,9 +138,9 @@
     "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "scope": "MARKET_WIDE_CONTEXT_ONLY",
     "sector_level_flows_available": false,
-    "as_of_date": "2026-12-31",
-    "fii_net_cr": 1492.62,
-    "dii_net_cr": 1282.5,
+    "as_of_date": "2027-01-01",
+    "fii_net_cr": -683.65,
+    "dii_net_cr": -1215.61,
     "status": "LATEST_OFFICIAL_EOD"
   },
   "rbi_policy_state": {
@@ -760,17 +760,17 @@
       "category": "INDIAN_MACRO",
       "source_name": "NSE India VIX",
       "source_url": "https://www.nseindia.com/",
-      "publication_date": "2027-01-01",
-      "observation_date": "2027-01-01",
+      "publication_date": "2026-12-31",
+      "observation_date": "2026-12-31",
       "retrieval_date": "2027-01-01",
       "relevant_sector": "MULTI_SECTOR",
       "relevant_sub_industry": "INDIA_VIX",
       "impact_direction": "DOWNWARD_SHIFT",
       "impact_type": "DIRECT_AND_INDIRECT",
-      "latest_value": 13.365,
-      "previous_value": 16.1,
-      "change_pct": -16.99,
-      "evidence_summary": "NSE India VIX: Latest=13.365 (Prev=16.1, Chg=-16.99%).",
+      "latest_value": 13.37,
+      "previous_value": 15.77,
+      "change_pct": -15.22,
+      "evidence_summary": "NSE India VIX: Latest=13.37 (Prev=15.77, Chg=-15.22%).",
       "confidence_tag": "HIGH_OFFICIAL_SERIES",
       "freshness_status": "LATEST_OFFICIAL_EOD",
       "revision_status": "TRACKED_IN_VINTAGE_LOG"
