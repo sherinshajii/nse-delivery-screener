@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31 20:43 UTC",
+  "updated_at_utc": "2027-01-01 11:56 UTC",
   "news_provider": "PIB Official RSS + Google News India RSS",
   "live_market_macro": {
     "us_10y": {
@@ -7,22 +7,22 @@
       "chg_1m_pct": 2.89
     },
     "dxy": {
-      "last": 107.46,
-      "chg_1m_pct": 2.62
+      "last": 107.44,
+      "chg_1m_pct": 2.6
     },
     "usdinr": {
-      "last": 93.58,
-      "chg_1m_pct": 1.42
+      "last": 93.56,
+      "chg_1m_pct": 1.11
     },
     "brent": {
-      "last": 90.16,
-      "chg_1m_pct": -4.88
+      "last": 90.33,
+      "chg_1m_pct": -4.71
     }
   },
   "fred_macro": {
     "us_10y_fred": {
-      "last": 5.07,
-      "date": "2026-12-29"
+      "last": 5.06,
+      "date": "2026-12-30"
     },
     "fed_funds": {
       "last": 3.88,
@@ -56,178 +56,177 @@
   },
   "sector_alerts": [
     {
-      "published": "2026-12-31 17:55",
+      "published": "2027-01-01 11:34",
       "source": "Google News IN",
       "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGhJd3NuUU1YQ0ROOTJVMmFWbUNvb19LcXhTR21wWHVkNEllNzJmQ3hiTktDemlkTkk0UUJqSkRDeVBzSGg0a2RNWEVWSG9aVzlxV0t2UHFZUVA5cHhGS0tBVll5cmFnM21BTUo4RXB3dTRJVDR5MXc2eU0tdEcyb0RhV1NteXZLT2RSZHl2R1BTVFAtSGFsemowWV9BektrVVJjMjZWSnVZMHZGTkRzRkRZWDViSWNxLU16X3d6Y2hRaUtPNDZ3dk9SQzNhdE5FbjE2Uzl0bWMyNjTSAeABQVVfeXFMT0lfQWdKcWxmOGZjaVlxeWVpNGRIUWp4TDhFQkJIb3IxQnlsbVlwd1VOOWdoLVN6ODNycF93UEttRzBiOW1TcVVzN18ycWhoQWpVanZkYWdXZGQ1MGNlQnZaZlh3ZHFPd3FYbEVzT2tpNVlISXgxSWdzNmtXQUhBYUFHSFkxMUpQTE5TbnZldWpyQ19GQXBfcEI1a1VzVjEwQkphYm1tRnNNWjdSZjZWVXc3cDRZWktzeHhUcGdGV2JxbzdhVVVQdFdXUWREUWZhbUxId294a0owNEpDRDFmajE?oc=5"
+      "title": "FCNR(B) deposit repayments manageable given economic strength: RBI Guv - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lUbEQzRmw5c3hEQkEzVkxxMTJNd3k4c3JfQVE2MkR6NGtNMW5qLXVhcXhyMUd6U3J4a0ozM0xFbzJuT0dwbmtyUFR6UTM4ZzhMdU9lNjVxV2xwRGcyeVJKNmJBc2Y1WDUzcGx2UGZhRWRaMGJELTNKMUV1UllQa29McGFxNTlyZXNqV1B0ZUllempVOEFRejlkVTVkcE9PNWRmYzk1LUFydmFIU3VlR2ZRcms4R3BQMFZWX1VldjN1azloc1Y4bW1CbHk4Rm150gHWAUFVX3lxTE8xc3p3MGYwaXgxMXoyVUFxUThzSm05N0gwOU1sM3Z5eC1aSnJJbVRvTXpJQ2l2R1R4VWN3VEc3NkNjdkRURU00SE05bVV3X2FwcWxxR0I5MG12dTdxY0VZNzNMVVhYWmVITmRIeHhzcUV1Vkl6UzdYZkdDcVlELVY2QWNHUjVRZjVIMHNzanJfZTJhaTVFdURYUkdBR2NZYUc1NzBrcmgxT0VDaDdVelUyOHlDeGhienZpZDUtOG5HTjBEdWFVMmhFdXNSM20zLVVrWmRrSEE?oc=5"
     },
     {
-      "published": "2026-12-31 16:42",
+      "published": "2027-01-01 10:57",
       "source": "Google News IN",
       "stance": "MACRO_NEWS",
       "sectors": [
         "BROAD MARKET"
       ],
-      "title": "Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbFk0VnU2MzdidTJfTmJWTU1oVkotblRfNEp2Z09Rb1Y5YmxUSmNFRkFQTVV3YXRaWGJtX0pQZ3pQNmtJTXdfaW5oM19yUHJwTGlwbWRISDdzWXptaXRKZkN6OEltejBRVk43RkV2UXJOWm51czhwLTMtcXdnWHJXV2Vtc2I2X1hjbUotcHN3US05Z18tQlk1bkU0TnEtTXZGdTRyYXFNT0RsT0FRRUl0RlA1MHNQUjZMdk1TYmgtZGRUcW1ZU2NNYU5FOWV4UmlxS09ta0hGS2ozZWpuYW5QaWloVHhWRWl4bkJZcnRpNTDSAfYBQVVfeXFMTmw3dE1hTVo0Y1dCSFlPaFM5eFNCTnllQWx3RWJvclZiQW1sUWRNWWN3YTRuYWxXSzVpVjFBWUdmU0F4ZXVFMlBnWWNZa0xackZpVGlyRms0Z1J5SDdOUFBraFA5UmZTd2xqenROMGJyRjZldW5zaHJIUm1fRnc5WHBUT2pNUEoyY0c0bUhRN01xM2xSWmVqRThORXJyNy1sMmVDbnRXUHR2TDdmWkF5TFlFQy1nd0FHNEkyLTVoVDhXMkJjeU5LdnI5YjAxQ2lOdjg0b3RGTzNyekhBWTJOY0FsRDJGVjlJR01BQjFNLUUxWnJuQVlR?oc=5"
+      "title": "Indian Stocks Start 2027 Bearish Amid Oil Price Surge - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVy1KYlkySm5kV0dvOEtPcVlYR1JuOUtYdG5uc1lkSlc0UmduU29YQ3pEcHhUSGxHMkRfYmtvOTk1SW5ReDFUR0dua2JOR19rYW9DdURBOVFBWWF4NWc2VjhFNF9QcGxoMlVNdlAtUmJLTmdQMEhRYnJhZHRocDVoeXh6dXZXeGNTUTY5dUd3c2VzaGRxc05OOTd5THRadmJYVnpnX2kzQzXSAa4BQVVfeXFMTXplRk9iM0NtTGNNVFY3bGF4ZXBLSmZTNmpHS0FmeV9heGdRQklCeEdOWFZ6X09NOTF4RUtZQ3Bnd0dhUFA2bnlNU3pzc0syQnV2YWd2MEtBOVFWRC1tV05FVXZKbW80cC1wb0RRRGJwM2RVcWduVUtFSGpDQjJtdVdSLV9wR1ZYSEw1WjNhNmJ3ZzRLRHhYVERxdU5ERWI1OERGZFROVTdJMEJDejhB?oc=5"
     },
     {
-      "published": "2026-12-31 16:22",
+      "published": "2027-01-01 10:53",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Rupee Falls to 93.56/USD on Crude Surge, Geopolitical Tensions - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjNfLVNxbTZtdVJSZnB4TEdyOGlvenlyM0tWdmpVUE5QWWxVZ25hSG9BZ3llRTRpT2ZIWThZX3l6VG9yX2dLSF9wNWt4b0dTOEo1TDljRW9UdjlFZkZEN19rd2lsV2hoQkE4N043b1pUTXFuaENsVzVTUGkya290NGROOTdqLWtBZ0xyTE44UFJ4dl9VUjBzWFVVNldGcnVCd0VBMmlRZ1EzczJUYkRwT1lvMNIBuAFBVV95cUxNaXdzcmJrU0ZVUUNoWVl5RmwyaXVwTTNpQ2xMaC1MS2lTZjBfSUZOZXNUWUJSX3c3R2EyQzM5eEtYd1hudEJnZllsLUVxUmgzRnphSUdHVmJLY0h3cnpXa2t2b2QtQnR0MHRTZ0EzZWI1cEs2cEFuSE9OMno2YkNkYXF2TDJQcFlsZzQzRklGNjNOMHRSQWV4YlFhYVB6anlEcHZxaDI4RTgydlUxX09DZVNkYkZVNWZr?oc=5"
+    },
+    {
+      "published": "2027-01-01 10:32",
+      "source": "Google News IN",
+      "stance": "MACRO_NEWS",
+      "sectors": [
+        "BROAD MARKET"
+      ],
+      "title": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5"
+    },
+    {
+      "published": "2027-01-01 09:07",
+      "source": "Google News IN",
+      "stance": "RATE_SENSITIVE",
+      "sectors": [
+        "NIFTY BANK"
+      ],
+      "title": "RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNE9NTjZuUWdLS2VmY0NGZm9vRUR0N2Q0RWhuMklhRC1vUnB4YnlJNS01UEQ5R3hiUEhrQ2pwaGRmTjBSb3MtZUd2MWRBUlEzNHl1TWNXS01CSkZEUk5OcHM4azNZaWsxRHZpNTBHOFlFa0gzRDVVcVJxazB3c3RaZlFkTDFkVW5iNlpfV2JhM3E0ZmYtbXdMLWd6Q1l4bHkwTWI2Ny04dE9kSi1nTUxwNmxpQnNhaFFrOTFLN1FVNmZzN0tkRmtTX1Jvb0Fib2dsMzZEaUlyUDNNbjFINDhHQktaN3daQW8tNmQ4ZU15TGNuSExaems4Zk1NQXdUNXPSAYQCQVVfeXFMT1JCbTlMUnZsdGZLQzNiTDhncU5zUS1FYVVhR2hVRW9mXzZFenhKLWg4WWNYbl9BWHU1UXRITVk1LUYwc0g3TmpqWmVSMDc2NzUxekNrZXRycTV4QjNycU1ma0xDeWNEZFhyUndmVnBzbmdOQ3FIb1JKR3VKQlVBSkdCTzV1dW54ZEc0V3RhVkJaQmpqLUZUU0RpWkg3c3R6VGFUdVZrU2tNd0MzTS0tUU9yc01RZ2F3cEczcDRrLTA4UEtFb2h4Rm1fQ3hYT3Q5TmtqUHFIRDZvWFpvYzN1cEdYTDJMNWR5THBVaUtCODktak9CQVhYY3Fhc21HSmVlOWZiVzg?oc=5"
+    },
+    {
+      "published": "2027-01-01 06:47",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
         "NIFTY BANK"
       ],
-      "title": "Cyberattacks put India\u2019s banking system on edge as RBI flags emerging risks - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5"
+      "title": "Shri Rohit Jain - Reserve Bank of India",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TSldxa2dQZzMxUzhDWl9POVJrbXcxZnA3dEJ4NUU5VTdDSjJ0Tjg3dngwR1JvWUV2NVExVnZRRlRJam1aWDhpYUtkUGN1aEVtSmFud2xCTFhDNVlwM3JnVWtJSGdvQ1M1cjZJ?oc=5"
     },
     {
-      "published": "2026-12-31 16:13",
+      "published": "2027-01-01 06:47",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "TAILWIND",
       "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY BANK"
+        "NIFTY INFRASTRUCTURE"
       ],
-      "title": "India's Services Exports Rise 8.8% YoY To $37.29 Billion In November: RBI - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR255UjZQcHNob2Z4NS1rNDF3eTRBOFVmZ28xTXJ3RjZwdE9qT3NHMTAzZ25VbXJEZWUyc1ducElua1lJd1h3WVFCMGFSNXRqZlpVckg4UHlCSU5RUXVxUFY1dk90bk5lRHZ0U3lqWXhvb3p0WUQ0WDVicGs2NGNoSjVZVFhvbWh3U1I4Mk1UcWxyNWF5TWFqSFJpcjBlTnQwZVp0Ul9hMmwyOFlXeDd5aDBCTdIBuwFBVV95cUxPNHFTc1dPbnRjd1V1TmxxTTYza1VEbXpBNGdqeklKTnVOMzRlbVVkbGdxV2pqdVRlbEYwVS1ubmhQMmhocXY3N0pfek9vV3F3dTA0N2dhaGtHN3NEc2xCRjJVYVlEN2hWaTZwNXZMcHNybnpjcTlXZVhsaF9LX0loNVF4bERpV0MwMVVSMlpsMm1KcC1tRXhxQk1NM2hhT1RMVTlCSWpZLVhGQ2sxQmt2Q3FyNEtXR0UwMC1F?oc=5"
+      "title": "Video | India CapEx Supercycle: Morgan Stanley's 4 Growth Engines - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUWtQUDVYcERMZTVUby1JSWEwYmF1TzIwN0dfU1d4OWhJRHRRcVVEZGVJQUktOUpxT0ZLbnNCTHFMZTE2TVlrTHZCRko2dkdka1JhTTlveGxMMWo4NEVPQVBQMkZxQklteVdkNmttNnlhUlBGZGRFdDlMNERGUnRLaGlZdzNkU2QwTUdHal96NkU3WUlxRGh3YlpZaEdoZEJlQVEzMDYzZThja0o4MEZXME52eUhLQzlaMmxGaVV6ZG5pY3IzX0dEcA?oc=5"
     },
     {
-      "published": "2026-12-31 15:28",
+      "published": "2027-01-01 06:41",
       "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
+      "stance": "TAILWIND",
       "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY BANK"
+        "NIFTY INDIA DEFENCE",
+        "NIFTY INFRASTRUCTURE"
       ],
-      "title": "India's services exports rise 8.8% to USD 37.29 bn in Nov: RBI data - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmo4RUh6bnpxcVdoU083YTMwUmp2OXdzNnlLa2hfZzZnWERDa3dZTUtHajhOeEhuZUZvMVIxRzFyYTBsZG05VFRYMElrdzZIZVZMLVBMeVNFQk9CWFBlUklSZ2dmdjZxaXBIWjVjWlBhSG82VmlqeFl4Q0lINkdzOUtZRUIxbVRKTmczYzBoVVFfU3pCXzBKZGFNZWFkMl8yQ0F1UUxaZEI2ZTlacHIw0gG0AUFVX3lxTE12SDRVcUJVT2gtT3o2REVHTTFJQkpaYnU2UU12THdjTWk2cF9sRVU5b0VIUmU5bU9RWm8yWEljYTBEX19DUWxNX3VjeWtfNVdhQ2FzQlA3bmV6djNjbV9DRUdxQWlCM2Z6b0ppOXY4YS1kUHVKY0FmeW4tSWJ3ajY4bC0weG5sc0E4Y0dhZjFMT1VabHlWQVVtNkhMS1FucmU1Z0J3WVFoWG5RdlY4QWo2ai1rRA?oc=5"
+      "title": "AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYmxtU1VsamhWR25TVUc1X1R5bTlnT2U3Y2cxVVZKN01yaWp3SlJTQjFENk11MGN5QWF2bE5kdE1QclFHT3RmNWx2b3JsZWlJcFI4ZWNOMVhIZnlhTU5jOU1qVWZsZEZiOGViRWQ2NmRWZWVrVkJhY1FvX09JendVSVNHaDhBLXZsRk15cEo2LUxtYktJVnZmYTFpUVNWNE5TWFlTWDRvd191YTFEeGtTVm5GbEx3S0lFeHE5RUtPdWlnU3JBNGdsWHpnb3JtRFhtc0MwVld30gHeAUFVX3lxTE1WdDNGWUVVTmdzN3ZvMjlRekFHVjlaaWFYempjTUFTZ3ZRaU5PMmxOcF9VR3pHeXMyRUo1V2didHBCQkExS25icDZPM09FeWFOdnlkX1BLWURndWRGTDRxU29neFNVQ2dTRmVLa09jbW1EREVlbS1SMFpmaHQyMS1jT21NVTB4ZmxkTXM3LW10Vk5fay0tUHplaXFtOWtLX3RTOXNBbklMbFF5Z3pfZ003U3VfY1BHWkRONXp5LVVrUmJjOEVoWHA1M0xrYjZOSms1dXNJeFFfTE56QW04Zw?oc=5"
     },
     {
-      "published": "2026-12-31 14:40",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "RBI raises states' WMA limit by 11.2% to \u20b967,839 crore from January 1, 2027 - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb2h5eEVFVEtpNlJaQzV1cUNYaDhwLVRoaFNOUkZxZS00dFdWSWRmQWhlUjFkMDF4Szc4eG54Z19TRHpTUlhRV3hjU1Nha0M2YVFCdkotTS15OFVZd2dzdHZKd1pXa3JwNkY5LW9ZTFI3a1E0TFc4ZVhtbTlIeVpCSHEwNjZ2Q3RPV1UyTk1xYlFpeWo3NGcxcGJZd1habWUxc1dnOHdNSUxOLXhESGpxWlhwSHBCdXlGdEN2QlVjTDByVTZXbmhTYUFjT3I4dWRvb0dtYdIB2gFBVV95cUxOYzM1eC1ncEtMcjNvTHdyQWt2Rjh5eXFBZ0ZwRzduRTlmSmJPUzFKQ2NoN2RURVZwbEtYeVlsZ2ttdC02V2ZvaWxfcG9sYkRhazZNWFg2T2w4UGdzRVpySUVfMXkwR1BIdXh2ZnQtcnVKZmh2dEhzaEpTYmphbi1vZ2xKV1NPcEpVLU1ydkdhak1lMDU3bGdEbjFDUEl3V2dSaEd1d2YwR2w4U3I5X0gwbURtZVhXYmdodXEtZ0VkOXNHZnZ6MkxXcjlNUUozckpSNHBrd2FuRl9LZw?oc=5"
-    },
-    {
-      "published": "2026-12-31 14:29",
+      "published": "2027-01-01 06:36",
       "source": "Google News IN",
       "stance": "HEADWIND",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%? - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWk2UU1NbGVUX29nVFBPNmVkM3g1SGZxTE9XWTg3eXFGTmFyYjRCU3pFSFlCelplTndQXzVOaWMybjUzZFNLYTFIZEJHLTllam1DbEtBM0sxVHZCWE0xbC04S0pPcXpvakZPb2tIcTF2ZFk1Nnp3Q2FnM2hZVkZuSXFsRzVXVjhZZVFGOWhYUWxfWkJLSVhLODRRLXRvRmctY2pxUVJGOUxMTmMyZDNPZFZuY3VlbFJSMmgzRlJHTnRrWUHSAcsBQVVfeXFMUEZraDBZU0hEbUpjV3MzcmF4QzdSckdSMHVBWEp1aEJ4QkcwWGVUVzJmUDlHRHJtRWVsbHZWRDdMaE1RN0ljUk5iUlA1YjRTNkZjVDY5TUl6RVd3WUs1eFkydmd1c3lkSmFtSkpYSDFDS0IzMmFlRW9WYzNrUmFQQzBObUQ3STR5b1dEb2MxUEd2cVpvckpma2Z5aS1Sd2RaNFFIU0ZULUlwSHo1dGhWaWlRSDA3WUdxNkgxQ2p0WGs3WXNub0RsYjh1ZFE?oc=5"
-    },
-    {
-      "published": "2026-12-31 14:23",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY BANK"
-      ],
-      "title": "India's balance of payments expected to turn surplus in FY27: RBI - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFxOXR1SHhkQ1hxckEzZVY2VVlTRFhLNVdWY0dGbGxWSENBd1M2WElySDFGT2g4WjVuOE1kcVVoVEQ5SFpEcjRfdmJZRmpOVnNmb0RrUDh2WFpsZWd3R0N2YXRpRzZUN3hQQ2J5UXZTQ3RpakNmVTdCdTVwNzk0cFozcVNoOHc3U182N2x0Z0ltSVM3ZGVzYkRETUtrWEI4OUtJRkdjMmFqekZqX2dXY0Y5aVpQQ3FOaTdYM25xb2FQWkxX0gHKAUFVX3lxTE0yc1A2ZzdSbEU4N2YzTXNwSV95bDA1WW9oVlAxU2NjMktBNFhrTVAxRnVTUTVIUVFUeTFZQmZqcmZ2cVNWeEoyTnZoZ24tVzYydjVPUUFGWGo0Tzl6RVRibFlHUmY4UGt6YTFDSlF3T2VnZlBNLVZHQzVnYmxxVzdKTUFYYVROSVYxaHlYUnZLaEUzQnVETVhwVFRSREw4ZW5SYzFXRXBZUXZWa0J5N0I4bHBrQ2YwTzlwT0Q4bjRwU3YxSFZ2SjF5U0E?oc=5"
-    },
-    {
-      "published": "2026-12-31 13:58",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
-      "sectors": [
-        "NIFTY INFRASTRUCTURE",
-        "NIFTY BANK"
-      ],
-      "title": "India's services exports rise 8.8% in November, imports jump 22.7%: RBI - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOUQ1WUk0MXQyT2dqbk4xbG1OMWoxMnlTbEN4clVXNFpjZ0ZVdG5wb1ZQaEJ4LXNhR09wVHNjVjRnd1hxamdZOVpZYm5JRVJPWFo2cXZyMF9OaVY4ZG1OWUZzZTZjQmsxNno1V2FuRXNOZjFieWgwZmJ2djlHTVc2Y2FlcTlKVmh2Z1lOVW1ocHowdEFzUExIQ3RuU2V4Nk9yMkE1cmt2cGF5VjQ0SUNCc1hrVlhxdVktY3JpM0pCVmI0eVBtSUVVc1BqY0VDM0hYU3diNVdKMjhLUHV50gHiAUFVX3lxTE1GYU9uQllwcXFTTTlDdTVHQ2RFbU80RXVaS1pQblJmS1prbGlDZUxlWGtGbzJaX1ZaY3l4YWdkSVQwa18xQzZnZmd0eVBZSTNIRWVUYm9JNW1ZN0hXR0dMWTB1WGJXRlBET0hudW1RMU5hQzZfdTlEMG5rbktwMk9GV1BvXzlmNXJMdVdjTkx0TWxFU25fUmh6U3ctU3pMSkR3REFDSy1DWmxXMF9tV3FRLWg2LWhXN0MyM3dhbnJvOW9oSm9NNTI4TjRQUmt2eTJiNkxyU0huOU1ObnIyZFhaZ0E?oc=5"
-    },
-    {
-      "published": "2026-12-31 12:26",
-      "source": "Google News IN",
-      "stance": "RATE_SENSITIVE",
       "sectors": [
         "NIFTY INDIA DEFENCE",
         "NIFTY BANK"
       ],
-      "title": "Rupee recoups over half of 2026 losses on RBI intervention, foreign flows - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWVyU05LLWpGeDdRWnRYMk1YOVhNYXF1YWNMNk4yVFZqb3dxTERhLVNzby1PSXJiaWdBN3VJZHdRNDMwcXJPUFpNeW9OT2NsdXRoeWx1Y2ItUTNMY081WTRRZUQ3eUpXaVFZMUZ0elMtamR0VGgzNmtMemE4blY5Ry14RnNoNWlyUy1wekpmUXNPVExabmc5ZXRhVHNnUU9BT1l3bEZ3Ul9xQ2VCeXZCY0ZvSHVpbjBfVW91Q1AtMHRsb25qek9HOFREOUluMUl6OE5hdzNB0gHbAUFVX3lxTFBxLWNYRlRzcFR3MnNuLUhYRERmNUFNR3o0LXFfS0N3am5JRTVmeGVzcmlCdk9EQzVDTFdCUGFRcGdMY1JTM0owaVljNXd0Tk5WV3habTAtbFVQNFF4YVNvZUtrQWIxbVJqWjZmVWVJQkdzQnkzdktqWUZvSGNhRU1vNm1qMHlDYVhyR2UtaXRyM1RHbENKZDB6RWY0S2ZSbUtnMGdZNVJTaG1VWmtCRFhhX2c0REREalNjTE1NNmhVR3A2TG95TUNhVFBXcmt3S3VaSTYxblpBZVFsSQ?oc=5"
+      "title": "5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOajMzNGtwQ1RWYjBNRXRNTDdZWFFBUXJDendza0VhS21NRWJYZXhxeTZiQ0tuNXU2SjNsV1JVV0FxZW5pZXc1YWlieVlKTTgwdHpOakFKZkdaaFp2akMxYTkxNFNnaXYwbDRyVFNTQkdZZUNsR1NtRXBYWG9yVi1saHFFa2pLWW4xODdoSUtGRzJaSm9xaDhaY2FWT2dBV2pIdlB4YVpWVXRDRUpjb2s4WVNCaW5BdHBlQzM1ZFNpVkhxdmR6QXdLZWxZY3FEUnpaTmdsa3g0Vm8yWlFLZ1BhdmN6eWdWSXF1MHNrMG1lWFNOcUpBckRna3NCWkk0NERrd0hYMW93blBLSEphb3ZvaXNObWQ2WndrTUVxMFlxalZSb1MtbHJhSEREZkRlcDQ1MHhLN3hOQVI0WUYxNVBPX1REQUtTanBzeDc0ZHBqY1YyZzdPeTA2ZFc4QS1iMlNfZmJFdXBqYjQxTHUwbE5PMEhDVG1sNy1QUDhTc1AzM0I0WTJrSXE4SnZnYUM1MjZKbkhSRTQtclo1SWl2b1VpMGh1dHRuelVrRkxCWlNhek9jOFBGdDVEVGQwTndyUG1GM3dNTkdJelRtT2JPZnhfT05SdUFZS1nSAdwDQVVfeXFMTW1HU1lDUldYZWV3VEhiVmduRlJkZzlaZEFnNW9vRTh5YTJBRUxvOGpZTUNmdXYzSXpROHdtV2Nvclh3U05DOXdEd0dIN2J2b3lKTVI3MU5ZeGJFMlhmUmdsRHdnRWtjY0NaSGJHWDM1a2s4Z2FOOUlOZEY5d1JYdEhRQnRnNzQ4OFFmQTdaenFxaWt0ZTlWcDBlYkU5NDNvT2NFb3JTQTlfZjdid3FWNmpkNjFtX1c1V3E3TFVEOVpmVlZzTWdIcUt0WlFiYlAwLUVrUlFmS1N0eVdab0tRT3hQM0I4UFN4TnFXTExWWmI3SnFWNEpwZWhVYzZpaU5URy0wYWNRM0o4TV9fZm1Ibnd0ejlZVjhLMWxQX3NTb1JaT2N3SDhsRWpMQnVsRlFZeDVNMVhoUWFkZ3k4emNxRUJWRjhXU1BBZlk2cEVqbTYtWnFNanA2WV84NU5zREFpdndBZUVzbVd4Wmktc09HcFFkbGJ1bmY1b2RMd2dldzhFbWduMXVMdldUeEFBb0xEaTh0dlM0MUp6eU5lUlc0a01ySEE0OFRab0E5a0tPdUtwM0pXWUZnT0pYaXpNcndTYU43eS1HSzdxUWE0eW42LXJNS2lCZmxhQTRzc3g?oc=5"
     },
     {
-      "published": "2026-12-31 12:23",
+      "published": "2027-01-01 06:32",
       "source": "Google News IN",
       "stance": "HEADWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5"
+      "title": "RBI Chief Sees Limited Hit to India's Growth From Rate Hike - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmM0NlVlR1NIazlibzI3aFVrTUJPV01OeE9rU1R4YldvVnQ1Q3daaFpRcWdpMVllSEhfNGxlMzQ0MU8waDRlRkxMM2lrOEV5VzNBSmxVWnlOc1JXaV9ydENaRGFyTDl5Vml6UXQxYXE4X0ppeUpHcndmRmwwRHBXSHQzYkxhNXUtUHBaWVJkM19PZkNBeHMzTGd4cXBiQjJNMnBHRtIBrAFBVV95cUxPRDBYWmtleC1hZG9qY0lUbUlPN1Ata0RjblV5NG5LSHBHTVBHZ3A2aWUyWkFMbW5LZ0pVUEJHd0pLTFRKV1QzcDFvZlRiclZUdW5QVmpXUGV1VndXUDZDRm8wY2txbi1fVEZpRjZLR0Rhbkk0bkY5Vk5GaEtCMUZDRWdIUFpLRnJCeGFscWNoYWN0QXE5YjJyUlI2YW1HZ3RiTEs5QVBfS1ctbzY1?oc=5"
     },
     {
-      "published": "2026-12-31 11:46",
+      "published": "2027-01-01 06:29",
       "source": "Google News IN",
-      "stance": "MACRO_NEWS",
+      "stance": "HEADWIND",
       "sectors": [
-        "BROAD MARKET"
+        "NIFTY BANK"
       ],
-      "title": "India stocks, rupee, swaps, call at close - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa3pNbmNaVDlBaEpqY2tYQWlOTHdhWkVqbDM1NEVzUUZXcl9sVnRwMDMyNG5ybk9uTENsOHR3MUZQZFRReldEd0puX1hPRkoxdWJHR0QzQ2tQVzJ1ejRBVFFuM3dMS0xqM3hhNTBOSUYtdlgwenF3RTZDVUZZZmRPSXJVWjNIZm9tZ0swZWV1OE5PX3NaS3c?oc=5"
+      "title": "RBI ramps up cybersecurity measures to shield Indian banks - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmpJS1lVZWFGdFNPSDU3aWxDMjJLNUpaZDZTeXFxalljaWtSVkhIVHJuYkV3ZkFUQVRBS3pKYkJGN0tYa0VIWWUtQ0Q5NWJORDJYajFJWWw3a1c0Mmh5TTVtckxrSTR4X0IxeTdjZHpWTUo3OGpvcjBVdEhhRFh2MEo1akFTaTAtLU51b0FUazJKMTh3VTNyU1VfWjZXYlpkVlVRdVoyYVU0UDQ2bmpMUlpjNmVUOFU4SXZHWGZQT2Jpc1FqdktqQ3BEajhOd9IB1AFBVV95cUxNN2ZsSXk0YnBOb1VQSVFwZU9xa1RSQmNsTjhOU2d3VWtDUS0xOTJaRFdUSlpOaVdRTXo3WWdVZ0I4V2piRmlTR1JrRHFTU1JpOGRrMVlmNEZkUjc0TWtMVkdyNjc5aDhrZ1NMQTRKLUhCazFkaUJ6NEpyeEpDY1RrLXNadFhaSFNnOGpWWmNqS2JvZk9waUV3bDM0RzRkQXNaYWc3ZDBSUUI4MWtlbEdsVnVVNFRlcUNUbW5naE9yUDVaM3pmLWpWV0hJUEtvTmdhT3VrRg?oc=5"
+    },
+    {
+      "published": "2027-01-01 06:20",
+      "source": "Google News IN",
+      "stance": "TAILWIND",
+      "sectors": [
+        "NIFTY BANK",
+        "NIFTY OIL & GAS"
+      ],
+      "title": "Markets enter 2027: Q3 earnings, Budget, RBI policy, 8th Pay Commission among key triggers; experts flag crude oil, global risks - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaTh3RjlPeGswN2wtLUNDQ0ZxZ1ljeTcwaG5nRlNwdjAxbkYxXzY5d2prd2x1VGNoM3JOc2RWVGdMVjZKMGR6RkhNQlBXY0hFcGVaY0ZPZHZJdGtIOTNOcGZFdERZdEdJS2k4REdnZzN3LUtOUTVaRW01WFRBdE96R2c1Vm0wcW9oQ3FNdS11QlJ2QThobHhrOThkZktERXgzamxZZ3VHVl9FOWtsOG9OQVplcUFQcmNJTjB6eUh6SFowR2J3ejFpN1gyUG1CZ1NpcDA2S3kzdUdYR3p4eGV5dldsWjdkanV1OTc3VnhCM2hndDBiTC1IaDgtQWlkWUZGUUVEdWVqbmlFaVhoeFBNOG81MGlCVk9WT0HSAZ8CQVVfeXFMUENQTlRieEx6d0VXemE1dDdHWkZGVkdjV2w3Q3A3ZTdTQ0tmYVNaejVaSmJDVWRKeklXVGllM2dZUnVkR2hrTWhaaFFuZ1N0Y0NGNWJQM0xNSm5JdTZFRUxIeTRqZDc4dU52ZFhSak1qX1lscHJiZEFfYzF1cmRYZ2Y1OVpYTjItTG5YR1RKdE56U3ZOMzkxVHI3X3hlTVJyUEo5enhwT3JGX2tLSXVzTzhsZ1Q4aHBlYjV1elFMa3BiVWJPMHNGQnJ0MlVTYXNLV19WTmhmS2lWdDRvZ2lnMW9LTU11akNDbnl5U3luRTlCZVlPQ1FZSmpTS3g2eVltS2dPVV9JWlAzandteTVuMU5ISmswbHNWX2FuQmQ2SWc?oc=5"
     }
   ],
   "live_headlines": [
     {
-      "published": "2026-12-31 17:55",
-      "title": "[Google News IN] Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs - Business Standard"
+      "published": "2027-01-01 11:34",
+      "title": "[Google News IN] FCNR(B) deposit repayments manageable given economic strength: RBI Guv - Business Standard"
     },
     {
-      "published": "2026-12-31 16:42",
-      "title": "[Google News IN] Rupee stages late-2026 recovery after record low, experts see limited risk of breaching 100 in 2027 - bfsi.economictimes.indiatimes.com"
+      "published": "2027-01-01 10:57",
+      "title": "[Google News IN] Indian Stocks Start 2027 Bearish Amid Oil Price Surge - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-31 16:22",
-      "title": "[Google News IN] Cyberattacks put India\u2019s banking system on edge as RBI flags emerging risks - The Indian Express"
+      "published": "2027-01-01 10:53",
+      "title": "[Google News IN] Rupee Falls to 93.56/USD on Crude Surge, Geopolitical Tensions - Rediff MoneyWiz"
     },
     {
-      "published": "2026-12-31 16:13",
-      "title": "[Google News IN] India's Services Exports Rise 8.8% YoY To $37.29 Billion In November: RBI - NDTV Profit"
+      "published": "2027-01-01 10:32",
+      "title": "[Google News IN] Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027 - Reuters"
     },
     {
-      "published": "2026-12-31 15:28",
-      "title": "[Google News IN] India's services exports rise 8.8% to USD 37.29 bn in Nov: RBI data - CNBC TV18"
+      "published": "2027-01-01 09:07",
+      "title": "[Google News IN] RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know - The Times of India"
     },
     {
-      "published": "2026-12-31 14:40",
-      "title": "[Google News IN] RBI raises states' WMA limit by 11.2% to \u20b967,839 crore from January 1, 2027 - Business Standard"
+      "published": "2027-01-01 06:47",
+      "title": "[Google News IN] Shri Rohit Jain - Reserve Bank of India"
     },
     {
-      "published": "2026-12-31 14:29",
-      "title": "[Google News IN] Indian Bond Market Outlook 2027: Will RBI Rate Hikes Push 10-Year Yield Beyond 7.5%? - NDTV Profit"
+      "published": "2027-01-01 06:47",
+      "title": "[Google News IN] Video | India CapEx Supercycle: Morgan Stanley's 4 Growth Engines - NDTV Profit"
     },
     {
-      "published": "2026-12-31 14:23",
-      "title": "[Google News IN] India's balance of payments expected to turn surplus in FY27: RBI - cfo.economictimes.indiatimes.com"
+      "published": "2027-01-01 06:41",
+      "title": "[Google News IN] AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit"
     },
     {
-      "published": "2026-12-31 13:58",
-      "title": "[Google News IN] India's services exports rise 8.8% in November, imports jump 22.7%: RBI - The Economic Times"
+      "published": "2027-01-01 06:36",
+      "title": "[Google News IN] 5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo - The Times of India"
     },
     {
-      "published": "2026-12-31 12:26",
-      "title": "[Google News IN] Rupee recoups over half of 2026 losses on RBI intervention, foreign flows - Business Standard"
+      "published": "2027-01-01 06:32",
+      "title": "[Google News IN] RBI Chief Sees Limited Hit to India's Growth From Rate Hike - NDTV Profit"
     },
     {
-      "published": "2026-12-31 12:23",
-      "title": "[Google News IN] Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters"
+      "published": "2027-01-01 06:29",
+      "title": "[Google News IN] RBI ramps up cybersecurity measures to shield Indian banks - BusinessLine"
     },
     {
-      "published": "2026-12-31 11:46",
-      "title": "[Google News IN] India stocks, rupee, swaps, call at close - marketscreener.com"
+      "published": "2027-01-01 06:20",
+      "title": "[Google News IN] Markets enter 2027: Q3 earnings, Budget, RBI policy, 8th Pay Commission among key triggers; experts flag crude oil, global risks - Business Today"
     }
   ]
 }

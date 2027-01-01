@@ -1,6 +1,6 @@
 {
   "module": "ENGINE_B_FUTURE_SECTOR_POTENTIAL",
-  "generated_at_utc": "2026-12-31T20:47:05Z",
+  "generated_at_utc": "2027-01-01T11:59:04Z",
   "weights": {
     "pli_policy": 0.2,
     "union_budget": 0.2,
@@ -19,11 +19,11 @@
       "is_adapted_methodology": true,
       "independence_guarantee": "Uses purely empirical sector return betas & up/down macro capture; zero Engine B PLI/Budget inputs.",
       "top_5": [
-        "NIFTY METAL",
         "NIFTY INDIA INTERNET",
-        "NIFTY MIDSMALL IT & TELECOM",
         "NIFTY PHARMA",
-        "NIFTY CONSUMER DURABLES"
+        "NIFTY METAL",
+        "NIFTY MIDSMALL IT & TELECOM",
+        "NIFTY MIDSMALL HEALTHCARE"
       ]
     },
     "pedicelli": {
@@ -35,95 +35,95 @@
         "NIFTY INDIA DIGITAL",
         "NIFTY INDIA NEW AGE CONSUMPTION",
         "NIFTY PHARMA",
-        "NIFTY HEALTHCARE INDEX"
+        "NIFTY TRANSPORTATION & LOGISTICS"
       ]
     },
     "notable_method_disagreements": [
       {
         "sector": "NIFTY METAL",
         "engine_b_rank": 9,
-        "wagner_adapted_rank": 1,
+        "wagner_adapted_rank": 3,
         "pedicelli_adapted_rank": 34,
-        "spread": 33,
+        "spread": 31,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       },
       {
         "sector": "NIFTY CONSUMER DURABLES",
         "engine_b_rank": 11,
-        "wagner_adapted_rank": 5,
-        "pedicelli_adapted_rank": 36,
-        "spread": 31,
-        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
-      },
-      {
-        "sector": "NIFTY ENERGY",
-        "engine_b_rank": 6,
-        "wagner_adapted_rank": 13,
-        "pedicelli_adapted_rank": 29,
-        "spread": 23,
-        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
-      },
-      {
-        "sector": "NIFTY CPSE",
-        "engine_b_rank": 10,
         "wagner_adapted_rank": 9,
-        "pedicelli_adapted_rank": 31,
-        "spread": 22,
-        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
-      },
-      {
-        "sector": "NIFTY BANK",
-        "engine_b_rank": 16,
-        "wagner_adapted_rank": 33,
-        "pedicelli_adapted_rank": 11,
-        "spread": 22,
-        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
-      },
-      {
-        "sector": "NIFTY FMCG",
-        "engine_b_rank": 17,
-        "wagner_adapted_rank": 37,
-        "pedicelli_adapted_rank": 38,
-        "spread": 21,
+        "pedicelli_adapted_rank": 35,
+        "spread": 26,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       },
       {
         "sector": "NIFTY FINANCIAL SERVICES",
         "engine_b_rank": null,
-        "wagner_adapted_rank": 36,
-        "pedicelli_adapted_rank": 15,
+        "wagner_adapted_rank": 35,
+        "pedicelli_adapted_rank": 13,
+        "spread": 22,
+        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
+      },
+      {
+        "sector": "NIFTY ENERGY",
+        "engine_b_rank": 6,
+        "wagner_adapted_rank": 19,
+        "pedicelli_adapted_rank": 27,
+        "spread": 21,
+        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
+      },
+      {
+        "sector": "NIFTY CPSE",
+        "engine_b_rank": 10,
+        "wagner_adapted_rank": 11,
+        "pedicelli_adapted_rank": 31,
+        "spread": 21,
+        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
+      },
+      {
+        "sector": "NIFTY BANK",
+        "engine_b_rank": 16,
+        "wagner_adapted_rank": 32,
+        "pedicelli_adapted_rank": 11,
+        "spread": 21,
+        "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
+      },
+      {
+        "sector": "NIFTY FMCG",
+        "engine_b_rank": 17,
+        "wagner_adapted_rank": 38,
+        "pedicelli_adapted_rank": 38,
         "spread": 21,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       },
       {
         "sector": "NIFTY SERVICES SECTOR",
         "engine_b_rank": null,
-        "wagner_adapted_rank": 35,
+        "wagner_adapted_rank": 34,
         "pedicelli_adapted_rank": 14,
-        "spread": 21,
+        "spread": 20,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       },
       {
         "sector": "NIFTY INDIA CONSUMPTION",
         "engine_b_rank": null,
-        "wagner_adapted_rank": 30,
-        "pedicelli_adapted_rank": 9,
-        "spread": 21,
+        "wagner_adapted_rank": 29,
+        "pedicelli_adapted_rank": 10,
+        "spread": 19,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       },
       {
-        "sector": "NIFTY PSU BANK",
-        "engine_b_rank": 19,
-        "wagner_adapted_rank": 38,
-        "pedicelli_adapted_rank": 21,
-        "spread": 19,
+        "sector": "NIFTY INFRASTRUCTURE",
+        "engine_b_rank": 13,
+        "wagner_adapted_rank": 31,
+        "pedicelli_adapted_rank": 29,
+        "spread": 18,
         "explanation": "Divergence between fundamental/policy evidence (Engine B), macro-beta capture (Wagner), and volatility-adjusted dispersion (Pedicelli)."
       }
     ]
   },
   "data_freshness": {
     "source": "Engine B Official Macro, PLI & Budget Evidence",
-    "last_data_date": "2026-12-31",
+    "last_data_date": "2027-01-01",
     "age_days": 0,
     "stale_after_days": 14,
     "freshness_status": "LATEST_OFFICIAL_EOD",
@@ -215,12 +215,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 8,
-        "wagner_adapted_score": 47.5,
-        "wagner_reason": "Empirical beta=1.62, upside/downside capture spread=+0.31, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 7,
-        "pedicelli_adapted_score": 69.5,
-        "pedicelli_reason": "Relative Sortino=+1.29, MaxDD=-17.8%, VolRatio(21d/126d)=0.27."
+        "wagner_adapted_rank": 5,
+        "wagner_adapted_score": 48.7,
+        "wagner_reason": "Empirical beta=1.62, upside/downside capture spread=+0.31, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 8,
+        "pedicelli_adapted_score": 68.4,
+        "pedicelli_reason": "Relative Sortino=+1.21, MaxDD=-17.8%, VolRatio(21d/126d)=0.28."
       },
       "future_potential_rank": 1
     },
@@ -314,12 +314,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 10,
-        "wagner_adapted_score": 47.2,
-        "wagner_reason": "Empirical beta=1.71, upside/downside capture spread=+0.32, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 5,
-        "pedicelli_adapted_score": 70.2,
-        "pedicelli_reason": "Relative Sortino=+1.22, MaxDD=-16.9%, VolRatio(21d/126d)=0.24."
+        "wagner_adapted_rank": 6,
+        "wagner_adapted_score": 48.6,
+        "wagner_reason": "Empirical beta=1.71, upside/downside capture spread=+0.32, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 7,
+        "pedicelli_adapted_score": 68.9,
+        "pedicelli_reason": "Relative Sortino=+1.10, MaxDD=-16.9%, VolRatio(21d/126d)=0.23."
       },
       "future_potential_rank": 2
     },
@@ -419,12 +419,12 @@
         ]
       },
       "independent_methods": {
-        "wagner_adapted_rank": 7,
-        "wagner_adapted_score": 47.6,
-        "wagner_reason": "Empirical beta=1.24, upside/downside capture spread=+0.22, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 8,
+        "wagner_adapted_score": 48.1,
+        "wagner_reason": "Empirical beta=1.24, upside/downside capture spread=+0.20, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 2,
-        "pedicelli_adapted_score": 77.2,
-        "pedicelli_reason": "Relative Sortino=+1.73, MaxDD=-13.7%, VolRatio(21d/126d)=0.44."
+        "pedicelli_adapted_score": 76.2,
+        "pedicelli_reason": "Relative Sortino=+1.65, MaxDD=-13.7%, VolRatio(21d/126d)=0.44."
       },
       "future_potential_rank": 3
     },
@@ -447,8 +447,8 @@
           "horizon_score": 65.5,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters."
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
             "Sub-industry nuance: US generic price stabilization, specialty launches, and PLI-backed API import substitution support earnings resilience."
@@ -459,8 +459,8 @@
           "horizon_score": 68.5,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters.",
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
           "risks": [
@@ -472,8 +472,8 @@
           "horizon_score": 83.8,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters.",
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters.",
             "PLI (DISBURSED_AND_PRODUCING): PLI for Pharmaceuticals, Bulk Drugs (KSM/API) & Medical Devices \u2014 Commercial production commenced across 30+ KSM/API plants reducing import dependence; steady incentive payouts."
           ],
           "risks": [
@@ -518,12 +518,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 4,
-        "wagner_adapted_score": 48.3,
-        "wagner_reason": "Empirical beta=1.90, upside/downside capture spread=+0.43, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 2,
+        "wagner_adapted_score": 49.8,
+        "wagner_reason": "Empirical beta=1.90, upside/downside capture spread=+0.44, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 4,
-        "pedicelli_adapted_score": 71.4,
-        "pedicelli_reason": "Relative Sortino=+1.28, MaxDD=-16.7%, VolRatio(21d/126d)=0.22."
+        "pedicelli_adapted_score": 70.5,
+        "pedicelli_reason": "Relative Sortino=+1.20, MaxDD=-16.7%, VolRatio(21d/126d)=0.22."
       },
       "future_potential_rank": 4
     },
@@ -613,12 +613,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 22,
-        "wagner_adapted_score": 46.1,
-        "wagner_reason": "Empirical beta=1.03, upside/downside capture spread=+0.05, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 10,
-        "pedicelli_adapted_score": 66.3,
-        "pedicelli_reason": "Relative Sortino=+0.68, MaxDD=-12.9%, VolRatio(21d/126d)=0.39."
+        "wagner_adapted_rank": 21,
+        "wagner_adapted_score": 46.7,
+        "wagner_reason": "Empirical beta=1.03, upside/downside capture spread=+0.04, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 9,
+        "pedicelli_adapted_score": 67.7,
+        "pedicelli_reason": "Relative Sortino=+0.77, MaxDD=-12.9%, VolRatio(21d/126d)=0.36."
       },
       "future_potential_rank": 5
     },
@@ -714,12 +714,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 13,
+        "wagner_adapted_rank": 19,
         "wagner_adapted_score": 46.9,
-        "wagner_reason": "Empirical beta=0.01, upside/downside capture spread=-0.17, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 29,
-        "pedicelli_adapted_score": 50.2,
-        "pedicelli_reason": "Relative Sortino=-0.58, MaxDD=-13.0%, VolRatio(21d/126d)=0.45."
+        "wagner_reason": "Empirical beta=0.01, upside/downside capture spread=-0.17, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 27,
+        "pedicelli_adapted_score": 51.1,
+        "pedicelli_reason": "Relative Sortino=-0.50, MaxDD=-13.0%, VolRatio(21d/126d)=0.45."
       },
       "future_potential_rank": 6
     },
@@ -814,12 +814,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 16,
-        "wagner_adapted_score": 46.5,
-        "wagner_reason": "Empirical beta=1.00, upside/downside capture spread=+0.06, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 20,
-        "pedicelli_adapted_score": 57.2,
-        "pedicelli_reason": "Relative Sortino=+0.45, MaxDD=-17.3%, VolRatio(21d/126d)=0.45."
+        "wagner_adapted_rank": 13,
+        "wagner_adapted_score": 47.2,
+        "wagner_reason": "Empirical beta=0.99, upside/downside capture spread=+0.06, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 18,
+        "pedicelli_adapted_score": 60.1,
+        "pedicelli_reason": "Relative Sortino=+0.63, MaxDD=-17.3%, VolRatio(21d/126d)=0.40."
       },
       "future_potential_rank": 7
     },
@@ -907,12 +907,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 17,
-        "wagner_adapted_score": 46.5,
-        "wagner_reason": "Empirical beta=0.73, upside/downside capture spread=-0.01, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 24,
-        "pedicelli_adapted_score": 54.2,
-        "pedicelli_reason": "Relative Sortino=-0.03, MaxDD=-14.4%, VolRatio(21d/126d)=0.50."
+        "wagner_adapted_rank": 15,
+        "wagner_adapted_score": 47.0,
+        "wagner_reason": "Empirical beta=0.73, upside/downside capture spread=-0.01, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 22,
+        "pedicelli_adapted_score": 55.9,
+        "pedicelli_reason": "Relative Sortino=+0.02, MaxDD=-14.4%, VolRatio(21d/126d)=0.43."
       },
       "future_potential_rank": 8
     },
@@ -937,7 +937,7 @@
           "horizon_score": 72.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Copper 1M move (+9.65%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+8.68%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
@@ -949,7 +949,7 @@
           "horizon_score": 60.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Copper 1M move (+9.65%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+8.68%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
@@ -961,7 +961,7 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Copper 1M move (+9.65%) directly impacts non-ferrous producer realizations."
+            "Copper 1M move (+8.68%) directly impacts non-ferrous producer realizations."
           ],
           "risks": [
             "Sub-industry nuance: Upstream ferrous/non-ferrous producers benefit directly from higher copper/aluminium realizations and domestic infra demand, subject to China stimulus.",
@@ -991,12 +991,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 1,
-        "wagner_adapted_score": 50.3,
-        "wagner_reason": "Empirical beta=-0.49, upside/downside capture spread=-0.11, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 3,
+        "wagner_adapted_score": 49.5,
+        "wagner_reason": "Empirical beta=-0.50, upside/downside capture spread=-0.14, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 34,
-        "pedicelli_adapted_score": 48.7,
-        "pedicelli_reason": "Relative Sortino=-0.21, MaxDD=-18.3%, VolRatio(21d/126d)=0.42."
+        "pedicelli_adapted_score": 47.9,
+        "pedicelli_reason": "Relative Sortino=-0.27, MaxDD=-18.3%, VolRatio(21d/126d)=0.42."
       },
       "future_potential_rank": 9
     },
@@ -1086,12 +1086,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 9,
+        "wagner_adapted_rank": 11,
         "wagner_adapted_score": 47.3,
-        "wagner_reason": "Empirical beta=0.05, upside/downside capture spread=-0.13, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_reason": "Empirical beta=0.05, upside/downside capture spread=-0.14, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 31,
-        "pedicelli_adapted_score": 49.5,
-        "pedicelli_reason": "Relative Sortino=-0.54, MaxDD=-12.8%, VolRatio(21d/126d)=0.54."
+        "pedicelli_adapted_score": 49.6,
+        "pedicelli_reason": "Relative Sortino=-0.54, MaxDD=-12.8%, VolRatio(21d/126d)=0.53."
       },
       "future_potential_rank": 10
     },
@@ -1118,8 +1118,8 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.62% 1M) increases imported component costs.",
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers."
+            "Stronger USD (+2.60% 1M) increases imported component costs.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
         },
@@ -1130,8 +1130,8 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.62% 1M) increases imported component costs.",
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers."
+            "Stronger USD (+2.60% 1M) increases imported component costs.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
         },
@@ -1142,8 +1142,8 @@
             "PLI (DISBURSED_AND_PRODUCING): PLI for Large Scale Electronics & IT Hardware \u2014 Verified multi-year smartphone/EMS production & export scaling with active MeitY incentive disbursements."
           ],
           "risks": [
-            "Stronger USD (+2.62% 1M) increases imported component costs.",
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Stronger USD (+2.60% 1M) increases imported component costs.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Summer cooling demand and EMS/AC PLI localization support volume, but rising copper/aluminium prices squeeze cable & appliance margins."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
@@ -1184,12 +1184,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 5,
-        "wagner_adapted_score": 47.9,
-        "wagner_reason": "Empirical beta=0.39, upside/downside capture spread=-0.02, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 36,
-        "pedicelli_adapted_score": 45.7,
-        "pedicelli_reason": "Relative Sortino=-0.15, MaxDD=-17.1%, VolRatio(21d/126d)=0.76."
+        "wagner_adapted_rank": 9,
+        "wagner_adapted_score": 47.8,
+        "wagner_reason": "Empirical beta=0.38, upside/downside capture spread=-0.04, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 35,
+        "pedicelli_adapted_score": 47.0,
+        "pedicelli_reason": "Relative Sortino=-0.08, MaxDD=-17.1%, VolRatio(21d/126d)=0.73."
       },
       "future_potential_rank": 11
     },
@@ -1213,8 +1213,8 @@
           "horizon_score": 65.5,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters."
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
             "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins."
@@ -1225,8 +1225,8 @@
           "horizon_score": 62.5,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters."
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
             "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins."
@@ -1237,8 +1237,8 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Firm USD/DXY (+2.62% 1M) supports export realization.",
-            "INR depreciation (+1.42% 1M) provides FX margin tailwind for exporters."
+            "Firm USD/DXY (+2.60% 1M) supports export realization.",
+            "INR depreciation (+1.11% 1M) provides FX margin tailwind for exporters."
           ],
           "risks": [
             "Sub-industry nuance: US Fed easing and BFSI discretionary tech recovery drive deal conversion; USD/INR depreciation cushions operating margins."
@@ -1267,12 +1267,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 6,
-        "wagner_adapted_score": 47.7,
-        "wagner_reason": "Empirical beta=2.18, upside/downside capture spread=+0.47, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 13,
-        "pedicelli_adapted_score": 64.4,
-        "pedicelli_reason": "Relative Sortino=+1.34, MaxDD=-21.3%, VolRatio(21d/126d)=0.37."
+        "wagner_adapted_rank": 7,
+        "wagner_adapted_score": 48.2,
+        "wagner_reason": "Empirical beta=2.18, upside/downside capture spread=+0.41, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 15,
+        "pedicelli_adapted_score": 62.9,
+        "pedicelli_reason": "Relative Sortino=+1.22, MaxDD=-21.3%, VolRatio(21d/126d)=0.37."
       },
       "future_potential_rank": 12
     },
@@ -1299,7 +1299,7 @@
             "Budget (+0.9% YoY, 46.5% spent): Central Government Effective Capital Expenditure & Infrastructure"
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Execution of power T&D, urban infra, and industrial capex drives order books; copper/aluminium spikes pressure fixed-price T&D contracts."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
@@ -1313,7 +1313,7 @@
             "Budget (+38.7% YoY, 48.0% spent): PM Surya Ghar, Green Energy Corridor & Grid Storage"
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Execution of power T&D, urban infra, and industrial capex drives order books; copper/aluminium spikes pressure fixed-price T&D contracts."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
@@ -1327,7 +1327,7 @@
             "Budget (+38.7% YoY, 48.0% spent): PM Surya Ghar, Green Energy Corridor & Grid Storage"
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Execution of power T&D, urban infra, and industrial capex drives order books; copper/aluminium spikes pressure fixed-price T&D contracts."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
@@ -1377,12 +1377,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 27,
-        "wagner_adapted_score": 45.0,
-        "wagner_reason": "Empirical beta=0.75, upside/downside capture spread=-0.08, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 28,
-        "pedicelli_adapted_score": 50.3,
-        "pedicelli_reason": "Relative Sortino=-0.85, MaxDD=-10.7%, VolRatio(21d/126d)=0.41."
+        "wagner_adapted_rank": 31,
+        "wagner_adapted_score": 45.6,
+        "wagner_reason": "Empirical beta=0.75, upside/downside capture spread=-0.08, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 29,
+        "pedicelli_adapted_score": 50.0,
+        "pedicelli_reason": "Relative Sortino=-0.90, MaxDD=-10.7%, VolRatio(21d/126d)=0.38."
       },
       "future_potential_rank": 13
     },
@@ -1409,7 +1409,7 @@
             "PLI (PARTIAL_DISBURSEMENT_CAPEX_ONGOING): PLI for Automobile & Auto Components and ACC Battery Storage \u2014 Auto DVA certifications and initial payouts underway; ACC gigafactory capex in construction phase with delayed cell ramp-up."
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Direct beneficiary of electronics, pharma, solar, and defence PLI execution alongside private industrial capex."
           ],
           "invalidation_trigger": "Sharp adverse commodity/rate shock or earnings margin miss."
@@ -1423,7 +1423,7 @@
             "PLI (CAPEX_COMMISSIONING): PLI for High Efficiency Solar PV Modules (Tranche I & II) \u2014 Module capacity commissioned rapidly; backward cell/wafer integration milestones govern tranche disbursement."
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Direct beneficiary of electronics, pharma, solar, and defence PLI execution alongside private industrial capex."
           ],
           "invalidation_trigger": "Slowdown in government capex disbursement or order-book execution."
@@ -1439,7 +1439,7 @@
             "Budget (+4.7% YoY, 51.2% spent): Defence Capital Outlay & Domestic Procurement Share"
           ],
           "risks": [
-            "Rising copper (+9.65% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
+            "Rising copper (+8.68% 1M) creates raw-material margin headwind for downstream electrical/cable manufacturers.",
             "Sub-industry nuance: Direct beneficiary of electronics, pharma, solar, and defence PLI execution alongside private industrial capex."
           ],
           "invalidation_trigger": "Failure to meet PLI DVA/production milestones or structural demand contraction."
@@ -1517,12 +1517,12 @@
         ]
       },
       "independent_methods": {
-        "wagner_adapted_rank": 15,
-        "wagner_adapted_score": 46.6,
-        "wagner_reason": "Empirical beta=0.62, upside/downside capture spread=-0.03, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 16,
+        "wagner_adapted_score": 47.0,
+        "wagner_reason": "Empirical beta=0.62, upside/downside capture spread=-0.03, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 23,
-        "pedicelli_adapted_score": 54.3,
-        "pedicelli_reason": "Relative Sortino=-0.21, MaxDD=-12.9%, VolRatio(21d/126d)=0.47."
+        "pedicelli_adapted_score": 55.0,
+        "pedicelli_reason": "Relative Sortino=-0.17, MaxDD=-12.9%, VolRatio(21d/126d)=0.47."
       },
       "future_potential_rank": 14
     },
@@ -1605,12 +1605,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 21,
-        "wagner_adapted_score": 46.3,
-        "wagner_reason": "Empirical beta=1.09, upside/downside capture spread=+0.07, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 8,
-        "pedicelli_adapted_score": 67.5,
-        "pedicelli_reason": "Relative Sortino=+0.86, MaxDD=-13.7%, VolRatio(21d/126d)=0.39."
+        "wagner_adapted_rank": 18,
+        "wagner_adapted_score": 47.0,
+        "wagner_reason": "Empirical beta=1.09, upside/downside capture spread=+0.07, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 5,
+        "pedicelli_adapted_score": 69.2,
+        "pedicelli_reason": "Relative Sortino=+0.97, MaxDD=-13.7%, VolRatio(21d/126d)=0.36."
       },
       "future_potential_rank": 15
     },
@@ -1690,12 +1690,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 33,
-        "wagner_adapted_score": 43.9,
-        "wagner_reason": "Empirical beta=1.76, upside/downside capture spread=+0.15, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 32,
+        "wagner_adapted_score": 45.5,
+        "wagner_reason": "Empirical beta=1.76, upside/downside capture spread=+0.17, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 11,
-        "pedicelli_adapted_score": 65.5,
-        "pedicelli_reason": "Relative Sortino=+0.71, MaxDD=-16.1%, VolRatio(21d/126d)=0.21."
+        "pedicelli_adapted_score": 65.8,
+        "pedicelli_reason": "Relative Sortino=+0.73, MaxDD=-16.1%, VolRatio(21d/126d)=0.20."
       },
       "future_potential_rank": 16
     },
@@ -1774,12 +1774,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 37,
-        "wagner_adapted_score": 43.1,
-        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=-0.12, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 38,
+        "wagner_adapted_score": 44.0,
+        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=-0.11, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 38,
-        "pedicelli_adapted_score": 36.2,
-        "pedicelli_reason": "Relative Sortino=-1.57, MaxDD=-15.0%, VolRatio(21d/126d)=0.43."
+        "pedicelli_adapted_score": 37.9,
+        "pedicelli_reason": "Relative Sortino=-1.42, MaxDD=-15.0%, VolRatio(21d/126d)=0.43."
       },
       "future_potential_rank": 17
     },
@@ -1859,12 +1859,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 29,
-        "wagner_adapted_score": 44.8,
-        "wagner_reason": "Empirical beta=1.48, upside/downside capture spread=+0.13, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 17,
-        "pedicelli_adapted_score": 61.9,
-        "pedicelli_reason": "Relative Sortino=+0.84, MaxDD=-17.8%, VolRatio(21d/126d)=0.42."
+        "wagner_adapted_rank": 30,
+        "wagner_adapted_score": 45.6,
+        "wagner_reason": "Empirical beta=1.48, upside/downside capture spread=+0.11, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 20,
+        "pedicelli_adapted_score": 58.0,
+        "pedicelli_reason": "Relative Sortino=+0.50, MaxDD=-17.8%, VolRatio(21d/126d)=0.41."
       },
       "future_potential_rank": 18
     },
@@ -1944,12 +1944,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 38,
-        "wagner_adapted_score": 42.2,
-        "wagner_reason": "Empirical beta=2.18, upside/downside capture spread=+0.16, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 37,
+        "wagner_adapted_score": 44.1,
+        "wagner_reason": "Empirical beta=2.18, upside/downside capture spread=+0.18, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 21,
-        "pedicelli_adapted_score": 57.2,
-        "pedicelli_reason": "Relative Sortino=+0.54, MaxDD=-19.0%, VolRatio(21d/126d)=0.40."
+        "pedicelli_adapted_score": 57.8,
+        "pedicelli_reason": "Relative Sortino=+0.59, MaxDD=-19.0%, VolRatio(21d/126d)=0.40."
       },
       "future_potential_rank": 19
     },
@@ -2029,12 +2029,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 31,
-        "wagner_adapted_score": 44.4,
-        "wagner_reason": "Empirical beta=1.92, upside/downside capture spread=+0.22, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 24,
+        "wagner_adapted_score": 46.2,
+        "wagner_reason": "Empirical beta=1.92, upside/downside capture spread=+0.24, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 12,
-        "pedicelli_adapted_score": 64.9,
-        "pedicelli_reason": "Relative Sortino=+0.73, MaxDD=-16.9%, VolRatio(21d/126d)=0.17."
+        "pedicelli_adapted_score": 65.1,
+        "pedicelli_reason": "Relative Sortino=+0.75, MaxDD=-16.9%, VolRatio(21d/126d)=0.17."
       },
       "future_potential_rank": 20
     },
@@ -2136,12 +2136,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 14,
+        "wagner_adapted_rank": 20,
         "wagner_adapted_score": 46.7,
-        "wagner_reason": "Empirical beta=0.25, upside/downside capture spread=-0.12, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 27,
-        "pedicelli_adapted_score": 50.8,
-        "pedicelli_reason": "Relative Sortino=-0.55, MaxDD=-11.5%, VolRatio(21d/126d)=0.55."
+        "wagner_reason": "Empirical beta=0.25, upside/downside capture spread=-0.13, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 28,
+        "pedicelli_adapted_score": 50.5,
+        "pedicelli_reason": "Relative Sortino=-0.56, MaxDD=-11.5%, VolRatio(21d/126d)=0.56."
       },
       "future_potential_rank": 21
     },
@@ -2234,12 +2234,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 24,
-        "wagner_adapted_score": 45.9,
-        "wagner_reason": "Empirical beta=0.26, upside/downside capture spread=-0.16, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 28,
+        "wagner_adapted_score": 46.0,
+        "wagner_reason": "Empirical beta=0.26, upside/downside capture spread=-0.16, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 33,
-        "pedicelli_adapted_score": 48.9,
-        "pedicelli_reason": "Relative Sortino=-0.72, MaxDD=-13.1%, VolRatio(21d/126d)=0.41."
+        "pedicelli_adapted_score": 49.3,
+        "pedicelli_reason": "Relative Sortino=-0.69, MaxDD=-13.1%, VolRatio(21d/126d)=0.41."
       },
       "future_potential_rank": 22
     },
@@ -2264,7 +2264,7 @@
           "horizon_score": 55.0,
           "focus": "Near-term macro rates, FX, commodity spreads & quarterly earnings momentum",
           "catalysts": [
-            "Brent crude 1M move (-4.88%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-4.71%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -2276,7 +2276,7 @@
           "horizon_score": 60.0,
           "focus": "Budget expenditure execution, order-book conversion & domestic credit/demand cycle",
           "catalysts": [
-            "Brent crude 1M move (-4.88%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-4.71%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -2288,7 +2288,7 @@
           "horizon_score": 60.0,
           "focus": "PLI capacity commissioning, export scaling & multi-quarter structural margin expansion",
           "catalysts": [
-            "Brent crude 1M move (-4.88%) creates divergent upstream gains vs. OMC marketing margin pressure."
+            "Brent crude 1M move (-4.71%) creates divergent upstream gains vs. OMC marketing margin pressure."
           ],
           "risks": [
             "Sub-industry nuance: Divergent sub-industry impact: crude spikes help upstream producers (ONGC/Oil India) but compress OMC marketing and CGD gas margins.",
@@ -2318,12 +2318,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 25,
-        "wagner_adapted_score": 45.8,
-        "wagner_reason": "Empirical beta=0.74, upside/downside capture spread=-0.04, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 22,
-        "pedicelli_adapted_score": 55.4,
-        "pedicelli_reason": "Relative Sortino=-0.43, MaxDD=-9.7%, VolRatio(21d/126d)=0.48."
+        "wagner_adapted_rank": 26,
+        "wagner_adapted_score": 46.1,
+        "wagner_reason": "Empirical beta=0.74, upside/downside capture spread=-0.06, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 25,
+        "pedicelli_adapted_score": 53.6,
+        "pedicelli_reason": "Relative Sortino=-0.57, MaxDD=-9.7%, VolRatio(21d/126d)=0.49."
       },
       "future_potential_rank": 23
     },
@@ -2398,12 +2398,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 36,
-        "wagner_adapted_score": 43.4,
-        "wagner_reason": "Empirical beta=1.58, upside/downside capture spread=+0.07, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 15,
-        "pedicelli_adapted_score": 62.9,
-        "pedicelli_reason": "Relative Sortino=+0.50, MaxDD=-15.6%, VolRatio(21d/126d)=0.25."
+        "wagner_adapted_rank": 35,
+        "wagner_adapted_score": 44.8,
+        "wagner_reason": "Empirical beta=1.58, upside/downside capture spread=+0.09, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 13,
+        "pedicelli_adapted_score": 63.1,
+        "pedicelli_reason": "Relative Sortino=+0.51, MaxDD=-15.6%, VolRatio(21d/126d)=0.25."
       },
       "future_potential_rank": null
     },
@@ -2478,12 +2478,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 12,
-        "wagner_adapted_score": 47.0,
-        "wagner_reason": "Empirical beta=0.88, upside/downside capture spread=+0.06, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 18,
-        "pedicelli_adapted_score": 61.1,
-        "pedicelli_reason": "Relative Sortino=+0.26, MaxDD=-13.9%, VolRatio(21d/126d)=0.32."
+        "wagner_adapted_rank": 10,
+        "wagner_adapted_score": 47.5,
+        "wagner_reason": "Empirical beta=0.88, upside/downside capture spread=+0.05, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 16,
+        "pedicelli_adapted_score": 61.6,
+        "pedicelli_reason": "Relative Sortino=+0.29, MaxDD=-13.9%, VolRatio(21d/126d)=0.31."
       },
       "future_potential_rank": null
     },
@@ -2558,12 +2558,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 34,
-        "wagner_adapted_score": 43.8,
-        "wagner_reason": "Empirical beta=1.34, upside/downside capture spread=+0.04, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 16,
-        "pedicelli_adapted_score": 62.4,
-        "pedicelli_reason": "Relative Sortino=+0.32, MaxDD=-13.5%, VolRatio(21d/126d)=0.31."
+        "wagner_adapted_rank": 36,
+        "wagner_adapted_score": 44.7,
+        "wagner_reason": "Empirical beta=1.34, upside/downside capture spread=+0.03, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 19,
+        "pedicelli_adapted_score": 59.9,
+        "pedicelli_reason": "Relative Sortino=+0.12, MaxDD=-13.5%, VolRatio(21d/126d)=0.31."
       },
       "future_potential_rank": null
     },
@@ -2638,12 +2638,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 32,
-        "wagner_adapted_score": 44.0,
-        "wagner_reason": "Empirical beta=1.83, upside/downside capture spread=+0.17, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 19,
-        "pedicelli_adapted_score": 59.8,
-        "pedicelli_reason": "Relative Sortino=+0.83, MaxDD=-19.6%, VolRatio(21d/126d)=0.39."
+        "wagner_adapted_rank": 27,
+        "wagner_adapted_score": 46.1,
+        "wagner_reason": "Empirical beta=1.84, upside/downside capture spread=+0.22, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 17,
+        "pedicelli_adapted_score": 60.6,
+        "pedicelli_reason": "Relative Sortino=+0.90, MaxDD=-19.6%, VolRatio(21d/126d)=0.40."
       },
       "future_potential_rank": null
     },
@@ -2718,12 +2718,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 20,
-        "wagner_adapted_score": 46.3,
-        "wagner_reason": "Empirical beta=0.49, upside/downside capture spread=-0.08, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 35,
-        "pedicelli_adapted_score": 46.0,
-        "pedicelli_reason": "Relative Sortino=-0.60, MaxDD=-14.9%, VolRatio(21d/126d)=0.56."
+        "wagner_adapted_rank": 23,
+        "wagner_adapted_score": 46.4,
+        "wagner_reason": "Empirical beta=0.49, upside/downside capture spread=-0.10, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 36,
+        "pedicelli_adapted_score": 45.9,
+        "pedicelli_reason": "Relative Sortino=-0.61, MaxDD=-14.9%, VolRatio(21d/126d)=0.55."
       },
       "future_potential_rank": null
     },
@@ -2798,12 +2798,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 35,
-        "wagner_adapted_score": 43.8,
-        "wagner_reason": "Empirical beta=1.66, upside/downside capture spread=+0.12, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 34,
+        "wagner_adapted_score": 45.1,
+        "wagner_reason": "Empirical beta=1.66, upside/downside capture spread=+0.12, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 14,
-        "pedicelli_adapted_score": 63.7,
-        "pedicelli_reason": "Relative Sortino=+0.63, MaxDD=-16.1%, VolRatio(21d/126d)=0.25."
+        "pedicelli_adapted_score": 63.1,
+        "pedicelli_reason": "Relative Sortino=+0.57, MaxDD=-16.1%, VolRatio(21d/126d)=0.25."
       },
       "future_potential_rank": null
     },
@@ -2878,12 +2878,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 11,
-        "wagner_adapted_score": 47.2,
-        "wagner_reason": "Empirical beta=0.05, upside/downside capture spread=-0.14, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 17,
+        "wagner_adapted_score": 47.0,
+        "wagner_reason": "Empirical beta=0.05, upside/downside capture spread=-0.16, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 26,
-        "pedicelli_adapted_score": 52.6,
-        "pedicelli_reason": "Relative Sortino=-0.51, MaxDD=-12.2%, VolRatio(21d/126d)=0.40."
+        "pedicelli_adapted_score": 52.3,
+        "pedicelli_reason": "Relative Sortino=-0.55, MaxDD=-12.2%, VolRatio(21d/126d)=0.40."
       },
       "future_potential_rank": null
     },
@@ -2958,12 +2958,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 30,
-        "wagner_adapted_score": 44.6,
-        "wagner_reason": "Empirical beta=1.20, upside/downside capture spread=+0.05, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 9,
-        "pedicelli_adapted_score": 66.6,
-        "pedicelli_reason": "Relative Sortino=+0.60, MaxDD=-13.2%, VolRatio(21d/126d)=0.28."
+        "wagner_adapted_rank": 29,
+        "wagner_adapted_score": 45.7,
+        "wagner_reason": "Empirical beta=1.20, upside/downside capture spread=+0.06, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 10,
+        "pedicelli_adapted_score": 67.6,
+        "pedicelli_reason": "Relative Sortino=+0.67, MaxDD=-13.2%, VolRatio(21d/126d)=0.26."
       },
       "future_potential_rank": null
     },
@@ -3038,12 +3038,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 23,
-        "wagner_adapted_score": 46.0,
-        "wagner_reason": "Empirical beta=0.22, upside/downside capture spread=-0.17, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 25,
+        "wagner_adapted_score": 46.2,
+        "wagner_reason": "Empirical beta=0.22, upside/downside capture spread=-0.16, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 37,
-        "pedicelli_adapted_score": 41.5,
-        "pedicelli_reason": "Relative Sortino=-0.66, MaxDD=-18.0%, VolRatio(21d/126d)=0.56."
+        "pedicelli_adapted_score": 42.1,
+        "pedicelli_reason": "Relative Sortino=-0.60, MaxDD=-18.0%, VolRatio(21d/126d)=0.56."
       },
       "future_potential_rank": null
     },
@@ -3118,12 +3118,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 18,
-        "wagner_adapted_score": 46.5,
-        "wagner_reason": "Empirical beta=0.55, upside/downside capture spread=-0.05, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 25,
-        "pedicelli_adapted_score": 52.9,
-        "pedicelli_reason": "Relative Sortino=-0.17, MaxDD=-13.8%, VolRatio(21d/126d)=0.53."
+        "wagner_adapted_rank": 12,
+        "wagner_adapted_score": 47.3,
+        "wagner_reason": "Empirical beta=0.55, upside/downside capture spread=-0.03, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 24,
+        "pedicelli_adapted_score": 54.5,
+        "pedicelli_reason": "Relative Sortino=-0.05, MaxDD=-13.8%, VolRatio(21d/126d)=0.52."
       },
       "future_potential_rank": null
     },
@@ -3198,12 +3198,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 3,
-        "wagner_adapted_score": 49.1,
-        "wagner_reason": "Empirical beta=0.77, upside/downside capture spread=+0.15, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 4,
+        "wagner_adapted_score": 49.3,
+        "wagner_reason": "Empirical beta=0.77, upside/downside capture spread=+0.13, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 6,
-        "pedicelli_adapted_score": 69.9,
-        "pedicelli_reason": "Relative Sortino=+1.23, MaxDD=-12.1%, VolRatio(21d/126d)=0.65."
+        "pedicelli_adapted_score": 69.0,
+        "pedicelli_reason": "Relative Sortino=+1.16, MaxDD=-12.1%, VolRatio(21d/126d)=0.66."
       },
       "future_potential_rank": null
     },
@@ -3278,12 +3278,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 26,
-        "wagner_adapted_score": 45.8,
-        "wagner_reason": "Empirical beta=0.65, upside/downside capture spread=-0.07, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 32,
-        "pedicelli_adapted_score": 49.3,
-        "pedicelli_reason": "Relative Sortino=-0.32, MaxDD=-15.1%, VolRatio(21d/126d)=0.54."
+        "wagner_adapted_rank": 22,
+        "wagner_adapted_score": 46.5,
+        "wagner_reason": "Empirical beta=0.65, upside/downside capture spread=-0.06, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 30,
+        "pedicelli_adapted_score": 49.8,
+        "pedicelli_reason": "Relative Sortino=-0.29, MaxDD=-15.1%, VolRatio(21d/126d)=0.53."
       },
       "future_potential_rank": null
     },
@@ -3358,12 +3358,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 28,
-        "wagner_adapted_score": 45.0,
-        "wagner_reason": "Empirical beta=0.82, upside/downside capture spread=-0.07, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
-        "pedicelli_adapted_rank": 30,
-        "pedicelli_adapted_score": 50.2,
-        "pedicelli_reason": "Relative Sortino=-0.80, MaxDD=-11.5%, VolRatio(21d/126d)=0.39."
+        "wagner_adapted_rank": 33,
+        "wagner_adapted_score": 45.5,
+        "wagner_reason": "Empirical beta=0.82, upside/downside capture spread=-0.07, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
+        "pedicelli_adapted_rank": 32,
+        "pedicelli_adapted_score": 49.6,
+        "pedicelli_reason": "Relative Sortino=-0.86, MaxDD=-11.5%, VolRatio(21d/126d)=0.38."
       },
       "future_potential_rank": null
     },
@@ -3438,12 +3438,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 19,
-        "wagner_adapted_score": 46.4,
-        "wagner_reason": "Empirical beta=0.98, upside/downside capture spread=+0.05, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 14,
+        "wagner_adapted_score": 47.1,
+        "wagner_reason": "Empirical beta=0.98, upside/downside capture spread=+0.05, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 3,
-        "pedicelli_adapted_score": 72.7,
-        "pedicelli_reason": "Relative Sortino=+1.18, MaxDD=-13.4%, VolRatio(21d/126d)=0.31."
+        "pedicelli_adapted_score": 74.5,
+        "pedicelli_reason": "Relative Sortino=+1.32, MaxDD=-13.4%, VolRatio(21d/126d)=0.31."
       },
       "future_potential_rank": null
     },
@@ -3518,12 +3518,12 @@
         "unverified": []
       },
       "independent_methods": {
-        "wagner_adapted_rank": 2,
-        "wagner_adapted_score": 49.6,
-        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=+0.24, conditioned on benchmark 1M=-3.06%, USD/INR 1M=+1.42%.",
+        "wagner_adapted_rank": 1,
+        "wagner_adapted_score": 50.4,
+        "wagner_reason": "Empirical beta=1.02, upside/downside capture spread=+0.25, conditioned on benchmark 1M=-2.62%, USD/INR 1M=+1.11%.",
         "pedicelli_adapted_rank": 1,
-        "pedicelli_adapted_score": 78.9,
-        "pedicelli_reason": "Relative Sortino=+1.95, MaxDD=-14.7%, VolRatio(21d/126d)=0.42."
+        "pedicelli_adapted_score": 80.6,
+        "pedicelli_reason": "Relative Sortino=+2.09, MaxDD=-14.7%, VolRatio(21d/126d)=0.42."
       },
       "future_potential_rank": null
     }

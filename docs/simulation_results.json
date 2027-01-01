@@ -1,18 +1,13 @@
 {
-  "scan_date": "2026-12-31",
+  "scan_date": "2027-01-01",
   "initial_capital": 100000.0,
-  "final_value": 94447.39,
-  "total_return_pct": -5.55,
-  "max_drawdown_pct": -8.01,
-  "win_rate_pct": 16.0,
-  "total_trades": 25,
+  "final_value": 94669.58,
+  "total_return_pct": -5.33,
+  "max_drawdown_pct": -8.3,
+  "win_rate_pct": 15.38,
+  "total_trades": 26,
   "open_positions_count": 10,
   "equity_curve": [
-    {
-      "date": "2026-08-20",
-      "equity": 100000.0,
-      "drawdown_pct": 0.0
-    },
     {
       "date": "2026-08-21",
       "equity": 100000.0,
@@ -450,16 +445,32 @@
     },
     {
       "date": "2026-12-30",
-      "equity": 93762.89,
-      "drawdown_pct": -8.01
+      "equity": 93475.19,
+      "drawdown_pct": -8.3
     },
     {
       "date": "2026-12-31",
-      "equity": 94447.39,
-      "drawdown_pct": -7.34
+      "equity": 94154.19,
+      "drawdown_pct": -7.63
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 94669.58,
+      "drawdown_pct": -7.13
     }
   ],
   "trades": [
+    {
+      "symbol": "ESAFSFB",
+      "screener": "Golden Cross",
+      "entry_date": "2026-12-30",
+      "exit_date": "2027-01-01",
+      "entry_price": 41.17,
+      "exit_price": 39.92,
+      "pnl_pct": -3.52,
+      "pnl_rs": -271.93,
+      "exit_reason": "Below 50 EMA"
+    },
     {
       "symbol": "CONSOFINVT",
       "screener": "Golden Cross",
@@ -468,7 +479,7 @@
       "entry_price": 304.2,
       "exit_price": 305.05,
       "pnl_pct": -0.22,
-      "pnl_rs": -17.31,
+      "pnl_rs": -17.1,
       "exit_reason": "Below 50 EMA"
     },
     {
@@ -483,25 +494,25 @@
       "exit_reason": "Stop-Loss (-7.0%)"
     },
     {
-      "symbol": "BODALCHEM",
+      "symbol": "MMP",
       "screener": "Golden Cross",
       "entry_date": "2026-12-29",
       "exit_date": "2026-12-30",
-      "entry_price": 133.63,
-      "exit_price": 127.47,
-      "pnl_pct": -5.09,
-      "pnl_rs": -404.22,
+      "entry_price": 447.65,
+      "exit_price": 423.05,
+      "pnl_pct": -5.97,
+      "pnl_rs": -474.25,
       "exit_reason": "Below 50 EMA"
     },
     {
-      "symbol": "FILATEX",
+      "symbol": "ROLEXRINGS",
       "screener": "Golden Cross",
       "entry_date": "2026-12-29",
       "exit_date": "2026-12-30",
-      "entry_price": 107.67,
-      "exit_price": 104.95,
-      "pnl_pct": -3.01,
-      "pnl_rs": -239.46,
+      "entry_price": 193.84,
+      "exit_price": 183.59,
+      "pnl_pct": -5.76,
+      "pnl_rs": -457.84,
       "exit_reason": "Below 50 EMA"
     },
     {
